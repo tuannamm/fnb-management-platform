@@ -1,7 +1,7 @@
 # F&B PRO — Start here
 **Resume at A1-Q06 — Physical locations and branches.** See confirmed decisions A1-Q01 through A1-Q05 in [A.1](modules/A-organization-management/01-business-structure.md).
 
-Human reference only. Read the [full brainstorming conversations](brainstorm/full/README.md) or use the [option index](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
+Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
 [Glossary and examples](glossary.md)
 

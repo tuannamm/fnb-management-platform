@@ -1,26 +1,8 @@
-# 02-saas — Thị trường Việt Nam, SaaS và White-label
+# 02-saas — SaaS và White-label
 
 [Mục lục](README.md) · [01-vision](01-vision.md) · [03-pro](03-pro.md)
 
-Bản ghi lịch sử dành cho người đọc. Giữ nguyên cả đề xuất cũ có thể đã thay đổi. Đối chiếu [BRD hiện hành](../../BRD.md) và [biên bản chốt](../../modules/A-organization-management/01-business-structure.md) trước khi áp dụng.
-
----
-
-## 03 · Bạn
-
-trước tiên tôi và bạn cùng brainstorm về business model SaaS kết hợp white-label cho thị trường Việt Nam
-
----
-
-## 04 · Trợ lý
-
-Tôi đề xuất chúng ta tạm gác công nghệ và kiến trúc hệ thống để tập trung vào **Business Model, Product Positioning và khả năng thương mại hóa tại Việt Nam**.
-
-Điều tôi muốn cùng bạn tìm ra là lý do một chủ quán sẵn sàng trả tiền cho sản phẩm của chúng ta khi thị trường đã có những cái tên như KiotViet, iPOS, Sapo, POS365 và CUKCUK.
-
 # 1. Định vị sản phẩm
-
-Chúng ta có thể kinh doanh đồng thời hai dòng sản phẩm trên cùng một nền tảng.
 
 | Tiêu chí | SaaS | White-label |
 |---|---|---|
@@ -35,21 +17,13 @@ Chúng ta có thể kinh doanh đồng thời hai dòng sản phẩm trên cùng
 
 Điểm hấp dẫn của mô hình này là SaaS tạo doanh thu định kỳ, còn White-label có thể tạo dòng tiền lớn hơn từ các hợp đồng triển khai.
 
-## Ý tưởng định vị của tôi
-
 > Giúp mọi thương hiệu F&B sở hữu hệ thống quản lý vận hành và kênh bán hàng số mang thương hiệu riêng với chi phí phù hợp quy mô kinh doanh.
-
-Chúng ta bán ba giá trị chính.
 
 - **Quản lý vận hành** giúp chủ quán kiểm soát hoạt động kinh doanh.
 - **Tăng trưởng doanh thu** giúp thương hiệu tiếp cận và giữ chân khách hàng.
 - **Xây dựng thương hiệu số** giúp mỗi quán sở hữu trải nghiệm khách hàng riêng.
 
-Tôi đặc biệt quan tâm đến giá trị thứ ba vì đây có thể là hướng tạo khác biệt cho sản phẩm.
-
 # 2. Phân khúc khách hàng
-
-Tôi chia khách hàng tiềm năng tại Việt Nam thành 5 nhóm để chúng ta thảo luận.
 
 | Phân khúc | Quy mô | Nhu cầu chính | Mức ưu tiên đề xuất |
 |---|---|---|---|
@@ -61,8 +35,6 @@ Tôi chia khách hàng tiềm năng tại Việt Nam thành 5 nhóm để chúng
 
 ### Khách hàng mục tiêu ban đầu
 
-Tôi nghiêng về nhóm **1–10 chi nhánh, có định hướng xây dựng thương hiệu**.
-
 Ví dụ:
 
 - Một quán cà phê specialty đang chuẩn bị mở chi nhánh thứ hai.
@@ -70,12 +42,6 @@ Ví dụ:
 - Một chuỗi nhà hàng gia đình có 3 chi nhánh.
 - Một thương hiệu đồ ăn đang phát triển nhượng quyền.
 - Một quán có lượng khách quen lớn nhưng chưa có hệ thống membership.
-
-Giả thuyết của tôi là nhóm này có nhu cầu quản lý đủ lớn, đồng thời có động lực đầu tư vào thương hiệu và khách hàng trung thành.
-
-# 3. Chúng ta sẽ bán những gì?
-
-Tôi đề xuất chia sản phẩm thương mại thành ba nhóm.
 
 ## 3.1. Management SaaS — Phần mềm quản lý
 
@@ -91,8 +57,6 @@ Tôi đề xuất chia sản phẩm thương mại thành ba nhóm.
 - Quản lý nhiều chi nhánh.
 
 ## 3.2. Digital Storefront — Cửa hàng số
-
-Đây là hướng tôi muốn đầu tư để tạo lợi thế cạnh tranh.
 
 Mỗi thương hiệu đăng ký có thể sở hữu:
 
@@ -117,11 +81,7 @@ Ví dụ giả định tên nền tảng là `ourfnb.vn`.
 
 Khách hàng cuối có thể đặt món và sử dụng membership ngay trên trình duyệt mà không cần tải ứng dụng.
 
-Một chủ quán mới có thể tạo tài khoản, nhập menu, tải logo, chọn giao diện và bắt đầu nhận đơn.
-
 ## 3.3. White-label — Hệ sinh thái riêng cho thương hiệu
-
-Tôi muốn chia White-label thành nhiều cấp độ để kiểm soát chi phí triển khai.
 
 | Tính năng | Basic | Advanced | Enterprise |
 |---|:---:|:---:|:---:|
@@ -137,13 +97,7 @@ Tôi muốn chia White-label thành nhiều cấp độ để kiểm soát chi p
 | Tích hợp hệ thống riêng | — | Tùy chọn | Có |
 | Hạ tầng riêng | — | — | Tùy chọn |
 
-Một nguyên tắc kinh doanh tôi muốn giữ là **White-label mặc định vẫn sử dụng nền tảng chung và chúng ta giữ quyền sở hữu source code**.
-
-Nếu khách hàng muốn mua source code hoặc yêu cầu phát triển độc quyền, chúng ta sẽ định giá theo một hợp đồng khác.
-
 # 4. Revenue Streams — Các nguồn doanh thu
-
-Tôi nhìn thấy 7 nguồn doanh thu tiềm năng.
 
 ## 4.1. Subscription — Thuê bao phần mềm
 
@@ -180,8 +134,6 @@ Giá tính trên mỗi chi nhánh, có thể giảm theo số lượng chi nhán
 | Quản lý chuỗi | — | — | — | Có |
 | Báo cáo nâng cao | — | — | — | Có |
 | API tích hợp | — | — | — | Có |
-
-Tôi vẫn muốn tranh luận thêm về việc có nên cung cấp gói Free vĩnh viễn hay chỉ dùng thử 14–30 ngày.
 
 ## 4.2. White-label Setup Fee — Phí triển khai
 
@@ -221,8 +173,6 @@ Có thể nghiên cứu thu phí đối với:
 - Đặt bàn có đặt cọc.
 - Dịch vụ giao hàng tích hợp.
 
-Tuy nhiên, tôi đề xuất **không thu phần trăm trên doanh thu bán hàng tại quán trong giai đoạn đầu**.
-
 Chính sách giá dễ hiểu sẽ thuận lợi hơn khi tiếp cận khách hàng đầu tiên.
 
 ## 4.5. Hardware — Thiết bị bán hàng
@@ -252,16 +202,12 @@ Giai đoạn đầu có thể hợp tác với nhà phân phối để giảm nh
 
 Đây là một hướng B2B2B đáng cân nhắc.
 
-Chúng ta có thể cung cấp nền tảng White-label cho:
-
 - Công ty thiết kế website.
 - Marketing agency chuyên ngành F&B.
 - Đơn vị tư vấn mở quán.
 - Nhà cung cấp thiết bị POS.
 - Đơn vị triển khai nhượng quyền.
 - Công ty phần mềm muốn bán giải pháp F&B dưới thương hiệu riêng.
-
-Đối tác phụ trách bán hàng và có thể đảm nhận hỗ trợ cấp đầu. Chúng ta cung cấp công nghệ và vận hành nền tảng.
 
 # 5. Bài toán doanh thu
 
@@ -281,8 +227,6 @@ MRR là doanh thu định kỳ hàng tháng. ARR là doanh thu định kỳ quy 
 
 ### Kịch bản kết hợp SaaS và White-label
 
-Giả sử tại một thời điểm, chúng ta có:
-
 | Nguồn thu | Số lượng | Doanh thu/tháng |
 |---|---:|---:|
 | SaaS | 300 chi nhánh × 299.000đ | 89,7 triệu |
@@ -301,8 +245,6 @@ Trong kịch bản này:
 
 # 6. Chi phí và khả năng sinh lời
 
-Ở góc độ CTO kiêm người vận hành doanh nghiệp, tôi lo ngại nhất về chi phí hỗ trợ khách hàng và tùy chỉnh White-label.
-
 | Nhóm chi phí | Thành phần |
 |---|---|
 | Infrastructure | Server, database, storage, CDN, backup |
@@ -316,11 +258,7 @@ Trong kịch bản này:
 
 Ví dụ, nếu một khách hàng trả 149.000đ/tháng nhưng cần nhiều giờ hỗ trợ trực tiếp mỗi tháng, mô hình đó có thể không sinh lời.
 
-Vì vậy, khả năng tự đăng ký, tự cấu hình và tự vận hành của khách hàng cần được xem là một phần của business model ngay từ đầu.
-
 # 7. Chiến lược cạnh tranh tại Việt Nam
-
-Nếu là người chịu trách nhiệm sản phẩm, tôi sẽ thử nghiệm 5 hướng khác biệt sau.
 
 ### 7.1. Brand-first
 
@@ -357,11 +295,8 @@ Giúp thương hiệu phát triển kênh nhận đơn riêng, quản lý khách
 
 - Công khai bảng giá.
 - Cho phép thanh toán theo tháng.
-- Không bắt buộc mua thiết bị của chúng ta.
 - Cho phép xuất dữ liệu.
 - Có chính sách nâng cấp và hạ cấp rõ ràng.
-
-# 8. Go-to-market — Chúng ta tìm khách hàng ở đâu?
 
 | Kênh | Chiến lược |
 |---|---|
@@ -373,8 +308,6 @@ Giúp thương hiệu phát triển kênh nhận đơn riêng, quản lý khách
 | Đơn vị thiết kế quán | Hợp tác giới thiệu khách hàng |
 | Referral | Tặng thời gian sử dụng khi giới thiệu |
 | Franchise consultant | Triển khai hệ thống cho chuỗi nhượng quyền |
-
-Một chiến lược tôi khá thích là dùng **QR Menu miễn phí làm sản phẩm thu hút khách hàng**.
 
 Chủ quán có thể bắt đầu sử dụng một tiện ích đơn giản, sau đó nâng cấp dần.
 
@@ -397,8 +330,6 @@ Website và White-label
 Quản lý chuỗi
 ```
 
-Chúng ta cần kiểm chứng tỷ lệ chuyển đổi của chiến lược này trước khi đầu tư lớn.
-
 # 9. Business Model Canvas sơ bộ
 
 | Thành phần | Định hướng |
@@ -412,65 +343,3 @@ Chúng ta cần kiểm chứng tỷ lệ chuyển đổi của chiến lược n
 | Key Activities | Phát triển, vận hành, bán hàng, chăm sóc khách hàng |
 | Key Partners | Thanh toán, thiết bị, giao hàng, agency |
 | Cost Structure | Công nghệ, nhân sự, marketing, triển khai, hỗ trợ |
-
-# 10. Những vấn đề tôi muốn cùng bạn quyết định
-
-Trước khi đi sâu hơn, tôi muốn hiểu định hướng kinh doanh của bạn ở 5 điểm dưới đây.
-
-### Câu 1. Chúng ta muốn trở thành công ty như thế nào?
-
-- **A. SaaS Company** — Tập trung bán thuê bao số lượng lớn.
-- **B. Software Agency** — Tập trung nhận hợp đồng triển khai riêng có giá trị cao.
-- **C. Hybrid** — SaaS là sản phẩm lõi, White-label là dịch vụ cao cấp.
-- **D. Technology Provider** — Cung cấp nền tảng cho các đối tác tự kinh doanh dưới thương hiệu riêng.
-
-Tôi chọn **C**, sau đó có thể mở rộng sang D.
-
-### Câu 2. Bạn đang hình dung White-label ở phạm vi nào?
-
-- **A.** Khách hàng cuối nhìn thấy thương hiệu của quán, nhân viên vẫn sử dụng phần mềm mang thương hiệu chúng ta.
-- **B.** Toàn bộ hệ thống từ POS, quản trị đến website đều mang thương hiệu của quán.
-- **C.** Mỗi thương hiệu sở hữu cả website, ứng dụng iOS, Android và hệ thống quản trị riêng.
-- **D.** Đối tác có thể đổi thương hiệu toàn bộ nền tảng và bán lại cho các quán khác.
-
-Tôi chọn **A và B** cho giai đoạn đầu.
-
-### Câu 3. Chúng ta muốn thu tiền theo cách nào?
-
-- **A.** Theo chi nhánh.
-- **B.** Theo thương hiệu.
-- **C.** Theo số lượng đơn hàng.
-- **D.** Theo module sử dụng.
-- **E.** Phí nền tảng theo thương hiệu, cộng phí chi nhánh và add-on.
-
-Tôi chọn **E** cho chuỗi và **A** cho quán độc lập.
-
-### Câu 4. Chúng ta muốn tiếp cận thị trường bằng sản phẩm nào trước?
-
-- **A.** POS và quản lý bán hàng.
-- **B.** QR Menu và QR Order.
-- **C.** Website thương hiệu, đặt hàng online và loyalty.
-- **D.** Bộ sản phẩm quản lý F&B toàn diện ngay từ đầu.
-
-Tôi nghiêng về **B kết hợp POS cơ bản**, sau đó mở rộng sang C.
-
-### Câu 5. Nguồn lực kinh doanh hiện tại của chúng ta như thế nào?
-
-Tôi muốn biết thêm:
-
-- Bạn có đang sở hữu hoặc quen biết chủ quán F&B nào có thể trở thành khách hàng đầu tiên không?
-- Bạn dự định tự phát triển sản phẩm cùng AI hay có thêm đội ngũ developer?
-- Bạn muốn bootstrap bằng ngân sách cá nhân hay có kế hoạch gọi vốn?
-- Bạn ưu tiên tạo doanh thu sớm hay dành thời gian xây dựng sản phẩm hoàn chỉnh trước khi bán?
-
-Những câu trả lời này sẽ ảnh hưởng trực tiếp đến chiến lược sản phẩm.
-
----
-
-**Quan điểm của tôi ở thời điểm hiện tại:** Chúng ta có thể xây dựng một nền tảng kết hợp khả năng quản lý vận hành của phần mềm POS với khả năng tạo cửa hàng trực tuyến và tùy biến thương hiệu theo mô hình Shopify dành cho F&B.
-
-Tất cả mức giá và giả thuyết cạnh tranh phía trên mới phục vụ brainstorming. Tôi chưa khảo sát bảng giá, tính năng đối thủ và mức sẵn lòng chi trả thực tế tại Việt Nam. Rủi ro lớn nhất là chi phí tùy chỉnh White-label và hỗ trợ khách hàng vượt quá doanh thu thuê bao.
-
----
-
-[Mục lục](README.md) · [01-vision](01-vision.md) · [03-pro](03-pro.md)

@@ -1,30 +1,8 @@
-# 03-pro — PRO scope, 50 modules and service flows
+# 03-pro — PRO scope and service flows
 
 [Contents](README.md) · [02-saas](02-saas.md) · [04-roadmap](04-roadmap.md)
 
-Historical record for human readers. All dialogue is preserved in the original Vietnamese, including earlier proposals that may have changed. See the [current BRD](../../BRD.md) and [decision record](../../modules/A-organization-management/01-business-structure.md) before reusing a rule.
-
----
-
-## 05 · User
-
-chúng ta khoan nãy quan tâm đến cách kinh doanh và lợi nhuận từ app
-
-hiện tại chúng ta cần vạch rõ các chức năng cần có trong hệ thống trong phiên bản PRO đầy đủ nhất, sau đó khi đã hoàn thành toàn bộ chức năng thì chúng ta sẽ tiến hành đến phân loại chức năng theo gói sau
-
----
-
-## 06 · Assistant
-
-Chúng ta sẽ thống nhất cách tiếp cận **Product-first, định nghĩa toàn bộ chức năng của phiên bản PRO trước, phân loại gói dịch vụ sau**.
-
-Ở giai đoạn này, PRO được hiểu là phiên bản có đầy đủ năng lực của hệ thống. Chúng ta chưa đặt giới hạn về tính năng theo gói, số lượng chi nhánh, nhân viên hay đơn hàng.
-
-Tôi đề xuất xây dựng một **Master Feature Map** (bản đồ chức năng tổng thể) trước khi đi vào đặc tả nghiệp vụ từng module.
-
 # 1. Tổng quan hệ sinh thái sản phẩm
-
-Tôi hình dung hệ thống gồm 8 ứng dụng phục vụ các nhóm người dùng khác nhau.
 
 | ID | Ứng dụng | Đối tượng sử dụng |
 |---|---|---|
@@ -37,11 +15,7 @@ Tôi hình dung hệ thống gồm 8 ứng dụng phục vụ các nhóm ngườ
 | APP-07 | Owner App | Chủ quán theo dõi kinh doanh từ xa |
 | APP-08 | Queue Display | Màn hình hiển thị đơn hàng và số thứ tự |
 
-Đây là phân chia theo trải nghiệm sử dụng. Chúng ta có thể quyết định sau về việc gộp các ứng dụng khi triển khai kỹ thuật.
-
 # 2. Các mô hình kinh doanh cần hỗ trợ
-
-Chúng ta cần thiết kế hệ thống đủ linh hoạt để một thương hiệu có thể sử dụng đồng thời nhiều mô hình.
 
 | Mô hình | Nghiệp vụ cần hỗ trợ |
 |---|---|
@@ -63,10 +37,6 @@ Chúng ta cần thiết kế hệ thống đủ linh hoạt để một thương
 Ví dụ, một quán cà phê có thể vừa bán tại quầy, vừa phục vụ tại bàn, vừa nhận đơn online và bán bánh sản xuất trong ngày.
 
 # 3. Master Feature Map — PRO Edition
-
-Tôi chia toàn bộ hệ thống thành **10 nhóm nghiệp vụ với 50 module** để chúng ta quản lý phạm vi và lần lượt brainstorm chi tiết.
-
----
 
 # NHÓM A — Tổ chức và quản trị hệ thống
 
@@ -126,8 +96,6 @@ Tôi chia toàn bộ hệ thống thành **10 nhóm nghiệp vụ với 50 modul
 - Lịch sử thao tác nhân viên.
 - Cảnh báo hành vi bất thường.
 - Tra cứu dữ liệu trước và sau thay đổi.
-
----
 
 # NHÓM B — Sản phẩm và thực đơn
 
@@ -216,8 +184,6 @@ Trà sữa truyền thống
 - Lịch sử thay đổi giá.
 - Lên lịch áp dụng bảng giá.
 
----
-
 # NHÓM C — Bán hàng và phục vụ
 
 Đây là nhóm nghiệp vụ trung tâm của hệ thống.
@@ -267,8 +233,6 @@ Các trạng thái bàn dự kiến gồm:
 | Payment Requested | Khách yêu cầu thanh toán |
 | Cleaning | Chờ dọn bàn |
 | Disabled | Tạm ngưng sử dụng |
-
-Khi đặc tả chi tiết, chúng ta cần tách trạng thái vật lý của bàn, trạng thái phục vụ và lịch đặt bàn để tránh xung đột.
 
 ## M13. Quản lý đơn hàng
 
@@ -332,8 +296,6 @@ Khi đặc tả chi tiết, chúng ta cần tách trạng thái vật lý của 
 - Quản lý rượu khách gửi lại.
 - Quản lý số thứ tự nhận món.
 
----
-
 # NHÓM D — Bếp và pha chế
 
 ## M17. Kitchen Display System (KDS)
@@ -386,8 +348,6 @@ Ví dụ một đơn hàng gồm:
 - Thiết kế mẫu in.
 - Quản lý hàng đợi in.
 - Cảnh báo máy in mất kết nối.
-
----
 
 # NHÓM E — Thanh toán và tài chính
 
@@ -467,8 +427,6 @@ Các quy tắc thuế và hóa đơn tại Việt Nam sẽ cần được xác m
 - Đối soát cổng thanh toán.
 - Đối soát nền tảng giao hàng.
 - Đối soát doanh thu chi nhánh.
-
----
 
 # NHÓM F — Kho và chuỗi cung ứng
 
@@ -559,8 +517,6 @@ Ví dụ:
 - Phân phối đến chi nhánh.
 - Truy xuất nguồn gốc.
 - Thu hồi lô hàng.
-
----
 
 # NHÓM G — Khách hàng và marketing
 
@@ -653,8 +609,6 @@ Ví dụ:
 - Theo dõi tiến độ xử lý.
 - Ghi nhận biện pháp bồi hoàn.
 
----
-
 # NHÓM H — Kênh bán hàng số và White-label
 
 ## M36. QR Menu và QR Order
@@ -746,8 +700,6 @@ Các kênh triển khai có thể gồm Web App, PWA, Zalo Mini App và ứng d�
 - Xem trước và xuất bản cấu hình.
 - Khôi phục phiên bản trước.
 
----
-
 # NHÓM I — Nhân sự và quản lý chuỗi
 
 ## M41. Quản lý nhân viên
@@ -817,8 +769,6 @@ Các kênh triển khai có thể gồm Web App, PWA, Zalo Mini App và ứng d�
 - Quản lý thiết bị và tài sản.
 - Lịch bảo trì.
 - Theo dõi sửa chữa.
-
----
 
 # NHÓM J — Báo cáo, tích hợp và nền tảng
 
@@ -902,8 +852,6 @@ Khả năng tích hợp thực tế còn phụ thuộc API, điều kiện đố
 
 ## M50. Platform Administration
 
-Đây là khu vực dành riêng cho đội ngũ phát triển và vận hành nền tảng của chúng ta.
-
 - Quản lý tenant.
 - Quản lý doanh nghiệp.
 - Quản lý thương hiệu.
@@ -920,8 +868,6 @@ Khả năng tích hợp thực tế còn phụ thuộc API, điều kiện đố
 - Quản lý yêu cầu hỗ trợ.
 - Truy cập hỗ trợ có cấp quyền, giới hạn thời gian và lưu nhật ký.
 - Quản lý vòng đời dữ liệu của tenant.
-
----
 
 # 4. Tổng hợp phạm vi PRO
 
@@ -940,8 +886,6 @@ Khả năng tích hợp thực tế còn phụ thuộc API, điều kiện đố
 | **Tổng** | **10 nhóm nghiệp vụ** | **50** |
 
 # 5. Các yêu cầu xuyên suốt hệ thống
-
-Ngoài 50 module trên, chúng ta cần thống nhất những yêu cầu áp dụng cho toàn bộ sản phẩm.
 
 | Yêu cầu | Mục tiêu |
 |---|---|
@@ -962,8 +906,6 @@ Ngoài 50 module trên, chúng ta cần thống nhất những yêu cầu áp d�
 | Configurability | Điều chỉnh quy trình theo từng mô hình F&B |
 
 ## Nguyên tắc kế thừa cấu hình
-
-Tôi muốn chúng ta đặc biệt chú trọng cơ chế kế thừa cấu hình.
 
 ```text
 Platform
@@ -991,8 +933,6 @@ Hệ thống cần cho phép:
 Cơ chế tương tự có thể áp dụng cho menu, công thức, khuyến mãi, giao diện và chính sách vận hành.
 
 # 6. Các luồng nghiệp vụ cần thiết kế độc lập
-
-Một vấn đề tôi muốn chúng ta thống nhất ngay từ đầu là hệ thống phải hỗ trợ nhiều quy trình bán hàng.
 
 ### Flow 01 — Quán cà phê thanh toán trước
 
@@ -1081,168 +1021,3 @@ Hoàn thành và đối soát
 Điểm quan trọng là trạng thái đơn hàng, trạng thái thanh toán và trạng thái chế biến phải được quản lý độc lập.
 
 Một đơn hàng có thể đã thanh toán nhưng chưa chế biến. Một đơn khác có thể đã phục vụ toàn bộ món nhưng chưa thanh toán.
-
-# 7. Cách chúng ta tiếp tục brainstorm
-
-Tôi đề xuất coi danh sách trên là **Product Scope v0.1**. Mỗi module sẽ được phân tích theo cùng một cấu trúc.
-
-| Nội dung | Mục đích |
-|---|---|
-| Overview | Module giải quyết vấn đề gì? |
-| Actors | Ai sử dụng? |
-| Features | Có những chức năng gì? |
-| Business Rules | Quy tắc nghiệp vụ cụ thể là gì? |
-| User Flow | Người dùng thực hiện như thế nào? |
-| State Machine | Đối tượng có những trạng thái nào? |
-| Permissions | Ai được phép thực hiện thao tác nào? |
-| Configuration | Những gì có thể tùy chỉnh? |
-| Edge Cases | Xử lý ngoại lệ như thế nào? |
-| Dependencies | Phụ thuộc module nào? |
-| Acceptance Criteria | Điều kiện để công nhận chức năng hoàn thành? |
-
-Sau khi thống nhất, chúng ta có thể lưu tài liệu vào repository theo cấu trúc sau.
-
-```text
-docs/
-├── product/
-│   ├── vision.md
-│   ├── product-scope.md
-│   ├── feature-map.md
-│   ├── glossary.md
-│   └── user-roles.md
-├── modules/
-│   ├── M01-organization/
-│   ├── M02-brand/
-│   ├── M03-branch/
-│   ├── ...
-│   └── M50-platform-admin/
-├── business-flows/
-├── business-rules/
-├── requirements/
-└── architecture/
-```
-
----
-
-# 8. Những vấn đề cần chúng ta thống nhất tiếp theo
-
-Trước khi phân tích sâu từng module, tôi muốn cùng bạn chốt ranh giới sản phẩm ở 5 điểm.
-
-**1. Phạm vi quản lý doanh nghiệp**
-
-Chúng ta có muốn một tài khoản chủ sở hữu có thể quản lý nhiều doanh nghiệp độc lập, mỗi doanh nghiệp lại sở hữu nhiều thương hiệu và chi nhánh không?
-
-Tôi đề xuất có.
-
-**2. Phạm vi tài chính và kế toán**
-
-Chúng ta muốn quản lý thu chi, công nợ, giá vốn và lợi nhuận nội bộ đến mức nào? Có xây dựng cả nghiệp vụ kế toán chuyên sâu như hệ thống tài khoản, bút toán kép và báo cáo tài chính không?
-
-Tôi đề xuất tập trung vào quản trị tài chính nội bộ và hỗ trợ tích hợp phần mềm kế toán chuyên dụng.
-
-**3. Phạm vi nhân sự**
-
-Chúng ta có muốn phát triển đầy đủ hệ thống HRM, bao gồm tuyển dụng, hợp đồng, bảo hiểm và nghiệp vụ tiền lương chuyên sâu không?
-
-Tôi đề xuất ưu tiên quản lý nhân viên, xếp ca, chấm công, lương và hiệu suất phục vụ F&B.
-
-**4. Phạm vi White-label**
-
-Chúng ta có muốn mọi giao diện, bao gồm cả POS, ứng dụng nhân viên, quản trị, website và ứng dụng khách hàng đều có khả năng thay đổi nhận diện thương hiệu không?
-
-Tôi đề xuất có, với mức tùy biến riêng cho từng giao diện.
-
-**5. Phạm vi AI**
-
-Chúng ta có muốn bổ sung một nhóm chức năng AI độc lập trong phiên bản PRO không? Ví dụ:
-
-- Hỏi đáp dữ liệu kinh doanh bằng ngôn ngữ tự nhiên.
-- Dự báo doanh thu.
-- Dự báo nhu cầu nguyên vật liệu.
-- Đề xuất nhập hàng.
-- Phát hiện thất thoát bất thường.
-- Đề xuất tối ưu menu.
-- Phân tích phản hồi khách hàng.
-- Tạo menu từ ảnh hoặc PDF.
-- Nhận diện hóa đơn nhập hàng.
-- Trợ lý vận hành cho chủ quán.
-
----
-
-Theo tôi, sau khi chốt phạm vi tổng thể, **nghiệp vụ đầu tiên chúng ta nên đào sâu là cấu trúc doanh nghiệp, thương hiệu, chi nhánh, người dùng và phân quyền (M01–M05)**. Đây là nền tảng quyết định cách 45 module còn lại tổ chức và chia sẻ dữ liệu.
-
-Bản hiện tại là đề xuất chức năng cấp cao, chưa phải đặc tả nghiệp vụ hoàn chỉnh. Tôi chưa tạo tài liệu trong repository, chưa viết code và chưa phân loại bất kỳ chức năng nào theo gói dịch vụ.
-
----
-
-## 07 · User
-
-1. trước tiên bạn hãy lưu lại toàn bộ danh sách chức năng trên vào docs-vn để chúng ta brainstorm tiếp
-2. tạo thêm 1 folder docs-en và tạo rule cho toàn bộ agent chỉ quan tâm và đọc docs trong docs-en
-3. khi cập nhật docs thì phải cập nhật cả docs-en và cả docs-vn
-
----
-
-## 08 · Assistant
-
-Đã lưu toàn bộ phạm vi chức năng **F&B Management Platform — PRO Edition v0.1** bằng tiếng Việt và tiếng Anh.
-
-## 1. Cấu trúc tài liệu
-
-```text
-fnb-management-platform/
-├── AGENTS.md
-├── docs-en/
-│   └── product-scope.md
-└── docs-vn/
-    └── product-scope.md
-```
-
-| File | Mục đích |
-|---|---|
-| [AGENTS.md](../../../AGENTS.md) | Quy tắc áp dụng cho toàn bộ agent |
-| [docs-vn/product-scope.md](../../../docs-vn/product-scope.md) | Tài liệu tiếng Việt để chúng ta brainstorm và review |
-| [docs-en/product-scope.md](../../../docs-en/product-scope.md) | Tài liệu tiếng Anh để agent sử dụng |
-
-## 2. Nội dung đã lưu
-
-- 8 ứng dụng và giao diện sử dụng.
-- 14 mô hình kinh doanh F&B.
-- 10 nhóm nghiệp vụ.
-- 50 module chức năng từ M01 đến M50.
-- Các yêu cầu xuyên suốt hệ thống.
-- Cơ chế kế thừa cấu hình.
-- 4 luồng vận hành chính.
-- Cấu trúc đặc tả nghiệp vụ.
-- 5 vấn đề cần brainstorm tiếp.
-
-## 3. Quy tắc dành cho toàn bộ agent
-
-Đã thiết lập trong `AGENTS.md` tại thư mục gốc.
-
-- Agent chỉ đọc và sử dụng tài liệu trong `docs-en/` làm ngữ cảnh.
-- Agent không sử dụng `docs-vn/` làm ngữ cảnh phân tích.
-- Mọi thay đổi tài liệu phải cập nhật đồng thời hai ngôn ngữ.
-- Hai thư mục phải có cấu trúc, tên file, mã module và nội dung nghiệp vụ tương ứng.
-- Việc thêm, đổi tên hoặc xóa tài liệu phải được đồng bộ.
-- Agent phải kiểm tra tính đồng bộ trước khi hoàn thành công việc.
-
-## 4. Kết quả kiểm tra
-
-| Hạng mục | Kết quả |
-|---|---|
-| Cấu trúc thư mục tương ứng | Đạt |
-| 222 cặp nội dung song ngữ khi tạo | Đạt |
-| 50 mã module liên tục | Đạt |
-| 10 nhóm nghiệp vụ | Đạt |
-| 8 mã ứng dụng | Đạt |
-| 4 mã luồng vận hành | Đạt |
-| Số dòng mỗi tài liệu | 365 |
-
-**Trạng thái hiện tại:** Product Scope v0.1 — Draft.
-
-Chưa commit Git, chưa triển khai source code và chưa phân loại tính năng theo gói. Quy tắc đồng bộ hiện được thực thi qua `AGENTS.md`, chưa có cơ chế CI tự động kiểm tra bản dịch.
-
----
-
-[Contents](README.md) · [02-saas](02-saas.md) · [04-roadmap](04-roadmap.md)
