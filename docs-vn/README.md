@@ -1,7 +1,7 @@
 # F&B PRO — Bắt đầu từ đây
 **Tiếp tục tại A1-Q06 — Địa điểm vật lý và chi nhánh.** Xem quyết định A1-Q01 đến A1-Q05 trong [A.1](modules/A-organization-management/01-business-structure.md).
 
-Dành riêng cho người tra cứu. Agent bỏ qua [kho phương án brainstorm](brainstorm/A1-Q01-Q05.md) khi làm việc thường ngày.
+Dành riêng cho người tra cứu. Đọc [toàn bộ trao đổi brainstorm](brainstorm/full/README.md) hoặc mở [bảng tra nhanh các phương án](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
 [Bảng thuật ngữ và ví dụ phân biệt](glossary.md)
 
