@@ -1,0 +1,53 @@
+# F&B PRO — Start here
+**Resume at A1-Q03 — Organizations and legal entities.** A1-Q01 and A1-Q02 are confirmed in [A.1](modules/A-organization-management/01-business-structure.md).
+
+## First reading
+0. Start with the [BRD](BRD.md) for objectives, confirmed requirements and proposed acceptance criteria.
+1. Read [Product scope](product-scope.md) for the overall product, users and operating flows.
+2. Use the [module index](modules/README.md) to find the 10 groups and 50 modules.
+3. Read [A.1 — Business structure and ownership](modules/A-organization-management/01-business-structure.md) for confirmed questions and answers. Follow the proposed discussion order below.
+
+## Brainstorming map
+```mermaid
+mindmap
+  root((F&B PRO))
+    01 Foundations
+      A M01–M05 Organization and administration
+      B M06–M10 Products, menus and prices
+    02 Order lifecycle
+      C M11–M16 Sales and service
+      D M17–M19 Kitchen, drinks and printing
+      E M20–M24 Payments and finance
+    03 Supply
+      F M25–M29 Inventory and supply chain
+    04 Customer experience
+      G M30–M35 Customers and marketing
+      H M36–M40 Digital sales and white-label
+    05 Chain and platform operations
+      I M41–M45 Workforce and chains
+      J M46–M50 Reporting, integrations and platform
+```
+
+Read phases 01–05 in order, following A–J within them. While discussing A, consult M40, M44 and M50 for branding, franchises and platform administration.
+
+## Group A discussion plan
+- A.1 Business structure and ownership
+  - A1-Q01 Accounts and organizations — confirmed
+  - A1-Q02 Tenant and organization — confirmed
+  - A1-Q03 Organizations and legal entities — next
+  - A1-Q04 Organizations and brands
+  - A1-Q05 Brands and branches
+  - A1-Q06 Physical locations and branches
+  - A1-Q07 Central and branch warehouses
+  - A1-Q08 Central kitchens and production units
+  - A1-Q09 Franchising
+  - A1-Q10 Co-ownership and capital contributions
+  - A1-Q11 Ownership transfers
+  - A1-Q12 Resource sharing across organizations
+- A.2 Users and identity
+- A.3 Roles and permissions, including Organization Admin and Owner
+- A.4 Data ownership and sharing
+- A.5 Configuration and inheritance
+- A.6 Branch operations
+- A.7 Lifecycle management
+- A.8 Audit, security and platform governance

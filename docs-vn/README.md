@@ -1,0 +1,53 @@
+# F&B PRO — Bắt đầu từ đây
+**Tiếp tục tại A1-Q03 — Doanh nghiệp và chủ thể pháp lý.** A1-Q01 và A1-Q02 đã chốt trong [A.1](modules/A-organization-management/01-business-structure.md).
+
+## Thứ tự đọc lần đầu
+0. Bắt đầu với [BRD](BRD.md) để hiểu mục tiêu, yêu cầu đã chốt và tiêu chí nghiệm thu đề xuất.
+1. Đọc [Phạm vi sản phẩm](product-scope.md) để hiểu tổng thể sản phẩm, người dùng và luồng vận hành.
+2. Tra [mục lục module](modules/README.md) để tìm 10 nhóm và 50 module.
+3. Đọc [A.1 — Cấu trúc tổ chức và quyền sở hữu](modules/A-organization-management/01-business-structure.md) để xem các câu hỏi và câu trả lời đã chốt. Sau đó đi theo thứ tự thảo luận đề xuất bên dưới.
+
+## Sơ đồ tư duy về thứ tự thảo luận
+```mermaid
+mindmap
+  root((F&B PRO))
+    01 Nền tảng
+      A M01–M05 Tổ chức và quản trị
+      B M06–M10 Sản phẩm, thực đơn và giá
+    02 Vòng đời đơn hàng
+      C M11–M16 Bán hàng và phục vụ
+      D M17–M19 Bếp, pha chế và in ấn
+      E M20–M24 Thanh toán và tài chính
+    03 Cung ứng
+      F M25–M29 Kho và chuỗi cung ứng
+    04 Trải nghiệm khách hàng
+      G M30–M35 Khách hàng và marketing
+      H M36–M40 Kênh bán hàng số và White-label
+    05 Vận hành chuỗi và nền tảng
+      I M41–M45 Nhân sự và quản lý chuỗi
+      J M46–M50 Báo cáo, tích hợp và nền tảng
+```
+
+Đọc lần lượt từ 01 đến 05, theo thứ tự A–J. Khi thảo luận nhóm A, tham khảo thêm M40, M44 và M50 về nhận diện thương hiệu, nhượng quyền và quản trị nền tảng.
+
+## Lộ trình thảo luận nhóm A
+- A.1 Cấu trúc tổ chức và quyền sở hữu
+  - A1-Q01 Tài khoản và doanh nghiệp — đã chốt
+  - A1-Q02 Tenant và Organization — đã chốt
+  - A1-Q03 Doanh nghiệp và chủ thể pháp lý — tiếp theo
+  - A1-Q04 Doanh nghiệp và thương hiệu
+  - A1-Q05 Thương hiệu và chi nhánh
+  - A1-Q06 Địa điểm vật lý và chi nhánh
+  - A1-Q07 Kho tổng và kho chi nhánh
+  - A1-Q08 Bếp trung tâm và đơn vị sản xuất
+  - A1-Q09 Nhượng quyền
+  - A1-Q10 Đồng sở hữu và góp vốn
+  - A1-Q11 Chuyển nhượng quyền sở hữu
+  - A1-Q12 Chia sẻ tài nguyên giữa các doanh nghiệp
+- A.2 Người dùng và danh tính
+- A.3 Vai trò và phân quyền, gồm quan hệ giữa Organization Admin và Owner
+- A.4 Quyền sở hữu và chia sẻ dữ liệu
+- A.5 Cấu hình và kế thừa
+- A.6 Mô hình vận hành chi nhánh
+- A.7 Quản lý vòng đời
+- A.8 Kiểm soát, bảo mật và quản trị nền tảng

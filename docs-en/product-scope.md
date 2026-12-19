@@ -29,6 +29,9 @@ A café can combine counter service, table service, online orders and sales of f
 
 - Company profiles, multiple brands, legal entities, billing details and organizational structure.
 - Owner accounts and ownership transfers.
+- One account can own and join multiple organizations with independent roles, including employment elsewhere. [A1-Q01](modules/A-organization-management/01-business-structure.md)
+- Business users cannot self-register. Platform Admin creates only Organization Admin accounts for businesses. Each Organization Admin creates staff accounts for their own organization.
+- [A1-Q02](modules/A-organization-management/01-business-structure.md) Each tenant corresponds to one organization and vice versa. Individuals, household businesses, companies and other organizations are supported. Platform Admin can create an empty organization or include its first brand and branch. Sharing requires explicit permission even with a common owner.
 
 ### M02. Brands
 
@@ -358,7 +361,6 @@ Start with M01–M05 as a proposed sequence. Each specification covers purpose, 
 
 ## Open decisions
 
-- Can one owner account manage multiple independent organizations? The proposal allows it.
 - Should the platform include a chart of accounts, double-entry bookkeeping and formal financial statements? The proposal favors internal finance and accounting integrations.
 - Should HR extend to recruitment, advanced contracts, insurance and complex payroll? Prioritize staff, shifts, attendance, pay and F&B performance for discussion.
 - Should branding cover POS, staff, administration, websites and customer apps? The proposal allows interface-specific customization.

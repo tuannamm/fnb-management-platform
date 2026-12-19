@@ -29,6 +29,9 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 - Thông tin doanh nghiệp, nhiều thương hiệu, pháp nhân, thông tin xuất hóa đơn và cơ cấu tổ chức.
 - Tài khoản chủ sở hữu và chuyển quyền sở hữu.
+- Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp với vai trò độc lập, kể cả làm nhân viên ở doanh nghiệp khác. [A1-Q01](modules/A-organization-management/01-business-structure.md)
+- Người dùng phía doanh nghiệp không tự đăng ký. Platform Admin chỉ tạo tài khoản quản trị viên doanh nghiệp (Organization Admin). Quản trị viên doanh nghiệp tạo tài khoản nhân viên trong doanh nghiệp mình.
+- [A1-Q02](modules/A-organization-management/01-business-structure.md) Một Tenant tương ứng một Organization. Hệ thống hỗ trợ cá nhân, hộ kinh doanh, công ty và tổ chức khác. Platform Admin có thể tạo Organization trống hoặc kèm thương hiệu và chi nhánh đầu tiên. Chia sẻ dữ liệu cần cấp quyền rõ ràng, kể cả khi chung chủ.
 
 ### M02. Thương hiệu
 
@@ -358,7 +361,6 @@ Khách vào website, chọn chi nhánh, món, giao hàng hoặc đến lấy r�
 
 ## Câu hỏi chưa chốt
 
-- Một chủ sở hữu có thể dùng một tài khoản quản lý nhiều doanh nghiệp độc lập không? Đề xuất cho phép.
 - Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
 - Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
 - Có hỗ trợ nhận diện riêng trên POS, ứng dụng nhân viên, quản trị, website và ứng dụng khách hàng? Đề xuất tùy biến theo từng giao diện.
