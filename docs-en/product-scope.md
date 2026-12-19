@@ -1,0 +1,365 @@
+# F&B PRO product scope
+
+Version 0.1 is a discussion draft. PRO covers all proposed capabilities. Package assignment follows feature completion. No package limits apply here to features, branches, staff or orders.
+
+## 8 user interfaces
+
+These interfaces reflect user journeys and may be combined during implementation.
+
+- APP-01 Platform Admin serves platform operators.
+- APP-02 Management Portal serves owners, managers and accountants.
+- APP-03 POS serves cashiers and sales staff.
+- APP-04 Staff App serves floor staff.
+- APP-05 Kitchen Display System serves kitchens and drink stations.
+- APP-06 Customer Web/App serves guests.
+- APP-07 Owner App lets owners monitor operations remotely.
+- APP-08 Queue Display shows orders and queue numbers.
+
+## 14 compatible operating models
+
+- Dine-in, takeaway, delivery, self-service, counter service and table service.
+- Buffet by guest and duration, multi-counter food courts, delivery-only cloud kitchens, coffee and tea with sizes, toppings and custom recipes.
+- Bars with open tabs, bakeries tracking production and expiry, franchises and central kitchens supplying branches.
+
+A café can combine counter service, table service, online orders and sales of freshly baked goods.
+
+## A. Organization and administration
+
+### M01. Organizations
+
+- Company profiles, multiple brands, legal entities, billing details and organizational structure.
+- Owner accounts and ownership transfers.
+
+### M02. Brands
+
+- Name, logo, slogan, colors, visual identity, contacts and social links.
+- Brand policies, shared menus, operating defaults and shared membership rules.
+
+### M03. Branches
+
+- Create and manage branches, including franchises. Set opening hours, closures, holidays, service areas, time zones and currencies.
+- Inherit brand settings, configure overrides, pause orders or suspend operations.
+
+### M04. Accounts and permissions
+
+- Sign-in, sign-out, two-factor authentication, staff PINs, devices and sessions.
+- Manage and customize roles. Scope access by feature, action, brand, branch and financial data visibility. Approve sensitive actions.
+
+### M05. Audit and oversight
+
+- Track logins, data changes, price edits, item and order cancellations, refunds and staff actions.
+- Compare previous and current values and flag unusual behavior.
+
+## B. Products and menus
+
+### M06. Products
+
+- Categories, subcategories, food, drinks, packaged goods and sales by weight or duration.
+- SKUs, barcodes, photos, videos, descriptions, ingredients, allergens, units and available, sold-out or discontinued status.
+
+### M07. Variants and modifiers
+
+- S/M/L sizes, toppings, sugar, ice, spice, doneness and ingredient selection, additions or removals.
+- Required or optional choices, quantity limits, surcharges and dependencies.
+
+Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 100% sugar and no, light or regular ice. Pearls add VND 5,000, pudding 7,000 and cheese foam 10,000.
+
+### M08. Combos and set menus
+
+- Fixed, customizable, group and time-based combos and set menus.
+- Size upgrades, paid substitutions, choice limits and value allocation for reporting and refunds.
+
+### M09. Menus
+
+- Multiple menus by branch, time, breakfast, lunch, dinner, sales channel and area.
+- Multiple languages, display order, scheduled publishing, duplication and versioning.
+
+### M10. Pricing
+
+- Default, branch, time, channel, customer segment and holiday price lists.
+- Open pricing for seafood and market-priced items, price history and scheduled activation.
+
+## C. Sales and service
+
+### M11. Point of sale
+
+- Search and select items, scan codes, create orders, customize items, add item or order notes and adjust quantities.
+- Save drafts, open concurrent orders, apply promotions, attach customers, send to kitchen, take payments, print receipts and support defined offline sales.
+
+### M12. Areas and tables
+
+- Floors, rooms, areas, drag-and-drop layouts, shapes, capacity and live table status.
+- Open, transfer, merge and split tables, join tables for groups, flag cleaning and seat multiple parties at one table.
+
+Track physical availability, service progress and reservations separately. Proposed labels include Available, Reserved, Occupied, Ordering, Dining, Payment Requested, Cleaning and Disabled.
+
+### M13. Orders
+
+- Table, counter, takeaway, delivery, scheduled, QR and partner orders.
+- Add rounds, edit, cancel items or orders with reasons, split, merge and move items between orders.
+- Schedule preparation, track each item and retain change history.
+
+### M14. Reservations and waitlists
+
+- Online or staff bookings, timed capacity checks, area and table selection, deposits, confirmations and reminders.
+- Reschedule, cancel, check guests in, track no-shows, manage waitlists, call guests when tables open and accept preorders.
+
+### M15. Floor service
+
+- Assign and hand over tables. Receive requests for staff, utensils or payment.
+- Monitor service times and outstanding items, confirm delivery to guests and record incidents.
+
+### M16. Specialized sales
+
+- Per-person adult and child buffet pricing, time and per-round item limits and food waste charges.
+- Hourly room fees, timed services, weighed sales, bar tabs, guest bottle storage and pickup numbers.
+
+## D. Kitchen and beverage preparation
+
+### M17. Kitchen display system (KDS)
+
+- Receive items live, group by order and display tables, toppings and notes.
+- Accept items, mark them ready, undo mistakes and report shortages or unfulfillable items.
+- Track wait times, alert on overdue items and aggregate preparation quantities.
+
+### M18. Kitchen and station routing
+
+- Multiple stations, automatic category or item routing, multi-stage preparation and order priorities.
+- Sequence courses, hold and release items, synchronize station status and manage the pass.
+
+Route shaking beef to the hot kitchen, salad to the cold kitchen, milk coffee to the drink station and tiramisu to pastry.
+
+### M19. Printing
+
+- Print receipts, preliminary bills, kitchen tickets, cup labels, product labels and cancellation slips.
+- Route items to printers automatically, control reprints, design templates, manage queues and flag disconnections.
+
+## E. Payments and finance
+
+### M20. Payments
+
+- Cash, transfers, QR, bank cards, wallets, points, gift cards and prepaid balances.
+- Prepayment or postpayment, mixed methods, partial payments, splits by guest or item, deposits and tips.
+- Full and partial refunds and transaction reconciliation.
+
+### M21. Invoices, taxes and surcharges
+
+- Sales and electronic invoices, guest invoice requests, adjustments and corrections.
+- Product taxes, inclusive or exclusive pricing, service charges, holiday and area surcharges, packaging, delivery fees and rounding rules.
+
+Verify current Vietnamese requirements when specifying taxes and invoicing.
+
+### M22. Register shifts
+
+- Open, close and hand over shifts, track opening float and cash movements, count cash and reconcile sales.
+- Record overages and shortages, approve discrepancies, track unpaid orders, carry orders forward and print closing reports.
+
+### M23. Cash management
+
+- Cashbook, receipts, disbursement vouchers, categories and fixed, incidental and recurring expenses.
+- Multiple funds, bank accounts, fund transfers, supporting documents and approvals.
+
+### M24. Receivables, payables and reconciliation
+
+- Customer receivables, supplier payables, credit limits, payment history and reminders.
+- Reconcile banks, payment gateways, delivery platforms and branch revenue.
+
+## F. Inventory and supply chain
+
+### M25. Materials
+
+- Raw materials, intermediate and finished goods, packaging and consumables.
+- Units and conversions, purchase prices, costs, lot codes, production and expiry dates and minimum and maximum stock.
+
+### M26. Recipes and quantities
+
+- Version recipes for items, sizes, toppings, intermediate goods and nested preparations.
+- Quantities, waste rates, substitutions, estimated cost, automatic consumption records and material handling for cancellations and remakes.
+
+Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice respectively. Each serving uses one cup, lid and straw.
+
+### M27. Stock control
+
+- Multiple stores per branch, receipts, issues, transfers, counts, adjustments, disposal and losses.
+- Lot tracking, low stock and expiry alerts, stock cards, movement history and theoretical versus actual stock.
+
+### M28. Purchasing and suppliers
+
+- Supplier profiles, price lists, purchase price comparisons, supplier ratings, requisitions, approvals and purchase orders.
+- Delivery schedules, partial receipts, quality checks, returns and documentation.
+
+### M29. Production and central kitchens
+
+- Production plans and orders, preparation, intermediate goods, batches, inputs, outputs and yield.
+- Lot management, branch distribution, traceability and recalls.
+
+## G. Customers and marketing
+
+### M30. CRM
+
+- Profiles, purchase history, preferences, birthdays, notes, segments, total spend, visit frequency and usual branches.
+- Merge duplicates, manage communication consent and handle personal data requests.
+
+### M31. Membership and loyalty
+
+- Enrollment, digital cards, member QR codes, earning, redemption, expiry and policy-based point reversals on refunds.
+- Tiers, upgrades, downgrades, benefits, birthday gifts, digital stamps, buy ten get one free and cross-branch policies.
+
+### M32. Promotions and vouchers
+
+- Percentage and fixed discounts, buy X get Y, order and product discounts and happy hours.
+- Personal and shared vouchers, promo codes, usage limits, minimum requirements, branch restrictions, stacking, priority and budgets.
+
+### M33. Gift cards and prepayment
+
+- Issue digital or physical cards, top up, track balances, redeem partially and gift cards to others.
+- Transaction history, locking and unlocking, validity periods and prepaid visit packs.
+
+### M34. Marketing automation
+
+- Email, SMS, Zalo and push campaigns, birthday greetings and return visit reminders.
+- Behavioral offers, automated segmentation, campaign measurement and opt-outs.
+
+### M35. Reviews and customer care
+
+- Item, service and branch reviews, post-payment surveys, feedback and complaints.
+- Manage support requests, assign cases, track progress and record compensation.
+
+## H. Digital sales and white-label
+
+### M36. QR menus and ordering
+
+- Table, branch and takeaway QR codes, browser menus and guest checkout.
+- Multiple guests per table, private or shared carts, additional rounds, item tracking, staff calls, bill requests, online payments and bill viewing.
+- Manage table sessions and prevent unauthorized orders from stale or copied QR codes.
+
+### M37. Brand website
+
+- Home, about, menus, branch directory, maps, reservations, ordering, news, offers, careers and contact pages.
+- Content management, SEO, custom domains and multilingual interfaces.
+
+### M38. Online orders and delivery
+
+- Branch selection, guest location, delivery coverage, fees, immediate or scheduled delivery and pickup preorders.
+- Addresses, tracking, in-house driver assignment, courier integrations, delivery confirmation and failure handling.
+
+### M39. Customer app
+
+- Registration, login, profiles, member cards, rewards, vouchers, order history and reordering.
+- Favorite items and branches, reservations, ordering, notifications, feedback and support.
+
+Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
+
+### M40. White-label management
+
+- Logo, favicon, colors, typography, themes, template library, layouts, banners, domains and branded email.
+- Notification, receipt and QR templates, POS and admin interfaces and mobile branding. Preview, publish and restore configuration versions.
+
+## I. Workforce and chain management
+
+### M41. Employees
+
+- Profiles, positions, departments, single or multiple branch assignments, status, contracts and documents.
+- Employment history, transfers, offboarding and access revocation.
+
+### M42. Scheduling and attendance
+
+- Shift creation, scheduling, signups, swaps and location or device-based clock-in and clock-out.
+- Leave, late arrivals, early departures, overtime and timesheet approval.
+
+### M43. Payroll and performance
+
+- Hourly, per-shift or monthly pay, allowances, bonuses, commissions and tip sharing.
+- Payroll registers, payslips, staff KPIs and performance reports.
+
+### M44. Chains and franchises
+
+- Centrally manage brands, company-owned branches, franchisees and head office and branch permissions.
+- Synchronize menus, pricing and recipes. Manage branch exceptions, approvals, operating standards, consolidated reporting and franchise fees.
+
+### M45. Operations and assets
+
+- Opening, closing and cleaning checklists, quality checks, standard operating procedures (SOPs), task assignment and photo confirmation.
+- Incident reports, equipment and assets, maintenance schedules and repair tracking.
+
+## J. Reporting, integrations and platform
+
+### M46. Dashboards and reporting
+
+- Revenue by day, hour, branch and channel. Order count, average value and cancellation rate.
+- Best and slow sellers, margins, stock receipts, issues, balances, losses, income, expenses, cost of goods and profit.
+- New and returning guests, spend, staff sales, performance and working hours.
+- Preparation times, late items, table duration, occupancy and voucher and promotion effectiveness.
+- Branch comparisons and oversight of cancellations, refunds and price changes.
+- Custom dashboards, advanced filters, prior-period comparisons, drill-downs, Excel/PDF/CSV exports, scheduled delivery and live monitoring.
+
+### M47. Notifications and automation
+
+- Notification center, in-app messages, email, SMS, Zalo and push.
+- Stock, unusual revenue, cancellation, cash discrepancy and slow preparation alerts and booking reminders. Configure triggers and actions and review delivery history.
+
+### M48. Third-party integrations
+
+The candidates below require verification of APIs, partner terms and access permissions.
+
+- Payments via VNPay, MoMo, ZaloPay and VietQR, plus bank reconciliation services.
+- Food delivery via GrabFood, ShopeeFood and beFood and courier services via Ahamove and GrabExpress.
+- E-invoices via MISA, Viettel and VNPT and accounting via MISA and FAST.
+- Marketing via Zalo OA, SMS and email and maps via Google Maps and Goong.
+- Printers, scales, scanners, POS devices, public APIs and webhooks.
+
+### M49. Devices and synchronization
+
+- Register and monitor devices. Manage POS terminals, printers, kitchen and customer displays and local networking.
+- Local storage, synchronization on reconnection, conflict resolution, order and transaction deduplication, queues and sync error alerts.
+
+### M50. Platform administration
+
+- Platform operators manage tenants, organizations, brands, branches, system accounts, modules, templates, domains and integrations.
+- System health and error monitoring, backups, recovery, imports, exports and tenant data lifecycle management.
+- Manage support requests. Support access requires authorization, time limits and audit logs.
+
+## Cross-cutting requirements
+
+- Isolate tenant data and support multiple brands per organization and multiple branches per brand.
+- Concurrent devices, multiple languages, white-label branding and configurable workflows by operating model.
+- Live synchronization, essential offline operations, responsive desktop, tablet and mobile interfaces and accessibility.
+- Audit changes and transactions, import and export data, protect accounts, data and transactions and support backup and recovery.
+
+### Configuration inheritance
+
+Settings flow from platform to organization, brand, branch and device. Apply inheritance to prices, menus, recipes, promotions, interfaces and operating policies.
+
+When raising milk coffee from VND 30,000 to 35,000, the owner can target all ten branches or a subset, preserve overrides, preview impact, schedule activation and restore the previous price list.
+
+## Operating flows
+
+Track order, payment and preparation states independently. Orders may be paid before preparation or fully served before payment.
+
+### FLOW-01. Prepaid café
+
+The guest orders and the cashier creates the order and collects payment. The station receives and prepares items, marks them ready, calls the pickup number and closes the order.
+
+### FLOW-02. Postpaid restaurant
+
+Seat guests, open the table and take the first round. Prepare and serve items and accept more rounds. On request, split or merge bills as needed, collect payment and clear the table.
+
+### FLOW-03. Table QR ordering
+
+Scan the QR code to identify the branch and table session, select items and submit. Confirm automatically or obtain staff approval. The kitchen receives items, guests track progress and the venue serves and collects payment as configured.
+
+### FLOW-04. Online orders
+
+Guests visit the website, choose a branch, items and delivery or pickup, then confirm the order and payment method. The branch accepts, prepares, packs, hands off or delivers, completes and reconciles the order.
+
+## Next specification steps
+
+Start with M01–M05 as a proposed sequence. Each specification covers purpose, actors, features, business rules, user flows, states and transitions, permissions, configuration, edge cases, dependencies and acceptance criteria.
+
+## Open decisions
+
+- Can one owner account manage multiple independent organizations? The proposal allows it.
+- Should the platform include a chart of accounts, double-entry bookkeeping and formal financial statements? The proposal favors internal finance and accounting integrations.
+- Should HR extend to recruitment, advanced contracts, insurance and complex payroll? Prioritize staff, shifts, attendance, pay and F&B performance for discussion.
+- Should branding cover POS, staff, administration, websites and customer apps? The proposal allows interface-specific customization.
+- Should AI form a separate group? Ideas include natural-language business queries, revenue and ingredient forecasts, purchasing suggestions, loss detection, menu optimization, feedback analysis, menu extraction from images or PDFs, purchase invoice recognition and an operations assistant.

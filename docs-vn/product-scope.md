@@ -1,0 +1,365 @@
+# Phạm vi sản phẩm F&B PRO
+
+Bản 0.1 là đề xuất để thảo luận. PRO bao gồm toàn bộ năng lực dự kiến. Chúng ta sẽ phân loại gói sau khi hoàn thành chức năng. Hiện chưa đặt giới hạn theo gói cho tính năng, chi nhánh, nhân viên hay đơn hàng.
+
+## 8 giao diện sử dụng
+
+Các giao diện phân theo trải nghiệm và có thể được gộp khi triển khai.
+
+- APP-01 Platform Admin dành cho đội ngũ vận hành nền tảng.
+- APP-02 Management Portal dành cho chủ doanh nghiệp, quản lý và kế toán.
+- APP-03 POS dành cho thu ngân và nhân viên bán hàng.
+- APP-04 Staff App dành cho nhân viên phục vụ.
+- APP-05 Kitchen Display System dành cho bếp và quầy pha chế.
+- APP-06 Customer Web/App dành cho khách của quán.
+- APP-07 Owner App giúp chủ quán theo dõi từ xa.
+- APP-08 Queue Display hiển thị đơn hàng và số thứ tự.
+
+## 14 mô hình có thể kết hợp
+
+- Phục vụ tại chỗ, mua mang đi, giao hàng, khách tự đặt món, đặt tại quầy và nhân viên nhận món tại bàn.
+- Buffet theo người và thời gian, khu ẩm thực nhiều quầy, bếp chỉ phục vụ đơn online, cà phê và trà có size, topping và công thức tùy chỉnh.
+- Bar mở tab trả sau, tiệm bánh quản lý sản xuất và hạn dùng, nhượng quyền và bếp trung tâm cung ứng cho chi nhánh.
+
+Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận đơn online và bán bánh làm trong ngày.
+
+## A. Tổ chức và quản trị hệ thống
+
+### M01. Doanh nghiệp
+
+- Thông tin doanh nghiệp, nhiều thương hiệu, pháp nhân, thông tin xuất hóa đơn và cơ cấu tổ chức.
+- Tài khoản chủ sở hữu và chuyển quyền sở hữu.
+
+### M02. Thương hiệu
+
+- Tên, logo, slogan, màu sắc, nhận diện, liên hệ và mạng xã hội.
+- Chính sách thương hiệu, menu chung, cấu hình vận hành mặc định và chính sách thành viên chung.
+
+### M03. Chi nhánh
+
+- Tạo và quản lý chi nhánh, kể cả nhượng quyền. Thiết lập giờ mở cửa, lịch nghỉ, ngày lễ, khu vực phục vụ, múi giờ và tiền tệ.
+- Kế thừa cấu hình thương hiệu, thiết lập ngoại lệ, tạm ngưng nhận đơn hoặc tạm ngưng hoạt động.
+
+### M04. Tài khoản và phân quyền
+
+- Đăng nhập, đăng xuất, xác thực hai lớp, PIN nhân viên, quản lý thiết bị và phiên đăng nhập.
+- Quản lý và tạo vai trò tùy chỉnh. Phân quyền theo chức năng, thao tác, thương hiệu, chi nhánh và quyền xem dữ liệu tài chính. Phê duyệt thao tác nhạy cảm.
+
+### M05. Nhật ký và kiểm soát
+
+- Lịch sử đăng nhập, thay đổi dữ liệu, sửa giá, hủy món hoặc đơn, hoàn tiền và thao tác nhân viên.
+- So sánh dữ liệu trước và sau thay đổi, cảnh báo hành vi bất thường.
+
+## B. Sản phẩm và thực đơn
+
+### M06. Sản phẩm
+
+- Danh mục, danh mục con, món ăn, đồ uống, hàng đóng gói, bán theo trọng lượng hoặc thời gian.
+- SKU, mã vạch, ảnh, video, mô tả, thành phần, thông tin dị ứng, đơn vị tính và trạng thái đang bán, hết món hoặc ngừng bán.
+
+### M07. Biến thể và tùy chọn món
+
+- Size S/M/L, topping, đường, đá, độ cay, độ chín, chọn, thêm hoặc bỏ nguyên liệu.
+- Tùy chọn bắt buộc hoặc tự chọn, giới hạn số lượng, phụ thu và phụ thuộc giữa các lựa chọn.
+
+Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đường 30%, 50% hoặc 100%, không đá, ít đá hoặc bình thường. Thêm trân châu 5.000đ, pudding 7.000đ hoặc kem cheese 10.000đ.
+
+### M08. Combo và set menu
+
+- Combo cố định, tự chọn, theo số người hoặc khung giờ và set menu.
+- Nâng size, đổi món có phụ thu, giới hạn lựa chọn và phân bổ giá trị cho báo cáo và hoàn tiền.
+
+### M09. Thực đơn
+
+- Nhiều menu theo chi nhánh, thời gian, bữa sáng, trưa, tối, kênh bán và khu vực.
+- Đa ngôn ngữ, sắp xếp hiển thị, lên lịch xuất bản, sao chép và quản lý phiên bản.
+
+### M10. Giá bán
+
+- Bảng giá mặc định, theo chi nhánh, khung giờ, kênh bán, nhóm khách và ngày lễ.
+- Giá mở cho hải sản và món thời giá, lịch sử giá và lịch áp dụng.
+
+## C. Bán hàng và phục vụ
+
+### M11. POS bán hàng
+
+- Tìm và chọn món, quét mã, tạo đơn, tùy chỉnh món, ghi chú từng món hoặc cả đơn và đổi số lượng.
+- Lưu đơn tạm, mở nhiều đơn, áp dụng khuyến mãi, gắn khách hàng, gửi bếp, thanh toán, in hóa đơn và bán hàng ngoại tuyến trong phạm vi hỗ trợ.
+
+### M12. Khu vực và bàn
+
+- Tầng, phòng, khu vực, sơ đồ kéo thả, hình dạng, sức chứa và trạng thái bàn theo thời gian thực.
+- Mở, chuyển, gộp, tách bàn, ghép bàn cho nhóm, đánh dấu cần dọn và phục vụ nhiều nhóm tại một bàn.
+
+Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. Các nhãn dự kiến gồm trống (Available), đặt trước (Reserved), có khách (Occupied), gọi món (Ordering), dùng bữa (Dining), yêu cầu thanh toán (Payment Requested), chờ dọn (Cleaning) và ngưng dùng (Disabled).
+
+### M13. Đơn hàng
+
+- Đơn tại bàn, tại quầy, mang đi, giao hàng, đặt trước, QR và đối tác.
+- Gọi thêm nhiều lần, chỉnh sửa, hủy món hoặc đơn kèm lý do, tách, gộp và chuyển món giữa các đơn.
+- Hẹn giờ chế biến, theo dõi từng món và lưu lịch sử thay đổi.
+
+### M14. Đặt bàn và danh sách chờ
+
+- Đặt online hoặc qua nhân viên, kiểm tra sức chứa theo giờ, chọn khu vực và bàn, đặt cọc, xác nhận và nhắc lịch.
+- Đổi hoặc hủy lịch, check-in, ghi nhận khách không đến, quản lý danh sách chờ, gọi khách khi có bàn và đặt món trước.
+
+### M15. Phục vụ
+
+- Phân công và bàn giao bàn, nhận yêu cầu gọi nhân viên, thêm dụng cụ hoặc thanh toán.
+- Theo dõi thời gian phục vụ và món chưa lên, xác nhận đã giao món và ghi nhận sự cố.
+
+### M16. Bán hàng đặc thù
+
+- Buffet theo người lớn và trẻ em, giới hạn thời gian và số món từng lượt, phụ thu đồ ăn thừa.
+- Phí phòng theo giờ, dịch vụ theo thời gian, bán theo cân, tab tại bar, rượu khách gửi và số thứ tự nhận món.
+
+## D. Bếp và pha chế
+
+### M17. Màn hình bếp (KDS)
+
+- Nhận món theo thời gian thực, nhóm theo đơn, hiển thị bàn, topping và ghi chú.
+- Nhận chế biến, đánh dấu hoàn thành, khôi phục món đánh dấu nhầm, báo hết nguyên liệu hoặc không thể làm món.
+- Theo dõi thời gian chờ, cảnh báo quá hạn và tổng hợp số lượng món cần làm.
+
+### M18. Điều phối bếp và quầy
+
+- Nhiều trạm, tự động phân theo danh mục hoặc món, nhiều công đoạn cho một món và ưu tiên đơn.
+- Điều phối theo trình tự phục vụ, giữ món để làm sau, đồng bộ trạng thái các trạm và quản lý quầy ra món.
+
+Ví dụ bò lúc lắc đến bếp nóng, salad đến bếp lạnh, cà phê sữa đến quầy pha chế và tiramisu đến quầy bánh.
+
+### M19. In ấn
+
+- In hóa đơn, phiếu tạm tính, phiếu bếp, tem ly, tem sản phẩm và phiếu hủy món.
+- Tự chọn máy in theo món, kiểm soát in lại, thiết kế mẫu, quản lý hàng đợi và cảnh báo mất kết nối.
+
+## E. Thanh toán và tài chính
+
+### M20. Thanh toán
+
+- Tiền mặt, chuyển khoản, QR, thẻ ngân hàng, ví điện tử, điểm, thẻ quà tặng và số dư trả trước.
+- Trả trước hoặc sau, kết hợp phương thức, trả một phần, chia theo người hoặc món, đặt cọc và tip.
+- Hoàn toàn bộ hoặc một phần và đối soát giao dịch.
+
+### M21. Hóa đơn, thuế và phụ phí
+
+- Hóa đơn bán hàng, hóa đơn điện tử, yêu cầu xuất hóa đơn từ khách, điều chỉnh và xử lý sai sót.
+- Thuế theo sản phẩm, giá gồm hoặc chưa gồm thuế, phí phục vụ, phụ thu lễ và khu vực, phí đóng gói, giao hàng và quy tắc làm tròn.
+
+Cần xác minh quy định Việt Nam hiện hành khi đặc tả thuế và hóa đơn.
+
+### M22. Ca bán hàng
+
+- Mở, đóng và bàn giao ca, tiền đầu ca, thu chi, kiểm đếm tiền mặt và đối chiếu doanh thu.
+- Ghi nhận thừa thiếu, duyệt chênh lệch, theo dõi đơn chưa trả, chuyển đơn sang ca sau và in báo cáo cuối ca.
+
+### M23. Thu chi
+
+- Sổ quỹ, phiếu thu chi, danh mục, chi phí cố định, phát sinh và định kỳ.
+- Nhiều quỹ, tài khoản ngân hàng, chuyển quỹ, chứng từ đính kèm và phê duyệt.
+
+### M24. Công nợ và đối soát
+
+- Công nợ khách hàng và nhà cung cấp, hạn mức ghi nợ, lịch sử thanh toán và nhắc nợ.
+- Đối soát ngân hàng, cổng thanh toán, nền tảng giao hàng và doanh thu chi nhánh.
+
+## F. Kho và chuỗi cung ứng
+
+### M25. Nguyên vật liệu
+
+- Nguyên liệu thô, bán thành phẩm, thành phẩm, bao bì và vật tư tiêu hao.
+- Đơn vị và quy đổi, giá nhập, giá vốn, mã lô, ngày sản xuất, hạn dùng, tồn tối thiểu và tối đa.
+
+### M26. Công thức và định lượng
+
+- Công thức theo món, size, topping, bán thành phẩm và nhiều cấp. Quản lý phiên bản công thức.
+- Định lượng, hao hụt, nguyên liệu thay thế, giá vốn dự kiến, tự ghi nhận tiêu hao và xử lý nguyên liệu khi hủy hoặc làm lại món.
+
+Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc và 150/200 g đá. Mỗi ly dùng một ly, một nắp và một ống hút.
+
+### M27. Tồn kho
+
+- Nhiều kho mỗi chi nhánh, nhập, xuất, điều chuyển, kiểm kê, điều chỉnh, hủy và ghi nhận hao hụt.
+- Theo dõi lô, cảnh báo sắp hết hàng và hết hạn, thẻ kho, lịch sử biến động, tồn lý thuyết và thực tế.
+
+### M28. Mua hàng và nhà cung cấp
+
+- Hồ sơ, bảng giá, so sánh giá nhập, đánh giá nhà cung cấp, đề nghị mua, duyệt và đặt hàng.
+- Theo dõi lịch giao, nhận từng phần, kiểm tra chất lượng, trả hàng và quản lý chứng từ.
+
+### M29. Sản xuất và bếp trung tâm
+
+- Kế hoạch và lệnh sản xuất, sơ chế, bán thành phẩm, sản xuất theo mẻ, đầu vào, đầu ra và tỷ lệ thu hồi.
+- Quản lý lô, phân phối tới chi nhánh, truy xuất nguồn gốc và thu hồi lô.
+
+## G. Khách hàng và marketing
+
+### M30. CRM
+
+- Hồ sơ, lịch sử mua, sở thích, ngày sinh, ghi chú, phân nhóm, tổng chi tiêu, tần suất quay lại và chi nhánh thường đến.
+- Gộp hồ sơ trùng, quản lý đồng ý nhận tin và yêu cầu về dữ liệu cá nhân.
+
+### M31. Thành viên và khách hàng thân thiết
+
+- Đăng ký, thẻ điện tử, QR thành viên, tích điểm, đổi điểm, hết hạn và hoàn điểm khi hoàn tiền theo chính sách.
+- Hạng, nâng hạ hạng, quyền lợi, quà sinh nhật, tem điện tử, mua 10 tặng 1 và chính sách liên chi nhánh.
+
+### M32. Khuyến mãi và voucher
+
+- Giảm phần trăm, số tiền cố định, mua X tặng Y, giảm theo tổng đơn hoặc sản phẩm và happy hour.
+- Voucher cá nhân hoặc dùng chung, mã khuyến mãi, giới hạn lượt dùng, điều kiện tối thiểu, chi nhánh, kết hợp chương trình, thứ tự ưu tiên và ngân sách.
+
+### M33. Thẻ quà tặng và trả trước
+
+- Phát hành thẻ điện tử hoặc vật lý, nạp tiền, theo dõi số dư, dùng một phần và tặng thẻ.
+- Lịch sử giao dịch, khóa và mở khóa, thời hạn và gói mua trước theo lượt.
+
+### M34. Tự động hóa marketing
+
+- Chiến dịch qua email, SMS, Zalo và thông báo đẩy. Chúc mừng sinh nhật và nhắc khách quay lại.
+- Ưu đãi theo hành vi, phân nhóm tự động, đo lường hiệu quả và quản lý hủy đăng ký.
+
+### M35. Đánh giá và chăm sóc khách hàng
+
+- Đánh giá món, dịch vụ, chi nhánh, khảo sát sau thanh toán, góp ý và khiếu nại.
+- Quản lý yêu cầu hỗ trợ, phân công, theo dõi xử lý và ghi nhận bồi hoàn.
+
+## H. Kênh bán hàng số và White-label
+
+### M36. QR Menu và QR Order
+
+- QR theo bàn, chi nhánh hoặc mang đi, menu trên trình duyệt và gọi món không cần tài khoản.
+- Nhiều khách cùng bàn, giỏ riêng hoặc chung, gọi thêm, theo dõi món, gọi nhân viên, yêu cầu thanh toán, trả online và xem hóa đơn.
+- Quản lý phiên sử dụng bàn và ngăn đặt trái phép từ QR cũ hoặc bị sao chép.
+
+### M37. Website thương hiệu
+
+- Trang chủ, giới thiệu, menu, danh sách chi nhánh, bản đồ, đặt bàn, đặt món, tin tức, khuyến mãi, tuyển dụng và liên hệ.
+- Quản lý nội dung, SEO, tên miền riêng và giao diện đa ngôn ngữ.
+
+### M38. Đặt hàng online và giao hàng
+
+- Chọn chi nhánh, định vị khách, kiểm tra vùng giao, tính phí, giao ngay hoặc hẹn giờ và đặt trước đến lấy.
+- Quản lý địa chỉ, theo dõi đơn, phân công tài xế nội bộ, tích hợp vận chuyển, xác nhận giao và xử lý giao thất bại.
+
+### M39. Ứng dụng khách hàng
+
+- Đăng ký, đăng nhập, hồ sơ, thẻ thành viên, điểm thưởng, voucher, lịch sử đơn và đặt lại.
+- Món và chi nhánh yêu thích, đặt bàn, đặt món, thông báo, phản hồi và hỗ trợ.
+
+Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
+
+### M40. Quản lý White-label
+
+- Logo, favicon, màu sắc, kiểu chữ, chủ đề, kho giao diện, bố cục, banner, tên miền và email thương hiệu.
+- Mẫu thông báo, hóa đơn và QR, giao diện POS, quản trị và nhận diện mobile. Xem trước, xuất bản và khôi phục phiên bản cấu hình.
+
+## I. Nhân sự và quản lý chuỗi
+
+### M41. Nhân viên
+
+- Hồ sơ, chức vụ, bộ phận, một hoặc nhiều chi nhánh làm việc, trạng thái, hợp đồng và tài liệu.
+- Quá trình làm việc, điều chuyển, nghỉ việc và thu hồi quyền truy cập.
+
+### M42. Xếp ca và chấm công
+
+- Tạo ca, xếp lịch, đăng ký và đổi ca, chấm công vào ra theo vị trí hoặc thiết bị.
+- Nghỉ phép, đi trễ, về sớm, tăng ca và duyệt bảng công.
+
+### M43. Lương và hiệu suất
+
+- Lương theo giờ, ca hoặc tháng, phụ cấp, thưởng, hoa hồng và chia tip.
+- Bảng lương, phiếu lương, KPI và báo cáo hiệu suất nhân viên.
+
+### M44. Chuỗi và nhượng quyền
+
+- Quản lý tập trung nhiều thương hiệu, chi nhánh trực thuộc, đối tác nhượng quyền và quyền của trụ sở và chi nhánh.
+- Đồng bộ menu, giá, công thức, ngoại lệ chi nhánh, phê duyệt thay đổi, theo dõi tiêu chuẩn vận hành, báo cáo hợp nhất và phí nhượng quyền.
+
+### M45. Quy trình vận hành và tài sản
+
+- Checklist mở quán, đóng quán và vệ sinh, kiểm tra chất lượng, quy trình chuẩn (SOP), giao việc và xác nhận bằng ảnh.
+- Báo cáo sự cố, quản lý thiết bị và tài sản, lịch bảo trì và theo dõi sửa chữa.
+
+## J. Báo cáo, tích hợp và nền tảng
+
+### M46. Dashboard và báo cáo
+
+- Doanh thu theo ngày, giờ, chi nhánh và kênh bán. Số đơn, giá trị trung bình và tỷ lệ hủy.
+- Món bán chạy hoặc chậm, biên lợi nhuận, nhập xuất tồn, hao hụt, thu chi, giá vốn và lợi nhuận.
+- Khách mới, quay lại, chi tiêu, doanh số nhân viên, hiệu suất và thời gian làm việc.
+- Thời gian chế biến, món trễ, thời gian sử dụng bàn, tỷ lệ lấp đầy, hiệu quả voucher và chương trình.
+- So sánh chi nhánh, kiểm soát hủy món, hoàn tiền và sửa giá.
+- Dashboard tùy chỉnh, lọc nâng cao, so sánh kỳ trước, xem chi tiết từ tổng hợp, xuất Excel/PDF/CSV, hẹn gửi và theo dõi thời gian thực.
+
+### M47. Thông báo và tự động hóa
+
+- Trung tâm thông báo, tin trong ứng dụng, email, SMS, Zalo và thông báo đẩy.
+- Cảnh báo tồn kho, doanh thu bất thường, hủy đơn, chênh lệch tiền, món chậm và nhắc đặt bàn. Cấu hình điều kiện, hành động và xem lịch sử gửi.
+
+### M48. Tích hợp bên thứ ba
+
+Các ứng viên dưới đây cần xác minh API, điều kiện đối tác và quyền truy cập.
+
+- Thanh toán qua VNPay, MoMo, ZaloPay, VietQR và dịch vụ đối soát ngân hàng.
+- Giao đồ ăn qua GrabFood, ShopeeFood, beFood và vận chuyển qua Ahamove, GrabExpress.
+- Hóa đơn điện tử qua MISA, Viettel, VNPT và kế toán qua MISA, FAST.
+- Marketing qua Zalo OA, SMS, email và bản đồ qua Google Maps, Goong.
+- Máy in, cân, máy quét, POS, API công khai và webhook.
+
+### M49. Thiết bị và đồng bộ
+
+- Đăng ký và theo dõi thiết bị, quản lý POS, máy in, màn hình bếp, màn hình khách hàng và mạng nội bộ.
+- Lưu cục bộ, đồng bộ khi có mạng, xử lý xung đột, ngăn trùng đơn và giao dịch, quản lý hàng đợi và cảnh báo lỗi đồng bộ.
+
+### M50. Quản trị nền tảng
+
+- Đội ngũ nền tảng quản lý tenant, doanh nghiệp, thương hiệu, chi nhánh, tài khoản hệ thống, module, mẫu, tên miền và tích hợp.
+- Theo dõi tình trạng hệ thống và lỗi, sao lưu, khôi phục, nhập xuất và quản lý vòng đời dữ liệu tenant.
+- Quản lý yêu cầu hỗ trợ. Truy cập hỗ trợ phải được cấp quyền, giới hạn thời gian và lưu nhật ký.
+
+## Yêu cầu xuyên suốt
+
+- Cô lập dữ liệu từng tenant, hỗ trợ nhiều thương hiệu trong một doanh nghiệp và nhiều chi nhánh mỗi thương hiệu.
+- Nhiều thiết bị đồng thời, nhiều ngôn ngữ, nhận diện riêng và quy trình cấu hình theo mô hình F&B.
+- Đồng bộ thời gian thực, duy trì nghiệp vụ thiết yếu khi mất mạng, giao diện thích ứng trên máy tính, tablet, điện thoại và đảm bảo khả năng tiếp cận.
+- Truy vết thay đổi và giao dịch, nhập xuất dữ liệu, bảo mật tài khoản, dữ liệu và giao dịch, sao lưu và phục hồi.
+
+### Kế thừa cấu hình
+
+Thứ tự kế thừa đi từ nền tảng đến doanh nghiệp, thương hiệu, chi nhánh rồi thiết bị. Áp dụng cho giá, menu, công thức, khuyến mãi, giao diện và chính sách vận hành.
+
+Khi tăng giá cà phê sữa từ 30.000đ lên 35.000đ, chủ thương hiệu có thể chọn cả 10 chi nhánh hoặc một số nơi, giữ giá riêng, xem trước ảnh hưởng, hẹn giờ áp dụng và khôi phục bảng giá cũ.
+
+## Luồng vận hành
+
+Quản lý độc lập trạng thái đơn, thanh toán và chế biến. Đơn có thể đã trả tiền trước khi làm hoặc đã phục vụ hết nhưng chưa thu tiền.
+
+### FLOW-01. Cà phê trả trước
+
+Khách gọi món, thu ngân tạo đơn và thu tiền. Quầy nhận món, pha chế, báo xong, gọi số nhận món rồi đóng đơn.
+
+### FLOW-02. Nhà hàng trả sau
+
+Khách vào bàn, nhân viên mở bàn và nhận lượt gọi đầu. Bếp chế biến, nhân viên phục vụ và nhận các lượt gọi thêm. Khi khách yêu cầu thanh toán, nhân viên tách hoặc gộp hóa đơn theo nhu cầu, thu tiền rồi dọn bàn.
+
+### FLOW-03. QR tại bàn
+
+Khách quét QR để xác định chi nhánh và phiên bàn, chọn món và gửi yêu cầu. Hệ thống tự xác nhận hoặc nhân viên duyệt. Bếp nhận món, khách theo dõi tiến độ, quán phục vụ và thu tiền theo cấu hình.
+
+### FLOW-04. Đặt online
+
+Khách vào website, chọn chi nhánh, món, giao hàng hoặc đến lấy rồi xác nhận đơn và cách trả tiền. Chi nhánh tiếp nhận, chế biến, đóng gói, giao hoặc trao tận tay, hoàn thành và đối soát.
+
+## Cách đặc tả tiếp theo
+
+Đề xuất bắt đầu với M01–M05. Mỗi đặc tả gồm mục tiêu, người tham gia, chức năng, quy tắc nghiệp vụ, luồng sử dụng, trạng thái và chuyển đổi, phân quyền, cấu hình, ngoại lệ, phụ thuộc và tiêu chí nghiệm thu.
+
+## Câu hỏi chưa chốt
+
+- Một chủ sở hữu có thể dùng một tài khoản quản lý nhiều doanh nghiệp độc lập không? Đề xuất cho phép.
+- Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
+- Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
+- Có hỗ trợ nhận diện riêng trên POS, ứng dụng nhân viên, quản trị, website và ứng dụng khách hàng? Đề xuất tùy biến theo từng giao diện.
+- Có thêm nhóm AI độc lập? Các ý tưởng gồm hỏi đáp dữ liệu bằng ngôn ngữ tự nhiên, dự báo doanh thu và nguyên liệu, đề xuất nhập hàng, phát hiện thất thoát, tối ưu menu, phân tích phản hồi, tạo menu từ ảnh hoặc PDF, nhận diện hóa đơn nhập hàng và trợ lý vận hành.
