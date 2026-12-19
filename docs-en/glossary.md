@@ -19,6 +19,15 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - **Brand configuration** defines operating settings. A **brand template** supplies reusable starting settings. Copying uses an existing brand as the source. Sharing controls ongoing data access.
 - **Draft** is a brand in setup, possibly without branches. **Archive** retains a brand and its history. Permanent deletion is limited to drafts without business data.
 
+## Branch operations
+
+- **Physical Branch** operates at a physical site. **Virtual Branch** handles online sales without requiring a customer storefront. A cloud kitchen can have physical premises without seating.
+- **Sales Channel** is where orders enter, such as a website. **Service Mode** is how customers receive the order, such as delivery.
+- **Selling Branch** records the sale. **Fulfillment Branch** prepares and hands off the order. **Fulfillment Location** is the actual site. **Order Routing** assigns the order to a branch.
+- **Branch Group** is an optional grouping. **Branch Manager** manages assigned branches, potentially across brands of one organization.
+- **Operating Hours** define availability. **Service Area** defines geographic coverage. **Business Date** groups activity by a branch cutoff while preserving transaction timestamps.
+- **Lifecycle Status** tracks administrative state, **Operational Status** tracks current service and **Channel Status** tracks each channel’s availability.
+
 ## People and access
 - **User** is a person’s account. **Membership** here means the link between a user and an organization. Customer loyalty membership belongs to M31.
 - **Platform Admin** creates organizations and provisions Organization Admin accounts. **Organization Admin** creates staff accounts and exclusively manages the organization’s legal entity records.

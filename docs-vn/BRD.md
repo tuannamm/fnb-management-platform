@@ -125,15 +125,105 @@ Nghiệm thu đề xuất — Xem trước nhận diện mới, hẹn giờ áp 
 ### BR-25 · A1-Q04.11
 Có. Thương hiệu có thể tồn tại ở trạng thái nháp khi chưa có chi nhánh. Lý do là thương hiệu có thể kinh doanh online trước khi mở cửa hàng vật lý.
 
-Nghiệm thu đề xuất — Lưu bản nháp mà không tạo chi nhánh. Cách tiếp nhận đơn online sẽ được bàn tại A1-Q05.
+Nghiệm thu đề xuất — Lưu bản nháp chưa có chi nhánh. Xem BR-29 và BR-30 khi kích hoạt bán online.
 
 ### BR-26 · A1-Q04.12
 Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.
 
 Nghiệm thu đề xuất — Cho phép xóa bản nháp trống. Chặn xóa bản nháp đã có dữ liệu nghiệp vụ và thương hiệu đang hoạt động kể cả khi chưa có doanh số.
 
+### BR-27 · A1-Q05.1
+Một thương hiệu có thể có nhiều chi nhánh, không giới hạn ở cấp nghiệp vụ.
+
+Nghiệm thu đề xuất — Thêm chi nhánh thứ hai.
+
+### BR-28 · A1-Q05.2
+Mỗi chi nhánh thuộc đúng một thương hiệu tại một thời điểm.
+
+Nghiệm thu đề xuất — Chặn liên kết đồng thời.
+
+### BR-29 · A1-Q05.3
+Hỗ trợ chi nhánh vật lý và trực tuyến, mỗi giao dịch bán thuộc một chi nhánh.
+
+Nghiệm thu đề xuất — Nhận đơn qua chi nhánh trực tuyến khi chưa có cửa hàng.
+
+### BR-30 · A1-Q05.4
+Cho chọn tự tạo hoặc thiết lập thủ công chi nhánh trực tuyến khi kích hoạt.
+
+Nghiệm thu đề xuất — Thử cả hai cách từ thương hiệu chưa có chi nhánh.
+
+### BR-31 · A1-Q05.5
+Cho phép bật tắt độc lập nhiều hình thức phục vụ.
+
+Nghiệm thu đề xuất — Tắt giao hàng và giữ phục vụ tại bàn.
+
+### BR-32 · A1-Q05.6
+Hỗ trợ nhiều kênh với cấu hình và trạng thái riêng.
+
+Nghiệm thu đề xuất — Tạm ngưng website trong khi POS vẫn nhận đơn.
+
+### BR-33 · A1-Q05.7
+Cho phép một chi nhánh thuộc nhiều nhóm tùy chọn.
+
+Nghiệm thu đề xuất — Gỡ nhóm Kiosk nhưng giữ nhóm Miền Nam.
+
+### BR-34 · A1-Q05.8
+Organization Admin và Brand Admin được cấp quyền.
+
+Nghiệm thu đề xuất — Chặn Brand Admin chưa có quyền.
+
+### BR-35 · A1-Q05.9
+Quản lý nhiều chi nhánh được giao thuộc nhiều thương hiệu trong cùng doanh nghiệp.
+
+Nghiệm thu đề xuất — Chặn truy cập chi nhánh chưa được giao.
+
+### BR-36 · A1-Q05.10
+Cấu hình theo ngày, khung giờ, kênh, hình thức phục vụ, ngày lễ, xuyên đêm và đặt trước.
+
+Nghiệm thu đề xuất — Kiểm tra giờ ngừng giao ngày lễ khi vẫn cho đến lấy.
+
+### BR-37 · A1-Q05.11
+Cho phép cấu hình mốc kết thúc ngày kinh doanh riêng mỗi chi nhánh.
+
+Nghiệm thu đề xuất — Với mốc 02:00, đơn lúc 00:30 thuộc ngày kinh doanh trước và vẫn giữ giờ giao dịch thực.
+
+### BR-38 · A1-Q05.12
+Cho phép cấu hình khách chọn, hệ thống tự động và nhân viên điều phối.
+
+Nghiệm thu đề xuất — Thử cả ba cách.
+
+### BR-39 · A1-Q05.13
+Mặc định cùng chi nhánh, cho phép tách chi nhánh bán và thực hiện theo quy trình cấu hình.
+
+Nghiệm thu đề xuất — Kiểm tra báo cáo hợp nhất chỉ ghi nhận một lần khi chi nhánh khác làm món.
+
+### BR-40 · A1-Q05.14
+Cho chuyển hai chiều vật lý và trực tuyến sau kiểm tra điều kiện, phê duyệt và giữ lịch sử.
+
+Nghiệm thu đề xuất — Chặn chuyển đổi chưa duyệt.
+
+### BR-41 · A1-Q05.15
+Cho chuyển trong cùng doanh nghiệp với phê duyệt, hẹn lịch, kiểm tra dữ liệu liên quan và giữ lịch sử.
+
+Nghiệm thu đề xuất — Giữ doanh số cũ theo thương hiệu ban đầu.
+
+### BR-42 · A1-Q05.16
+Tách trạng thái quản trị, vận hành và từng kênh bán.
+
+Nghiệm thu đề xuất — Chi nhánh đang hoạt động vẫn mở khi một kênh tạm dừng.
+
+### BR-43 · A1-Q05.17
+Tạo mới, sao chép, dùng mẫu hoặc nhập dữ liệu.
+
+Nghiệm thu đề xuất — Kiểm tra cả bốn cách.
+
+### BR-44 · A1-Q05.18
+Chỉ xóa vĩnh viễn bản nháp chưa có dữ liệu nghiệp vụ, các trường hợp khác chỉ lưu trữ.
+
+Nghiệm thu đề xuất — Chặn xóa khi đã có đơn.
+
 ## 4. Vấn đề còn mở và rủi ro
-- A1-Q05. Thương hiệu chỉ bán online nhận đơn thế nào khi chưa có cửa hàng vật lý? Chưa chốt quyền nhận đơn ở trạng thái nháp.
+- A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện. Quan hệ với địa điểm thuộc A1-Q06.
 - A1-Q09. Mô hình nhượng quyền cần tuân thủ quyền sử dụng độc quyền của doanh nghiệp sở hữu. Muốn cho doanh nghiệp khác sử dụng phải xem xét lại A1-Q04.2.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.

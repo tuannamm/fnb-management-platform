@@ -19,6 +19,15 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Brand Configuration (cấu hình thương hiệu)** quy định cách vận hành. **Brand Template (mẫu thương hiệu)** cung cấp cấu hình ban đầu dùng lại được. Sao chép lấy nguồn từ thương hiệu có sẵn. Chia sẻ quy định quyền dùng chung dữ liệu.
 - **Draft (bản nháp)** là thương hiệu đang thiết lập, có thể chưa có chi nhánh. **Archive (lưu trữ)** giữ thương hiệu và lịch sử. Chỉ được xóa vĩnh viễn bản nháp chưa có dữ liệu nghiệp vụ.
 
+## Vận hành chi nhánh
+
+- **Physical Branch** vận hành tại địa điểm vật lý. **Virtual Branch** bán online mà không cần cửa hàng đón khách. Bếp giao hàng có thể có địa điểm vật lý nhưng không có bàn khách.
+- **Sales Channel (kênh bán)** là nơi nhận đơn, ví dụ website. **Service Mode (hình thức phục vụ)** là cách khách nhận món, ví dụ giao hàng.
+- **Selling Branch** ghi nhận bán hàng. **Fulfillment Branch** thực hiện và bàn giao đơn. **Fulfillment Location** là địa điểm thực tế. **Order Routing** là điều phối đơn về chi nhánh.
+- **Branch Group** là nhóm chi nhánh tùy chọn. **Branch Manager** quản lý chi nhánh được giao, có thể thuộc nhiều thương hiệu cùng doanh nghiệp.
+- **Operating Hours** là giờ hoạt động. **Service Area** là vùng phục vụ. **Business Date** là ngày kinh doanh theo mốc riêng của chi nhánh, vẫn giữ thời điểm giao dịch thực.
+- **Lifecycle Status** là trạng thái quản trị, **Operational Status** là tình trạng phục vụ hiện tại và **Channel Status** là trạng thái nhận đơn từng kênh.
+
 ## Người dùng và quyền
 - **User (người dùng)** là danh tính cá nhân trên hệ thống. **Membership** trong nhóm A là quan hệ tham gia doanh nghiệp. Thành viên chương trình khách hàng thân thiết thuộc M31.
 - **Platform Admin (quản trị viên nền tảng)** tạo doanh nghiệp và tài khoản Organization Admin. **Organization Admin (quản trị viên doanh nghiệp)** tạo tài khoản nhân viên và là vai trò duy nhất quản lý hồ sơ chủ thể trong doanh nghiệp.

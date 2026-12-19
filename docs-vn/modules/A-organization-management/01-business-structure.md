@@ -164,3 +164,95 @@ Brand Admin (Minh)
 ### A1-Q04.12 — Khi nào được xóa vĩnh viễn thương hiệu?
 
 **C.** Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.
+
+## A1-Q05 — Thương hiệu và chi nhánh (đã chốt)
+
+```text
+Mây Coffee
+├── Online Store (Virtual)
+│   ├── Website
+│   └── Mobile App
+└── Quận 1 (Physical)
+    ├── POS
+    └── QR Order
+
+Đơn #1001
+├── Sales Channel       Website
+├── Selling Branch      Online Store
+├── Fulfillment Branch  Quận 1
+└── Service Mode        Delivery
+```
+
+Ví dụ điều phối theo cấu hình. Thương hiệu có thể bán online mà chưa mở cửa hàng vật lý. Website là kênh bán. Chi nhánh trực tuyến ghi nhận giao dịch và có thể giao chi nhánh vật lý làm món.
+
+### A1-Q05.1 — Một thương hiệu có bao nhiêu chi nhánh?
+
+**B.** Một thương hiệu có thể có nhiều chi nhánh, không giới hạn ở cấp nghiệp vụ.
+
+### A1-Q05.2 — Một chi nhánh thuộc bao nhiêu thương hiệu?
+
+**A.** Mỗi chi nhánh thuộc đúng một thương hiệu tại một thời điểm.
+
+### A1-Q05.3 — Thương hiệu online bán thế nào?
+
+**B.** Hỗ trợ chi nhánh vật lý và trực tuyến, mỗi giao dịch bán thuộc một chi nhánh.
+
+### A1-Q05.4 — Bật bán online khi chưa có chi nhánh thế nào?
+
+**C.** Cho chọn tự tạo hoặc thiết lập thủ công chi nhánh trực tuyến khi kích hoạt.
+
+### A1-Q05.5 — Có bao nhiêu hình thức phục vụ?
+
+**B.** Cho phép bật tắt độc lập nhiều hình thức phục vụ.
+
+### A1-Q05.6 — Nhận đơn qua bao nhiêu kênh?
+
+**B.** Hỗ trợ nhiều kênh với cấu hình và trạng thái riêng.
+
+### A1-Q05.7 — Phân nhóm thế nào?
+
+**C.** Cho phép một chi nhánh thuộc nhiều nhóm tùy chọn.
+
+### A1-Q05.8 — Ai tạo chi nhánh sau khởi tạo?
+
+**B.** Organization Admin và Brand Admin được cấp quyền.
+
+### A1-Q05.9 — Branch Manager quản lý phạm vi nào?
+
+**C.** Quản lý nhiều chi nhánh được giao thuộc nhiều thương hiệu trong cùng doanh nghiệp.
+
+### A1-Q05.10 — Cấu hình thời gian thế nào?
+
+**C.** Cấu hình theo ngày, khung giờ, kênh, hình thức phục vụ, ngày lễ, xuyên đêm và đặt trước.
+
+### A1-Q05.11 — Xác định ngày kinh doanh thế nào?
+
+**B.** Cho phép cấu hình mốc kết thúc ngày kinh doanh riêng mỗi chi nhánh.
+
+### A1-Q05.12 — Ai điều phối đơn online?
+
+**C.** Cho phép cấu hình khách chọn, hệ thống tự động và nhân viên điều phối.
+
+### A1-Q05.13 — Có tách nơi bán và thực hiện không?
+
+**B.** Mặc định cùng chi nhánh, cho phép tách chi nhánh bán và thực hiện theo quy trình cấu hình.
+
+### A1-Q05.14 — Đổi loại chi nhánh được không?
+
+**C.** Cho chuyển hai chiều vật lý và trực tuyến sau kiểm tra điều kiện, phê duyệt và giữ lịch sử.
+
+### A1-Q05.15 — Có chuyển thương hiệu không?
+
+**C.** Cho chuyển trong cùng doanh nghiệp với phê duyệt, hẹn lịch, kiểm tra dữ liệu liên quan và giữ lịch sử.
+
+### A1-Q05.16 — Theo dõi trạng thái nào?
+
+**C.** Tách trạng thái quản trị, vận hành và từng kênh bán.
+
+### A1-Q05.17 — Tạo chi nhánh thế nào?
+
+**C.** Tạo mới, sao chép, dùng mẫu hoặc nhập dữ liệu.
+
+### A1-Q05.18 — Khi nào được xóa chi nhánh?
+
+**C.** Chỉ xóa vĩnh viễn bản nháp chưa có dữ liệu nghiệp vụ, các trường hợp khác chỉ lưu trữ.

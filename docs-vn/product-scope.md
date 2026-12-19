@@ -45,6 +45,9 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M03. Chi nhánh
 
+- [A1-Q05](modules/A-organization-management/01-business-structure.md) Chi nhánh vật lý và trực tuyến thuộc một thương hiệu tại một thời điểm. Hỗ trợ nhóm tùy chọn, cấp quyền tạo, quản lý liên thương hiệu cùng doanh nghiệp, hình thức phục vụ, kênh độc lập, ngày kinh doanh và ba lớp trạng thái.
+- Xem BR-27 đến BR-44 về khởi tạo, lịch hoạt động, điều phối, chuyển đổi có kiểm soát, chuyển thương hiệu và lưu trữ.
+
 - Tạo và quản lý chi nhánh, kể cả nhượng quyền. Thiết lập giờ mở cửa, lịch nghỉ, ngày lễ, khu vực phục vụ, múi giờ và tiền tệ.
 - Kế thừa cấu hình thương hiệu, thiết lập ngoại lệ, tạm ngưng nhận đơn hoặc tạm ngưng hoạt động.
 
@@ -360,7 +363,7 @@ Khách quét QR để xác định chi nhánh và phiên bàn, chọn món và g
 
 ### FLOW-04. Đặt online
 
-Khách vào website, chọn chi nhánh, món, giao hàng hoặc đến lấy rồi xác nhận đơn và cách trả tiền. Chi nhánh tiếp nhận, chế biến, đóng gói, giao hoặc trao tận tay, hoàn thành và đối soát.
+Khách chọn món, đến lấy hoặc giao hàng và cách thanh toán trên website. Khách, hệ thống hoặc nhân viên chọn chi nhánh theo cấu hình. Mặc định chi nhánh bán thực hiện đơn. Có thể giao chi nhánh khác chế biến, đóng gói, bàn giao hoặc giao hàng. Sau đó hoàn tất và đối soát đơn.
 
 ## Cách đặc tả tiếp theo
 
@@ -370,5 +373,5 @@ Khách vào website, chọn chi nhánh, món, giao hàng hoặc đến lấy r�
 
 - Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
 - Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
-- A1-Q05. Thương hiệu chỉ bán online nhận đơn thế nào khi chưa có cửa hàng vật lý?
+- A1-Q06. Các chi nhánh liên kết với địa điểm vật lý thế nào?
 - Có thêm nhóm AI độc lập? Các ý tưởng gồm hỏi đáp dữ liệu bằng ngôn ngữ tự nhiên, dự báo doanh thu và nguyên liệu, đề xuất nhập hàng, phát hiện thất thoát, tối ưu menu, phân tích phản hồi, tạo menu từ ảnh hoặc PDF, nhận diện hóa đơn nhập hàng và trợ lý vận hành.

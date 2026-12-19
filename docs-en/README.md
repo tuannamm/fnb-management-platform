@@ -1,5 +1,7 @@
 # F&B PRO — Start here
-**Resume at A1-Q05 — Brands and branches.** See the diagrams and confirmed decisions for A1-Q01 through A1-Q04 in [A.1](modules/A-organization-management/01-business-structure.md).
+**Resume at A1-Q06 — Physical locations and branches.** See confirmed decisions A1-Q01 through A1-Q05 in [A.1](modules/A-organization-management/01-business-structure.md).
+
+Human reference only. Agents skip this [brainstorm archive](brainstorm/A1-Q01-Q05.md) during routine work.
 
 [Glossary and examples](glossary.md)
 
@@ -38,8 +40,8 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - A1-Q02 Tenant and organization — confirmed
   - A1-Q03 Organizations and legal entities — confirmed
   - A1-Q04 Organizations and brands — confirmed
-  - A1-Q05 Brands and branches — next
-  - A1-Q06 Physical locations and branches
+  - A1-Q05 Brands and branches — confirmed
+  - A1-Q06 Physical locations and branches — next
   - A1-Q07 Central and branch warehouses
   - A1-Q08 Central kitchens and production units
   - A1-Q09 Franchising

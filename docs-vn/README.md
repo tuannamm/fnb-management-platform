@@ -1,5 +1,7 @@
 # F&B PRO — Bắt đầu từ đây
-**Tiếp tục tại A1-Q05 — Thương hiệu và chi nhánh.** Xem sơ đồ cây và quyết định đã chốt từ A1-Q01 đến A1-Q04 trong [A.1](modules/A-organization-management/01-business-structure.md).
+**Tiếp tục tại A1-Q06 — Địa điểm vật lý và chi nhánh.** Xem quyết định A1-Q01 đến A1-Q05 trong [A.1](modules/A-organization-management/01-business-structure.md).
+
+Dành riêng cho người tra cứu. Agent bỏ qua [kho phương án brainstorm](brainstorm/A1-Q01-Q05.md) khi làm việc thường ngày.
 
 [Bảng thuật ngữ và ví dụ phân biệt](glossary.md)
 
@@ -38,8 +40,8 @@ mindmap
   - A1-Q02 Tenant và Organization — đã chốt
   - A1-Q03 Doanh nghiệp và chủ thể pháp lý — đã chốt
   - A1-Q04 Doanh nghiệp và thương hiệu — đã chốt
-  - A1-Q05 Thương hiệu và chi nhánh — tiếp theo
-  - A1-Q06 Địa điểm vật lý và chi nhánh
+  - A1-Q05 Thương hiệu và chi nhánh — đã chốt
+  - A1-Q06 Địa điểm vật lý và chi nhánh — tiếp theo
   - A1-Q07 Kho tổng và kho chi nhánh
   - A1-Q08 Bếp trung tâm và đơn vị sản xuất
   - A1-Q09 Nhượng quyền

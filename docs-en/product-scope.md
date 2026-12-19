@@ -45,6 +45,9 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M03. Branches
 
+- [A1-Q05](modules/A-organization-management/01-business-structure.md) Physical and virtual branches belong to one brand at a time. Support optional groups, delegated creation, cross-brand management within one organization, service modes, independent channels, business dates and three status layers.
+- See BR-27 through BR-44 for setup, operating schedules, routing, controlled conversions, transfers and archival.
+
 - Create and manage branches, including franchises. Set opening hours, closures, holidays, service areas, time zones and currencies.
 - Inherit brand settings, configure overrides, pause orders or suspend operations.
 
@@ -360,7 +363,7 @@ Scan the QR code to identify the branch and table session, select items and subm
 
 ### FLOW-04. Online orders
 
-Guests visit the website, choose a branch, items and delivery or pickup, then confirm the order and payment method. The branch accepts, prepares, packs, hands off or delivers, completes and reconciles the order.
+Guests choose items, pickup or delivery and payment on the website. The customer, system or staff selects the branch according to configuration. By default the selling branch fulfills the order. A separately assigned branch can prepare, pack and hand off or deliver it. Complete and reconcile the order.
 
 ## Next specification steps
 
@@ -370,5 +373,5 @@ Start with M01–M05 as a proposed sequence. Each specification covers purpose, 
 
 - Should the platform include a chart of accounts, double-entry bookkeeping and formal financial statements? The proposal favors internal finance and accounting integrations.
 - Should HR extend to recruitment, advanced contracts, insurance and complex payroll? Prioritize staff, shifts, attendance, pay and F&B performance for discussion.
-- A1-Q05. How should an online-only brand receive orders without a physical store?
+- A1-Q06. How do branches map to physical locations?
 - Should AI form a separate group? Ideas include natural-language business queries, revenue and ingredient forecasts, purchasing suggestions, loss detection, menu optimization, feedback analysis, menu extraction from images or PDFs, purchase invoice recognition and an operations assistant.

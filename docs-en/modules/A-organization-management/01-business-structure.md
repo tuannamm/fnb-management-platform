@@ -164,3 +164,95 @@ Brand Admin (Minh)
 ### A1-Q04.12 — When can a brand be permanently deleted?
 
 **C.** Only a draft with no business data may be permanently deleted. All other brands may only be archived.
+
+## A1-Q05 — Brands and branches (confirmed)
+
+```text
+Mây Coffee
+├── Online Store (Virtual)
+│   ├── Website
+│   └── Mobile App
+└── Quận 1 (Physical)
+    ├── POS
+    └── QR Order
+
+Order #1001
+├── Sales Channel       Website
+├── Selling Branch      Online Store
+├── Fulfillment Branch  Quận 1
+└── Service Mode        Delivery
+```
+
+Example of configured routing. A brand can start online without a physical storefront. The website is a channel. The virtual branch records the sale and a physical branch can prepare it.
+
+### A1-Q05.1 — How many branches per brand?
+
+**B.** A brand may have multiple branches without a business cap.
+
+### A1-Q05.2 — How many brands per branch?
+
+**A.** Each branch belongs to exactly one brand at a time.
+
+### A1-Q05.3 — How do online brands sell?
+
+**B.** Support physical and virtual branches with each sale assigned to a branch.
+
+### A1-Q05.4 — How to activate online sales without a branch?
+
+**C.** Offer automatic or manual virtual branch setup on activation.
+
+### A1-Q05.5 — How many service modes?
+
+**B.** Enable multiple service modes independently.
+
+### A1-Q05.6 — How many sales channels?
+
+**B.** Support multiple channels with separate settings and status.
+
+### A1-Q05.7 — How are branches grouped?
+
+**C.** Allow membership in multiple optional groups.
+
+### A1-Q05.8 — Who creates branches after setup?
+
+**B.** Organization Admin and explicitly authorized Brand Admins.
+
+### A1-Q05.9 — What is the Branch Manager scope?
+
+**C.** Manage assigned branches across brands in one organization.
+
+### A1-Q05.10 — How flexible are hours?
+
+**C.** Configure days, intervals, channels, service modes, holidays, overnight hours and advance orders.
+
+### A1-Q05.11 — How is business date set?
+
+**B.** Set a business-day cutoff per branch.
+
+### A1-Q05.12 — Who routes online orders?
+
+**C.** Configure customer choice, automated routing and staff assignment.
+
+### A1-Q05.13 — Can selling and fulfillment differ?
+
+**B.** Default to the same branch but allow separate selling and fulfillment branches by configured workflow.
+
+### A1-Q05.14 — Can branch type change?
+
+**C.** Allow physical and virtual conversion both ways with eligibility checks, approval and preserved history.
+
+### A1-Q05.15 — Can branches transfer brands?
+
+**C.** Allow within one organization with approval, scheduling, dependency checks and historical preservation.
+
+### A1-Q05.16 — Which statuses are tracked?
+
+**C.** Track lifecycle, operations and each channel separately.
+
+### A1-Q05.17 — How to create branches?
+
+**C.** Create from scratch, copy, use a template or import data.
+
+### A1-Q05.18 — When can a branch be deleted?
+
+**C.** Permanently delete only drafts without business data and archive all others.

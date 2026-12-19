@@ -125,15 +125,105 @@ Proposed acceptance scenario — Preview a new identity, schedule its activation
 ### BR-25 · A1-Q04.11
 Yes. A brand can remain in Draft with zero branches. This supports preparation for online sales before a physical outlet opens.
 
-Proposed acceptance scenario — Save a draft without creating a branch. Online order routing remains open for A1-Q05.
+Proposed acceptance scenario — Save a draft without a branch. See BR-29 and BR-30 for online activation.
 
 ### BR-26 · A1-Q04.12
 Only a draft with no business data may be permanently deleted. All other brands may only be archived.
 
 Proposed acceptance scenario — Allow deletion of an empty draft. Block deletion of a draft with business data and of any active brand, even without sales.
 
+### BR-27 · A1-Q05.1
+A brand may have multiple branches without a business cap.
+
+Proposed acceptance scenario — Add a second branch.
+
+### BR-28 · A1-Q05.2
+Each branch belongs to exactly one brand at a time.
+
+Proposed acceptance scenario — Reject concurrent assignments.
+
+### BR-29 · A1-Q05.3
+Support physical and virtual branches with each sale assigned to a branch.
+
+Proposed acceptance scenario — Take an online order without a storefront.
+
+### BR-30 · A1-Q05.4
+Offer automatic or manual virtual branch setup on activation.
+
+Proposed acceptance scenario — Test both paths starting without branches.
+
+### BR-31 · A1-Q05.5
+Enable multiple service modes independently.
+
+Proposed acceptance scenario — Disable delivery while retaining dine-in.
+
+### BR-32 · A1-Q05.6
+Support multiple channels with separate settings and status.
+
+Proposed acceptance scenario — Pause website orders while POS stays open.
+
+### BR-33 · A1-Q05.7
+Allow membership in multiple optional groups.
+
+Proposed acceptance scenario — Remove Kiosk while retaining South.
+
+### BR-34 · A1-Q05.8
+Organization Admin and explicitly authorized Brand Admins.
+
+Proposed acceptance scenario — Deny an unauthorized Brand Admin.
+
+### BR-35 · A1-Q05.9
+Manage assigned branches across brands in one organization.
+
+Proposed acceptance scenario — Deny access to unassigned branches.
+
+### BR-36 · A1-Q05.10
+Configure days, intervals, channels, service modes, holidays, overnight hours and advance orders.
+
+Proposed acceptance scenario — Check a holiday delivery cutoff while pickup stays open.
+
+### BR-37 · A1-Q05.11
+Set a business-day cutoff per branch.
+
+Proposed acceptance scenario — At a 02:00 cutoff assign 00:30 to the previous business day while retaining actual timestamps.
+
+### BR-38 · A1-Q05.12
+Configure customer choice, automated routing and staff assignment.
+
+Proposed acceptance scenario — Exercise all three paths.
+
+### BR-39 · A1-Q05.13
+Default to the same branch but allow separate selling and fulfillment branches by configured workflow.
+
+Proposed acceptance scenario — Verify one consolidated sale for an online order prepared elsewhere.
+
+### BR-40 · A1-Q05.14
+Allow physical and virtual conversion both ways with eligibility checks, approval and preserved history.
+
+Proposed acceptance scenario — Block unapproved conversion.
+
+### BR-41 · A1-Q05.15
+Allow within one organization with approval, scheduling, dependency checks and historical preservation.
+
+Proposed acceptance scenario — Keep old sales under the original brand.
+
+### BR-42 · A1-Q05.16
+Track lifecycle, operations and each channel separately.
+
+Proposed acceptance scenario — Keep the branch active and open while one channel pauses.
+
+### BR-43 · A1-Q05.17
+Create from scratch, copy, use a template or import data.
+
+Proposed acceptance scenario — Test all four methods.
+
+### BR-44 · A1-Q05.18
+Permanently delete only drafts without business data and archive all others.
+
+Proposed acceptance scenario — Reject deletion after an order.
+
 ## 4. Open decisions and risks
-- A1-Q05. How does an online-only brand receive orders without a physical outlet? Draft status alone does not establish permission to sell.
+- A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities. Address location mapping in A1-Q06.
 - A1-Q09. Franchise proposals must respect exclusive use by the owning organization. Cross-organization use would require revisiting A1-Q04.2.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
