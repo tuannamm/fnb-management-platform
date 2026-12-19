@@ -7,10 +7,17 @@ These are product terms. See [A.1](modules/A-organization-management/01-business
 - **Tenant** identifies the data isolation boundary. Each tenant corresponds to exactly one organization and vice versa (A1-Q02.1).
 - **Organization** is the business managed within that boundary. It may manage multiple legal entities.
 - **Legal Entity** identifies the party named on a transaction. This product label includes individual operators and household businesses and does not assert legal personality.
-- **Brand** identifies the name and identity guests recognize. Its relationship to organizations is the topic of A1-Q04.
+- **Brand** is the identity guests recognize. Each brand belongs exclusively to one organization. Brands are independent peers. Every branch must belong to a brand (A1-Q04).
 - **Branch** is an operating unit. **Location** is a physical place. Their relationship remains open until A1-Q06.
 
 Example. ABC manages the Mây Coffee brand. The District 1 branch uses business A for transactions and the District 3 branch uses business B. A shared brand alone cannot identify the transaction party.
+
+## Brand operations
+
+- **Brand Admin** manages assigned brands. **Organization Admin** creates brands after initial setup.
+- **Brand identity** covers the name, logo, colors and typography. **White-label** applies a brand’s identity to each interface independently.
+- **Brand configuration** defines operating settings. A **brand template** supplies reusable starting settings. Copying uses an existing brand as the source. Sharing controls ongoing data access.
+- **Draft** is a brand in setup, possibly without branches. **Archive** retains a brand and its history. Permanent deletion is limited to drafts without business data.
 
 ## People and access
 - **User** is a person’s account. **Membership** here means the link between a user and an organization. Customer loyalty membership belongs to M31.

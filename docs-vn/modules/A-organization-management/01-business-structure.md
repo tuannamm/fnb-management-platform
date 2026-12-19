@@ -2,6 +2,16 @@
 
 ## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt)
 
+```text
+Nam (User)
+├── ABC F&B      ── Owner
+└── Lá Tea       ── Nhân viên
+
+Platform Admin
+└── Tạo tài khoản Organization Admin
+    └── Organization Admin tạo tài khoản nhân viên
+```
+
 ### A1-Q01.1 — Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp độc lập không?
 
 **B. Có.** Mỗi doanh nghiệp có vai trò riêng cho từng người. Quyền ở doanh nghiệp này không tự động áp dụng cho doanh nghiệp khác.
@@ -20,6 +30,16 @@ Ví dụ, Nam sở hữu Mây Coffee, đồng sở hữu Bếp Nhà với Minh v
 
 ## A1-Q02 — Tenant và Organization (đã chốt)
 
+```text
+Platform
+├── Tenant 01 = Organization ABC F&B
+│   ├── Mây Coffee
+│   │   └── Chi nhánh 01
+│   └── Bếp Nhà
+└── Tenant 02 = Organization XYZ
+    └── Trống khi khởi tạo
+```
+
 ### A1-Q02.1 — Mỗi Tenant có bao nhiêu Organization?
 
 **A.** Mỗi Tenant tương ứng đúng một Organization và ngược lại. Organization là phạm vi cô lập dữ liệu và có thể quản lý nhiều thương hiệu, chi nhánh.
@@ -37,6 +57,19 @@ Ví dụ, Nam sở hữu Mây Coffee, đồng sở hữu Bếp Nhà với Minh v
 **B. Không.** Dữ liệu mặc định độc lập. Mọi chia sẻ phải được cấp quyền rõ ràng. Ví dụ, dù Mây Coffee và Bếp Nhà có chung chủ, nhân viên quán này không tự động được xem doanh thu quán kia.
 
 ## A1-Q03 — Doanh nghiệp và chủ thể pháp lý (đã chốt)
+
+```text
+ABC F&B (mặc định LE-01)
+├── Chủ thể kinh doanh
+│   ├── LE-01
+│   ├── LE-02
+│   └── LE-03
+├── Mây Coffee
+│   ├── Chi nhánh 01 ── LE-01 (kế thừa)
+│   └── Chi nhánh 02 ── LE-02 (chi nhánh ghi đè)
+└── Bếp Nhà (LE-03)
+    └── Chi nhánh 03 ── LE-03 (thương hiệu ghi đè)
+```
 
 [Bảng thuật ngữ](../../glossary.md) · [BRD](../../BRD.md)
 
@@ -67,3 +100,67 @@ Ví dụ, Nam sở hữu Mây Coffee, đồng sở hữu Bếp Nhà với Minh v
 ### A1-Q03.7 — Hồ sơ, giấy phép và chứng từ được quản lý thế nào?
 
 **C.** Quản lý tài liệu, thời hạn hiệu lực, lịch sử phiên bản và cảnh báo hết hạn theo từng chủ thể.
+
+## A1-Q04 — Doanh nghiệp và thương hiệu (đã chốt)
+
+```text
+ABC F&B
+├── Mây Coffee
+│   ├── Chi nhánh 01
+│   └── Chi nhánh 02
+├── Bếp Nhà
+│   └── Chi nhánh 03
+└── Lá Online (nháp, chưa có chi nhánh)
+
+Brand Admin (Minh)
+├── Mây Coffee
+└── Bếp Nhà
+```
+
+### A1-Q04.1 — Một doanh nghiệp có thể sở hữu bao nhiêu thương hiệu?
+
+**B.** Một doanh nghiệp có thể sở hữu nhiều thương hiệu, không giới hạn số lượng ở cấp nghiệp vụ.
+
+### A1-Q04.2 — Ai được sở hữu và sử dụng thương hiệu?
+
+**A.** Mỗi thương hiệu thuộc đúng một doanh nghiệp. Chỉ doanh nghiệp đó được sử dụng thương hiệu.
+
+### A1-Q04.3 — Các thương hiệu được tổ chức thế nào?
+
+**A.** Các thương hiệu độc lập, ngang cấp. Không tổ chức theo thương hiệu mẹ, thương hiệu con hay nhóm thương hiệu.
+
+### A1-Q04.4 — Doanh nghiệp chỉ có một quán có cần thương hiệu không?
+
+**A.** Mọi chi nhánh đều phải thuộc một thương hiệu, kể cả khi doanh nghiệp chỉ có một quán.
+
+### A1-Q04.5 — Sau khởi tạo, ai được tạo thương hiệu?
+
+**B.** Sau khởi tạo, chỉ Organization Admin được tạo thương hiệu. Platform Admin có thể thiết lập thương hiệu đầu tiên khi khởi tạo theo A1-Q02.3.
+
+### A1-Q04.6 — Một Brand Admin có thể quản lý nhiều thương hiệu không?
+
+**C.** Có. Brand Admin quản lý một hoặc nhiều thương hiệu được phân công trong doanh nghiệp.
+
+### A1-Q04.7 — Các thương hiệu chia sẻ dữ liệu thế nào?
+
+**C.** Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
+
+### A1-Q04.8 — Có những cách nào để tạo thương hiệu?
+
+**D.** Hỗ trợ tạo mới, sao chép, dùng mẫu và nhập dữ liệu.
+
+### A1-Q04.9 — Phạm vi tùy biến nhận diện thương hiệu gồm những giao diện nào?
+
+**C.** Mỗi thương hiệu được tùy biến riêng từng giao diện POS, quản trị, nhân viên, website và ứng dụng khách hàng.
+
+### A1-Q04.10 — Có thể đổi tên và nhận diện thương hiệu không?
+
+**C.** Cho phép đổi tên và nhận diện, lưu phiên bản, xem trước, hẹn lịch áp dụng và khôi phục phiên bản cũ.
+
+### A1-Q04.11 — Có thể tạo thương hiệu trước khi có chi nhánh không?
+
+**A.** Có. Thương hiệu có thể tồn tại ở trạng thái nháp khi chưa có chi nhánh. Lý do là thương hiệu có thể kinh doanh online trước khi mở cửa hàng vật lý.
+
+### A1-Q04.12 — Khi nào được xóa vĩnh viễn thương hiệu?
+
+**C.** Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.

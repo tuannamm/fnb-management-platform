@@ -36,6 +36,10 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M02. Thương hiệu
 
+- [A1-Q04](modules/A-organization-management/01-business-structure.md) Một doanh nghiệp có thể sở hữu không giới hạn thương hiệu độc lập và chỉ doanh nghiệp đó được sử dụng. Mọi chi nhánh phải thuộc thương hiệu. Thương hiệu nháp có thể chưa có chi nhánh.
+- Sau khởi tạo, chỉ Organization Admin được tạo thương hiệu. Platform Admin có thể thiết lập thương hiệu đầu tiên khi khởi tạo theo A1-Q02.3. Hỗ trợ tạo mới, sao chép, dùng mẫu và nhập dữ liệu. Brand Admin quản lý một hoặc nhiều thương hiệu được phân công trong doanh nghiệp. Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
+- Mỗi thương hiệu được tùy biến riêng từng giao diện POS, quản trị, nhân viên, website và ứng dụng khách hàng. Cho phép đổi tên và nhận diện, lưu phiên bản, xem trước, hẹn lịch áp dụng và khôi phục phiên bản cũ. Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.
+
 - Tên, logo, slogan, màu sắc, nhận diện, liên hệ và mạng xã hội.
 - Chính sách thương hiệu, menu chung, cấu hình vận hành mặc định và chính sách thành viên chung.
 
@@ -278,6 +282,8 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 
 ### M44. Chuỗi và nhượng quyền
 
+Các chức năng nhượng quyền là đề xuất chờ A1-Q09. A1-Q04.2 không cho phép doanh nghiệp khác sử dụng thương hiệu.
+
 - Quản lý tập trung nhiều thương hiệu, chi nhánh trực thuộc, đối tác nhượng quyền và quyền của trụ sở và chi nhánh.
 - Đồng bộ menu, giá, công thức, ngoại lệ chi nhánh, phê duyệt thay đổi, theo dõi tiêu chuẩn vận hành, báo cáo hợp nhất và phí nhượng quyền.
 
@@ -364,5 +370,5 @@ Khách vào website, chọn chi nhánh, món, giao hàng hoặc đến lấy r�
 
 - Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
 - Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
-- Có hỗ trợ nhận diện riêng trên POS, ứng dụng nhân viên, quản trị, website và ứng dụng khách hàng? Đề xuất tùy biến theo từng giao diện.
+- A1-Q05. Thương hiệu chỉ bán online nhận đơn thế nào khi chưa có cửa hàng vật lý?
 - Có thêm nhóm AI độc lập? Các ý tưởng gồm hỏi đáp dữ liệu bằng ngôn ngữ tự nhiên, dự báo doanh thu và nguyên liệu, đề xuất nhập hàng, phát hiện thất thoát, tối ưu menu, phân tích phản hồi, tạo menu từ ảnh hoặc PDF, nhận diện hóa đơn nhập hàng và trợ lý vận hành.

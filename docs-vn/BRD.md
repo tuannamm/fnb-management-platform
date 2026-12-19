@@ -72,7 +72,69 @@ Quản lý tài liệu, thời hạn hiệu lực, lịch sử phiên bản và 
 
 Nghiệm thu đề xuất — Thay giấy phép, kiểm tra vẫn tra cứu được phiên bản cũ và có cảnh báo hết hạn cho phiên bản hiện hành.
 
+### BR-15 · A1-Q04.1
+Một doanh nghiệp có thể sở hữu nhiều thương hiệu, không giới hạn số lượng ở cấp nghiệp vụ.
+
+Nghiệm thu đề xuất — Tạo thương hiệu thứ hai trong cùng doanh nghiệp.
+
+### BR-16 · A1-Q04.2
+Mỗi thương hiệu thuộc đúng một doanh nghiệp. Chỉ doanh nghiệp đó được sử dụng thương hiệu.
+
+Nghiệm thu đề xuất — Từ chối doanh nghiệp khác sử dụng thương hiệu kể cả khi có chung chủ.
+
+### BR-17 · A1-Q04.3
+Các thương hiệu độc lập, ngang cấp. Không tổ chức theo thương hiệu mẹ, thương hiệu con hay nhóm thương hiệu.
+
+Nghiệm thu đề xuất — Tạo thương hiệu không yêu cầu chọn thương hiệu mẹ hoặc nhóm.
+
+### BR-18 · A1-Q04.4
+Mọi chi nhánh đều phải thuộc một thương hiệu, kể cả khi doanh nghiệp chỉ có một quán.
+
+Nghiệm thu đề xuất — Từ chối tạo chi nhánh chỉ gắn với doanh nghiệp.
+
+### BR-19 · A1-Q04.5
+Sau khởi tạo, chỉ Organization Admin được tạo thương hiệu. Platform Admin có thể thiết lập thương hiệu đầu tiên khi khởi tạo theo A1-Q02.3.
+
+Nghiệm thu đề xuất — Sau khởi tạo, cho phép Organization Admin thêm thương hiệu và từ chối người chỉ có vai trò Brand Admin.
+
+### BR-20 · A1-Q04.6
+Có. Brand Admin quản lý một hoặc nhiều thương hiệu được phân công trong doanh nghiệp.
+
+Nghiệm thu đề xuất — Phân công A và B. Kiểm tra việc phân công này không cấp quyền quản lý C.
+
+### BR-21 · A1-Q04.7
+Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
+
+Nghiệm thu đề xuất — Chia sẻ thực đơn không tự động chia sẻ hồ sơ khách hàng.
+
+### BR-22 · A1-Q04.8
+Hỗ trợ tạo mới, sao chép, dùng mẫu và nhập dữ liệu.
+
+Nghiệm thu đề xuất — Kiểm tra quản trị viên có quyền có thể bắt đầu cả bốn quy trình.
+
+### BR-23 · A1-Q04.9
+Mỗi thương hiệu được tùy biến riêng từng giao diện POS, quản trị, nhân viên, website và ứng dụng khách hàng.
+
+Nghiệm thu đề xuất — Thay đổi giao diện website độc lập với giao diện POS.
+
+### BR-24 · A1-Q04.10
+Cho phép đổi tên và nhận diện, lưu phiên bản, xem trước, hẹn lịch áp dụng và khôi phục phiên bản cũ.
+
+Nghiệm thu đề xuất — Xem trước nhận diện mới, hẹn giờ áp dụng rồi khôi phục phiên bản cũ sau khi xuất bản.
+
+### BR-25 · A1-Q04.11
+Có. Thương hiệu có thể tồn tại ở trạng thái nháp khi chưa có chi nhánh. Lý do là thương hiệu có thể kinh doanh online trước khi mở cửa hàng vật lý.
+
+Nghiệm thu đề xuất — Lưu bản nháp mà không tạo chi nhánh. Cách tiếp nhận đơn online sẽ được bàn tại A1-Q05.
+
+### BR-26 · A1-Q04.12
+Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.
+
+Nghiệm thu đề xuất — Cho phép xóa bản nháp trống. Chặn xóa bản nháp đã có dữ liệu nghiệp vụ và thương hiệu đang hoạt động kể cả khi chưa có doanh số.
+
 ## 4. Vấn đề còn mở và rủi ro
+- A1-Q05. Thương hiệu chỉ bán online nhận đơn thế nào khi chưa có cửa hàng vật lý? Chưa chốt quyền nhận đơn ở trạng thái nháp.
+- A1-Q09. Mô hình nhượng quyền cần tuân thủ quyền sử dụng độc quyền của doanh nghiệp sở hữu. Muốn cho doanh nghiệp khác sử dụng phải xem xét lại A1-Q04.2.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.
 - A1-Q12. Cần xác định ai được duyệt chia sẻ, phạm vi dữ liệu và cách thu hồi quyền. Trong lúc chưa chốt, dữ liệu vẫn tách biệt.

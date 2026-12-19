@@ -2,6 +2,16 @@
 
 ## A1-Q01 — Accounts and organizations (confirmed)
 
+```text
+Nam (User)
+├── ABC F&B      ── Owner
+└── Lá Tea       ── Employee
+
+Platform Admin
+└── Creates Organization Admin account
+    └── Organization Admin creates staff accounts
+```
+
 ### A1-Q01.1 — Can one account own and join multiple independent organizations?
 
 **B. Yes.** Each organization assigns roles independently. A role in one organization grants no access to another.
@@ -20,6 +30,16 @@ For example, Nam owns Mây Coffee, co-owns Bếp Nhà with Minh and works at Lá
 
 ## A1-Q02 — Tenant and organization (confirmed)
 
+```text
+Platform
+├── Tenant 01 = Organization ABC F&B
+│   ├── Mây Coffee
+│   │   └── Branch 01
+│   └── Bếp Nhà
+└── Tenant 02 = Organization XYZ
+    └── Empty at setup
+```
+
 ### A1-Q02.1 — How many organizations belong to a tenant?
 
 **A.** One tenant corresponds to exactly one organization and vice versa. The organization defines the data boundary and may manage multiple brands and branches.
@@ -37,6 +57,19 @@ For example, Nam owns Mây Coffee, co-owns Bếp Nhà with Minh and works at Lá
 **B. No.** Data stays separate by default. Sharing requires explicit permission. For example, owning both Mây Coffee and Bếp Nhà does not give staff at one business access to the other’s sales.
 
 ## A1-Q03 — Organizations and legal entities (confirmed)
+
+```text
+ABC F&B (default LE-01)
+├── Legal Entities
+│   ├── LE-01
+│   ├── LE-02
+│   └── LE-03
+├── Mây Coffee
+│   ├── Branch 01 ── LE-01 (inherited)
+│   └── Branch 02 ── LE-02 (branch override)
+└── Bếp Nhà (LE-03)
+    └── Branch 03 ── LE-03 (brand override)
+```
 
 [Glossary](../../glossary.md) · [BRD](../../BRD.md)
 
@@ -67,3 +100,67 @@ For example, Nam owns Mây Coffee, co-owns Bếp Nhà with Minh and works at Lá
 ### A1-Q03.7 — How are supporting documents and permits managed?
 
 **C.** Manage documents, validity periods, version history and expiry alerts for each legal entity.
+
+## A1-Q04 — Organizations and brands (confirmed)
+
+```text
+ABC F&B
+├── Mây Coffee
+│   ├── Branch 01
+│   └── Branch 02
+├── Bếp Nhà
+│   └── Branch 03
+└── Lá Online (Draft, no branches)
+
+Brand Admin (Minh)
+├── Mây Coffee
+└── Bếp Nhà
+```
+
+### A1-Q04.1 — How many brands can one organization own?
+
+**B.** An organization can own multiple brands without a business-level cap.
+
+### A1-Q04.2 — Who may own and use a brand?
+
+**A.** Exactly one organization owns the brand. Only that organization may use it.
+
+### A1-Q04.3 — How are brands organized?
+
+**A.** Brands are independent peers. There is no parent brand, sub-brand or brand group.
+
+### A1-Q04.4 — Does a single outlet need a brand?
+
+**A.** Every branch must belong to a brand, including the only branch of a business.
+
+### A1-Q04.5 — Who can create brands after onboarding?
+
+**B.** Only Organization Admin can create brands after setup. Initial provisioning by Platform Admin follows A1-Q02.3.
+
+### A1-Q04.6 — Can one Brand Admin manage multiple brands?
+
+**C.** Yes. Brand Admin manages one or more assigned brands within the organization.
+
+### A1-Q04.7 — How do brands share data?
+
+**C.** Within one organization, brand data is separate by default. Sharing is configurable by data type.
+
+### A1-Q04.8 — How can a brand be created?
+
+**D.** Support creation from scratch, copying, templates and data import.
+
+### A1-Q04.9 — Which interfaces support white-label branding?
+
+**C.** Each brand can configure POS, management, staff, website and customer interfaces separately.
+
+### A1-Q04.10 — Can a brand change its name and identity?
+
+**C.** Support version history, preview, scheduled activation and restoration of previous names and identities.
+
+### A1-Q04.11 — Can a brand exist before its first branch?
+
+**A.** Yes. A brand can remain in Draft with zero branches. This supports preparation for online sales before a physical outlet opens.
+
+### A1-Q04.12 — When can a brand be permanently deleted?
+
+**C.** Only a draft with no business data may be permanently deleted. All other brands may only be archived.

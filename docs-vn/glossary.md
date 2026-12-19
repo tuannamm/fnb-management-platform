@@ -7,10 +7,17 @@
 - **Tenant (không gian dữ liệu)** xác định phạm vi cô lập dữ liệu. Mỗi Tenant tương ứng một Organization và ngược lại (A1-Q02.1).
 - **Organization (doanh nghiệp hoặc tổ chức kinh doanh)** là đơn vị được quản trị trong phạm vi đó. Một Organization có thể quản lý nhiều Legal Entity.
 - **Legal Entity (chủ thể kinh doanh)** là bên đứng tên giao dịch. Trong sản phẩm, thuật ngữ này bao gồm cả cá nhân và hộ kinh doanh, không mặc định mọi chủ thể đều có tư cách pháp nhân.
-- **Brand (thương hiệu)** là tên và hình ảnh khách hàng nhận biết. Quan hệ với Organization sẽ được bàn tại A1-Q04.
+- **Brand (thương hiệu)** là tên và hình ảnh khách hàng nhận biết. Chỉ một doanh nghiệp sở hữu và sử dụng mỗi thương hiệu. Các thương hiệu độc lập, ngang cấp. Mọi chi nhánh phải thuộc một thương hiệu (A1-Q04).
 - **Branch (chi nhánh)** là đơn vị vận hành. **Location (địa điểm)** là nơi chốn vật lý. Quan hệ giữa hai khái niệm còn mở đến A1-Q06.
 
 Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng chủ thể A, chi nhánh Quận 3 dùng chủ thể B. Chỉ biết thương hiệu sẽ chưa xác định được bên đứng tên giao dịch.
+
+## Vận hành thương hiệu
+
+- **Brand Admin (quản trị viên thương hiệu)** quản lý các thương hiệu được phân công. **Organization Admin** tạo thương hiệu sau khởi tạo.
+- **Brand Identity (nhận diện thương hiệu)** gồm tên, logo, màu sắc và kiểu chữ. **White-label** cho phép áp dụng nhận diện riêng trên từng giao diện.
+- **Brand Configuration (cấu hình thương hiệu)** quy định cách vận hành. **Brand Template (mẫu thương hiệu)** cung cấp cấu hình ban đầu dùng lại được. Sao chép lấy nguồn từ thương hiệu có sẵn. Chia sẻ quy định quyền dùng chung dữ liệu.
+- **Draft (bản nháp)** là thương hiệu đang thiết lập, có thể chưa có chi nhánh. **Archive (lưu trữ)** giữ thương hiệu và lịch sử. Chỉ được xóa vĩnh viễn bản nháp chưa có dữ liệu nghiệp vụ.
 
 ## Người dùng và quyền
 - **User (người dùng)** là danh tính cá nhân trên hệ thống. **Membership** trong nhóm A là quan hệ tham gia doanh nghiệp. Thành viên chương trình khách hàng thân thiết thuộc M31.

@@ -72,7 +72,69 @@ Manage documents, validity periods, version history and expiry alerts for each l
 
 Proposed acceptance scenario — Replace a permit, verify the previous version remains available and check the expiry alert for the current version.
 
+### BR-15 · A1-Q04.1
+An organization can own multiple brands without a business-level cap.
+
+Proposed acceptance scenario — Add a second brand without creating another organization.
+
+### BR-16 · A1-Q04.2
+Exactly one organization owns the brand. Only that organization may use it.
+
+Proposed acceptance scenario — Reject use by another organization even when both have the same owner.
+
+### BR-17 · A1-Q04.3
+Brands are independent peers. There is no parent brand, sub-brand or brand group.
+
+Proposed acceptance scenario — Creating a brand requires neither a parent nor a group.
+
+### BR-18 · A1-Q04.4
+Every branch must belong to a brand, including the only branch of a business.
+
+Proposed acceptance scenario — Reject a branch linked only to the organization.
+
+### BR-19 · A1-Q04.5
+Only Organization Admin can create brands after setup. Initial provisioning by Platform Admin follows A1-Q02.3.
+
+Proposed acceptance scenario — After setup, allow Organization Admin to add a brand and deny Brand Admin acting alone.
+
+### BR-20 · A1-Q04.6
+Yes. Brand Admin manages one or more assigned brands within the organization.
+
+Proposed acceptance scenario — Assign A and B. Verify that this assignment grants no management rights over C.
+
+### BR-21 · A1-Q04.7
+Within one organization, brand data is separate by default. Sharing is configurable by data type.
+
+Proposed acceptance scenario — Sharing a menu does not automatically share customer profiles.
+
+### BR-22 · A1-Q04.8
+Support creation from scratch, copying, templates and data import.
+
+Proposed acceptance scenario — Verify that the authorized administrator can start each of the four flows.
+
+### BR-23 · A1-Q04.9
+Each brand can configure POS, management, staff, website and customer interfaces separately.
+
+Proposed acceptance scenario — Change the website theme independently of the POS theme.
+
+### BR-24 · A1-Q04.10
+Support version history, preview, scheduled activation and restoration of previous names and identities.
+
+Proposed acceptance scenario — Preview a new identity, schedule its activation and restore the previous version after publication.
+
+### BR-25 · A1-Q04.11
+Yes. A brand can remain in Draft with zero branches. This supports preparation for online sales before a physical outlet opens.
+
+Proposed acceptance scenario — Save a draft without creating a branch. Online order routing remains open for A1-Q05.
+
+### BR-26 · A1-Q04.12
+Only a draft with no business data may be permanently deleted. All other brands may only be archived.
+
+Proposed acceptance scenario — Allow deletion of an empty draft. Block deletion of a draft with business data and of any active brand, even without sales.
+
 ## 4. Open decisions and risks
+- A1-Q05. How does an online-only brand receive orders without a physical outlet? Draft status alone does not establish permission to sell.
+- A1-Q09. Franchise proposals must respect exclusive use by the owning organization. Cross-organization use would require revisiting A1-Q04.2.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
 - A1-Q12. Define who may authorize sharing, what may be shared and how access is revoked. Until then, keep data separate.
