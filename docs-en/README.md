@@ -1,5 +1,7 @@
 # F&B PRO — Start here
-**Resume at A1-Q03 — Organizations and legal entities.** A1-Q01 and A1-Q02 are confirmed in [A.1](modules/A-organization-management/01-business-structure.md).
+**Resume at A1-Q04 — Organizations and brands.** A1-Q01 through A1-Q03 are confirmed in [A.1](modules/A-organization-management/01-business-structure.md).
+
+[Glossary and examples](glossary.md)
 
 ## First reading
 0. Start with the [BRD](BRD.md) for objectives, confirmed requirements and proposed acceptance criteria.
@@ -34,8 +36,8 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
 - A.1 Business structure and ownership
   - A1-Q01 Accounts and organizations — confirmed
   - A1-Q02 Tenant and organization — confirmed
-  - A1-Q03 Organizations and legal entities — next
-  - A1-Q04 Organizations and brands
+  - A1-Q03 Organizations and legal entities — confirmed
+  - A1-Q04 Organizations and brands — next
   - A1-Q05 Brands and branches
   - A1-Q06 Physical locations and branches
   - A1-Q07 Central and branch warehouses

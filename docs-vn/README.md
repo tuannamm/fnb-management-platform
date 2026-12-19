@@ -1,5 +1,7 @@
 # F&B PRO — Bắt đầu từ đây
-**Tiếp tục tại A1-Q03 — Doanh nghiệp và chủ thể pháp lý.** A1-Q01 và A1-Q02 đã chốt trong [A.1](modules/A-organization-management/01-business-structure.md).
+**Tiếp tục tại A1-Q04 — Doanh nghiệp và thương hiệu.** A1-Q01 đến A1-Q03 đã chốt trong [A.1](modules/A-organization-management/01-business-structure.md).
+
+[Bảng thuật ngữ và ví dụ phân biệt](glossary.md)
 
 ## Thứ tự đọc lần đầu
 0. Bắt đầu với [BRD](BRD.md) để hiểu mục tiêu, yêu cầu đã chốt và tiêu chí nghiệm thu đề xuất.
@@ -34,8 +36,8 @@ mindmap
 - A.1 Cấu trúc tổ chức và quyền sở hữu
   - A1-Q01 Tài khoản và doanh nghiệp — đã chốt
   - A1-Q02 Tenant và Organization — đã chốt
-  - A1-Q03 Doanh nghiệp và chủ thể pháp lý — tiếp theo
-  - A1-Q04 Doanh nghiệp và thương hiệu
+  - A1-Q03 Doanh nghiệp và chủ thể pháp lý — đã chốt
+  - A1-Q04 Doanh nghiệp và thương hiệu — tiếp theo
   - A1-Q05 Thương hiệu và chi nhánh
   - A1-Q06 Địa điểm vật lý và chi nhánh
   - A1-Q07 Kho tổng và kho chi nhánh

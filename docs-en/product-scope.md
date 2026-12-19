@@ -28,6 +28,7 @@ A café can combine counter service, table service, online orders and sales of f
 ### M01. Organizations
 
 - Company profiles, multiple brands, legal entities, billing details and organizational structure.
+- [A1-Q03](modules/A-organization-management/01-business-structure.md) Only Organization Admin manages legal entity records, including document versions, validity and expiry alerts. Setup is optional until required. Support entity-based access and reporting. Each branch has at most one primary entity, selected by branch, brand then organization precedence. Changes require approval, allow scheduling and preserve history.
 - Owner accounts and ownership transfers.
 - One account can own and join multiple organizations with independent roles, including employment elsewhere. [A1-Q01](modules/A-organization-management/01-business-structure.md)
 - Business users cannot self-register. Platform Admin creates only Organization Admin accounts for businesses. Each Organization Admin creates staff accounts for their own organization.

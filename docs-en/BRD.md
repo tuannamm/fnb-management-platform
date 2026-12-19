@@ -37,7 +37,42 @@ Platform Admin chooses either an empty organization or one with its first brand 
 ### BR-07 · A1-Q02.4
 Cross-organization sharing requires explicit permission. Verify that a shared owner alone does not let Mây Coffee staff view Bếp Nhà sales.
 
+### BR-08 · A1-Q03.1
+An organization may manage multiple legal entities. A branch has at most one primary legal entity at any given time.
+
+Proposed acceptance scenario — Two branches can use different entities. Reject overlapping primary assignments for the same branch.
+
+### BR-09 · A1-Q03.2
+Setup can proceed without a legal entity. Require missing information when an operation depends on it.
+
+Proposed acceptance scenario — Create an empty organization. Verify that an operation requiring a legal entity asks for it before completion.
+
+### BR-10 · A1-Q03.3
+Only the Organization Admin of the relevant organization can create and manage these records. Platform Admin, Owner or reporting permissions alone do not grant this authority.
+
+Proposed acceptance scenario — Verify that the Organization Admin can edit a record and that a report viewer cannot edit it.
+
+### BR-11 · A1-Q03.4
+The organization provides the default. A brand may override it. An authorized branch override takes precedence over both. Selecting an existing entity is distinct from editing its record.
+
+Proposed acceptance scenario — With organization A, brand B and branch C as respective values, verify that C applies first, then B without C, then A without either override.
+
+### BR-12 · A1-Q03.5
+Changes require approval, support scheduled activation and preserve historical transactions and invoices under their original entity.
+
+Proposed acceptance scenario — For an approved July 1 change, verify that June 30 sales retain the old entity and new sales from July 1 use the new one. An unapproved change must not activate.
+
+### BR-13 · A1-Q03.6
+Support both entity-scoped permissions and reports. Report access follows the viewer’s authorized scope.
+
+Proposed acceptance scenario — A viewer authorized only for A sees A’s sales and cannot see B’s sales through totals or drill-downs.
+
+### BR-14 · A1-Q03.7
+Manage documents, validity periods, version history and expiry alerts for each legal entity.
+
+Proposed acceptance scenario — Replace a permit, verify the previous version remains available and check the expiry alert for the current version.
+
 ## 4. Open decisions and risks
-- A1-Q03. How should organizations relate to legal entities and invoice issuers? A business type alone does not settle this relationship.
+- A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
 - A1-Q12. Define who may authorize sharing, what may be shared and how access is revoked. Until then, keep data separate.

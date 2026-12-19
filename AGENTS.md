@@ -5,3 +5,4 @@
 - Draft in English and write the equivalent Vietnamese text from the same content. Treat `docs-vn/` as output only. If an edit would overwrite independent Vietnamese changes, preserve them and report the conflict.
 - Before finishing, check paired paths and verify matching identifiers and structure from the generated content. Report missing translations or discrepancies.
 - Immediately after the user confirms a brainstorming decision, record the question and agreed answer in both language versions of the relevant module document before moving to the next question. Keep unconfirmed proposals clearly marked as open.
+- Update the BRD and reading progress with confirmed decisions. Maintain both glossaries when terms appear or change, explaining distinctions and marking unresolved relationships.

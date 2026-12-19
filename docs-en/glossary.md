@@ -1,0 +1,23 @@
+# F&B PRO glossary
+
+These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
+
+## Business structure
+- **Platform** is the entire service shared by all tenants.
+- **Tenant** identifies the data isolation boundary. Each tenant corresponds to exactly one organization and vice versa (A1-Q02.1).
+- **Organization** is the business managed within that boundary. It may manage multiple legal entities.
+- **Legal Entity** identifies the party named on a transaction. This product label includes individual operators and household businesses and does not assert legal personality.
+- **Brand** identifies the name and identity guests recognize. Its relationship to organizations is the topic of A1-Q04.
+- **Branch** is an operating unit. **Location** is a physical place. Their relationship remains open until A1-Q06.
+
+Example. ABC manages the Mây Coffee brand. The District 1 branch uses business A for transactions and the District 3 branch uses business B. A shared brand alone cannot identify the transaction party.
+
+## People and access
+- **User** is a person’s account. **Membership** here means the link between a user and an organization. Customer loyalty membership belongs to M31.
+- **Platform Admin** creates organizations and provisions Organization Admin accounts. **Organization Admin** creates staff accounts and exclusively manages the organization’s legal entity records.
+- **Owner** refers to ownership. Whether ownership also grants the Organization Admin role remains open for A.3.
+
+## Configuration and decisions
+- **Default**, **inheritance** and **override** describe a fallback value, its use at a lower level and an authorized local replacement. For the primary entity, branch overrides brand, which overrides organization.
+- **Approval** authorizes a change. **Effective time** determines when the approved change starts applying. Earlier records retain their original entity.
+- **BRD** means Business Requirements Document. **BR-08** identifies a requirement, **A1-Q03.1** its source question and **M01** a product module.

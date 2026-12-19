@@ -28,6 +28,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 ### M01. Doanh nghiệp
 
 - Thông tin doanh nghiệp, nhiều thương hiệu, pháp nhân, thông tin xuất hóa đơn và cơ cấu tổ chức.
+- [A1-Q03](modules/A-organization-management/01-business-structure.md) Chỉ Organization Admin quản lý hồ sơ chủ thể, gồm phiên bản tài liệu, thời hạn và cảnh báo hết hạn. Có thể khai báo sau khi khởi tạo, trước khi nghiệp vụ cần đến. Hỗ trợ phân quyền và báo cáo theo chủ thể. Mỗi chi nhánh có tối đa một chủ thể chính, ưu tiên cấu hình chi nhánh, rồi thương hiệu, rồi doanh nghiệp. Thay đổi cần phê duyệt, cho phép hẹn giờ và bảo toàn lịch sử.
 - Tài khoản chủ sở hữu và chuyển quyền sở hữu.
 - Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp với vai trò độc lập, kể cả làm nhân viên ở doanh nghiệp khác. [A1-Q01](modules/A-organization-management/01-business-structure.md)
 - Người dùng phía doanh nghiệp không tự đăng ký. Platform Admin chỉ tạo tài khoản quản trị viên doanh nghiệp (Organization Admin). Quản trị viên doanh nghiệp tạo tài khoản nhân viên trong doanh nghiệp mình.

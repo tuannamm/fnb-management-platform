@@ -37,7 +37,42 @@ Platform Admin chọn tạo Organization trống hoặc thiết lập sẵn thư
 ### BR-07 · A1-Q02.4
 Chia sẻ giữa các doanh nghiệp cần cấp quyền rõ ràng. Kiểm tra nhân viên Mây Coffee không thể xem doanh thu Bếp Nhà chỉ vì hai quán có chung chủ.
 
+### BR-08 · A1-Q03.1
+Một doanh nghiệp có thể quản lý nhiều chủ thể kinh doanh. Mỗi chi nhánh có tối đa một chủ thể chính tại một thời điểm.
+
+Nghiệm thu đề xuất — Hai chi nhánh có thể dùng hai chủ thể khác nhau. Từ chối hai liên kết chính có thời gian hiệu lực chồng lấn tại cùng một chi nhánh.
+
+### BR-09 · A1-Q03.2
+Có thể bỏ qua khi khởi tạo. Chỉ yêu cầu bổ sung thông tin còn thiếu khi thực hiện nghiệp vụ cần thông tin đó.
+
+Nghiệm thu đề xuất — Tạo doanh nghiệp trống. Kiểm tra nghiệp vụ cần chủ thể yêu cầu bổ sung thông tin trước khi hoàn tất.
+
+### BR-10 · A1-Q03.3
+Chỉ Organization Admin của doanh nghiệp tương ứng được tạo và quản lý hồ sơ chủ thể. Riêng vai trò Platform Admin, Owner hoặc quyền xem báo cáo không cấp quyền này.
+
+Nghiệm thu đề xuất — Kiểm tra quản trị viên doanh nghiệp sửa được hồ sơ và người chỉ có quyền xem báo cáo không sửa được.
+
+### BR-11 · A1-Q03.4
+Doanh nghiệp đặt mặc định. Thương hiệu có thể đặt ngoại lệ. Cấu hình riêng của chi nhánh được ghi đè theo quyền và có ưu tiên cao nhất. Chọn chủ thể đã có khác với sửa hồ sơ chủ thể.
+
+Nghiệm thu đề xuất — Nếu doanh nghiệp chọn A, thương hiệu chọn B và chi nhánh chọn C, kết quả là C. Bỏ cấu hình C thì dùng B. Bỏ cả hai ngoại lệ thì dùng A.
+
+### BR-12 · A1-Q03.5
+Được thay đổi khi có phê duyệt, hỗ trợ hẹn thời điểm hiệu lực và giữ nguyên chủ thể trên giao dịch, hóa đơn lịch sử.
+
+Nghiệm thu đề xuất — Với thay đổi đã duyệt có hiệu lực ngày 01/07, giao dịch ngày 30/06 vẫn thuộc chủ thể cũ và giao dịch mới từ 01/07 thuộc chủ thể mới. Thay đổi chưa duyệt không được có hiệu lực.
+
+### BR-13 · A1-Q03.6
+Hỗ trợ cả phân quyền và báo cáo theo chủ thể. Báo cáo chỉ hiển thị dữ liệu trong phạm vi người xem được cấp quyền.
+
+Nghiệm thu đề xuất — Người chỉ được xem A thấy doanh thu A và không xem được doanh thu B qua số tổng hợp hoặc chi tiết.
+
+### BR-14 · A1-Q03.7
+Quản lý tài liệu, thời hạn hiệu lực, lịch sử phiên bản và cảnh báo hết hạn theo từng chủ thể.
+
+Nghiệm thu đề xuất — Thay giấy phép, kiểm tra vẫn tra cứu được phiên bản cũ và có cảnh báo hết hạn cho phiên bản hiện hành.
+
 ## 4. Vấn đề còn mở và rủi ro
-- A1-Q03. Doanh nghiệp liên hệ thế nào với chủ thể pháp lý và đơn vị xuất hóa đơn? Loại hình kinh doanh chưa đủ để xác định quan hệ này.
+- A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.
 - A1-Q12. Cần xác định ai được duyệt chia sẻ, phạm vi dữ liệu và cách thu hồi quyền. Trong lúc chưa chốt, dữ liệu vẫn tách biệt.
