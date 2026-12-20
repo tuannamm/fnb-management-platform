@@ -482,3 +482,104 @@ W02 ── serves sales at CN02
 ```
 
 W01 and W02 are peers. Lines show functions and supply relationships.
+
+## A1-Q08 — Central kitchens and production units
+
+### A1-Q08.1 — Must every organization create a production unit?
+
+**C.** Production units are optional.
+
+### A1-Q08.2 — Who manages a production unit?
+
+**C.** The organization manages it and links it to the brands and branches it may serve.
+
+### A1-Q08.3 — Is a central kitchen a separate object?
+
+**B.** Use one Production Unit model. Functions and service scope distinguish central kitchens from other units.
+
+### A1-Q08.4 — How many units may an organization have?
+
+**C.** Allow multiple units according to operational needs.
+
+### A1-Q08.5 — Can production take place at a branch?
+
+**B.** Support independent central kitchens and production units at branches.
+
+### A1-Q08.6 — Can a unit serve several brands?
+
+**B.** Allow authorized brands within the same organization.
+
+### A1-Q08.7 — How many physical locations can one unit use?
+
+**A.** One location at a time.
+
+### A1-Q08.8 — May several units share a location?
+
+**B.** Yes. Manage each unit independently.
+
+### A1-Q08.9 — Which legal entity is responsible for production?
+
+**C.** Assign one responsible legal entity at a time and retain the history of changes.
+
+### A1-Q08.10 — Can a production unit sell directly?
+
+**B.** Sales go through a linked branch even at the same location.
+
+### A1-Q08.11 — Does a unit need a dedicated warehouse?
+
+**C.** Create a dedicated warehouse or use an authorized existing warehouse.
+
+### A1-Q08.12 — How many warehouses may a unit use?
+
+**C.** Allow multiple warehouses configured by purpose.
+
+### A1-Q08.13 — Can one production order draw from several warehouses?
+
+**B.** Allow multiple authorized warehouses and record the source for each ingredient.
+
+### A1-Q08.14 — Where does output enter stock?
+
+**C.** Configure the receiving warehouse by product and production order. It may also supply inputs.
+
+### A1-Q08.15 — How are inputs from another location handled?
+
+**B.** Transfer the goods and confirm receipt before using them in production.
+
+### A1-Q08.16 — What outputs are supported?
+
+**C.** Support prepared ingredients, intermediate goods, finished goods and packaged products.
+
+### A1-Q08.17 — Can production units supply each other?
+
+**B.** Units may supply branches and other production units through warehouses.
+
+### A1-Q08.18 — Can a branch receive goods from several units?
+
+**C.** Configure multiple sources by product, service scope and priority.
+
+### A1-Q08.19 — What creates production demand?
+
+**C.** Support manual entry, replenishment requests, recurring plans, stock levels and demand forecasts.
+
+### A1-Q08.20 — Can employees work across units?
+
+**B.** Allow multiple assignments with permissions by unit and operation.
+
+### A1-Q08.21 — What happens when a unit suspends operations?
+
+**C.** Stop releasing new orders there, handle active orders individually and allow reassignment to eligible units.
+
+### A1-Q08.22 — When can a unit be deleted?
+
+**C.** Only drafts without business data may be deleted. Otherwise deactivate or archive the unit and preserve its history.
+
+#### Example of material flow at L01
+
+```text
+W01 · Dry storage ─┐
+                  ├── PU01 · Bakery ── W03 · Finished goods
+W02 · Cold store ─┘                     ├── CN01 · Sales
+                                        └── PU02 · Further processing
+```
+
+A production order may use W01 and W02. A dish sold by CN01 still uses one source warehouse under A1-Q07.13. Inputs from other locations require a confirmed transfer receipt first.

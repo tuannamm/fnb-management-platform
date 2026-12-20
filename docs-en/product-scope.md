@@ -211,6 +211,8 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 
 ### M29. Production and central kitchens
 
+- [A1-Q08](modules/A-organization-management/01-business-structure.md) Optional organization units can serve authorized brands and branches. Each operates at one site under one legal entity at a time. Production may draw from multiple authorized warehouses. Transfers from other sites require receipt before use. See BR-89 through BR-110.
+
 - Production plans and orders, preparation, intermediate goods, batches, inputs, outputs and yield.
 - Lot management, branch distribution, traceability and recalls.
 
@@ -383,5 +385,5 @@ Start with M01–M05 as a proposed sequence. Each specification covers purpose, 
 
 - Should the platform include a chart of accounts, double-entry bookkeeping and formal financial statements? The proposal favors internal finance and accounting integrations.
 - Should HR extend to recruitment, advanced contracts, insurance and complex payroll? Prioritize staff, shifts, attendance, pay and F&B performance for discussion.
-- A1-Q08. How do central kitchens and production units draw ingredients and supply branches?
+- M29. Define rules for creating, approving and releasing automated production orders in M29.
 - Should AI form a separate group? Ideas include natural-language business queries, revenue and ingredient forecasts, purchasing suggestions, loss detection, menu optimization, feedback analysis, menu extraction from images or PDFs, purchase invoice recognition and an operations assistant.

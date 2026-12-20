@@ -482,3 +482,104 @@ W02 ── phục vụ bán hàng tại CN02
 ```
 
 W01 và W02 ngang cấp. Đường nối thể hiện chức năng và quan hệ cung ứng.
+
+## A1-Q08 — Bếp trung tâm và đơn vị sản xuất
+
+### A1-Q08.1 — Có bắt buộc doanh nghiệp phải tạo đơn vị sản xuất không?
+
+**C.** Hoàn toàn tùy chọn theo nhu cầu quản lý sản xuất.
+
+### A1-Q08.2 — Đơn vị sản xuất được quản lý ở cấp nào?
+
+**C.** Thuộc Organization và liên kết với các Brand, Branch được phép phục vụ.
+
+### A1-Q08.3 — Bếp trung tâm có phải một loại đối tượng riêng biệt không?
+
+**B.** Sử dụng chung Production Unit, phân biệt bằng chức năng và phạm vi phục vụ.
+
+### A1-Q08.4 — Một doanh nghiệp có thể có bao nhiêu đơn vị sản xuất?
+
+**C.** Nhiều đơn vị, tùy nhu cầu vận hành.
+
+### A1-Q08.5 — Có hỗ trợ đơn vị sản xuất ngay tại chi nhánh không?
+
+**B.** Hỗ trợ cả bếp trung tâm độc lập và đơn vị sản xuất tại chi nhánh.
+
+### A1-Q08.6 — Một Production Unit có thể phục vụ nhiều thương hiệu không?
+
+**B.** Nhiều thương hiệu thuộc cùng doanh nghiệp, theo phạm vi được cấp quyền.
+
+### A1-Q08.7 — Một Production Unit có thể hoạt động tại bao nhiêu địa điểm vật lý?
+
+**A.** Một địa điểm tại một thời điểm.
+
+### A1-Q08.8 — Một địa điểm có thể chứa nhiều Production Unit không?
+
+**B.** Có, mỗi đơn vị được quản lý độc lập.
+
+### A1-Q08.9 — Production Unit liên kết với chủ thể pháp lý như thế nào?
+
+**C.** Có một chủ thể pháp lý chịu trách nhiệm tại một thời điểm, hỗ trợ thay đổi và lưu lịch sử.
+
+### A1-Q08.10 — Production Unit có được trực tiếp bán hàng không?
+
+**B.** Hoạt động bán hàng được thực hiện thông qua Branch liên kết, kể cả khi cùng địa điểm.
+
+### A1-Q08.11 — Production Unit có bắt buộc phải có kho riêng không?
+
+**C.** Có thể tạo kho riêng hoặc sử dụng kho hiện có được cấp quyền.
+
+### A1-Q08.12 — Một Production Unit có thể liên kết bao nhiêu kho?
+
+**C.** Nhiều kho, cấu hình theo mục đích sử dụng.
+
+### A1-Q08.13 — Một lệnh sản xuất có thể lấy nguyên liệu từ nhiều kho không?
+
+**B.** Được lấy từ nhiều kho đã cấp quyền, ghi nhận nguồn xuất theo từng nguyên liệu.
+
+### A1-Q08.14 — Kết quả sản xuất được nhập vào đâu?
+
+**C.** Cho phép cấu hình kho nhận theo sản phẩm và lệnh sản xuất, có thể trùng kho nguyên liệu.
+
+### A1-Q08.15 — Nếu kho nguyên liệu nằm tại địa điểm khác với đơn vị sản xuất thì xử lý thế nào?
+
+**B.** Phải điều chuyển và xác nhận nhận hàng trước khi đưa vào sản xuất.
+
+### A1-Q08.16 — Hệ thống cho phép sản xuất những loại hàng hóa nào?
+
+**C.** Nguyên liệu đã sơ chế, bán thành phẩm, thành phẩm và sản phẩm đóng gói.
+
+### A1-Q08.17 — Các đơn vị sản xuất có thể cung ứng cho nhau không?
+
+**B.** Được phép cung ứng cho cả chi nhánh và đơn vị sản xuất khác thông qua kho.
+
+### A1-Q08.18 — Một chi nhánh có thể nhận sản phẩm từ nhiều đơn vị sản xuất không?
+
+**C.** Nhiều đơn vị, cấu hình theo sản phẩm, phạm vi cung ứng và độ ưu tiên.
+
+### A1-Q08.19 — Nhu cầu sản xuất được hình thành từ đâu?
+
+**C.** Thủ công, yêu cầu cấp hàng, kế hoạch định kỳ, mức tồn và dự báo nhu cầu.
+
+### A1-Q08.20 — Có cho phép một nhân viên làm việc tại nhiều đơn vị sản xuất không?
+
+**B.** Cho phép nhiều đơn vị, phân quyền riêng theo từng đơn vị và nghiệp vụ.
+
+### A1-Q08.21 — Khi một Production Unit tạm ngừng hoạt động, hệ thống xử lý thế nào?
+
+**C.** Dừng phát hành lệnh sản xuất mới tại đơn vị đó, xử lý riêng các lệnh đang thực hiện và cho phép điều phối sang đơn vị khác đủ điều kiện.
+
+### A1-Q08.22 — Có cho phép xóa đơn vị sản xuất không?
+
+**C.** Chỉ xóa bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp còn lại sử dụng ngừng hoạt động hoặc lưu trữ và giữ lịch sử.
+
+#### Ví dụ luồng hàng tại L01
+
+```text
+W01 · Kho khô ──┐
+                ├── PU01 · Xưởng bánh ── W03 · Kho thành phẩm
+W02 · Kho lạnh ─┘                        ├── CN01 · Bán hàng
+                                         └── PU02 · Chế biến tiếp
+```
+
+Một lệnh sản xuất có thể lấy từ W01 và W02. Mỗi món bán tại CN01 vẫn trừ từ một kho theo A1-Q07.13. Nguyên liệu từ địa điểm khác phải được điều chuyển và xác nhận nhận hàng trước khi sử dụng.

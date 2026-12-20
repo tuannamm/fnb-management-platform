@@ -211,6 +211,8 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 ### M29. Sản xuất và bếp trung tâm
 
+- [A1-Q08](modules/A-organization-management/01-business-structure.md) Đơn vị sản xuất là tùy chọn của doanh nghiệp, phục vụ các thương hiệu và chi nhánh được cấp quyền. Mỗi đơn vị hoạt động tại một địa điểm với một chủ thể pháp lý tại một thời điểm. Có thể lấy nguyên liệu từ nhiều kho được phép. Hàng từ địa điểm khác phải được xác nhận nhận trước khi dùng. Xem BR-89 đến BR-110.
+
 - Kế hoạch và lệnh sản xuất, sơ chế, bán thành phẩm, sản xuất theo mẻ, đầu vào, đầu ra và tỷ lệ thu hồi.
 - Quản lý lô, phân phối tới chi nhánh, truy xuất nguồn gốc và thu hồi lô.
 
@@ -383,5 +385,5 @@ Khách chọn món, đến lấy hoặc giao hàng và cách thanh toán trên w
 
 - Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
 - Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
-- A1-Q08. Bếp trung tâm và đơn vị sản xuất nhận nguyên liệu và cấp hàng cho chi nhánh thế nào?
+- M29. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - Có thêm nhóm AI độc lập? Các ý tưởng gồm hỏi đáp dữ liệu bằng ngôn ngữ tự nhiên, dự báo doanh thu và nguyên liệu, đề xuất nhập hàng, phát hiện thất thoát, tối ưu menu, phân tích phản hồi, tạo menu từ ảnh hoặc PDF, nhận diện hóa đơn nhập hàng và trợ lý vận hành.

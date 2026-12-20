@@ -51,3 +51,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Default (mặc định)** là giá trị ban đầu. **Inheritance (kế thừa)** là dùng giá trị từ cấp trên. **Override (ghi đè)** là đặt giá trị riêng theo quyền. Khi chọn chủ thể chính, ưu tiên chi nhánh, rồi thương hiệu, rồi doanh nghiệp.
 - **Approval (phê duyệt)** cho phép thay đổi. **Effective time (thời điểm hiệu lực)** xác định lúc thay đổi đã duyệt bắt đầu áp dụng. Giao dịch trước đó giữ nguyên chủ thể.
 - **BRD** là tài liệu yêu cầu nghiệp vụ. **BR-08** là mã yêu cầu, **A1-Q03.1** là mã câu hỏi nguồn của yêu cầu đó, còn **M01** là mã module.
+
+## Bếp trung tâm và đơn vị sản xuất
+
+- **Đơn vị sản xuất** là bộ phận chịu trách nhiệm làm ra sản phẩm. **Bếp trung tâm** là đơn vị sản xuất phục vụ các điểm khác. **Địa điểm** cho biết nơi sản xuất, **kho** theo dõi tồn và **chi nhánh** phụ trách bán hàng.
+- **Nhu cầu sản xuất** cho biết cần làm gì. **Lệnh sản xuất** xác định sản lượng dự kiến. **Mẻ sản xuất** ghi nhận từng lần làm và lượng thực thu. Lệnh 100 L chia thành bốn mẻ thu được 25, 25, 25 và 23 L thì tổng thực thu là 98 L.
+- **Bán thành phẩm** như sốt được dùng để chế biến tiếp. **Thành phẩm** như bánh quy đóng gói đã sẵn sàng để bán.

@@ -1,5 +1,5 @@
 # F&B PRO — Start here
-**Resume at A1-Q08 — Central kitchens and production units.** See confirmed decisions A1-Q01 through A1-Q07 in [A.1](modules/A-organization-management/01-business-structure.md).
+**Resume at A1-Q09 — Franchising.** See confirmed decisions A1-Q01 through A1-Q08 in [A.1](modules/A-organization-management/01-business-structure.md).
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -43,8 +43,8 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - A1-Q05 Brands and branches — confirmed
   - A1-Q06 Physical locations and branches — confirmed
   - A1-Q07 Central and branch warehouses, replenishment and returns — confirmed (BR-59–BR-88)
-  - A1-Q08 Central kitchens and production units — next
-  - A1-Q09 Franchising
+  - A1-Q08 Central kitchens and production units — confirmed (BR-89–BR-110)
+  - A1-Q09 Franchising — next
   - A1-Q10 Co-ownership and capital contributions
   - A1-Q11 Ownership transfers
   - A1-Q12 Resource sharing across organizations

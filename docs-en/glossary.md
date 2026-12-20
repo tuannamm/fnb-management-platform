@@ -51,3 +51,9 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - **Default**, **inheritance** and **override** describe a fallback value, its use at a lower level and an authorized local replacement. For the primary entity, branch overrides brand, which overrides organization.
 - **Approval** authorizes a change. **Effective time** determines when the approved change starts applying. Earlier records retain their original entity.
 - **BRD** means Business Requirements Document. **BR-08** identifies a requirement, **A1-Q03.1** its source question and **M01** a product module.
+
+## Central kitchens and production units
+
+- A **production unit** is the team responsible for making goods. A **central kitchen** is a production unit serving other sites. The **location** identifies where production happens, the **warehouse** tracks stock and the **branch** handles sales.
+- **Production demand** describes a need. A **production order** specifies planned output. A **batch** records one run and its actual yield. An order for 100 L split into four runs of 25, 25, 25 and 23 L yields 98 L.
+- **Intermediate goods** such as sauce are inputs for further preparation. **Finished goods** such as packaged cookies are ready for sale.

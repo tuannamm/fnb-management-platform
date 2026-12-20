@@ -442,7 +442,118 @@ Allow multiple independently configurable capabilities per warehouse.
 
 Proposed acceptance scenario — Disable distribution to other warehouses at W01. W01 can still issue ingredients for local sales if that capability remains enabled.
 
+### BR-89 · A1-Q08.1
+Production units are optional.
+
+Proposed acceptance scenario — A café tracks inventory without creating a production unit.
+
+### BR-90 · A1-Q08.2
+The organization manages it and links it to the brands and branches it may serve.
+
+Proposed acceptance scenario — Link two branches to a unit managed by their organization.
+
+### BR-91 · A1-Q08.3
+Use one Production Unit model. Functions and service scope distinguish central kitchens from other units.
+
+Proposed acceptance scenario — Represent a central kitchen with one production unit record.
+
+### BR-92 · A1-Q08.4
+Allow multiple units according to operational needs.
+
+Proposed acceptance scenario — Create a bakery and a sauce kitchen in one organization.
+
+### BR-93 · A1-Q08.5
+Support independent central kitchens and production units at branches.
+
+Proposed acceptance scenario — A shop makes bread on site for its own sales.
+
+### BR-94 · A1-Q08.6
+Allow authorized brands within the same organization.
+
+Proposed acceptance scenario — A unit serving brands A and B receives no automatic access to brand C.
+
+### BR-95 · A1-Q08.7
+One location at a time.
+
+Proposed acceptance scenario — Use separate units for two simultaneously operating sites.
+
+### BR-96 · A1-Q08.8
+Yes. Manage each unit independently.
+
+Proposed acceptance scenario — Manage a bakery and a prep kitchen separately at L01.
+
+### BR-97 · A1-Q08.9
+Assign one responsible legal entity at a time and retain the history of changes.
+
+Proposed acceptance scenario — After a change from LE01 to LE02, the prior assignment remains visible.
+
+### BR-98 · A1-Q08.10
+Sales go through a linked branch even at the same location.
+
+Proposed acceptance scenario — Record a bakery counter sale under the linked branch.
+
+### BR-99 · A1-Q08.11
+Create a dedicated warehouse or use an authorized existing warehouse.
+
+Proposed acceptance scenario — A kitchen uses an existing warehouse without creating a duplicate.
+
+### BR-100 · A1-Q08.12
+Allow multiple warehouses configured by purpose.
+
+Proposed acceptance scenario — Link cold, dry and packaging stores to the same bakery.
+
+### BR-101 · A1-Q08.13
+Allow multiple authorized warehouses and record the source for each ingredient.
+
+Proposed acceptance scenario — Trace flour to dry storage and butter to cold storage on one order.
+
+### BR-102 · A1-Q08.14
+Configure the receiving warehouse by product and production order. It may also supply inputs.
+
+Proposed acceptance scenario — Record both input issues and output receipts in W01.
+
+### BR-103 · A1-Q08.15
+Transfer the goods and confirm receipt before using them in production.
+
+Proposed acceptance scenario — Goods in transit cannot be consumed at the destination.
+
+### BR-104 · A1-Q08.16
+Support prepared ingredients, intermediate goods, finished goods and packaged products.
+
+Proposed acceptance scenario — Record trimmed meat, sauce, cakes and packaged cookies.
+
+### BR-105 · A1-Q08.17
+Units may supply branches and other production units through warehouses.
+
+Proposed acceptance scenario — A prep unit supplies a filling kitchen through a warehouse.
+
+### BR-106 · A1-Q08.18
+Configure multiple sources by product, service scope and priority.
+
+Proposed acceptance scenario — A branch lists two eligible sauce kitchens in priority order.
+
+### BR-107 · A1-Q08.19
+Support manual entry, replenishment requests, recurring plans, stock levels and demand forecasts.
+
+Proposed acceptance scenario — Record a forecast as a demand source without assuming an approval policy.
+
+### BR-108 · A1-Q08.20
+Allow multiple assignments with permissions by unit and operation.
+
+Proposed acceptance scenario — An employee can issue inputs at PU01 but only view PU02.
+
+### BR-109 · A1-Q08.21
+Stop releasing new orders there, handle active orders individually and allow reassignment to eligible units.
+
+Proposed acceptance scenario — Suspend PU01 without blocking sales of available goods at linked branches.
+
+### BR-110 · A1-Q08.22
+Only drafts without business data may be deleted. Otherwise deactivate or archive the unit and preserve its history.
+
+Proposed acceptance scenario — A unit with a recorded batch retains its history after archiving.
+
 ## 4. Open decisions and risks
+- A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
 - A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.

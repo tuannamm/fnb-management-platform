@@ -442,7 +442,118 @@ Cho phép một kho có nhiều chức năng, cấu hình độc lập theo nhu 
 
 Nghiệm thu đề xuất — Tắt chức năng cấp hàng cho kho khác ở W01. W01 vẫn có thể xuất nguyên liệu phục vụ bán hàng tại chỗ nếu chức năng này đang bật.
 
+### BR-89 · A1-Q08.1
+Hoàn toàn tùy chọn theo nhu cầu quản lý sản xuất.
+
+Nghiệm thu đề xuất — Quán cà phê quản lý tồn kho mà không cần tạo đơn vị sản xuất.
+
+### BR-90 · A1-Q08.2
+Thuộc Organization và liên kết với các Brand, Branch được phép phục vụ.
+
+Nghiệm thu đề xuất — Liên kết hai chi nhánh với một đơn vị do doanh nghiệp quản lý.
+
+### BR-91 · A1-Q08.3
+Sử dụng chung Production Unit, phân biệt bằng chức năng và phạm vi phục vụ.
+
+Nghiệm thu đề xuất — Dùng một hồ sơ đơn vị sản xuất để quản lý bếp trung tâm.
+
+### BR-92 · A1-Q08.4
+Nhiều đơn vị, tùy nhu cầu vận hành.
+
+Nghiệm thu đề xuất — Tạo xưởng bánh và bếp nấu sốt trong cùng doanh nghiệp.
+
+### BR-93 · A1-Q08.5
+Hỗ trợ cả bếp trung tâm độc lập và đơn vị sản xuất tại chi nhánh.
+
+Nghiệm thu đề xuất — Cửa hàng làm bánh tại chỗ để bán.
+
+### BR-94 · A1-Q08.6
+Nhiều thương hiệu thuộc cùng doanh nghiệp, theo phạm vi được cấp quyền.
+
+Nghiệm thu đề xuất — Đơn vị phục vụ thương hiệu A và B không tự động có quyền với thương hiệu C.
+
+### BR-95 · A1-Q08.7
+Một địa điểm tại một thời điểm.
+
+Nghiệm thu đề xuất — Dùng hai đơn vị riêng cho hai địa điểm hoạt động đồng thời.
+
+### BR-96 · A1-Q08.8
+Có, mỗi đơn vị được quản lý độc lập.
+
+Nghiệm thu đề xuất — Quản lý riêng xưởng bánh và bếp sơ chế tại L01.
+
+### BR-97 · A1-Q08.9
+Có một chủ thể pháp lý chịu trách nhiệm tại một thời điểm, hỗ trợ thay đổi và lưu lịch sử.
+
+Nghiệm thu đề xuất — Sau khi đổi từ LE01 sang LE02, vẫn tra cứu được giai đoạn LE01 phụ trách.
+
+### BR-98 · A1-Q08.10
+Hoạt động bán hàng được thực hiện thông qua Branch liên kết, kể cả khi cùng địa điểm.
+
+Nghiệm thu đề xuất — Ghi nhận giao dịch tại quầy bánh cho chi nhánh liên kết.
+
+### BR-99 · A1-Q08.11
+Có thể tạo kho riêng hoặc sử dụng kho hiện có được cấp quyền.
+
+Nghiệm thu đề xuất — Bếp dùng kho hiện có mà không phải tạo kho trùng.
+
+### BR-100 · A1-Q08.12
+Nhiều kho, cấu hình theo mục đích sử dụng.
+
+Nghiệm thu đề xuất — Liên kết kho lạnh, kho khô và kho bao bì với cùng xưởng bánh.
+
+### BR-101 · A1-Q08.13
+Được lấy từ nhiều kho đã cấp quyền, ghi nhận nguồn xuất theo từng nguyên liệu.
+
+Nghiệm thu đề xuất — Trên cùng lệnh, truy được bột từ kho khô và bơ từ kho lạnh.
+
+### BR-102 · A1-Q08.14
+Cho phép cấu hình kho nhận theo sản phẩm và lệnh sản xuất, có thể trùng kho nguyên liệu.
+
+Nghiệm thu đề xuất — Ghi nhận cả xuất nguyên liệu và nhập sản phẩm tại W01.
+
+### BR-103 · A1-Q08.15
+Phải điều chuyển và xác nhận nhận hàng trước khi đưa vào sản xuất.
+
+Nghiệm thu đề xuất — Nơi nhận chưa thể dùng hàng đang vận chuyển để sản xuất.
+
+### BR-104 · A1-Q08.16
+Nguyên liệu đã sơ chế, bán thành phẩm, thành phẩm và sản phẩm đóng gói.
+
+Nghiệm thu đề xuất — Ghi nhận thịt đã sơ chế, sốt, bánh thành phẩm và bánh quy đóng gói.
+
+### BR-105 · A1-Q08.17
+Được phép cung ứng cho cả chi nhánh và đơn vị sản xuất khác thông qua kho.
+
+Nghiệm thu đề xuất — Xưởng sơ chế cấp hàng qua kho cho xưởng làm nhân bánh.
+
+### BR-106 · A1-Q08.18
+Nhiều đơn vị, cấu hình theo sản phẩm, phạm vi cung ứng và độ ưu tiên.
+
+Nghiệm thu đề xuất — Chi nhánh có hai bếp cấp sốt đủ điều kiện theo thứ tự ưu tiên.
+
+### BR-107 · A1-Q08.19
+Thủ công, yêu cầu cấp hàng, kế hoạch định kỳ, mức tồn và dự báo nhu cầu.
+
+Nghiệm thu đề xuất — Ghi nhận dự báo là nguồn nhu cầu mà chưa giả định quy tắc phê duyệt.
+
+### BR-108 · A1-Q08.20
+Cho phép nhiều đơn vị, phân quyền riêng theo từng đơn vị và nghiệp vụ.
+
+Nghiệm thu đề xuất — Nhân viên được xuất nguyên liệu tại PU01 nhưng chỉ được xem PU02.
+
+### BR-109 · A1-Q08.21
+Dừng phát hành lệnh sản xuất mới tại đơn vị đó, xử lý riêng các lệnh đang thực hiện và cho phép điều phối sang đơn vị khác đủ điều kiện.
+
+Nghiệm thu đề xuất — Tạm dừng PU01 mà không chặn chi nhánh liên kết bán hàng còn khả dụng.
+
+### BR-110 · A1-Q08.22
+Chỉ xóa bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp còn lại sử dụng ngừng hoạt động hoặc lưu trữ và giữ lịch sử.
+
+Nghiệm thu đề xuất — Đơn vị đã có mẻ sản xuất vẫn giữ lịch sử sau khi lưu trữ.
+
 ## 4. Vấn đề còn mở và rủi ro
+- A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
 - A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
