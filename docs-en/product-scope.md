@@ -27,6 +27,8 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M01. Organizations
 
+- [A1-Q10](modules/A-organization-management/01-business-structure.md) Optional contribution tracking separates ownership, contributions, profit rights, voting and account access. Manage agreement scopes, valuation, installments, allocations, investor views, approvals and exit. See BR-144 through BR-173.
+
 - Company profiles, multiple brands, legal entities, billing details and organizational structure.
 - [A1-Q03](modules/A-organization-management/01-business-structure.md) Only Organization Admin manages legal entity records, including document versions, validity and expiry alerts. Setup is optional until required. Support entity-based access and reporting. Each branch has at most one primary entity, selected by branch, brand then organization precedence. Changes require approval, allow scheduling and preserve history.
 - Owner accounts and ownership transfers.

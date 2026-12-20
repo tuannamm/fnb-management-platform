@@ -63,3 +63,9 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - A **brand owner** controls the original brand. A **franchisor** grants rights to a **franchisee**. An authorized franchisee may become a **subfranchisor** within its grant without acquiring ownership.
 - A **franchise agreement** records the parties, signing entities, terms and scope. The **operator** runs the branch. Its responsible legal entity can differ from the signatory.
 - **Network sales** count each branch transaction once. **Royalties** are franchise fees calculated under agreed terms, distinct from platform charges.
+
+## Co-ownership and capital contributions
+
+- An **owner** has a recorded ownership interest. A **contributor** commits resources to a defined scope. A contributor may have no login and need not own the organization.
+- **Committed capital** is pledged. **Paid-in capital** is the amount contributed. **Outstanding capital** is the remaining commitment.
+- **Profit rights** determine how much a participant may receive. **Allocated** amounts have been assigned, while **paid** amounts have been settled. **Voting rights** govern participation in decisions. **Access rights** govern account actions and require separate grants.

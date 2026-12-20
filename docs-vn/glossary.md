@@ -63,3 +63,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Chủ thương hiệu** quản lý thương hiệu gốc. **Bên nhượng quyền** cấp quyền cho **bên nhận quyền**. Bên nhận quyền được phép **nhượng quyền thứ cấp** trong giới hạn được cấp mà không trở thành chủ thương hiệu.
 - **Thỏa thuận nhượng quyền** ghi nhận các bên, chủ thể ký, điều khoản và phạm vi. **Đơn vị vận hành** quản lý chi nhánh. Chủ thể pháp lý phụ trách chi nhánh có thể khác chủ thể ký.
 - **Doanh số toàn mạng lưới** chỉ tính mỗi giao dịch một lần. **Royalty** là phí nhượng quyền tính theo thỏa thuận, tách biệt với phí nền tảng.
+
+## Đồng sở hữu và góp vốn
+
+- **Chủ sở hữu** có phần sở hữu được ghi nhận. **Bên góp vốn** cam kết đóng góp vào một phạm vi cụ thể, có thể không có tài khoản và không sở hữu doanh nghiệp.
+- **Vốn cam kết** là mức đã hứa góp. **Vốn thực góp** là giá trị đã góp. **Vốn còn thiếu** là phần cam kết chưa hoàn thành.
+- **Quyền hưởng lợi** xác định phần được hưởng. **Đã phân bổ** là khoản đã xác định cho từng bên, **đã trả** là khoản đã thanh toán. **Quyền biểu quyết** quy định cách tham gia quyết định. **Quyền truy cập** xác định thao tác của tài khoản và được cấp riêng.

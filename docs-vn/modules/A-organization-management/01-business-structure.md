@@ -733,3 +733,138 @@ B · An Phú
 ```
 
 B vận hành cả ba chi nhánh. F01 không cấp quyền trên CN05. Quyền xem báo cáo bán hàng không cấp quyền truy cập kho hay biến B thành đồng sở hữu M01.
+
+## A1-Q10 — Đồng sở hữu và góp vốn
+
+### A1-Q10.1 — Có bắt buộc doanh nghiệp phải sử dụng chức năng quản lý góp vốn không?
+
+**B.** Quản lý góp vốn là tùy chọn, có thể kích hoạt khi cần.
+
+### A1-Q10.2 — Một doanh nghiệp có thể có nhiều chủ sở hữu không?
+
+**B.** Mỗi doanh nghiệp có thể có nhiều chủ sở hữu.
+
+### A1-Q10.3 — Hệ thống quản lý sở hữu và góp vốn theo mô hình nào?
+
+**C.** Tách hồ sơ sở hữu và thỏa thuận góp vốn, cho phép xác định phạm vi riêng.
+
+### A1-Q10.4 — Những đối tượng nào có thể tham gia góp vốn?
+
+**C.** Cá nhân, hộ kinh doanh, doanh nghiệp và các bên tham gia khác, kể cả khi chưa có tài khoản trên hệ thống.
+
+### A1-Q10.5 — Có bắt buộc người góp vốn phải có tài khoản đăng nhập không?
+
+**B.** Người góp vốn không bắt buộc có tài khoản. Cho phép liên kết tài khoản sau khi có nhu cầu truy cập.
+
+### A1-Q10.6 — Hệ thống cho phép góp vốn vào những phạm vi nào?
+
+**C.** Hỗ trợ phạm vi độc lập theo doanh nghiệp, chủ thể pháp lý, thương hiệu, chi nhánh, nhóm chi nhánh, kho, đơn vị sản xuất và dự án.
+
+### A1-Q10.7 — Một thỏa thuận góp vốn có thể bao gồm nhiều đối tượng không?
+
+**C.** Một thỏa thuận có thể bao gồm nhiều đối tượng với phạm vi và nguyên tắc phân bổ riêng.
+
+### A1-Q10.8 — Một chi nhánh có thể tồn tại nhiều thỏa thuận góp vốn đồng thời không?
+
+**C.** Một chi nhánh có thể có nhiều thỏa thuận đồng thời nhưng phải kiểm soát phạm vi, thứ tự phân bổ và quyền lợi chồng lấn.
+
+### A1-Q10.9 — Có hỗ trợ nhiều doanh nghiệp cùng góp vốn vào một hoạt động kinh doanh không?
+
+**C.** Có thể tạo Organization mới hoặc quản lý bằng thỏa thuận hợp tác với một đơn vị vận hành được xác định.
+
+### A1-Q10.10 — Hỗ trợ những hình thức góp vốn nào?
+
+**C.** Phân loại tiền, thiết bị, hàng hóa, quyền sử dụng tài sản, tài sản trí tuệ, công sức và đóng góp khác theo bản chất và thỏa thuận.
+
+### A1-Q10.11 — Tài sản đóng góp được định giá như thế nào?
+
+**C.** Ghi nhận giá trị đề xuất, giá trị được phê duyệt, phương pháp định giá, hồ sơ chứng minh và lịch sử điều chỉnh.
+
+### A1-Q10.12 — Có hỗ trợ góp vốn nhiều đợt không?
+
+**C.** Hỗ trợ nhiều đợt, lịch góp vốn, thời hạn, số tiền còn thiếu, nhắc hạn và trạng thái quá hạn.
+
+### A1-Q10.13 — Khi người góp vốn chưa góp đủ, quyền lợi được tính như thế nào?
+
+**C.** Cấu hình quyền lợi khi chưa góp đủ theo thỏa thuận, bao gồm điều kiện kích hoạt.
+
+### A1-Q10.14 — Có bắt buộc xác nhận giao dịch góp vốn không?
+
+**C.** Hỗ trợ quy trình xác nhận một hoặc nhiều bên, chứng từ đính kèm, đối chiếu và lịch sử phê duyệt.
+
+### A1-Q10.15 — Tỷ lệ sở hữu được xác định như thế nào?
+
+**C.** Tính tỷ lệ sở hữu theo vốn thực góp, vốn cam kết hoặc tỷ lệ độc lập theo hồ sơ sở hữu.
+
+### A1-Q10.16 — Có bắt buộc tỷ lệ chia lợi nhuận bằng tỷ lệ sở hữu không?
+
+**B.** Cấu hình tỷ lệ chia lợi nhuận độc lập với tỷ lệ sở hữu.
+
+### A1-Q10.17 — Hệ thống kiểm soát tổng tỷ lệ như thế nào?
+
+**C.** Kiểm soát riêng theo từng loại quyền, phạm vi và thời gian hiệu lực. Cho phép phần chưa phân bổ hoặc giữ lại khi phù hợp.
+
+### A1-Q10.18 — Có hỗ trợ phân chia lợi nhuận theo nhiều phương pháp không?
+
+**C.** Hỗ trợ nhiều phương pháp và thứ tự phân bổ lợi nhuận.
+
+### A1-Q10.19 — Khi kinh doanh thua lỗ, hệ thống xử lý phân bổ như thế nào?
+
+**C.** Cấu hình riêng nguyên tắc phân bổ lỗ, hạn mức, điều kiện và xử lý lỗ lũy kế theo thỏa thuận.
+
+### A1-Q10.20 — Khi tỷ lệ thay đổi giữa kỳ, áp dụng phương pháp nào?
+
+**C.** Khi thay đổi giữa kỳ, cho phép cấu hình theo ngày, kết quả thực tế từng giai đoạn, tỷ lệ cuối kỳ hoặc quy tắc đã phê duyệt.
+
+### A1-Q10.21 — Người góp vốn có tự động nhận quyền quản trị hệ thống không?
+
+**C.** Góp vốn không tự động cấp quyền quản trị. Quyền truy cập và quyền quản trị được cấp riêng.
+
+### A1-Q10.22 — Có cần giao diện riêng dành cho nhà đầu tư không?
+
+**C.** Có không gian dành riêng cho nhà đầu tư trong hệ thống, có thể tích hợp vào Owner App hoặc Management Portal.
+
+### A1-Q10.23 — Người góp vốn được phép xem những dữ liệu nào?
+
+**C.** Cấu hình quyền xem theo phạm vi đầu tư, loại dữ liệu, mức độ chi tiết, hành động và thời gian.
+
+### A1-Q10.24 — Có hỗ trợ biểu quyết giữa các chủ sở hữu và bên góp vốn không?
+
+**C.** Hỗ trợ nhiều cơ chế biểu quyết tùy thỏa thuận.
+
+### A1-Q10.25 — Những nghiệp vụ nào có thể yêu cầu phê duyệt từ các bên góp vốn?
+
+**C.** Cấu hình phê duyệt của các bên góp vốn theo nghiệp vụ, phạm vi, giá trị giao dịch và điều kiện.
+
+### A1-Q10.26 — Có bắt buộc tạo thỏa thuận góp vốn khi quản lý nhiều bên tham gia không?
+
+**B.** Có, cần hồ sơ thỏa thuận hoặc hồ sơ sở hữu làm căn cứ ghi nhận quyền lợi.
+
+### A1-Q10.27 — Thỏa thuận góp vốn có những trạng thái nào?
+
+**C.** Hỗ trợ bản nháp, chờ phê duyệt, đã phê duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt trước hạn, hoàn thành, từ chối và hủy trước hiệu lực.
+
+### A1-Q10.28 — Có cho phép thay đổi vốn góp và tỷ lệ sở hữu trong quá trình hoạt động không?
+
+**C.** Hỗ trợ tăng vốn, giảm vốn, điều chỉnh tỷ lệ, bổ sung thành viên, phiên bản, phê duyệt và ngày hiệu lực. Bảo toàn dữ liệu kỳ đã chốt.
+
+### A1-Q10.29 — Có quản lý việc rút vốn và kết thúc hợp tác không?
+
+**C.** Hỗ trợ yêu cầu rút vốn, phê duyệt, xác định giá trị, nghĩa vụ còn lại, lịch thanh toán và hoàn tất.
+
+### A1-Q10.30 — Khi người góp vốn rời khỏi thỏa thuận, dữ liệu được xử lý thế nào?
+
+**C.** Kết thúc quyền lợi theo ngày hiệu lực, thu hồi quyền truy cập liên quan, giữ lịch sử và cho phép tra cứu giới hạn phục vụ đối soát.
+
+#### Ví dụ phạm vi đầu tư
+
+```text
+An Phú
+├── CN03 · G01
+│   ├── An Phú · Cam kết và đã góp 600 triệu đồng
+│   ├── Lan · Cam kết 400 triệu, đã góp 200 triệu đồng
+│   └── Minh · Quản lý chi nhánh
+└── CN04 · Ngoài phạm vi G01
+```
+
+Lan chiếm 40% vốn cam kết và 25% vốn thực góp. Nếu tỷ lệ hưởng lợi 35% đã có hiệu lực, Lan được phân bổ 35 triệu trong 100 triệu đồng đã duyệt chia. Theo dõi riêng khoản thực trả. G01 không tự cấp quyền xem CN04 hay thay đổi chủ thương hiệu và quyền nhượng quyền.

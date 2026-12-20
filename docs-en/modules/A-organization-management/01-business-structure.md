@@ -733,3 +733,138 @@ B · An Phú
 ```
 
 B operates all three branches. F01 conveys no rights over CN05. Access to sales reports does not grant warehouse access or make B a co-owner of M01.
+
+## A1-Q10 — Co-ownership and capital contributions
+
+### A1-Q10.1 — Must organizations track capital contributions?
+
+**B.** Contribution management is optional and can be enabled when needed.
+
+### A1-Q10.2 — Can an organization have multiple owners?
+
+**B.** Allow multiple owners per organization.
+
+### A1-Q10.3 — How are ownership and contributions modeled?
+
+**C.** Keep ownership records separate from contribution agreements with independently defined scopes.
+
+### A1-Q10.4 — Who can contribute?
+
+**C.** Support individuals, household businesses, companies and other participants, including those without accounts.
+
+### A1-Q10.5 — Must a contributor have a login?
+
+**B.** No. Link an account later if access is needed.
+
+### A1-Q10.6 — Which investment scopes are supported?
+
+**C.** Support independent scopes for organizations, legal entities, brands, branches, branch groups, warehouses, production units and projects.
+
+### A1-Q10.7 — Can one agreement cover multiple objects?
+
+**C.** Allow multiple objects with distinct scopes and allocation rules.
+
+### A1-Q10.8 — Can multiple agreements cover a branch concurrently?
+
+**C.** Allow concurrent agreements with checks on scope, allocation order and overlapping entitlements.
+
+### A1-Q10.9 — Can multiple organizations invest together?
+
+**C.** Allow a new organization or a cooperation agreement naming the operator.
+
+### A1-Q10.10 — What forms of contribution are supported?
+
+**C.** Classify money, equipment, goods, asset use rights, intellectual property, work and other contributions by nature and agreement.
+
+### A1-Q10.11 — How are contributed assets valued?
+
+**C.** Track proposed and approved values, method, evidence and adjustment history.
+
+### A1-Q10.12 — Can contributions be made in installments?
+
+**C.** Support installments, schedules, due dates, outstanding amounts, reminders and overdue status.
+
+### A1-Q10.13 — What happens before full contribution?
+
+**C.** Configure entitlement rules and activation conditions per agreement.
+
+### A1-Q10.14 — How are contributions confirmed?
+
+**C.** Support single or multi-party confirmation, evidence, reconciliation and approval history.
+
+### A1-Q10.15 — How are ownership percentages determined?
+
+**C.** Use paid-in capital, committed capital or independently recorded ownership percentages.
+
+### A1-Q10.16 — Must profit shares match ownership?
+
+**B.** Configure profit shares independently of ownership.
+
+### A1-Q10.17 — How are percentage totals checked?
+
+**C.** Validate by right, scope and effective period. Allow unallocated or retained portions where applicable.
+
+### A1-Q10.18 — How are profits allocated?
+
+**C.** Support multiple allocation methods and their order of application.
+
+### A1-Q10.19 — How are losses handled?
+
+**C.** Configure loss allocation, limits, conditions and accumulated losses independently under the agreement.
+
+### A1-Q10.20 — How are mid-period changes applied?
+
+**C.** Support daily weighting, actual results by interval, period-end rates or another approved rule.
+
+### A1-Q10.21 — Does contributing grant administration rights?
+
+**C.** No. Grant access and administration rights separately.
+
+### A1-Q10.22 — Is there a dedicated investor view?
+
+**C.** Provide a dedicated investor area that may be integrated into the Owner App or Management Portal.
+
+### A1-Q10.23 — Which data may investors see?
+
+**C.** Configure access by investment scope, data type, detail, action and time.
+
+### A1-Q10.24 — How are votes handled?
+
+**C.** Support multiple voting mechanisms per agreement.
+
+### A1-Q10.25 — Which actions require investor approval?
+
+**C.** Configure approvals by operation, scope, transaction amount and conditions.
+
+### A1-Q10.26 — What records substantiate multi-party entitlements?
+
+**B.** Require an agreement or ownership record as the basis for entitlements.
+
+### A1-Q10.27 — Which agreement states apply?
+
+**C.** Support Draft, Pending Approval, Approved, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Completed, Rejected and Cancelled before activation.
+
+### A1-Q10.28 — Can capital and ownership change?
+
+**C.** Support increases, reductions, percentage changes, new participants, versions, approvals and effective dates. Preserve closed periods.
+
+### A1-Q10.29 — How are withdrawals and exit managed?
+
+**C.** Track withdrawal requests, approval, valuation, outstanding obligations, payment schedules and completion.
+
+### A1-Q10.30 — What happens to a departing participant’s data?
+
+**C.** End entitlements on the effective date, revoke related access, retain history and limit lookups to reconciliation.
+
+#### Example of investment scope
+
+```text
+An Phú
+├── CN03 · G01
+│   ├── An Phú · VND 600m committed and paid
+│   ├── Lan · VND 400m committed, 200m paid
+│   └── Minh · Branch manager
+└── CN04 · Outside G01
+```
+
+Lan represents 40% of commitments and 25% of paid-in capital. An effective 35% profit share yields VND 35m from VND 100m approved for distribution. Track payment separately. G01 alone grants no access to CN04 and changes neither brand ownership nor the franchise grant.

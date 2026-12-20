@@ -717,6 +717,156 @@ Retain history per policy, revoke operational access and restrict lookups to rec
 
 Proposed acceptance scenario — Retaining old sales does not restore partner access to live operations.
 
+### BR-144 · A1-Q10.1
+Contribution management is optional and can be enabled when needed.
+
+Proposed acceptance scenario — A single shop can operate without entering contributions.
+
+### BR-145 · A1-Q10.2
+Allow multiple owners per organization.
+
+Proposed acceptance scenario — Record two owners for An Phú.
+
+### BR-146 · A1-Q10.3
+Keep ownership records separate from contribution agreements with independently defined scopes.
+
+Proposed acceptance scenario — An investment in CN03 does not imply ownership of An Phú.
+
+### BR-147 · A1-Q10.4
+Support individuals, household businesses, companies and other participants, including those without accounts.
+
+Proposed acceptance scenario — Record an external household business as a contributor.
+
+### BR-148 · A1-Q10.5
+No. Link an account later if access is needed.
+
+Proposed acceptance scenario — Link a login without duplicating the existing contributor.
+
+### BR-149 · A1-Q10.6
+Support independent scopes for organizations, legal entities, brands, branches, branch groups, warehouses, production units and projects.
+
+Proposed acceptance scenario — Investing in brand operations leaves BR-16 ownership unchanged.
+
+### BR-150 · A1-Q10.7
+Allow multiple objects with distinct scopes and allocation rules.
+
+Proposed acceptance scenario — Include two stores and their shared warehouse in one agreement.
+
+### BR-151 · A1-Q10.8
+Allow concurrent agreements with checks on scope, allocation order and overlapping entitlements.
+
+Proposed acceptance scenario — After allocating 35 of 100 million VND to Lan, carry only the remaining 65 million into the operator’s allocation.
+
+### BR-152 · A1-Q10.9
+Allow a new organization or a cooperation agreement naming the operator.
+
+Proposed acceptance scenario — A joint project need not merge the participants’ data.
+
+### BR-153 · A1-Q10.10
+Classify money, equipment, goods, asset use rights, intellectual property, work and other contributions by nature and agreement.
+
+Proposed acceptance scenario — Recording management work does not automatically create an ownership stake.
+
+### BR-154 · A1-Q10.11
+Track proposed and approved values, method, evidence and adjustment history.
+
+Proposed acceptance scenario — Keep the original proposal after a revised valuation is approved.
+
+### BR-155 · A1-Q10.12
+Support installments, schedules, due dates, outstanding amounts, reminders and overdue status.
+
+Proposed acceptance scenario — A 400 million VND commitment with 200 million received leaves 200 million outstanding.
+
+### BR-156 · A1-Q10.13
+Configure entitlement rules and activation conditions per agreement.
+
+Proposed acceptance scenario — A benefit conditional on full payment stays inactive after a partial payment.
+
+### BR-157 · A1-Q10.14
+Support single or multi-party confirmation, evidence, reconciliation and approval history.
+
+Proposed acceptance scenario — A transaction requiring two confirmations remains pending after one.
+
+### BR-158 · A1-Q10.15
+Use paid-in capital, committed capital or independently recorded ownership percentages.
+
+Proposed acceptance scenario — Distinguish 40% of commitments from 25% of paid-in capital.
+
+### BR-159 · A1-Q10.16
+Configure profit shares independently of ownership.
+
+Proposed acceptance scenario — An operator with no ownership may receive an agreed 15% profit share.
+
+### BR-160 · A1-Q10.17
+Validate by right, scope and effective period. Allow unallocated or retained portions where applicable.
+
+Proposed acceptance scenario — Record 80% distributed and 20% retained for reinvestment.
+
+### BR-161 · A1-Q10.18
+Support multiple allocation methods and their order of application.
+
+Proposed acceptance scenario — Apply agreed capital recovery before dividing the remainder.
+
+### BR-162 · A1-Q10.19
+Configure loss allocation, limits, conditions and accumulated losses independently under the agreement.
+
+Proposed acceptance scenario — A loss allocation alone does not create a capital call.
+
+### BR-163 · A1-Q10.20
+Support daily weighting, actual results by interval, period-end rates or another approved rule.
+
+Proposed acceptance scenario — For 20 and 80 million VND at 35% and 40%, interval results yield 39 million.
+
+### BR-164 · A1-Q10.21
+No. Grant access and administration rights separately.
+
+Proposed acceptance scenario — Recording an investor does not make them Organization Admin.
+
+### BR-165 · A1-Q10.22
+Provide a dedicated investor area that may be integrated into the Owner App or Management Portal.
+
+Proposed acceptance scenario — An authorized investor sees their commitments and distributions.
+
+### BR-166 · A1-Q10.23
+Configure access by investment scope, data type, detail, action and time.
+
+Proposed acceptance scenario — Access to approved CN03 reports excludes CN04 and individual payroll records.
+
+### BR-167 · A1-Q10.24
+Support multiple voting mechanisms per agreement.
+
+Proposed acceptance scenario — Voting weights can differ from ownership percentages.
+
+### BR-168 · A1-Q10.25
+Configure approvals by operation, scope, transaction amount and conditions.
+
+Proposed acceptance scenario — An equipment purchase over the agreed threshold requires approval.
+
+### BR-169 · A1-Q10.26
+Require an agreement or ownership record as the basis for entitlements.
+
+Proposed acceptance scenario — Trace a benefit to the relevant agreement or ownership record.
+
+### BR-170 · A1-Q10.27
+Support Draft, Pending Approval, Approved, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Completed, Rejected and Cancelled before activation.
+
+Proposed acceptance scenario — Distinguish early termination from completion.
+
+### BR-171 · A1-Q10.28
+Support increases, reductions, percentage changes, new participants, versions, approvals and effective dates. Preserve closed periods.
+
+Proposed acceptance scenario — A new percentage does not rewrite a closed period.
+
+### BR-172 · A1-Q10.29
+Track withdrawal requests, approval, valuation, outstanding obligations, payment schedules and completion.
+
+Proposed acceptance scenario — Distinguish approval from final settlement.
+
+### BR-173 · A1-Q10.30
+End entitlements on the effective date, revoke related access, retain history and limit lookups to reconciliation.
+
+Proposed acceptance scenario — Removing investor access leaves an independent staff assignment intact.
+
 ## 4. Open decisions and risks
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
@@ -724,5 +874,6 @@ Proposed acceptance scenario — Retaining old sales does not restore partner ac
 - A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
+- A1-Q10. Define detailed formulas and accounting in finance. A1-Q11 covers transfers between parties.
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
 - A1-Q12. Define who may authorize sharing, what may be shared and how access is revoked. Until then, keep data separate.

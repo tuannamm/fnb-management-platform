@@ -27,6 +27,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M01. Doanh nghiệp
 
+- [A1-Q10](modules/A-organization-management/01-business-structure.md) Quản lý góp vốn là tùy chọn. Tách riêng sở hữu, vốn góp, hưởng lợi, biểu quyết và truy cập. Quản lý phạm vi thỏa thuận, định giá, tiến độ góp, phân bổ, giao diện nhà đầu tư, phê duyệt và rút vốn. Xem BR-144 đến BR-173.
+
 - Thông tin doanh nghiệp, nhiều thương hiệu, pháp nhân, thông tin xuất hóa đơn và cơ cấu tổ chức.
 - [A1-Q03](modules/A-organization-management/01-business-structure.md) Chỉ Organization Admin quản lý hồ sơ chủ thể, gồm phiên bản tài liệu, thời hạn và cảnh báo hết hạn. Có thể khai báo sau khi khởi tạo, trước khi nghiệp vụ cần đến. Hỗ trợ phân quyền và báo cáo theo chủ thể. Mỗi chi nhánh có tối đa một chủ thể chính, ưu tiên cấu hình chi nhánh, rồi thương hiệu, rồi doanh nghiệp. Thay đổi cần phê duyệt, cho phép hẹn giờ và bảo toàn lịch sử.
 - Tài khoản chủ sở hữu và chuyển quyền sở hữu.

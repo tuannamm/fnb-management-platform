@@ -717,6 +717,156 @@ Giữ lịch sử theo chính sách lưu trữ, thu hồi quyền truy cập v�
 
 Nghiệm thu đề xuất — Giữ lịch sử bán hàng không khôi phục quyền vận hành của đối tác.
 
+### BR-144 · A1-Q10.1
+Quản lý góp vốn là tùy chọn, có thể kích hoạt khi cần.
+
+Nghiệm thu đề xuất — Quán có thể hoạt động khi chưa khai báo vốn góp.
+
+### BR-145 · A1-Q10.2
+Mỗi doanh nghiệp có thể có nhiều chủ sở hữu.
+
+Nghiệm thu đề xuất — Ghi nhận hai chủ sở hữu An Phú.
+
+### BR-146 · A1-Q10.3
+Tách hồ sơ sở hữu và thỏa thuận góp vốn, cho phép xác định phạm vi riêng.
+
+Nghiệm thu đề xuất — Góp vốn vào CN03 không mặc nhiên tạo quyền sở hữu An Phú.
+
+### BR-147 · A1-Q10.4
+Cá nhân, hộ kinh doanh, doanh nghiệp và các bên tham gia khác, kể cả khi chưa có tài khoản trên hệ thống.
+
+Nghiệm thu đề xuất — Ghi nhận hộ kinh doanh bên ngoài tham gia góp vốn.
+
+### BR-148 · A1-Q10.5
+Người góp vốn không bắt buộc có tài khoản. Cho phép liên kết tài khoản sau khi có nhu cầu truy cập.
+
+Nghiệm thu đề xuất — Liên kết tài khoản mà không tạo trùng hồ sơ bên góp vốn.
+
+### BR-149 · A1-Q10.6
+Hỗ trợ phạm vi độc lập theo doanh nghiệp, chủ thể pháp lý, thương hiệu, chi nhánh, nhóm chi nhánh, kho, đơn vị sản xuất và dự án.
+
+Nghiệm thu đề xuất — Góp vốn kinh doanh thương hiệu không thay đổi chủ sở hữu theo BR-16.
+
+### BR-150 · A1-Q10.7
+Một thỏa thuận có thể bao gồm nhiều đối tượng với phạm vi và nguyên tắc phân bổ riêng.
+
+Nghiệm thu đề xuất — Một thỏa thuận bao gồm hai cửa hàng và kho dùng chung.
+
+### BR-151 · A1-Q10.8
+Một chi nhánh có thể có nhiều thỏa thuận đồng thời nhưng phải kiểm soát phạm vi, thứ tự phân bổ và quyền lợi chồng lấn.
+
+Nghiệm thu đề xuất — Sau khi chia 35 trong 100 triệu đồng cho Lan, chỉ chuyển 65 triệu còn lại sang phần phân bổ của đơn vị vận hành.
+
+### BR-152 · A1-Q10.9
+Có thể tạo Organization mới hoặc quản lý bằng thỏa thuận hợp tác với một đơn vị vận hành được xác định.
+
+Nghiệm thu đề xuất — Dự án chung không đòi hỏi hợp nhất dữ liệu của các bên.
+
+### BR-153 · A1-Q10.10
+Phân loại tiền, thiết bị, hàng hóa, quyền sử dụng tài sản, tài sản trí tuệ, công sức và đóng góp khác theo bản chất và thỏa thuận.
+
+Nghiệm thu đề xuất — Ghi nhận công quản lý không tự động tạo phần sở hữu.
+
+### BR-154 · A1-Q10.11
+Ghi nhận giá trị đề xuất, giá trị được phê duyệt, phương pháp định giá, hồ sơ chứng minh và lịch sử điều chỉnh.
+
+Nghiệm thu đề xuất — Giữ đề xuất gốc sau khi duyệt giá trị điều chỉnh.
+
+### BR-155 · A1-Q10.12
+Hỗ trợ nhiều đợt, lịch góp vốn, thời hạn, số tiền còn thiếu, nhắc hạn và trạng thái quá hạn.
+
+Nghiệm thu đề xuất — Cam kết 400 triệu đồng, đã góp 200 triệu thì còn thiếu 200 triệu.
+
+### BR-156 · A1-Q10.13
+Cấu hình quyền lợi khi chưa góp đủ theo thỏa thuận, bao gồm điều kiện kích hoạt.
+
+Nghiệm thu đề xuất — Quyền lợi yêu cầu góp đủ chưa có hiệu lực khi mới góp một phần.
+
+### BR-157 · A1-Q10.14
+Hỗ trợ quy trình xác nhận một hoặc nhiều bên, chứng từ đính kèm, đối chiếu và lịch sử phê duyệt.
+
+Nghiệm thu đề xuất — Giao dịch cần hai bên xác nhận vẫn chờ sau xác nhận đầu tiên.
+
+### BR-158 · A1-Q10.15
+Tính tỷ lệ sở hữu theo vốn thực góp, vốn cam kết hoặc tỷ lệ độc lập theo hồ sơ sở hữu.
+
+Nghiệm thu đề xuất — Phân biệt 40% vốn cam kết và 25% vốn thực góp.
+
+### BR-159 · A1-Q10.16
+Cấu hình tỷ lệ chia lợi nhuận độc lập với tỷ lệ sở hữu.
+
+Nghiệm thu đề xuất — Người vận hành không sở hữu vốn có thể hưởng 15% lợi nhuận theo thỏa thuận.
+
+### BR-160 · A1-Q10.17
+Kiểm soát riêng theo từng loại quyền, phạm vi và thời gian hiệu lực. Cho phép phần chưa phân bổ hoặc giữ lại khi phù hợp.
+
+Nghiệm thu đề xuất — Ghi nhận chia 80% và giữ lại 20% tái đầu tư.
+
+### BR-161 · A1-Q10.18
+Hỗ trợ nhiều phương pháp và thứ tự phân bổ lợi nhuận.
+
+Nghiệm thu đề xuất — Ưu tiên hoàn vốn theo thỏa thuận trước khi chia phần còn lại.
+
+### BR-162 · A1-Q10.19
+Cấu hình riêng nguyên tắc phân bổ lỗ, hạn mức, điều kiện và xử lý lỗ lũy kế theo thỏa thuận.
+
+Nghiệm thu đề xuất — Phân bổ lỗ không tự động tạo nghĩa vụ góp thêm.
+
+### BR-163 · A1-Q10.20
+Khi thay đổi giữa kỳ, cho phép cấu hình theo ngày, kết quả thực tế từng giai đoạn, tỷ lệ cuối kỳ hoặc quy tắc đã phê duyệt.
+
+Nghiệm thu đề xuất — Hai giai đoạn có 20 và 80 triệu đồng với tỷ lệ 35% và 40% cho kết quả 39 triệu theo thực tế.
+
+### BR-164 · A1-Q10.21
+Góp vốn không tự động cấp quyền quản trị. Quyền truy cập và quyền quản trị được cấp riêng.
+
+Nghiệm thu đề xuất — Ghi nhận nhà đầu tư không tự cấp quyền Organization Admin.
+
+### BR-165 · A1-Q10.22
+Có không gian dành riêng cho nhà đầu tư trong hệ thống, có thể tích hợp vào Owner App hoặc Management Portal.
+
+Nghiệm thu đề xuất — Nhà đầu tư có quyền xem vốn cam kết và khoản được phân bổ của mình.
+
+### BR-166 · A1-Q10.23
+Cấu hình quyền xem theo phạm vi đầu tư, loại dữ liệu, mức độ chi tiết, hành động và thời gian.
+
+Nghiệm thu đề xuất — Quyền chỉ xem báo cáo đã duyệt của CN03 không gồm CN04 và bảng lương cá nhân.
+
+### BR-167 · A1-Q10.24
+Hỗ trợ nhiều cơ chế biểu quyết tùy thỏa thuận.
+
+Nghiệm thu đề xuất — Trọng số biểu quyết có thể khác tỷ lệ sở hữu.
+
+### BR-168 · A1-Q10.25
+Cấu hình phê duyệt của các bên góp vốn theo nghiệp vụ, phạm vi, giá trị giao dịch và điều kiện.
+
+Nghiệm thu đề xuất — Mua thiết bị vượt ngưỡng đã thỏa thuận cần phê duyệt.
+
+### BR-169 · A1-Q10.26
+Có, cần hồ sơ thỏa thuận hoặc hồ sơ sở hữu làm căn cứ ghi nhận quyền lợi.
+
+Nghiệm thu đề xuất — Truy quyền lợi về thỏa thuận hoặc hồ sơ sở hữu liên quan.
+
+### BR-170 · A1-Q10.27
+Hỗ trợ bản nháp, chờ phê duyệt, đã phê duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt trước hạn, hoàn thành, từ chối và hủy trước hiệu lực.
+
+Nghiệm thu đề xuất — Phân biệt chấm dứt trước hạn với hoàn thành.
+
+### BR-171 · A1-Q10.28
+Hỗ trợ tăng vốn, giảm vốn, điều chỉnh tỷ lệ, bổ sung thành viên, phiên bản, phê duyệt và ngày hiệu lực. Bảo toàn dữ liệu kỳ đã chốt.
+
+Nghiệm thu đề xuất — Tỷ lệ mới không ghi đè kỳ đã chốt.
+
+### BR-172 · A1-Q10.29
+Hỗ trợ yêu cầu rút vốn, phê duyệt, xác định giá trị, nghĩa vụ còn lại, lịch thanh toán và hoàn tất.
+
+Nghiệm thu đề xuất — Phân biệt duyệt yêu cầu với hoàn tất thanh toán.
+
+### BR-173 · A1-Q10.30
+Kết thúc quyền lợi theo ngày hiệu lực, thu hồi quyền truy cập liên quan, giữ lịch sử và cho phép tra cứu giới hạn phục vụ đối soát.
+
+Nghiệm thu đề xuất — Thu hồi quyền nhà đầu tư vẫn giữ phân công nhân viên độc lập.
+
 ## 4. Vấn đề còn mở và rủi ro
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
@@ -724,5 +874,6 @@ Nghiệm thu đề xuất — Giữ lịch sử bán hàng không khôi phục q
 - A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
+- A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính. A1-Q11 xử lý chuyển nhượng giữa các bên.
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.
 - A1-Q12. Cần xác định ai được duyệt chia sẻ, phạm vi dữ liệu và cách thu hồi quyền. Trong lúc chưa chốt, dữ liệu vẫn tách biệt.
