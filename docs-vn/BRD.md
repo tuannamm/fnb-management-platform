@@ -1725,8 +1725,98 @@ Mã hóa toàn bộ thông tin người dùng khi lưu trong cơ sở dữ liệ
 
 Tình huống nghiệm thu đề xuất — Kiểm tra bản xuất cơ sở dữ liệu và bản sao lưu không chứa giá trị hồ sơ thử nghiệm ở dạng rõ, kể cả điện thoại, email và CCCD. Tra cứu đúng quyền, đăng nhập và phát hiện trùng vẫn hoạt động. Người thiếu quyền không thể lấy giá trị gốc.
 
+### BR-428 · A2-Q06.1
+Platform quy định mức bảo mật tối thiểu, Organization được phép thiết lập điều kiện nghiêm ngặt hơn.
+
+### BR-429 · A2-Q06.2
+Một mật khẩu chung cho tài khoản Platform nếu có sử dụng mật khẩu. Tài khoản đặc quyền Platform Admin vẫn độc lập.
+
+### BR-430 · A2-Q06.3
+15 ký tự khi mật khẩu là yếu tố xác thực duy nhất, cho phép tối thiểu 8 ký tự nếu luôn đi kèm MFA. Hỗ trợ độ dài ít nhất 64 ký tự, khoảng trắng và Unicode.
+
+### BR-431 · A2-Q06.4
+Không bắt buộc. Ưu tiên độ dài, kiểm tra mật khẩu yếu, phổ biến hoặc đã bị lộ.
+
+### BR-432 · A2-Q06.5
+Khi có dấu hiệu lộ mật khẩu, sự cố bảo mật hoặc yêu cầu khắc phục hợp lệ. Không ép đổi định kỳ.
+
+### BR-433 · A2-Q06.6
+Cho phép, kết hợp chính sách bảo vệ thông tin trên thiết bị dùng chung.
+
+### BR-434 · A2-Q06.7
+Chỉ được khởi tạo quy trình đặt lại mật khẩu trong phạm vi được phép. Người dùng tự thiết lập mật khẩu.
+
+### BR-435 · A2-Q06.8
+Đổi chủ động cho phép thu hồi phiên khác. Đặt lại do quên sẽ thu hồi phiên cũ. Nghi bị chiếm tài khoản thì thu hồi mọi phiên và xác thực lại. POS ngoại tuyến bị giới hạn và kiểm tra lại khi có mạng.
+
+### BR-436 · A2-Q06.9
+Hỗ trợ trên các ứng dụng và thiết bị nghiệp vụ đủ điều kiện như POS, KDS, thiết bị kiểm kho hoặc phục vụ tại bàn.
+
+### BR-437 · A2-Q06.10
+Một PIN cá nhân cho từng Organization, dùng tại các chi nhánh được phân công hợp lệ.
+
+### BR-438 · A2-Q06.11
+Tối thiểu 6 chữ số, cho phép cấu hình dài hơn và loại bỏ PIN quá dễ đoán.
+
+### BR-439 · A2-Q06.12
+Cho phép trùng khi hệ thống đã xác định riêng danh tính nhân viên trước khi kiểm tra PIN.
+
+### BR-440 · A2-Q06.13
+Đăng nhập nghiệp vụ đủ điều kiện, mở khóa, chuyển nhân viên và xác nhận thao tác theo chính sách. Có thể yêu cầu xác thực mạnh hơn với thao tác nhạy cảm.
+
+### BR-441 · A2-Q06.14
+Chỉ được yêu cầu đặt lại hoặc thu hồi PIN. Nhân viên tự thiết lập PIN mới.
+
+### BR-442 · A2-Q06.15
+Giới hạn số lần thử, tăng thời gian chờ, tạm khóa phương thức PIN và yêu cầu xác thực mạnh hơn khi cần. Đánh giá phạm vi trước khi ảnh hưởng doanh nghiệp khác.
+
+### BR-443 · A2-Q06.16
+Chỉ trên thiết bị đã được cấp quyền ngoại tuyến, với nhân viên đã xác thực trước đó và quyền còn hiệu lực. Duy trì giới hạn thử sai khi mất mạng và khởi động lại.
+
+Nghiệm thu đề xuất — Khởi động lại POS ngoại tuyến vẫn giữ số lần nhập sai PIN.
+
+### BR-444 · A2-Q06.17
+Bắt buộc với Platform Admin, Organization Admin, người quản trị phân quyền và quyền tài chính nhạy cảm. Áp dụng theo quyền truy cập dữ liệu HR, nhiệm vụ quản lý, thiết bị và rủi ro thu ngân, chính sách phục vụ và pha chế. Khách hàng tùy chọn hoặc theo rủi ro.
+
+### BR-445 · A2-Q06.18
+Phân loại theo mức bảo mật và điều kiện dùng. Hỗ trợ TOTP, passkey có xác minh người dùng, khóa bảo mật, xác nhận giao dịch qua thông báo và SMS OTP giới hạn theo rủi ro. Chỉ công nhận MFA khi các yếu tố độc lập. Mã khôi phục dùng để lấy lại quyền truy cập.
+
+### BR-446 · A2-Q06.19
+Bắt buộc phương thức chống lừa đảo đăng nhập, chẳng hạn passkey có xác minh người dùng hoặc khóa bảo mật phù hợp.
+
+### BR-447 · A2-Q06.20
+Hỗ trợ nhiều phương thức, có phương thức chính, dự phòng và giới hạn theo chính sách.
+
+### BR-448 · A2-Q06.21
+Được tăng mức bảo mật trong phạm vi doanh nghiệp, phải đảm bảo mức tối thiểu của Platform.
+
+### BR-449 · A2-Q06.22
+Đánh giá mức xác thực hiện tại và yêu cầu xác thực bổ sung nếu chưa đáp ứng chính sách đích.
+
+Nghiệm thu đề xuất — Hà phải đáp ứng MFA quản trị của Lá Tea sau khi dùng POS Mây Coffee.
+
+### BR-450 · A2-Q06.23
+Cấu hình theo nghiệp vụ, quyền, giá trị giao dịch và rủi ro. Bao gồm đổi định danh đăng nhập, MFA, quyền quản trị, xem CCCD đầy đủ, xuất dữ liệu cá nhân, đổi tài khoản nhận tiền, hoàn tiền lớn, điều chỉnh doanh thu, tồn kho, công nợ, bảo mật hoặc quản trị có ảnh hưởng lớn.
+
+### BR-451 · A2-Q06.24
+Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát.
+
+### BR-452 · A2-Q06.25
+Nhiều mã dùng một lần, hiển thị khi cấp và vô hiệu hóa mã cũ khi tạo lại.
+
+Nghiệm thu đề xuất — Từ chối mã đã dùng và mã chưa dùng thuộc bộ đã thay thế.
+
+### BR-453 · A2-Q06.26
+Chỉ được hỗ trợ quy trình khôi phục trong phạm vi thẩm quyền, không trực tiếp vô hiệu hóa yếu tố xác thực cá nhân toàn Platform.
+
+### BR-454 · A2-Q06.27
+Xác thực lại bằng phương thức đủ mạnh hoặc hoàn thành quy trình khôi phục, gửi thông báo và ghi nhận lịch sử.
+
+### BR-455 · A2-Q06.28
+Ghi nhận thành công, thất bại, khôi phục, thu hồi và thay đổi chính sách. Loại bỏ mật khẩu, PIN, OTP, mã khôi phục và bí mật xác thực. Mã hóa thông tin cá nhân theo BR-427.
+
 ## 4. Vấn đề còn mở và rủi ro
-- A2-Q06–07 · Chốt chính sách xác thực, điều kiện thiết bị, thời hạn bàn giao và hiệu lực ngoại tuyến. Chốt danh sách thao tác ngoại tuyến theo từng module.
+- A2-Q07 · Chốt điều kiện thiết bị, giới hạn phiên, thời hạn bàn giao và hiệu lực ngoại tuyến. Chốt thao tác ngoại tuyến theo từng module.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.

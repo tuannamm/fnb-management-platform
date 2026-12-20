@@ -118,3 +118,9 @@ An **app** is a user-facing entry point. A **module** groups business capabiliti
 - **Authentication** verifies the actor. **Authorization** determines permitted actions. **Single sign-on (SSO)** reuses authentication across permitted apps while each checks authorization.
 - **Operator switch** changes who acts. **Transaction approval** authorizes a specific request without transferring the approver’s role.
 - **Restricted mode** exposes only designated functions after staff authentication. **Offline authorization** has limited scope and duration and requires revalidation on reconnect.
+
+## A2-Q06 — Passwords, PINs and MFA
+
+- **Password** belongs to the platform account. A **personal PIN** is scoped to one organization. An employee code identifies the user.
+- **MFA** combines independent factor types. A password and PIN both prove knowledge. **Step-up** raises assurance when current authentication falls short.
+- **TOTP** is a time-based one-time password. A **passkey** uses a cryptographic credential. User verification matters when assessing MFA. A **recovery code** restores access once.

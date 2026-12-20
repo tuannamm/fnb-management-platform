@@ -801,3 +801,123 @@ POS · CN03
 ├── Refund approval · Lan approves one request, Nam remains operator
 └── Offline restart · Check prior online authentication, device and grant validity
 ```
+
+## A2-Q06 — Passwords, PINs and MFA
+
+### A2-Q06.1 — Who sets password policy?
+
+**C.** The platform sets minimum requirements. Organizations may impose stricter conditions.
+
+### A2-Q06.2 — How many passwords does a multi-organization user have?
+
+**A.** One shared platform account password when password authentication is used. The privileged Platform Admin account remains separate.
+
+### A2-Q06.3 — What is the minimum password length?
+
+**C.** Require 15 characters for single-factor passwords. Allow a minimum of 8 only when MFA always applies. Support lengths of at least 64 characters, spaces and Unicode.
+
+### A2-Q06.4 — Are character combinations mandatory?
+
+**C.** No. Prioritize length and check for weak, common or compromised passwords.
+
+### A2-Q06.5 — When must a password change?
+
+**C.** Require changes on suspected exposure, security incidents or valid remediation requests. Do not enforce periodic rotation.
+
+### A2-Q06.6 — Are paste and password managers allowed?
+
+**C.** Allow both with safeguards for shared devices.
+
+### A2-Q06.7 — May an Organization Admin view or set employee passwords?
+
+**C.** Admins may only initiate authorized resets. Users set their own passwords.
+
+### A2-Q06.8 — How does a password change affect sessions?
+
+**C.** Offer revocation of other sessions on voluntary change. Revoke old sessions after a forgotten password reset. Revoke all sessions and require reauthentication on suspected takeover. Apply offline limits to POS and recheck on reconnect.
+
+### A2-Q06.9 — Where are personal PINs supported?
+
+**C.** Support eligible business apps and devices such as POS, KDS, inventory and tableside terminals.
+
+### A2-Q06.10 — What is the PIN scope?
+
+**B.** One personal PIN per organization, usable at branches with valid assignments.
+
+### A2-Q06.11 — How long is a PIN?
+
+**C.** Require at least six digits, support longer policies and reject easily guessed PINs.
+
+### A2-Q06.12 — May two employees have matching PINs?
+
+**C.** Allow matches only after separately identifying the employee before PIN verification.
+
+### A2-Q06.13 — When may a PIN be used?
+
+**C.** Allow eligible business login, unlock, operator switching and action confirmation under policy. Sensitive actions may require stronger authentication.
+
+### A2-Q06.14 — May a manager know an employee’s PIN?
+
+**C.** Managers may only request a reset or revoke the PIN. Employees set their new PIN.
+
+### A2-Q06.15 — What happens after repeated incorrect PINs?
+
+**C.** Limit attempts, increase delays, temporarily suspend PIN access and require stronger authentication as needed. Assess scope before affecting other organizations.
+
+### A2-Q06.16 — Can PINs work offline?
+
+**C.** Only on authorized offline devices for previously authenticated staff with valid grants. Maintain retry limits offline and across restarts.
+
+### A2-Q06.17 — Who must use MFA?
+
+**C.** Require MFA for Platform Admins, Organization Admins, permission administrators and sensitive financial access. Apply policies based on HR data access, managerial duties, cashier device and risk, and service and bar staff operations. Customers may opt in or be required by risk.
+
+### A2-Q06.18 — Which MFA methods are supported?
+
+**C.** Classify by strength and eligibility. Support TOTP, user-verified passkeys, security keys, transaction-confirming push and risk-limited SMS OTP. Count only independent factors as MFA. Recovery codes restore access.
+
+### A2-Q06.19 — Which MFA must Platform Admins use?
+
+**C.** Require phishing-resistant authentication such as a user-verified passkey or suitable security key.
+
+### A2-Q06.20 — Can users register multiple MFA methods?
+
+**C.** Support primary and backup methods with policy limits.
+
+### A2-Q06.21 — Can organizations tighten MFA requirements?
+
+**C.** Allow stricter organization policies while enforcing platform minimums.
+
+### A2-Q06.22 — What happens on organization switch?
+
+**C.** Evaluate current assurance and step up if the destination policy is unmet.
+
+### A2-Q06.23 — When is step-up required?
+
+**C.** Configure by operation, permission, transaction value and risk. Cover login identifier, MFA and admin access changes, full CCCD display, personal data exports, payout account changes, large refunds, revenue, stock and debt adjustments, security settings and high-impact administration.
+
+### A2-Q06.24 — How is access restored after losing an MFA phone?
+
+**C.** Use a backup method, recovery code or controlled identity verification.
+
+### A2-Q06.25 — How do recovery codes work?
+
+**C.** Issue multiple single-use codes, display them at issuance and invalidate previous codes on regeneration.
+
+### A2-Q06.26 — Can Organization Admins disable personal MFA?
+
+**C.** Allow only authorized recovery assistance. Admins cannot directly disable platform-wide personal factors.
+
+### A2-Q06.27 — What is required to change MFA?
+
+**C.** Require sufficiently strong reauthentication or completed recovery, send notifications and record history.
+
+### A2-Q06.28 — Which security events are recorded?
+
+**C.** Record successes, failures, recovery, revocation and policy changes. Exclude passwords, PINs, OTPs, recovery codes and authentication secrets. Encrypt personal information under BR-427.
+
+```text
+Nam · Platform account
+├── Mây Coffee · Personal PIN · CN01, CN02 with valid assignments
+└── Lá Tea · Separate personal PIN · CN03
+```

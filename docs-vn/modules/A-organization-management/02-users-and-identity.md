@@ -801,3 +801,123 @@ POS · CN03
 ├── Duyệt hoàn tiền · Lan duyệt một yêu cầu, Nam tiếp tục thao tác
 └── Khởi động lại ngoại tuyến · Kiểm tra xác thực trực tuyến trước đó, thiết bị và hiệu lực quyền
 ```
+
+## A2-Q06 — Mật khẩu, PIN và MFA
+
+### A2-Q06.1 — Ai quy định chính sách mật khẩu?
+
+**C.** Platform quy định mức bảo mật tối thiểu, Organization được phép thiết lập điều kiện nghiêm ngặt hơn.
+
+### A2-Q06.2 — Một người tham gia nhiều doanh nghiệp dùng bao nhiêu mật khẩu?
+
+**A.** Một mật khẩu chung cho tài khoản Platform nếu có sử dụng mật khẩu. Tài khoản đặc quyền Platform Admin vẫn độc lập.
+
+### A2-Q06.3 — Độ dài mật khẩu tối thiểu là bao nhiêu?
+
+**C.** 15 ký tự khi mật khẩu là yếu tố xác thực duy nhất, cho phép tối thiểu 8 ký tự nếu luôn đi kèm MFA. Hỗ trợ độ dài ít nhất 64 ký tự, khoảng trắng và Unicode.
+
+### A2-Q06.4 — Có bắt buộc phối hợp các loại ký tự không?
+
+**C.** Không bắt buộc. Ưu tiên độ dài, kiểm tra mật khẩu yếu, phổ biến hoặc đã bị lộ.
+
+### A2-Q06.5 — Khi nào bắt buộc đổi mật khẩu?
+
+**C.** Khi có dấu hiệu lộ mật khẩu, sự cố bảo mật hoặc yêu cầu khắc phục hợp lệ. Không ép đổi định kỳ.
+
+### A2-Q06.6 — Có cho phép dán và dùng trình quản lý mật khẩu không?
+
+**C.** Cho phép, kết hợp chính sách bảo vệ thông tin trên thiết bị dùng chung.
+
+### A2-Q06.7 — Admin doanh nghiệp có được xem hoặc đặt mật khẩu nhân viên không?
+
+**C.** Chỉ được khởi tạo quy trình đặt lại mật khẩu trong phạm vi được phép. Người dùng tự thiết lập mật khẩu.
+
+### A2-Q06.8 — Đổi mật khẩu ảnh hưởng đến phiên nào?
+
+**C.** Đổi chủ động cho phép thu hồi phiên khác. Đặt lại do quên sẽ thu hồi phiên cũ. Nghi bị chiếm tài khoản thì thu hồi mọi phiên và xác thực lại. POS ngoại tuyến bị giới hạn và kiểm tra lại khi có mạng.
+
+### A2-Q06.9 — Ứng dụng nào hỗ trợ PIN cá nhân?
+
+**C.** Hỗ trợ trên các ứng dụng và thiết bị nghiệp vụ đủ điều kiện như POS, KDS, thiết bị kiểm kho hoặc phục vụ tại bàn.
+
+### A2-Q06.10 — PIN thuộc phạm vi nào?
+
+**B.** Một PIN cá nhân cho từng Organization, dùng tại các chi nhánh được phân công hợp lệ.
+
+### A2-Q06.11 — PIN dài bao nhiêu?
+
+**C.** Tối thiểu 6 chữ số, cho phép cấu hình dài hơn và loại bỏ PIN quá dễ đoán.
+
+### A2-Q06.12 — Hai nhân viên có thể trùng PIN không?
+
+**C.** Cho phép trùng khi hệ thống đã xác định riêng danh tính nhân viên trước khi kiểm tra PIN.
+
+### A2-Q06.13 — PIN được dùng khi nào?
+
+**C.** Đăng nhập nghiệp vụ đủ điều kiện, mở khóa, chuyển nhân viên và xác nhận thao tác theo chính sách. Có thể yêu cầu xác thực mạnh hơn với thao tác nhạy cảm.
+
+### A2-Q06.14 — Quản lý có được biết PIN nhân viên không?
+
+**C.** Chỉ được yêu cầu đặt lại hoặc thu hồi PIN. Nhân viên tự thiết lập PIN mới.
+
+### A2-Q06.15 — Nhập sai PIN nhiều lần thì sao?
+
+**C.** Giới hạn số lần thử, tăng thời gian chờ, tạm khóa phương thức PIN và yêu cầu xác thực mạnh hơn khi cần. Đánh giá phạm vi trước khi ảnh hưởng doanh nghiệp khác.
+
+### A2-Q06.16 — Có thể dùng PIN khi mất mạng không?
+
+**C.** Chỉ trên thiết bị đã được cấp quyền ngoại tuyến, với nhân viên đã xác thực trước đó và quyền còn hiệu lực. Duy trì giới hạn thử sai khi mất mạng và khởi động lại.
+
+### A2-Q06.17 — Ai phải dùng MFA?
+
+**C.** Bắt buộc với Platform Admin, Organization Admin, người quản trị phân quyền và quyền tài chính nhạy cảm. Áp dụng theo quyền truy cập dữ liệu HR, nhiệm vụ quản lý, thiết bị và rủi ro thu ngân, chính sách phục vụ và pha chế. Khách hàng tùy chọn hoặc theo rủi ro.
+
+### A2-Q06.18 — Hỗ trợ phương thức MFA nào?
+
+**C.** Phân loại theo mức bảo mật và điều kiện dùng. Hỗ trợ TOTP, passkey có xác minh người dùng, khóa bảo mật, xác nhận giao dịch qua thông báo và SMS OTP giới hạn theo rủi ro. Chỉ công nhận MFA khi các yếu tố độc lập. Mã khôi phục dùng để lấy lại quyền truy cập.
+
+### A2-Q06.19 — Platform Admin phải dùng MFA nào?
+
+**C.** Bắt buộc phương thức chống lừa đảo đăng nhập, chẳng hạn passkey có xác minh người dùng hoặc khóa bảo mật phù hợp.
+
+### A2-Q06.20 — Có thể đăng ký nhiều phương thức MFA không?
+
+**C.** Hỗ trợ nhiều phương thức, có phương thức chính, dự phòng và giới hạn theo chính sách.
+
+### A2-Q06.21 — Doanh nghiệp có được tăng yêu cầu MFA không?
+
+**C.** Được tăng mức bảo mật trong phạm vi doanh nghiệp, phải đảm bảo mức tối thiểu của Platform.
+
+### A2-Q06.22 — Chuyển doanh nghiệp có cần xác thực lại không?
+
+**C.** Đánh giá mức xác thực hiện tại và yêu cầu xác thực bổ sung nếu chưa đáp ứng chính sách đích.
+
+### A2-Q06.23 — Khi nào cần xác thực tăng cường?
+
+**C.** Cấu hình theo nghiệp vụ, quyền, giá trị giao dịch và rủi ro. Bao gồm đổi định danh đăng nhập, MFA, quyền quản trị, xem CCCD đầy đủ, xuất dữ liệu cá nhân, đổi tài khoản nhận tiền, hoàn tiền lớn, điều chỉnh doanh thu, tồn kho, công nợ, bảo mật hoặc quản trị có ảnh hưởng lớn.
+
+### A2-Q06.24 — Mất điện thoại chứa MFA thì sao?
+
+**C.** Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát.
+
+### A2-Q06.25 — Mã khôi phục hoạt động thế nào?
+
+**C.** Nhiều mã dùng một lần, hiển thị khi cấp và vô hiệu hóa mã cũ khi tạo lại.
+
+### A2-Q06.26 — Admin doanh nghiệp có được tắt MFA cá nhân không?
+
+**C.** Chỉ được hỗ trợ quy trình khôi phục trong phạm vi thẩm quyền, không trực tiếp vô hiệu hóa yếu tố xác thực cá nhân toàn Platform.
+
+### A2-Q06.27 — Thay đổi MFA cần điều kiện gì?
+
+**C.** Xác thực lại bằng phương thức đủ mạnh hoặc hoàn thành quy trình khôi phục, gửi thông báo và ghi nhận lịch sử.
+
+### A2-Q06.28 — Lưu lịch sử bảo mật nào?
+
+**C.** Ghi nhận thành công, thất bại, khôi phục, thu hồi và thay đổi chính sách. Loại bỏ mật khẩu, PIN, OTP, mã khôi phục và bí mật xác thực. Mã hóa thông tin cá nhân theo BR-427.
+
+```text
+Nam · Tài khoản Platform
+├── Mây Coffee · PIN cá nhân · CN01, CN02 khi có phân công hợp lệ
+└── Lá Tea · PIN cá nhân riêng · CN03
+```

@@ -1725,8 +1725,98 @@ Encrypt all user information stored in databases across all apps and user types,
 
 Proposed acceptance scenario — Verify that a database dump and backup contain no plaintext test profile values, including phone, email and CCCD. Authorized lookup, login and duplicate detection still work. Unauthorized users cannot retrieve the values.
 
+### BR-428 · A2-Q06.1
+The platform sets minimum requirements. Organizations may impose stricter conditions.
+
+### BR-429 · A2-Q06.2
+One shared platform account password when password authentication is used. The privileged Platform Admin account remains separate.
+
+### BR-430 · A2-Q06.3
+Require 15 characters for single-factor passwords. Allow a minimum of 8 only when MFA always applies. Support lengths of at least 64 characters, spaces and Unicode.
+
+### BR-431 · A2-Q06.4
+No. Prioritize length and check for weak, common or compromised passwords.
+
+### BR-432 · A2-Q06.5
+Require changes on suspected exposure, security incidents or valid remediation requests. Do not enforce periodic rotation.
+
+### BR-433 · A2-Q06.6
+Allow both with safeguards for shared devices.
+
+### BR-434 · A2-Q06.7
+Admins may only initiate authorized resets. Users set their own passwords.
+
+### BR-435 · A2-Q06.8
+Offer revocation of other sessions on voluntary change. Revoke old sessions after a forgotten password reset. Revoke all sessions and require reauthentication on suspected takeover. Apply offline limits to POS and recheck on reconnect.
+
+### BR-436 · A2-Q06.9
+Support eligible business apps and devices such as POS, KDS, inventory and tableside terminals.
+
+### BR-437 · A2-Q06.10
+One personal PIN per organization, usable at branches with valid assignments.
+
+### BR-438 · A2-Q06.11
+Require at least six digits, support longer policies and reject easily guessed PINs.
+
+### BR-439 · A2-Q06.12
+Allow matches only after separately identifying the employee before PIN verification.
+
+### BR-440 · A2-Q06.13
+Allow eligible business login, unlock, operator switching and action confirmation under policy. Sensitive actions may require stronger authentication.
+
+### BR-441 · A2-Q06.14
+Managers may only request a reset or revoke the PIN. Employees set their new PIN.
+
+### BR-442 · A2-Q06.15
+Limit attempts, increase delays, temporarily suspend PIN access and require stronger authentication as needed. Assess scope before affecting other organizations.
+
+### BR-443 · A2-Q06.16
+Only on authorized offline devices for previously authenticated staff with valid grants. Maintain retry limits offline and across restarts.
+
+Proposed acceptance scenario — Restarting an offline POS preserves failed PIN attempts.
+
+### BR-444 · A2-Q06.17
+Require MFA for Platform Admins, Organization Admins, permission administrators and sensitive financial access. Apply policies based on HR data access, managerial duties, cashier device and risk, and service and bar staff operations. Customers may opt in or be required by risk.
+
+### BR-445 · A2-Q06.18
+Classify by strength and eligibility. Support TOTP, user-verified passkeys, security keys, transaction-confirming push and risk-limited SMS OTP. Count only independent factors as MFA. Recovery codes restore access.
+
+### BR-446 · A2-Q06.19
+Require phishing-resistant authentication such as a user-verified passkey or suitable security key.
+
+### BR-447 · A2-Q06.20
+Support primary and backup methods with policy limits.
+
+### BR-448 · A2-Q06.21
+Allow stricter organization policies while enforcing platform minimums.
+
+### BR-449 · A2-Q06.22
+Evaluate current assurance and step up if the destination policy is unmet.
+
+Proposed acceptance scenario — Hà must meet Lá Tea admin MFA requirements after using the Mây Coffee POS.
+
+### BR-450 · A2-Q06.23
+Configure by operation, permission, transaction value and risk. Cover login identifier, MFA and admin access changes, full CCCD display, personal data exports, payout account changes, large refunds, revenue, stock and debt adjustments, security settings and high-impact administration.
+
+### BR-451 · A2-Q06.24
+Use a backup method, recovery code or controlled identity verification.
+
+### BR-452 · A2-Q06.25
+Issue multiple single-use codes, display them at issuance and invalidate previous codes on regeneration.
+
+Proposed acceptance scenario — Reject used codes and unused codes from a replaced set.
+
+### BR-453 · A2-Q06.26
+Allow only authorized recovery assistance. Admins cannot directly disable platform-wide personal factors.
+
+### BR-454 · A2-Q06.27
+Require sufficiently strong reauthentication or completed recovery, send notifications and record history.
+
+### BR-455 · A2-Q06.28
+Record successes, failures, recovery, revocation and policy changes. Exclude passwords, PINs, OTPs, recovery codes and authentication secrets. Encrypt personal information under BR-427.
+
 ## 4. Open decisions and risks
-- A2-Q06–07 · Define credential policy, device eligibility, handover timeouts and offline validity limits. Confirm the offline action list with each module.
+- A2-Q07 · Define device eligibility, session limits, handover timeouts and offline validity. Confirm allowed offline operations per module.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.

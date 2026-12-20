@@ -1,5 +1,5 @@
 # F&B PRO — Start here
-**Resume at A2-Q06 — Passwords, PINs and MFA.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at A2-Q07 — Sessions and devices.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -54,7 +54,8 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Account provisioning and activation — confirmed (BR-310–BR-341)
   - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Organization membership — confirmed (BR-342–BR-377)
   - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Login and authentication — confirmed (BR-274, BR-378–BR-426)
-  - A2-Q06 Passwords, PINs and MFA — next
+  - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Passwords, PINs and MFA — confirmed (BR-428–BR-455)
+  - A2-Q07 Sessions and devices — next
 - A.3 Roles and permissions, including Organization Admin and Owner
 - A.4 Data ownership and sharing
 - A.5 Configuration and inheritance

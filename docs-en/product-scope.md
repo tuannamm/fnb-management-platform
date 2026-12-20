@@ -62,6 +62,8 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M04. Accounts and permissions
 
+- [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Password policy, organization PINs, MFA, step-up, recovery and audit. (BR-428–BR-455)
+
 - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Central sign-in, controlled SSO, scoped app access, POS operator switches, restricted modes, offline authorization and audit. (BR-378–BR-426)
 
 - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Membership, approved join requests, assignments, grant sources, suspension, exit and return. (BR-342–BR-377)

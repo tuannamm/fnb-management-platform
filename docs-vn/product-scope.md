@@ -62,6 +62,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M04. Tài khoản và phân quyền
 
+- [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Chính sách mật khẩu, PIN từng doanh nghiệp, MFA, xác thực tăng cường, khôi phục và truy vết. (BR-428–BR-455)
+
 - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập tập trung, SSO có kiểm soát, quyền theo ứng dụng, đổi người tại POS, chế độ giới hạn, quyền ngoại tuyến và truy vết. (BR-378–BR-426)
 
 - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết, yêu cầu tham gia có phê duyệt, phân công, nguồn quyền, đình chỉ, rời và quay lại doanh nghiệp. (BR-342–BR-377)

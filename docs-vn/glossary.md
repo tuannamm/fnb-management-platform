@@ -118,3 +118,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Xác thực** kiểm tra danh tính. **Phân quyền** xác định thao tác được phép. **Đăng nhập một lần (SSO)** dùng lại kết quả xác thực giữa ứng dụng được phép, từng ứng dụng vẫn kiểm tra quyền.
 - **Đổi người thao tác** thay người vận hành. **Phê duyệt giao dịch** chỉ duyệt yêu cầu cụ thể, không chuyển vai trò của người duyệt.
 - **Chế độ giới hạn** chỉ mở chức năng được chỉ định sau khi nhân viên xác thực. **Quyền ngoại tuyến** có giới hạn phạm vi, thời gian và phải kiểm tra lại khi kết nối.
+
+## A2-Q06 — Mật khẩu, PIN và MFA
+
+- **Mật khẩu** thuộc tài khoản Platform. **PIN cá nhân** thuộc phạm vi một doanh nghiệp. Mã nhân viên giúp xác định người dùng.
+- **MFA** kết hợp các loại yếu tố độc lập. Mật khẩu và PIN đều là điều người dùng biết. **Xác thực tăng cường (step-up)** nâng mức xác thực khi phiên hiện tại chưa đủ điều kiện.
+- **TOTP** là mật khẩu dùng một lần theo thời gian. **Passkey** sử dụng thông tin xác thực bằng khóa mật mã. Khi đánh giá MFA cần xét việc xác minh người dùng. **Mã khôi phục** giúp lấy lại quyền truy cập một lần.
