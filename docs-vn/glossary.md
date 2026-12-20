@@ -75,3 +75,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Bên chuyển** chuyển các quyền xác định cho **bên nhận**. **Giữ quyền** dành riêng phần quyền trong thời gian xét duyệt, chưa làm thay đổi chủ sở hữu.
 - **Có hiệu lực** nghĩa là quyền đã chuyển. **Hoàn tất** nghĩa là đã bàn giao và xử lý xong nghĩa vụ liên quan.
 - **Chi nhánh kế nhiệm** là hồ sơ mới tại doanh nghiệp nhận, liên kết với chi nhánh cũ để truy vết. Liên kết này không tự cấp quyền xem lịch sử.
+
+## Chia sẻ tài nguyên giữa các doanh nghiệp
+
+- **Quan hệ hợp tác** ghi nhận cách hai doanh nghiệp hợp tác. **Quyền chia sẻ** cho phép thao tác cụ thể trên tài nguyên. Xác nhận quan hệ không tự cấp quyền toàn bộ.
+- **Kho dùng chung** trong một doanh nghiệp có thể dùng chung số dư. **Dùng chung cơ sở kho** giữa các doanh nghiệp vẫn tách sở hữu hàng, số dư và chứng từ.
+- **Lượng có thể cam kết** là lượng nhà cung ứng có thể hứa giao cho đối tác, có thể khác tồn nội bộ. **Chia sẻ tiếp** là cấp quyền giới hạn cho bên thứ ba trong phạm vi quyền gốc cho phép.

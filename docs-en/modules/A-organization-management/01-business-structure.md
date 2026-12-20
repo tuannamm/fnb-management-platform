@@ -1015,3 +1015,161 @@ Lan represents 40% of commitments and 25% of paid-in capital. An effective 35% p
 ```
 
 Lan transfers 10 percentage points. Transferring 10% of her holding would move only 3.5 points. Her June allocation and unpaid contribution remain with her in this example.
+
+## A1-Q12 — Resource sharing across organizations
+
+### A1-Q12.1 — When may organizations share resources?
+
+**C.** Require a valid cooperation relationship and explicit grants.
+
+### A1-Q12.2 — Must the relationship be recorded?
+
+**B.** Create a relationship record before sharing resources.
+
+### A1-Q12.3 — Which relationships are supported?
+
+**C.** Support independent franchise, supplier, customer, distribution, manufacturing, warehousing, logistics, investment, management, business partnership and other configured relationships.
+
+### A1-Q12.4 — Can two organizations have multiple relationships?
+
+**B.** Manage concurrent relationships independently.
+
+### A1-Q12.5 — Who can establish a relationship?
+
+**C.** Organization Admins or delegates acting within scope can establish relationships with approval workflows on both sides.
+
+### A1-Q12.6 — Must both sides confirm?
+
+**B.** Require both confirmations before activation. Reuse applicable confirmations from an approved agreement.
+
+### A1-Q12.7 — Which resources can be shared?
+
+**C.** Apply separate policies to brand usage, menus, products, recipes, ingredients, pricing, warehouse and production services, location information, equipment, suppliers, customer data, loyalty, promotions, procedures, training, reports, documents and orders. Share nothing by default.
+
+### A1-Q12.8 — How can resources be shared?
+
+**C.** Support viewing, referencing, copying, synchronizing, requesting services, authorized execution and exporting as appropriate to each resource.
+
+### A1-Q12.9 — How are grants scoped?
+
+**C.** Scope by organization, brand, branch, branch group, resource, field, action and time.
+
+### A1-Q12.10 — Can recipients share onward?
+
+**C.** Deny onward sharing by default. Require explicit permission within the original grant.
+
+### A1-Q12.11 — How are updates delivered?
+
+**C.** Configure automatic or scheduled synchronization, confirmation or retention of the current version per resource. Track versions and application times.
+
+### A1-Q12.12 — Can organizations use the same warehouse premises?
+
+**C.** Allow shared services and premises with separate goods ownership, stock balances and documents per organization.
+
+### A1-Q12.13 — What stock information can buyers see?
+
+**C.** Sellers configure disclosure per partner, from hidden stock to availability, order limits, quantities available to promise or authorized detail.
+
+### A1-Q12.14 — How are goods transactions recorded?
+
+**C.** Link each party’s separate documents through a cross-organization transaction.
+
+### A1-Q12.15 — Can prices vary by partner?
+
+**C.** Support multiple price lists by partner, product, volume, region, time and cooperation terms.
+
+### A1-Q12.16 — Can a partner use another organization’s kitchen?
+
+**C.** Allow production orders, contract manufacturing or purchases of finished goods through established supply relationships. The provider manages its kitchen.
+
+### A1-Q12.17 — Who supplies materials for contract manufacturing?
+
+**C.** Allow either party or both to supply materials. Track ownership, usage, waste, output and remaining materials separately.
+
+### A1-Q12.18 — How does traceability work across organizations?
+
+**C.** Link lots and documents and share necessary information for tracing, quality checks and recalls.
+
+### A1-Q12.19 — Can employees work for multiple organizations?
+
+**C.** Link one account to multiple organizations with independent employment records, roles and permissions.
+
+### A1-Q12.20 — Can one organization manage another’s operations?
+
+**C.** Delegate management by contract, operation, branch and time.
+
+### A1-Q12.21 — How are shared or rented assets managed?
+
+**C.** Track equipment owner, user, period, condition, maintenance responsibility and handover.
+
+### A1-Q12.22 — Does common ownership allow automatic consolidation?
+
+**C.** Require authorization at each organization and permission to use its data for the report.
+
+### A1-Q12.23 — How are consolidated reports scoped?
+
+**C.** Configure metrics, sources, scope, period and detail. Distinguish end-customer sales from transactions within the reporting group to avoid double counting.
+
+### A1-Q12.24 — How are customer data shared?
+
+**C.** Default to no sharing. Require an authorized purpose, scope, fields, time and applicable processing conditions.
+
+### A1-Q12.25 — Does viewing imply export rights?
+
+**B.** Manage viewing, downloading, copying, printing, synchronization and export independently.
+
+### A1-Q12.26 — How are sensitive data restricted?
+
+**C.** Support field restrictions, partial masking, anonymization and aggregate-only access.
+
+### A1-Q12.27 — How is effective access determined?
+
+**C.** Require personal permission, the partner grant, resource scope and applicable conditions together.
+
+### A1-Q12.28 — How do multiple roles interact?
+
+**B.** Use the active organization and role. Never pool permissions across organizations.
+
+### A1-Q12.29 — How long can a grant last?
+
+**C.** Support fixed, indefinite, scheduled or agreement-bound grants. Dependent rights cannot exceed the parent term.
+
+### A1-Q12.30 — How are overlapping grants evaluated?
+
+**C.** Evaluate each source independently and check mandatory limits and valid authorization for each action.
+
+### A1-Q12.31 — Which relationship states apply?
+
+**C.** Support Draft, Pending Acceptance, Pending Approval, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Rejected and Cancelled before activation. Track individual grants separately.
+
+### A1-Q12.32 — Can access be revoked partially?
+
+**B.** Revoke by resource, group, action, branch or grantee.
+
+### A1-Q12.33 — What happens to in-flight work at expiry?
+
+**C.** Stop new operations. Retain limited rights to settle pending transactions, reconciliation, returns and related obligations.
+
+### A1-Q12.34 — What happens to copies after revocation?
+
+**C.** Apply resource policy to stop updates or use, request deletion, restrict retention or permit continued use of an allowed version. Distinguish platform copies from external exports.
+
+### A1-Q12.35 — Can access be suspended immediately?
+
+**B.** Authorized parties can suspend a defined scope immediately, record the reason and review afterward.
+
+### A1-Q12.36 — What sharing events are audited?
+
+**C.** Log grants, changes, usage, denials, exports, onward sharing, suspension and revocation with actor, active and owning organizations, resource, grant source, action, time, result and relevant reasons.
+
+#### Example · Two independent grants
+
+```text
+Mây Group + An Phú
+├── F01 · Mây Group may view daily sales for CN03
+└── S01 · An Phú may order coffee
+    ├── CN03 · Coffee and sauce
+    └── CN04 · Coffee only
+```
+
+Neither grant covers CN05. Receiving a shipment does not reveal the supplier’s full stock balance.

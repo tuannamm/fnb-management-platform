@@ -981,6 +981,128 @@ Chỉ cho phép xóa bản nháp chưa phát sinh phê duyệt, chứng từ, th
 
 Nghiệm thu đề xuất — Sau hiệu lực, điều chỉnh bằng giao dịch chuyển ngược đã duyệt và giữ giao dịch gốc.
 
+### BR-208 · A1-Q12.1
+Hỗ trợ giữa các Organization có quan hệ hợp tác hợp lệ và được cấp quyền cụ thể.
+
+### BR-209 · A1-Q12.2
+Có, tạo hồ sơ quan hệ hợp tác trước khi chia sẻ tài nguyên.
+
+### BR-210 · A1-Q12.3
+Hỗ trợ độc lập các quan hệ nhượng quyền, nhà cung cấp, khách hàng, phân phối, sản xuất, lưu kho, vận chuyển, đầu tư, quản lý, hợp tác kinh doanh và loại khác được cấu hình.
+
+### BR-211 · A1-Q12.4
+Có thể có nhiều quan hệ, quản lý độc lập.
+
+### BR-212 · A1-Q12.5
+Organization Admin hoặc người được ủy quyền theo phạm vi, hỗ trợ quy trình phê duyệt của hai bên.
+
+### BR-213 · A1-Q12.6
+Hai bên phải xác nhận trước khi quan hệ hợp tác có hiệu lực. Cho phép dùng lại xác nhận phù hợp từ thỏa thuận đã duyệt.
+
+Nghiệm thu đề xuất — Lời mời đơn phương chưa cấp quyền.
+
+### BR-214 · A1-Q12.7
+Áp dụng chính sách riêng cho quyền dùng thương hiệu, menu, sản phẩm, công thức, nguyên liệu, giá, dịch vụ kho và sản xuất, thông tin địa điểm, thiết bị, nhà cung cấp, dữ liệu khách hàng, thành viên, khuyến mãi, quy trình, đào tạo, báo cáo, chứng từ và đơn hàng. Mặc định không chia sẻ.
+
+### BR-215 · A1-Q12.8
+Hỗ trợ xem, tham chiếu, sao chép, đồng bộ, yêu cầu dịch vụ, thực hiện theo ủy quyền và xuất dữ liệu tùy tài nguyên.
+
+### BR-216 · A1-Q12.9
+Theo Organization, Brand, Branch, nhóm chi nhánh, tài nguyên cụ thể, trường dữ liệu, hành động và thời gian.
+
+### BR-217 · A1-Q12.10
+Mặc định không cho phép, chỉ được chia sẻ tiếp khi có quyền rõ ràng và giới hạn theo phạm vi quyền gốc.
+
+### BR-218 · A1-Q12.11
+Cấu hình theo từng tài nguyên, hỗ trợ đồng bộ tự động, theo lịch, chờ xác nhận hoặc giữ phiên bản hiện tại. Lưu phiên bản và thời điểm áp dụng.
+
+Nghiệm thu đề xuất — Quyền xem định lượng không làm lộ giá vốn và nhà cung cấp.
+
+### BR-219 · A1-Q12.12
+Cho phép sử dụng chung dịch vụ và cơ sở vật lý, quản lý riêng quyền sở hữu hàng hóa, số dư tồn và chứng từ của từng doanh nghiệp.
+
+### BR-220 · A1-Q12.13
+Bên bán cấu hình thông tin được công bố cho từng đối tác. Có thể ẩn tồn, hiện tình trạng còn hàng, giới hạn đặt, lượng có thể cam kết hoặc chi tiết được phép.
+
+### BR-221 · A1-Q12.14
+Tạo giao dịch liên doanh nghiệp, liên kết các chứng từ riêng của từng bên.
+
+### BR-222 · A1-Q12.15
+Hỗ trợ nhiều bảng giá theo đối tác, sản phẩm, sản lượng, khu vực, thời gian và điều kiện hợp tác.
+
+### BR-223 · A1-Q12.16
+Hỗ trợ đặt sản xuất, gia công hoặc mua bán thành phẩm thông qua quan hệ cung ứng được thiết lập. Bên cung ứng quản lý bếp.
+
+### BR-224 · A1-Q12.17
+Hỗ trợ nguyên liệu do bên sản xuất cung cấp, bên đặt hàng cung cấp hoặc kết hợp cả hai. Theo dõi riêng quyền sở hữu, sử dụng, hao hụt, thành phẩm và nguyên liệu dư.
+
+### BR-225 · A1-Q12.18
+Liên kết lô hàng và chứng từ liên doanh nghiệp, chia sẻ thông tin cần thiết phục vụ truy xuất, kiểm tra chất lượng và thu hồi sản phẩm.
+
+Nghiệm thu đề xuất — Đặt 20 kg, xác nhận và xuất 15 kg, nhận 14 kg. Phân biệt 5 kg chưa xác nhận với 1 kg giao thiếu.
+
+### BR-226 · A1-Q12.19
+Một tài khoản có thể được liên kết với nhiều doanh nghiệp, mỗi doanh nghiệp quản lý hồ sơ làm việc, vai trò và quyền hạn độc lập.
+
+### BR-227 · A1-Q12.20
+Có, cấp quyền quản lý theo hợp đồng, phạm vi nghiệp vụ, chi nhánh và thời gian.
+
+### BR-228 · A1-Q12.21
+Quản lý chủ sở hữu, bên sử dụng, thời gian, tình trạng, trách nhiệm bảo trì và bàn giao thiết bị.
+
+Nghiệm thu đề xuất — Quản lý tại B không được dùng quyền kế toán của A.
+
+### BR-229 · A1-Q12.22
+Cho phép tổng hợp khi người xem có quyền phù hợp tại từng doanh nghiệp và được phép sử dụng dữ liệu cho báo cáo đó.
+
+### BR-230 · A1-Q12.23
+Cấu hình theo từng chỉ số, nguồn dữ liệu, phạm vi, kỳ báo cáo và mức chi tiết. Phân biệt bán cho khách cuối và giao dịch giữa các bên trong phạm vi báo cáo để tránh tính trùng.
+
+### BR-231 · A1-Q12.24
+Mặc định không chia sẻ, chỉ cho phép theo mục đích, phạm vi, trường dữ liệu, thời gian và điều kiện xử lý dữ liệu phù hợp.
+
+### BR-232 · A1-Q12.25
+Quản lý độc lập quyền xem, tải xuống, sao chép, in, đồng bộ và xuất dữ liệu.
+
+### BR-233 · A1-Q12.26
+Cho phép giới hạn theo trường dữ liệu, che một phần thông tin, ẩn danh hoặc chỉ cung cấp số liệu tổng hợp.
+
+Nghiệm thu đề xuất — Người chỉ được xem báo cáo không được tải dữ liệu chi tiết.
+
+### BR-234 · A1-Q12.27
+Kết hợp quyền cá nhân, quyền của doanh nghiệp đối tác, phạm vi tài nguyên và điều kiện hiệu lực.
+
+### BR-235 · A1-Q12.28
+Áp dụng quyền theo Organization và vai trò đang sử dụng, không cộng dồn quyền giữa các doanh nghiệp.
+
+### BR-236 · A1-Q12.29
+Hỗ trợ quyền có thời hạn, không xác định thời hạn, theo lịch hoặc theo thời gian hiệu lực của thỏa thuận gốc. Quyền phụ thuộc không vượt thời hạn của thỏa thuận gốc.
+
+### BR-237 · A1-Q12.30
+Đánh giá từng nguồn quyền độc lập, kiểm tra giới hạn bắt buộc và nguồn quyền còn hiệu lực cho từng hành động.
+
+Nghiệm thu đề xuất — Kết thúc một thỏa thuận vẫn giữ quyền độc lập còn hiệu lực.
+
+### BR-238 · A1-Q12.31
+Hỗ trợ nháp, chờ đối tác xác nhận, chờ duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt, từ chối và hủy trước hiệu lực. Theo dõi trạng thái từng quyền riêng.
+
+### BR-239 · A1-Q12.32
+Có thể thu hồi từng tài nguyên, nhóm tài nguyên, hành động, chi nhánh hoặc người được cấp quyền.
+
+### BR-240 · A1-Q12.33
+Dừng nghiệp vụ mới, giữ quyền xử lý giới hạn cho các giao dịch tồn đọng, đối soát, hoàn trả và nghĩa vụ liên quan.
+
+### BR-241 · A1-Q12.34
+Xử lý theo chính sách của từng tài nguyên, có thể ngừng đồng bộ, ngừng sử dụng, yêu cầu xóa, lưu trữ giới hạn hoặc tiếp tục sử dụng phiên bản được phép. Phân biệt bản sao trên nền tảng và bản đã xuất ra ngoài.
+
+### BR-242 · A1-Q12.35
+Có, cho phép người có thẩm quyền đình chỉ ngay theo phạm vi, ghi nhận lý do và thực hiện rà soát sau đó.
+
+### BR-243 · A1-Q12.36
+Lưu lịch sử đầy đủ đối với việc cấp, sửa, sử dụng, từ chối, xuất dữ liệu, chia sẻ tiếp, đình chỉ và thu hồi quyền. Ghi người thực hiện, doanh nghiệp đang sử dụng và sở hữu tài nguyên, tài nguyên, nguồn quyền, hành động, thời điểm, kết quả và lý do khi cần.
+
+Nghiệm thu đề xuất — Sau khi quyền đặt hàng hết hạn, cho nhận chuyến đã xuất theo quyền đối soát còn hiệu lực và chặn đơn mới.
+
 ## 4. Vấn đề còn mở và rủi ro
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
@@ -990,4 +1112,4 @@ Nghiệm thu đề xuất — Sau hiệu lực, điều chỉnh bằng giao dị
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.
-- A1-Q12. Cần xác định ai được duyệt chia sẻ, phạm vi dữ liệu và cách thu hồi quyền. Trong lúc chưa chốt, dữ liệu vẫn tách biệt.
+- [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

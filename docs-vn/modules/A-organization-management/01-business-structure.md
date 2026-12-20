@@ -1015,3 +1015,161 @@ Lan chiếm 40% vốn cam kết và 25% vốn thực góp. Nếu tỷ lệ hư�
 ```
 
 Lan chuyển 10 điểm phần trăm. Nếu chuyển 10% phần đang giữ thì chỉ chuyển 3,5 điểm. Trong ví dụ này, khoản phân bổ tháng 6 và nghĩa vụ góp vốn còn thiếu vẫn thuộc Lan.
+
+## A1-Q12 — Chia sẻ tài nguyên giữa các doanh nghiệp
+
+### A1-Q12.1 — Có hỗ trợ chia sẻ tài nguyên giữa các Organization không?
+
+**C.** Hỗ trợ giữa các Organization có quan hệ hợp tác hợp lệ và được cấp quyền cụ thể.
+
+### A1-Q12.2 — Có cần tạo hồ sơ quan hệ hợp tác giữa hai doanh nghiệp không?
+
+**B.** Có, tạo hồ sơ quan hệ hợp tác trước khi chia sẻ tài nguyên.
+
+### A1-Q12.3 — Hỗ trợ những loại quan hệ hợp tác nào?
+
+**C.** Hỗ trợ độc lập các quan hệ nhượng quyền, nhà cung cấp, khách hàng, phân phối, sản xuất, lưu kho, vận chuyển, đầu tư, quản lý, hợp tác kinh doanh và loại khác được cấu hình.
+
+### A1-Q12.4 — Hai doanh nghiệp có thể đồng thời tồn tại nhiều quan hệ hợp tác không?
+
+**B.** Có thể có nhiều quan hệ, quản lý độc lập.
+
+### A1-Q12.5 — Ai có quyền thiết lập quan hệ hợp tác?
+
+**C.** Organization Admin hoặc người được ủy quyền theo phạm vi, hỗ trợ quy trình phê duyệt của hai bên.
+
+### A1-Q12.6 — Có cần xác nhận của cả hai doanh nghiệp không?
+
+**B.** Hai bên phải xác nhận trước khi quan hệ hợp tác có hiệu lực. Cho phép dùng lại xác nhận phù hợp từ thỏa thuận đã duyệt.
+
+### A1-Q12.7 — Hệ thống hỗ trợ chia sẻ những loại tài nguyên nào?
+
+**C.** Áp dụng chính sách riêng cho quyền dùng thương hiệu, menu, sản phẩm, công thức, nguyên liệu, giá, dịch vụ kho và sản xuất, thông tin địa điểm, thiết bị, nhà cung cấp, dữ liệu khách hàng, thành viên, khuyến mãi, quy trình, đào tạo, báo cáo, chứng từ và đơn hàng. Mặc định không chia sẻ.
+
+### A1-Q12.8 — Các hình thức chia sẻ tài nguyên được hỗ trợ như thế nào?
+
+**C.** Hỗ trợ xem, tham chiếu, sao chép, đồng bộ, yêu cầu dịch vụ, thực hiện theo ủy quyền và xuất dữ liệu tùy tài nguyên.
+
+### A1-Q12.9 — Phạm vi chia sẻ được cấu hình ở cấp nào?
+
+**C.** Theo Organization, Brand, Branch, nhóm chi nhánh, tài nguyên cụ thể, trường dữ liệu, hành động và thời gian.
+
+### A1-Q12.10 — Có cho phép bên nhận chia sẻ tài nguyên cho bên thứ ba không?
+
+**C.** Mặc định không cho phép, chỉ được chia sẻ tiếp khi có quyền rõ ràng và giới hạn theo phạm vi quyền gốc.
+
+### A1-Q12.11 — Khi tài nguyên gốc được cập nhật, bên nhận sẽ nhận thay đổi như thế nào?
+
+**C.** Cấu hình theo từng tài nguyên, hỗ trợ đồng bộ tự động, theo lịch, chờ xác nhận hoặc giữ phiên bản hiện tại. Lưu phiên bản và thời điểm áp dụng.
+
+### A1-Q12.12 — Có cho phép hai doanh nghiệp cùng sử dụng một Warehouse không?
+
+**C.** Cho phép sử dụng chung dịch vụ và cơ sở vật lý, quản lý riêng quyền sở hữu hàng hóa, số dư tồn và chứng từ của từng doanh nghiệp.
+
+### A1-Q12.13 — Khi đặt hàng từ kho của doanh nghiệp khác, bên mua được xem số lượng tồn nào?
+
+**C.** Bên bán cấu hình thông tin được công bố cho từng đối tác. Có thể ẩn tồn, hiện tình trạng còn hàng, giới hạn đặt, lượng có thể cam kết hoặc chi tiết được phép.
+
+### A1-Q12.14 — Giao dịch hàng hóa giữa hai doanh nghiệp được quản lý thế nào?
+
+**C.** Tạo giao dịch liên doanh nghiệp, liên kết các chứng từ riêng của từng bên.
+
+### A1-Q12.15 — Có hỗ trợ bảng giá riêng cho từng doanh nghiệp đối tác không?
+
+**C.** Hỗ trợ nhiều bảng giá theo đối tác, sản phẩm, sản lượng, khu vực, thời gian và điều kiện hợp tác.
+
+### A1-Q12.16 — Doanh nghiệp có được sử dụng bếp trung tâm của doanh nghiệp khác không?
+
+**C.** Hỗ trợ đặt sản xuất, gia công hoặc mua bán thành phẩm thông qua quan hệ cung ứng được thiết lập. Bên cung ứng quản lý bếp.
+
+### A1-Q12.17 — Nguyên liệu dùng để gia công có thể thuộc bên nào?
+
+**C.** Hỗ trợ nguyên liệu do bên sản xuất cung cấp, bên đặt hàng cung cấp hoặc kết hợp cả hai. Theo dõi riêng quyền sở hữu, sử dụng, hao hụt, thành phẩm và nguyên liệu dư.
+
+### A1-Q12.18 — Có hỗ trợ truy xuất nguồn gốc giữa các doanh nghiệp không?
+
+**C.** Liên kết lô hàng và chứng từ liên doanh nghiệp, chia sẻ thông tin cần thiết phục vụ truy xuất, kiểm tra chất lượng và thu hồi sản phẩm.
+
+### A1-Q12.19 — Có hỗ trợ một nhân viên làm việc cho nhiều doanh nghiệp không?
+
+**C.** Một tài khoản có thể được liên kết với nhiều doanh nghiệp, mỗi doanh nghiệp quản lý hồ sơ làm việc, vai trò và quyền hạn độc lập.
+
+### A1-Q12.20 — Có cho phép một doanh nghiệp cung cấp dịch vụ quản lý vận hành cho doanh nghiệp khác không?
+
+**C.** Có, cấp quyền quản lý theo hợp đồng, phạm vi nghiệp vụ, chi nhánh và thời gian.
+
+### A1-Q12.21 — Có hỗ trợ chia sẻ hoặc cho thuê thiết bị giữa các doanh nghiệp không?
+
+**C.** Quản lý chủ sở hữu, bên sử dụng, thời gian, tình trạng, trách nhiệm bảo trì và bàn giao thiết bị.
+
+### A1-Q12.22 — Khi hai doanh nghiệp có chung chủ sở hữu, dữ liệu có tự động được tổng hợp không?
+
+**C.** Cho phép tổng hợp khi người xem có quyền phù hợp tại từng doanh nghiệp và được phép sử dụng dữ liệu cho báo cáo đó.
+
+### A1-Q12.23 — Báo cáo liên doanh nghiệp được hỗ trợ ở mức nào?
+
+**C.** Cấu hình theo từng chỉ số, nguồn dữ liệu, phạm vi, kỳ báo cáo và mức chi tiết. Phân biệt bán cho khách cuối và giao dịch giữa các bên trong phạm vi báo cáo để tránh tính trùng.
+
+### A1-Q12.24 — Dữ liệu khách hàng được chia sẻ như thế nào?
+
+**C.** Mặc định không chia sẻ, chỉ cho phép theo mục đích, phạm vi, trường dữ liệu, thời gian và điều kiện xử lý dữ liệu phù hợp.
+
+### A1-Q12.25 — Có phân biệt quyền xem dữ liệu và quyền xuất dữ liệu không?
+
+**B.** Quản lý độc lập quyền xem, tải xuống, sao chép, in, đồng bộ và xuất dữ liệu.
+
+### A1-Q12.26 — Có hỗ trợ giới hạn dữ liệu nhạy cảm không?
+
+**C.** Cho phép giới hạn theo trường dữ liệu, che một phần thông tin, ẩn danh hoặc chỉ cung cấp số liệu tổng hợp.
+
+### A1-Q12.27 — Quyền truy cập liên doanh nghiệp được xác định như thế nào?
+
+**C.** Kết hợp quyền cá nhân, quyền của doanh nghiệp đối tác, phạm vi tài nguyên và điều kiện hiệu lực.
+
+### A1-Q12.28 — Khi người dùng có nhiều vai trò tại nhiều Organization, quyền được áp dụng thế nào?
+
+**B.** Áp dụng quyền theo Organization và vai trò đang sử dụng, không cộng dồn quyền giữa các doanh nghiệp.
+
+### A1-Q12.29 — Có bắt buộc quản lý thời gian hiệu lực của quyền chia sẻ không?
+
+**C.** Hỗ trợ quyền có thời hạn, không xác định thời hạn, theo lịch hoặc theo thời gian hiệu lực của thỏa thuận gốc. Quyền phụ thuộc không vượt thời hạn của thỏa thuận gốc.
+
+### A1-Q12.30 — Khi nhiều nguồn cấp quyền cùng tồn tại, hệ thống xử lý thế nào?
+
+**C.** Đánh giá từng nguồn quyền độc lập, kiểm tra giới hạn bắt buộc và nguồn quyền còn hiệu lực cho từng hành động.
+
+### A1-Q12.31 — Quan hệ hợp tác có những trạng thái nào?
+
+**C.** Hỗ trợ nháp, chờ đối tác xác nhận, chờ duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt, từ chối và hủy trước hiệu lực. Theo dõi trạng thái từng quyền riêng.
+
+### A1-Q12.32 — Có cho phép thu hồi một phần quyền chia sẻ không?
+
+**B.** Có thể thu hồi từng tài nguyên, nhóm tài nguyên, hành động, chi nhánh hoặc người được cấp quyền.
+
+### A1-Q12.33 — Khi quan hệ hợp tác hết hạn, các nghiệp vụ đang thực hiện được xử lý thế nào?
+
+**C.** Dừng nghiệp vụ mới, giữ quyền xử lý giới hạn cho các giao dịch tồn đọng, đối soát, hoàn trả và nghĩa vụ liên quan.
+
+### A1-Q12.34 — Khi quyền chia sẻ bị thu hồi, dữ liệu đã sao chép được xử lý thế nào?
+
+**C.** Xử lý theo chính sách của từng tài nguyên, có thể ngừng đồng bộ, ngừng sử dụng, yêu cầu xóa, lưu trữ giới hạn hoặc tiếp tục sử dụng phiên bản được phép. Phân biệt bản sao trên nền tảng và bản đã xuất ra ngoài.
+
+### A1-Q12.35 — Có hỗ trợ đình chỉ khẩn cấp quyền chia sẻ không?
+
+**B.** Có, cho phép người có thẩm quyền đình chỉ ngay theo phạm vi, ghi nhận lý do và thực hiện rà soát sau đó.
+
+### A1-Q12.36 — Có bắt buộc lưu lịch sử hoạt động chia sẻ tài nguyên không?
+
+**C.** Lưu lịch sử đầy đủ đối với việc cấp, sửa, sử dụng, từ chối, xuất dữ liệu, chia sẻ tiếp, đình chỉ và thu hồi quyền. Ghi người thực hiện, doanh nghiệp đang sử dụng và sở hữu tài nguyên, tài nguyên, nguồn quyền, hành động, thời điểm, kết quả và lý do khi cần.
+
+#### Ví dụ · Hai quyền độc lập
+
+```text
+Mây Group + An Phú
+├── F01 · Mây Group được xem doanh thu ngày của CN03
+└── S01 · An Phú được đặt cà phê
+    ├── CN03 · Cà phê và sốt
+    └── CN04 · Chỉ cà phê
+```
+
+Cả hai quyền đều không áp dụng cho CN05. Nhận hàng không làm lộ toàn bộ tồn kho của nhà cung cấp.

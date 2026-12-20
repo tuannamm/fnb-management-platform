@@ -27,6 +27,8 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M01. Organizations
 
+- [A1-Q12](modules/A-organization-management/01-business-structure.md) Manage confirmed relationships, scoped grants, partner services, separate stock and documents, reporting, revocation and audit. See BR-208 through BR-243.
+
 - [A1-Q11](modules/A-organization-management/01-business-structure.md) Manage ownership transfers, approvals, settlements, successor records, data boundaries and operational handover. See BR-174 through BR-207.
 
 - [A1-Q10](modules/A-organization-management/01-business-structure.md) Optional contribution tracking separates ownership, contributions, profit rights, voting and account access. Manage agreement scopes, valuation, installments, allocations, investor views, approvals and exit. See BR-144 through BR-173.

@@ -75,3 +75,9 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - A **transferor** gives up specified rights to a **recipient**. A **reservation** sets rights aside during review without transferring them.
 - **Effective** means rights have changed hands. **Completed** means handover and related obligations are settled.
 - A **successor branch** is a new record in the receiving organization linked to the old branch for traceability. The link grants no historical access by itself.
+
+## Resource sharing across organizations
+
+- A **relationship** records how two organizations cooperate. A **grant** authorizes specific actions on resources. Acceptance alone grants no blanket access.
+- A **shared warehouse** within one organization can have a common balance. **Shared premises** across organizations keep ownership, balances and documents separate.
+- **Available to promise** is what the supplier can commit to a partner. It can differ from internal stock. **Onward sharing** grants a third party limited rights under an authorized original grant.

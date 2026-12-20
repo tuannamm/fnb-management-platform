@@ -981,6 +981,128 @@ Only delete drafts without approvals, documents, payments or business data. Pres
 
 Proposed acceptance scenario — After effectiveness, correct via an approved reversal and retain the original transfer.
 
+### BR-208 · A1-Q12.1
+Require a valid cooperation relationship and explicit grants.
+
+### BR-209 · A1-Q12.2
+Create a relationship record before sharing resources.
+
+### BR-210 · A1-Q12.3
+Support independent franchise, supplier, customer, distribution, manufacturing, warehousing, logistics, investment, management, business partnership and other configured relationships.
+
+### BR-211 · A1-Q12.4
+Manage concurrent relationships independently.
+
+### BR-212 · A1-Q12.5
+Organization Admins or delegates acting within scope can establish relationships with approval workflows on both sides.
+
+### BR-213 · A1-Q12.6
+Require both confirmations before activation. Reuse applicable confirmations from an approved agreement.
+
+Proposed acceptance scenario — A unilateral invitation grants no access.
+
+### BR-214 · A1-Q12.7
+Apply separate policies to brand usage, menus, products, recipes, ingredients, pricing, warehouse and production services, location information, equipment, suppliers, customer data, loyalty, promotions, procedures, training, reports, documents and orders. Share nothing by default.
+
+### BR-215 · A1-Q12.8
+Support viewing, referencing, copying, synchronizing, requesting services, authorized execution and exporting as appropriate to each resource.
+
+### BR-216 · A1-Q12.9
+Scope by organization, brand, branch, branch group, resource, field, action and time.
+
+### BR-217 · A1-Q12.10
+Deny onward sharing by default. Require explicit permission within the original grant.
+
+### BR-218 · A1-Q12.11
+Configure automatic or scheduled synchronization, confirmation or retention of the current version per resource. Track versions and application times.
+
+Proposed acceptance scenario — A recipe grant shows quantities but hides costs and suppliers.
+
+### BR-219 · A1-Q12.12
+Allow shared services and premises with separate goods ownership, stock balances and documents per organization.
+
+### BR-220 · A1-Q12.13
+Sellers configure disclosure per partner, from hidden stock to availability, order limits, quantities available to promise or authorized detail.
+
+### BR-221 · A1-Q12.14
+Link each party’s separate documents through a cross-organization transaction.
+
+### BR-222 · A1-Q12.15
+Support multiple price lists by partner, product, volume, region, time and cooperation terms.
+
+### BR-223 · A1-Q12.16
+Allow production orders, contract manufacturing or purchases of finished goods through established supply relationships. The provider manages its kitchen.
+
+### BR-224 · A1-Q12.17
+Allow either party or both to supply materials. Track ownership, usage, waste, output and remaining materials separately.
+
+### BR-225 · A1-Q12.18
+Link lots and documents and share necessary information for tracing, quality checks and recalls.
+
+Proposed acceptance scenario — For 20 kg requested, 15 confirmed and shipped, 14 received, distinguish 5 kg unconfirmed from a 1 kg delivery shortage.
+
+### BR-226 · A1-Q12.19
+Link one account to multiple organizations with independent employment records, roles and permissions.
+
+### BR-227 · A1-Q12.20
+Delegate management by contract, operation, branch and time.
+
+### BR-228 · A1-Q12.21
+Track equipment owner, user, period, condition, maintenance responsibility and handover.
+
+Proposed acceptance scenario — A manager in B cannot use accounting rights from A.
+
+### BR-229 · A1-Q12.22
+Require authorization at each organization and permission to use its data for the report.
+
+### BR-230 · A1-Q12.23
+Configure metrics, sources, scope, period and detail. Distinguish end-customer sales from transactions within the reporting group to avoid double counting.
+
+### BR-231 · A1-Q12.24
+Default to no sharing. Require an authorized purpose, scope, fields, time and applicable processing conditions.
+
+### BR-232 · A1-Q12.25
+Manage viewing, downloading, copying, printing, synchronization and export independently.
+
+### BR-233 · A1-Q12.26
+Support field restrictions, partial masking, anonymization and aggregate-only access.
+
+Proposed acceptance scenario — A report viewer without export rights cannot download details.
+
+### BR-234 · A1-Q12.27
+Require personal permission, the partner grant, resource scope and applicable conditions together.
+
+### BR-235 · A1-Q12.28
+Use the active organization and role. Never pool permissions across organizations.
+
+### BR-236 · A1-Q12.29
+Support fixed, indefinite, scheduled or agreement-bound grants. Dependent rights cannot exceed the parent term.
+
+### BR-237 · A1-Q12.30
+Evaluate each source independently and check mandatory limits and valid authorization for each action.
+
+Proposed acceptance scenario — Ending one agreement leaves an independent valid grant intact.
+
+### BR-238 · A1-Q12.31
+Support Draft, Pending Acceptance, Pending Approval, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Rejected and Cancelled before activation. Track individual grants separately.
+
+### BR-239 · A1-Q12.32
+Revoke by resource, group, action, branch or grantee.
+
+### BR-240 · A1-Q12.33
+Stop new operations. Retain limited rights to settle pending transactions, reconciliation, returns and related obligations.
+
+### BR-241 · A1-Q12.34
+Apply resource policy to stop updates or use, request deletion, restrict retention or permit continued use of an allowed version. Distinguish platform copies from external exports.
+
+### BR-242 · A1-Q12.35
+Authorized parties can suspend a defined scope immediately, record the reason and review afterward.
+
+### BR-243 · A1-Q12.36
+Log grants, changes, usage, denials, exports, onward sharing, suspension and revocation with actor, active and owning organizations, resource, grant source, action, time, result and relevant reasons.
+
+Proposed acceptance scenario — After ordering expires, permit receipt of a shipment already sent under a valid settlement grant, but reject a new order.
+
 ## 4. Open decisions and risks
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
@@ -990,4 +1112,4 @@ Proposed acceptance scenario — After effectiveness, correct via an approved re
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
-- A1-Q12. Define who may authorize sharing, what may be shared and how access is revoked. Until then, keep data separate.
+- [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

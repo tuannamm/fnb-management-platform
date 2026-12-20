@@ -1,5 +1,5 @@
 # F&B PRO — Bắt đầu từ đây
-**Tiếp tục tại A1-Q12 — Chia sẻ tài nguyên giữa các doanh nghiệp.** Xem quyết định A1-Q01 đến A1-Q11 trong [A.1](modules/A-organization-management/01-business-structure.md).
+**A.1 · 243 quyết định đã chốt.** Đọc [rà soát A.1](A1-review.md) trước A.2 — Người dùng và định danh. [A.1](modules/A-organization-management/01-business-structure.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -47,8 +47,8 @@ mindmap
   - A1-Q09 Nhượng quyền thương hiệu — đã chốt (BR-16, BR-111–BR-143)
   - A1-Q10 Đồng sở hữu và góp vốn — đã chốt (BR-144–BR-173)
   - A1-Q11 Chuyển nhượng quyền sở hữu — đã chốt (BR-174–BR-207)
-  - A1-Q12 Chia sẻ tài nguyên giữa các doanh nghiệp — tiếp theo
-- A.2 Người dùng và danh tính
+  - A1-Q12 Chia sẻ tài nguyên giữa các doanh nghiệp — đã chốt (BR-208–BR-243)
+- A.2 Người dùng và danh tính — tiếp theo
 - A.3 Vai trò và phân quyền, gồm quan hệ giữa Organization Admin và Owner
 - A.4 Quyền sở hữu và chia sẻ dữ liệu
 - A.5 Cấu hình và kế thừa
