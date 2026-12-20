@@ -195,7 +195,8 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 ### M27. Tồn kho
 
 - [A1-Q07](modules/A-organization-management/01-business-structure.md) Quản lý tồn kho là tùy chọn theo chi nhánh. Doanh nghiệp quản lý kho tổng, kho chi nhánh và kho dùng chung. Mỗi kho vật lý thuộc một địa điểm và quản lý hàng của một chủ thể tại một thời điểm.
-- Chi nhánh yêu cầu kho tổng cấp nguyên liệu qua điều chuyển. Theo dõi phê duyệt, xuất, nhận từng phần và chênh lệch. Mỗi món trừ từ một kho, mặc định theo chi nhánh thực hiện. Xem BR-59 đến BR-86.
+- Chi nhánh yêu cầu kho tổng cấp nguyên liệu qua điều chuyển. Theo dõi phê duyệt, xuất, nhận từng phần và chênh lệch. Mỗi món trừ từ một kho, mặc định theo chi nhánh thực hiện. Xem BR-59 đến BR-88.
+- Các kho ngang cấp. Mỗi kho có thể bật nhiều chức năng độc lập và đóng vai trò kho tổng theo quan hệ cung ứng.
 - Tạo hoặc liên kết kho khi thiết lập. Cấu hình ưu tiên cung ứng, phạm vi nguyên liệu, lịch, tự động hóa, hạn mức, cấp từng phần, điều phối phần thiếu và trả hàng.
 
 - Nhiều kho mỗi chi nhánh, nhập, xuất, điều chuyển, kiểm kê, điều chỉnh, hủy và ghi nhận hao hụt.

@@ -195,7 +195,8 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 ### M27. Stock control
 
 - [A1-Q07](modules/A-organization-management/01-business-structure.md) Inventory tracking is optional per branch. The organization manages central, branch and shared warehouses. Each physical warehouse uses one location and manages goods for one legal entity at a time.
-- Branches request supplies from central warehouses via transfers. Track approvals, dispatch, partial receipts and discrepancies. Use one source warehouse per dish, defaulting to the fulfillment branch. See BR-59 through BR-86.
+- Branches request supplies from central warehouses via transfers. Track approvals, dispatch, partial receipts and discrepancies. Use one source warehouse per dish, defaulting to the fulfillment branch. See BR-59 through BR-88.
+- Warehouses are peers. Each can enable multiple independent capabilities and act as a central warehouse through supply relationships.
 - Create or link a warehouse during setup. Configure supply priorities, ingredient coverage, schedules, automation, limits, partial supply, rerouting and returns.
 
 - Multiple stores per branch, receipts, issues, transfers, counts, adjustments, disposal and losses.

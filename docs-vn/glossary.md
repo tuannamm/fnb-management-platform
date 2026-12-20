@@ -32,6 +32,8 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## Kho và cấp nguyên liệu
 
+- **Chức năng kho** xác định kho có thể làm gì. **Quan hệ cung ứng** xác định kho nào cấp hàng cho kho nào. Một kho có thể vừa là kho chi nhánh vừa là kho tổng. Hai vai trò này không tạo cấp quản lý.
+
 - **Ưu tiên cung ứng** là thứ tự xét các kho đủ điều kiện cho từng chi nhánh và nguyên liệu. **Lượng còn thiếu cần cấp** là phần chưa được cung ứng. **Chênh lệch giao nhận** là phần lệch giữa lượng đã xuất và thực nhận.
 - **Bổ sung hàng tự động** có thể gợi ý số lượng, tạo nháp hoặc gửi yêu cầu. **Hạn mức cấp hàng** là ngưỡng mà khi vượt phải có phê duyệt.
 

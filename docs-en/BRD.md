@@ -432,6 +432,16 @@ Allow returns with a reason, item condition, quality inspection and receipt conf
 
 Proposed acceptance scenario — Verify that a return records the condition at dispatch and inspection outcome at receipt.
 
+### BR-87 · A1-Q07.29
+All warehouses are peers. Capabilities and supply relationships determine which warehouses act as central warehouses.
+
+Proposed acceptance scenario — A single shop with permission to buy directly can receive stock without creating a parent warehouse.
+
+### BR-88 · A1-Q07.30
+Allow multiple independently configurable capabilities per warehouse.
+
+Proposed acceptance scenario — Disable distribution to other warehouses at W01. W01 can still issue ingredients for local sales if that capability remains enabled.
+
 ## 4. Open decisions and risks
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.

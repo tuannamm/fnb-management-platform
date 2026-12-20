@@ -42,7 +42,7 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - A1-Q04 Organizations and brands — confirmed
   - A1-Q05 Brands and branches — confirmed
   - A1-Q06 Physical locations and branches — confirmed
-  - A1-Q07 Central and branch warehouses, replenishment and returns — confirmed (BR-59–BR-86)
+  - A1-Q07 Central and branch warehouses, replenishment and returns — confirmed (BR-59–BR-88)
   - A1-Q08 Central kitchens and production units — next
   - A1-Q09 Franchising
   - A1-Q10 Co-ownership and capital contributions

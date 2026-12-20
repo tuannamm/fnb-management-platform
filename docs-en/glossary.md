@@ -32,6 +32,8 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 
 ## Warehouses and replenishment
 
+- A **warehouse capability** defines what a warehouse can do. A **supply relationship** identifies which warehouse supplies another. The same warehouse can serve a branch and act as a central warehouse. These roles imply no hierarchy.
+
 - **Supply priority** ranks eligible warehouses for a branch and ingredient. **Outstanding quantity** is the amount still to be supplied. A **receipt discrepancy** is a difference between dispatched and received quantities.
 - **Automatic replenishment** can suggest quantities, prepare drafts or submit requests. A **replenishment limit** sets the threshold above which approval is required.
 

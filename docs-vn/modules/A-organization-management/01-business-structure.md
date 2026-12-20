@@ -466,3 +466,19 @@ W01 · Kho chi nhánh
 ```
 
 Các số thể hiện thứ tự ưu tiên cấp hàng. Liên kết cung ứng xác định nơi W01 yêu cầu bổ sung nguyên liệu. Kho trừ tồn cho từng món vẫn theo A1-Q07.13–14.
+
+### A1-Q07.29 — Có tạo cấp kho tổng riêng biệt không?
+
+**B.** Không, tất cả Warehouse ngang cấp, kho tổng được xác định thông qua chức năng và quan hệ cung ứng.
+
+### A1-Q07.30 — Một Warehouse có thể đảm nhiệm nhiều chức năng đồng thời không?
+
+**B.** Cho phép một kho có nhiều chức năng, cấu hình độc lập theo nhu cầu vận hành.
+
+```text
+W01 ── cấp hàng cho W02
+  └── phục vụ bán hàng tại CN01
+W02 ── phục vụ bán hàng tại CN02
+```
+
+W01 và W02 ngang cấp. Đường nối thể hiện chức năng và quan hệ cung ứng.

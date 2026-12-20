@@ -432,6 +432,16 @@ Cho phép trả hàng về kho tổng, ghi nhận lý do, tình trạng nguyên 
 
 Nghiệm thu đề xuất — Kiểm tra phiếu trả có tình trạng lúc gửi và kết quả kiểm tra khi nhận.
 
+### BR-87 · A1-Q07.29
+Tất cả Warehouse ngang cấp, kho tổng được xác định thông qua chức năng và quan hệ cung ứng.
+
+Nghiệm thu đề xuất — Một quán chỉ có kho chi nhánh có thể nhập hàng trực tiếp khi được phép mà không cần tạo kho cấp trên.
+
+### BR-88 · A1-Q07.30
+Cho phép một kho có nhiều chức năng, cấu hình độc lập theo nhu cầu vận hành.
+
+Nghiệm thu đề xuất — Tắt chức năng cấp hàng cho kho khác ở W01. W01 vẫn có thể xuất nguyên liệu phục vụ bán hàng tại chỗ nếu chức năng này đang bật.
+
 ## 4. Vấn đề còn mở và rủi ro
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.

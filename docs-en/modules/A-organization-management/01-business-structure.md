@@ -466,3 +466,19 @@ W01 · Branch warehouse
 ```
 
 The numbers indicate supply priority. Supply links determine where W01 requests replenishment. The warehouse used for each dish still follows A1-Q07.13–14.
+
+### A1-Q07.29 — Is a separate central warehouse tier required?
+
+**B.** No. All warehouses are peers. Capabilities and supply relationships determine which warehouses act as central warehouses.
+
+### A1-Q07.30 — Can one warehouse perform several functions at once?
+
+**B.** Allow multiple independently configurable capabilities per warehouse.
+
+```text
+W01 ── supplies W02
+  └── serves sales at CN01
+W02 ── serves sales at CN02
+```
+
+W01 and W02 are peers. Lines show functions and supply relationships.
