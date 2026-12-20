@@ -124,7 +124,7 @@
 
 ### A2-Q01.31 — Có cấp tài khoản đăng nhập riêng cho thiết bị không?
 
-**A.** Không cấp tài khoản đăng nhập riêng cho thiết bị. Mọi thiết bị phải đăng nhập bằng tài khoản nhân viên.
+**A.** Thiết bị không có tài khoản đăng nhập riêng. Nhân viên xác thực để vận hành máy hoặc mở chế độ giới hạn. Màn hình có thể liên kết với phiên đã xác thực. Thiết bị ngoại vi không có giao diện đăng nhập nhận lệnh được phép. (A2-Q05.32–37)
 
 ### A2-Q01.32 — Có hỗ trợ tài khoản dịch vụ và tích hợp hệ thống không?
 
@@ -277,6 +277,12 @@ Lá Tea tạo LT-042 và gửi lời mời. Hà xác nhận bằng U01. Lá Tea 
 ### A2-Q02.34 — Có hỗ trợ yêu cầu chỉnh sửa, tải xuống hoặc xóa dữ liệu cá nhân không?
 
 **C.** Xác minh yêu cầu chỉnh sửa, tải xuống hoặc xóa, phân loại dữ liệu, xử lý theo phạm vi trách nhiệm và chính sách lưu trữ áp dụng, thông báo kết quả.
+
+### A2-Q02.35 — Thông tin người dùng phải được lưu trong cơ sở dữ liệu như thế nào?
+
+**Đã chốt.** Mã hóa toàn bộ thông tin người dùng khi lưu trong cơ sở dữ liệu của mọi ứng dụng, bao gồm quản trị viên, nhân viên và khách hàng. Đặc biệt bảo vệ số điện thoại, email, số căn cước công dân (CCCD) và bản chụp giấy tờ nếu có lưu. Áp dụng cùng yêu cầu với dữ liệu lịch sử và bản sao.
+
+Đề xuất triển khai — Mã hóa từng trường có xác thực tính toàn vẹn trước khi lưu. Quản lý khóa riêng. Bảo vệ bản sao lưu và tránh bản rõ trong chỉ mục tìm kiếm và nhật ký. Dùng hàm băm mật khẩu một chiều có salt riêng để đối chiếu mật khẩu và PIN.
 
 #### Ví dụ · Phạm vi hồ sơ
 
@@ -590,3 +596,208 @@ U01 · Hà
 ```
 
 Từ 01/07, Hà mất quyền duyệt ca CN03. Quyền đầu tư và công việc tại CN01 tiếp tục theo các căn cứ độc lập còn hiệu lực.
+
+## A2-Q05 — Đăng nhập và xác thực
+
+### A2-Q05.1 — Hệ thống sử dụng mô hình đăng nhập nào?
+
+**C.** Xác thực tập trung tại Platform, hỗ trợ Single Sign-On (SSO) giữa các ứng dụng được phép. Kiểm tra riêng quyền từng ứng dụng.
+
+### A2-Q05.2 — Người dùng đăng nhập tại đâu?
+
+**C.** Hỗ trợ cổng đăng nhập chung, trang đăng nhập riêng từng App và trang đăng nhập White-label.
+
+### A2-Q05.3 — Có bắt buộc chọn Organization trước khi đăng nhập không?
+
+**C.** Tùy điểm truy cập và phương thức đăng nhập. Có thể xác định Organization trước hoặc sau xác thực.
+
+### A2-Q05.4 — Có đăng nhập xuyên ứng dụng White-label không?
+
+**C.** Sử dụng định danh nghiệp vụ tập trung, hỗ trợ SSO có kiểm soát và xác thực lại khi chính sách yêu cầu. Tách định danh khách hàng.
+
+### A2-Q05.5 — Tài khoản Platform Admin đăng nhập thế nào?
+
+**B.** Có cổng quản trị riêng, tài khoản đặc quyền riêng, chính sách xác thực và phiên độc lập.
+
+### A2-Q05.6 — Hệ thống hỗ trợ các phương thức đăng nhập nào?
+
+**C.** Hỗ trợ nhiều phương thức xác thực tùy loại tài khoản, ứng dụng và chính sách được phép. Hỗ trợ mật khẩu, OTP, liên kết email, mã nhân viên kèm PIN cá nhân, passkey, xác nhận QR, nhà cung cấp đã liên kết và SSO doanh nghiệp.
+
+### A2-Q05.7 — Người dùng có được đăng nhập bằng nhiều số điện thoại hoặc email đã liên kết không?
+
+**C.** Chỉ những định danh đã xác minh và được bật mục đích Login mới được sử dụng.
+
+### A2-Q05.8 — Có hỗ trợ một ô nhập duy nhất cho username, email và số điện thoại không?
+
+**B.** Dùng một ô chung cho username, email hoặc số điện thoại, xử lý định dạng theo quy tắc rõ ràng.
+
+### A2-Q05.9 — Username có được phép trùng định dạng số điện thoại hoặc email không?
+
+**B.** Không cho phép username có định dạng dễ nhầm với email hoặc số điện thoại đăng nhập.
+
+### A2-Q05.10 — Có hỗ trợ đăng nhập không cần mật khẩu (Passwordless) không?
+
+**C.** Hỗ trợ OTP, Passkey, Magic Link hoặc phương thức không mật khẩu khác theo chính sách cho phép.
+
+### A2-Q05.11 — Có bắt buộc người dùng phải có mật khẩu truyền thống không?
+
+**B.** Không bắt buộc nếu tài khoản có phương thức xác thực thay thế và khôi phục phù hợp với chính sách. Vẫn bắt buộc số điện thoại cá nhân.
+
+### A2-Q05.12 — Có hỗ trợ đăng nhập bằng sinh trắc học không?
+
+**B.** Hỗ trợ thông qua cơ chế xác thực của thiết bị và hệ điều hành, kết hợp phương thức xác thực phù hợp.
+
+### A2-Q05.13 — Có cho phép đăng nhập bằng Google, Apple hoặc nhà cung cấp định danh khác không?
+
+**B.** Hỗ trợ các nhà cung cấp được nền tảng cho phép và đã liên kết hợp lệ với tài khoản.
+
+### A2-Q05.14 — Nếu người dùng đăng nhập Google lần đầu nhưng chưa có tài khoản nghiệp vụ thì sao?
+
+**C.** Cho phép tiếp tục quy trình kích hoạt nếu có lời mời hợp lệ. Nếu không có lời mời thì không tạo tài khoản.
+
+### A2-Q05.15 — Nếu email Google trùng với email tài khoản hiện hữu, hệ thống xử lý thế nào?
+
+**B.** Yêu cầu đăng nhập hoặc xác minh quyền sở hữu tài khoản hiện tại trước khi liên kết.
+
+### A2-Q05.16 — Có hỗ trợ doanh nghiệp đăng nhập bằng hệ thống định danh riêng không?
+
+**B.** Hỗ trợ Enterprise SSO cho doanh nghiệp, cấu hình nhà cung cấp định danh, phạm vi và chính sách truy cập.
+
+### A2-Q05.17 — Khi doanh nghiệp ngừng cung cấp tài khoản SSO cho nhân viên, tài khoản Platform được xử lý thế nào?
+
+**C.** Ngừng phương thức xác thực và quyền phụ thuộc vào doanh nghiệp đó, giữ những quan hệ và phương thức độc lập còn hợp lệ.
+
+### A2-Q05.18 — Khi người dùng chỉ có một Organization hợp lệ, hệ thống xử lý thế nào?
+
+**B.** Tự động vào Organization đó nếu đủ điều kiện, kiểm tra quyền trước khi mở ứng dụng.
+
+### A2-Q05.19 — Khi người dùng có nhiều Organization hợp lệ, hệ thống xử lý thế nào?
+
+**C.** Hỗ trợ lựa chọn Organization, ghi nhớ lựa chọn gần nhất hoặc mặc định theo cấu hình và ngữ cảnh đăng nhập.
+
+### A2-Q05.20 — Người dùng đăng nhập thành công nhưng không có Membership hợp lệ thì sao?
+
+**C.** Cho phép truy cập khu vực cá nhân giới hạn, quản lý hồ sơ, bảo mật và các yêu cầu tham gia được phép.
+
+### A2-Q05.21 — Khi người dùng đăng nhập từ đường dẫn trực tiếp đến một nghiệp vụ thì sao?
+
+**C.** Ghi nhớ đích truy cập hợp lệ, xác thực người dùng và kiểm tra Organization, quyền, trạng thái tài nguyên trước khi mở.
+
+### A2-Q05.22 — Khi người dùng không có quyền truy cập ứng dụng đang đăng nhập thì sao?
+
+**C.** Từ chối truy cập, thông báo phù hợp và cho phép chọn ứng dụng hoặc doanh nghiệp khác mà người dùng có quyền.
+
+### A2-Q05.23 — Có bắt buộc chọn chi nhánh sau khi đăng nhập không?
+
+**C.** Tùy ứng dụng, nhiệm vụ, thiết bị, phạm vi quyền và số lượng chi nhánh hợp lệ.
+
+### A2-Q05.24 — Nhân viên có thể đăng nhập POS bằng phương thức nào?
+
+**C.** Hỗ trợ nhiều phương thức theo chính sách thiết bị và doanh nghiệp.
+
+### A2-Q05.25 — Có cho phép đăng nhập bằng mã nhân viên trên cổng Platform chung không?
+
+**C.** Cho phép khi đã xác định Organization và hoàn thành phương thức xác thực phù hợp.
+
+### A2-Q05.26 — Có hỗ trợ chuyển đổi nhanh nhân viên trên cùng POS không?
+
+**C.** Hỗ trợ chuyển nhanh bằng xác thực cá nhân, kiểm tra phân công, quyền và trạng thái làm việc trước khi chuyển.
+
+### A2-Q05.27 — Khi đổi nhân viên trên POS, các đơn hàng đang mở được xử lý thế nào?
+
+**C.** Cấu hình theo loại đơn, quyền tiếp quản, ca làm việc và quy trình bàn giao, giữ lịch sử người tạo và người tiếp tục xử lý.
+
+### A2-Q05.28 — Đăng nhập POS có đồng nghĩa với mở ca thu ngân không?
+
+**C.** Hai nghiệp vụ độc lập nhưng có thể cấu hình hướng dẫn hoặc đề nghị mở ca sau khi đăng nhập.
+
+### A2-Q05.29 — Có hỗ trợ khóa nhanh màn hình POS không?
+
+**C.** Hỗ trợ khóa nhanh, tự khóa theo chính sách, mở khóa bằng xác thực của người hiện tại hoặc chuyển sang người khác có quyền.
+
+### A2-Q05.30 — Khi một nhân viên cần quản lý phê duyệt thao tác trên POS thì xử lý thế nào?
+
+**C.** Quản lý tự xác thực và phê duyệt riêng cho nghiệp vụ được yêu cầu, không làm thay đổi người đang vận hành POS.
+
+### A2-Q05.31 — Khi nội dung giao dịch thay đổi sau khi được duyệt thì sao?
+
+**B.** Hủy hiệu lực phê duyệt nếu nội dung quan trọng đã thay đổi, yêu cầu xác nhận lại.
+
+### A2-Q05.32 — Kiosk tự đặt món được kích hoạt sử dụng như thế nào?
+
+**B.** Nhân viên có quyền đăng nhập, chọn chế độ Kiosk. Hệ thống chuyển sang môi trường phục vụ khách có phạm vi giới hạn. Nhân viên xác thực lại khi trở về quản trị.
+
+### A2-Q05.33 — Khách đặt món tại Kiosk có bị ghi nhận là nhân viên đã mở Kiosk không?
+
+**B.** Không, phân biệt người mở chế độ Kiosk, thiết bị tiếp nhận, khách đặt hàng và người xử lý đơn nếu có.
+
+### A2-Q05.34 — Kitchen Display System đăng nhập như thế nào?
+
+**C.** Nhân viên có quyền mở chế độ màn hình bếp giới hạn, yêu cầu nhận diện cá nhân đối với các hành động cần truy vết.
+
+### A2-Q05.35 — Queue Display và Customer Display được sử dụng thế nào?
+
+**B.** Được mở hoặc liên kết từ phiên nhân viên đã xác thực, chỉ hiển thị dữ liệu được phép và không cung cấp quyền quản trị.
+
+### A2-Q05.36 — Máy in và thiết bị ngoại vi không có giao diện đăng nhập thì sao?
+
+**B.** Thiết bị nhận lệnh từ ứng dụng hoặc thành phần kết nối được phép, hoạt động trong phạm vi nghiệp vụ đã xác thực và không có tài khoản người dùng riêng.
+
+### A2-Q05.37 — Khi nhân viên mở chế độ Kiosk hoặc KDS kết thúc ca thì sao?
+
+**C.** Hỗ trợ bàn giao cho nhân viên có quyền, giới hạn thời gian chuyển tiếp và dừng chế độ hoạt động khi không còn căn cứ hợp lệ.
+
+### A2-Q05.38 — Có hỗ trợ hoạt động khi mất Internet không?
+
+**C.** Hỗ trợ chế độ Offline có kiểm soát đối với các ứng dụng và nghiệp vụ được phép.
+
+### A2-Q05.39 — Khi đang đăng nhập và đột ngột mất Internet thì sao?
+
+**C.** Cho phép duy trì hoạt động trong thời gian và phạm vi được chính sách Offline cho phép, áp dụng trên thiết bị đủ điều kiện.
+
+### A2-Q05.40 — Có hỗ trợ đăng nhập Offline khi ứng dụng vừa khởi động lại không?
+
+**C.** Chỉ hỗ trợ người dùng đã xác thực trực tuyến trước đó, trên thiết bị được phép và trong thời hạn ủy quyền Offline còn hiệu lực.
+
+### A2-Q05.41 — Có cho phép đổi nhân viên trên POS khi Offline không?
+
+**C.** Chỉ những nhân viên đã được cho phép và có căn cứ xác thực Offline còn hiệu lực trên thiết bị đó.
+
+### A2-Q05.42 — Những hành động nào được phép khi Offline?
+
+**C.** Xác định danh sách nghiệp vụ Offline theo ứng dụng, vai trò, thiết bị và mức độ rủi ro.
+
+### A2-Q05.43 — Nếu người dùng bị thu hồi quyền trong lúc thiết bị Offline thì sao?
+
+**C.** Giới hạn thời hạn quyền Offline, kiểm tra lại ngay khi kết nối được khôi phục, chấm dứt quyền không còn hợp lệ và rà soát giao dịch phát sinh trong thời gian mất kết nối.
+
+### A2-Q05.44 — Khi đăng nhập sai thông tin, hệ thống thông báo thế nào?
+
+**C.** Hiển thị thông báo chung phù hợp trước khi xác minh được danh tính, tránh tiết lộ sự tồn tại của tài khoản.
+
+### A2-Q05.45 — Khi có nhiều lần đăng nhập thất bại thì sao?
+
+**C.** Áp dụng giới hạn thử lại, thời gian chờ, xác minh bổ sung hoặc đình chỉ tạm thời theo mức độ rủi ro.
+
+### A2-Q05.46 — Khi phát hiện đăng nhập bất thường thì sao?
+
+**C.** Đánh giá tình huống và áp dụng biện pháp phù hợp như thông báo, xác thực bổ sung, hạn chế truy cập hoặc đình chỉ tạm thời.
+
+### A2-Q05.47 — Có yêu cầu xác thực lại khi thực hiện nghiệp vụ nhạy cảm không?
+
+**C.** Cấu hình xác thực bổ sung theo nghiệp vụ, giá trị giao dịch, vai trò và mức độ rủi ro.
+
+### A2-Q05.48 — Có gửi thông báo khi đăng nhập trên thiết bị mới không?
+
+**C.** Hỗ trợ thông báo theo chính sách bảo mật, loại tài khoản và mức độ rủi ro. Các trường hợp bắt buộc không được tự ý tắt.
+
+### A2-Q05.49 — Có lưu lịch sử đăng nhập và xác thực không?
+
+**C.** Lưu đầy đủ các sự kiện xác thực cần thiết phục vụ kiểm tra và xử lý sự cố. Ghi nhận kết quả, đăng nhập ngoại tuyến và đổi người thao tác POS. Không lưu mật khẩu, PIN, OTP hay bí mật xác thực trong nhật ký nghiệp vụ.
+
+```text
+POS · CN03
+├── Đổi người · Hà khóa máy, Nam xác thực và tiếp quản
+├── Duyệt hoàn tiền · Lan duyệt một yêu cầu, Nam tiếp tục thao tác
+└── Khởi động lại ngoại tuyến · Kiểm tra xác thực trực tuyến trước đó, thiết bị và hiệu lực quyền
+```

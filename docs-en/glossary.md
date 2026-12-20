@@ -107,3 +107,14 @@ An **app** is a user-facing entry point. A **module** groups business capabiliti
 - An **invitation** comes from the organization. A **join request** comes from an existing user and requires approval. Neither alone grants access.
 - A **relationship** explains why someone participates. A **participation period** records when. A **position** names the job. An **assignment** defines duties, unit and schedule.
 - A **role** groups permissions. A **permission** authorizes an action. **Data scope** limits the records involved. A **grant source** explains why that permission applies.
+
+## A2-Q02.35 — Stored user information
+
+- **Encryption** protects stored values and allows authorized decryption. **Masking** hides part of a displayed value. A masked screen says nothing about storage protection.
+- **Password hashing** creates a one-way verifier. A **salt** is a random value specific to each verifier. **CCCD** refers to Vietnamese citizen identification.
+
+## A2-Q05 — Login and authentication
+
+- **Authentication** verifies the actor. **Authorization** determines permitted actions. **Single sign-on (SSO)** reuses authentication across permitted apps while each checks authorization.
+- **Operator switch** changes who acts. **Transaction approval** authorizes a specific request without transferring the approver’s role.
+- **Restricted mode** exposes only designated functions after staff authentication. **Offline authorization** has limited scope and duration and requires revalidation on reconnect.

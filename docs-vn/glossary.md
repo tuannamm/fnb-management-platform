@@ -107,3 +107,14 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Lời mời** do doanh nghiệp gửi. **Yêu cầu tham gia** do người đã có tài khoản gửi và cần phê duyệt. Cả hai đều không tự cấp quyền.
 - **Quan hệ tham gia** cho biết căn cứ tham gia. **Đợt tham gia** ghi nhận khoảng thời gian. **Chức vụ** là vị trí công việc. **Phân công** xác định nhiệm vụ, đơn vị và lịch hiệu lực.
 - **Vai trò** nhóm các quyền. **Quyền** cho phép thao tác. **Phạm vi dữ liệu** giới hạn các bản ghi liên quan. **Nguồn cấp quyền** giải thích căn cứ có quyền.
+
+## A2-Q02.35 — Thông tin người dùng khi lưu trữ
+
+- **Mã hóa** bảo vệ giá trị lưu trữ và cho phép giải mã đúng quyền. **Che dữ liệu** ẩn một phần giá trị hiển thị. Màn hình đã che số chưa chứng minh dữ liệu lưu trữ đã được mã hóa.
+- **Băm mật khẩu** tạo giá trị đối chiếu một chiều. **Salt** là giá trị ngẫu nhiên riêng cho mỗi bản ghi đối chiếu. **CCCD** là căn cước công dân.
+
+## A2-Q05 — Đăng nhập và xác thực
+
+- **Xác thực** kiểm tra danh tính. **Phân quyền** xác định thao tác được phép. **Đăng nhập một lần (SSO)** dùng lại kết quả xác thực giữa ứng dụng được phép, từng ứng dụng vẫn kiểm tra quyền.
+- **Đổi người thao tác** thay người vận hành. **Phê duyệt giao dịch** chỉ duyệt yêu cầu cụ thể, không chuyển vai trò của người duyệt.
+- **Chế độ giới hạn** chỉ mở chức năng được chỉ định sau khi nhân viên xác thực. **Quyền ngoại tuyến** có giới hạn phạm vi, thời gian và phải kiểm tra lại khi kết nối.

@@ -62,12 +62,14 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M04. Accounts and permissions
 
+- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Central sign-in, controlled SSO, scoped app access, POS operator switches, restricted modes, offline authorization and audit. (BR-378–BR-426)
+
 - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Membership, approved join requests, assignments, grant sources, suspension, exit and return. (BR-342–BR-377)
 
 - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Scoped provisioning, individual invitations, mandatory personal phone verification, activation, approvals and audit. (BR-310–BR-341)
 
-- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account with a required personal phone, multiple contact methods and globally unique usernames. Independent memberships and employee records, verified linking, separate customer, privileged and service accounts. Devices use employee logins. (BR-244–BR-275)
-- [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Manage personal, membership, employee and customer profiles, scoped edits, visibility, personalization, history and data requests. (BR-276–BR-309)
+- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account with a required personal phone, multiple contact methods and globally unique usernames. Independent memberships and employee records, verified linking, separate customer, privileged and service accounts. See BR-274 for device access. (BR-244–BR-275)
+- [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Manage personal, membership, employee and customer profiles, scoped edits, visibility, personalization, history and data requests. (BR-276–BR-309, BR-427 · User data encryption)
 
 - Sign-in, sign-out, two-factor authentication, staff PINs, devices and sessions.
 - Manage and customize roles. Scope access by feature, action, brand, branch and financial data visibility. Approve sensitive actions.

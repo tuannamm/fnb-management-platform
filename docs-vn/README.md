@@ -1,5 +1,5 @@
 # F&B PRO — Bắt đầu từ đây
-**Tiếp tục tại A2-Q05 — Đăng nhập và xác thực.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A2-Q06 — Mật khẩu, PIN và MFA.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -50,10 +50,11 @@ mindmap
   - A1-Q12 Chia sẻ tài nguyên giữa các doanh nghiệp — đã chốt (BR-208–BR-243)
 - A.2 Người dùng và danh tính
   - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Mô hình tài khoản và định danh người dùng — đã chốt (BR-244–BR-275)
-  - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Hồ sơ người dùng — đã chốt (BR-276–BR-309)
+  - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Hồ sơ người dùng — đã chốt (BR-276–BR-309, BR-427 · Mã hóa thông tin người dùng)
   - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Khởi tạo và kích hoạt tài khoản — đã chốt (BR-310–BR-341)
   - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết và tham gia doanh nghiệp — đã chốt (BR-342–BR-377)
-  - A2-Q05 Đăng nhập và xác thực — tiếp theo
+  - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập và xác thực — đã chốt (BR-274, BR-378–BR-426)
+  - A2-Q06 Mật khẩu, PIN và MFA — tiếp theo
 - A.3 Vai trò và phân quyền, gồm quan hệ giữa Organization Admin và Owner
 - A.4 Quyền sở hữu và chia sẻ dữ liệu
 - A.5 Cấu hình và kế thừa

@@ -7,7 +7,7 @@
 - M01. Doanh nghiệp
 - M02. Thương hiệu
 - M03. Chi nhánh
-- M04. Tài khoản và phân quyền · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md)
+- M04. Tài khoản và phân quyền · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md) · [A2-Q05](A-organization-management/02-users-and-identity.md)
 - M05. Nhật ký và kiểm soát
 
 ## B. Sản phẩm và thực đơn

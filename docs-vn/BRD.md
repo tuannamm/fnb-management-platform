@@ -1204,7 +1204,7 @@ Tách tài khoản quản trị Platform đặc quyền khỏi tài khoản nghi
 Không cho phép sử dụng chung tài khoản cá nhân. Hỗ trợ thiết bị dùng chung với định danh nhân viên riêng.
 
 ### BR-274 · A2-Q01.31
-Không cấp tài khoản đăng nhập riêng cho thiết bị. Mọi thiết bị phải đăng nhập bằng tài khoản nhân viên.
+Thiết bị không có tài khoản đăng nhập riêng. Nhân viên xác thực để vận hành máy hoặc mở chế độ giới hạn. Màn hình có thể liên kết với phiên đã xác thực. Thiết bị ngoại vi không có giao diện đăng nhập nhận lệnh được phép. (A2-Q05.32–37)
 
 ### BR-275 · A2-Q01.32
 Có, hỗ trợ Service Account dành cho hệ thống, ứng dụng và đối tác tích hợp, quản lý quyền và vòng đời riêng.
@@ -1557,8 +1557,176 @@ Lưu lịch sử thiết lập, xác nhận, phân công, thay đổi phạm vi,
 
 Nghiệm thu đề xuất — Người có quyền kiểm tra truy được quyền xem báo cáo về G01.
 
+### BR-378 · A2-Q05.1
+Xác thực tập trung tại Platform, hỗ trợ Single Sign-On (SSO) giữa các ứng dụng được phép. Kiểm tra riêng quyền từng ứng dụng.
+
+### BR-379 · A2-Q05.2
+Hỗ trợ cổng đăng nhập chung, trang đăng nhập riêng từng App và trang đăng nhập White-label.
+
+### BR-380 · A2-Q05.3
+Tùy điểm truy cập và phương thức đăng nhập. Có thể xác định Organization trước hoặc sau xác thực.
+
+### BR-381 · A2-Q05.4
+Sử dụng định danh nghiệp vụ tập trung, hỗ trợ SSO có kiểm soát và xác thực lại khi chính sách yêu cầu. Tách định danh khách hàng.
+
+### BR-382 · A2-Q05.5
+Có cổng quản trị riêng, tài khoản đặc quyền riêng, chính sách xác thực và phiên độc lập.
+
+Nghiệm thu đề xuất — Phiên nghiệp vụ không tự mở cổng quản trị đặc quyền.
+
+### BR-383 · A2-Q05.6
+Hỗ trợ nhiều phương thức xác thực tùy loại tài khoản, ứng dụng và chính sách được phép. Hỗ trợ mật khẩu, OTP, liên kết email, mã nhân viên kèm PIN cá nhân, passkey, xác nhận QR, nhà cung cấp đã liên kết và SSO doanh nghiệp.
+
+### BR-384 · A2-Q05.7
+Chỉ những định danh đã xác minh và được bật mục đích Login mới được sử dụng.
+
+### BR-385 · A2-Q05.8
+Dùng một ô chung cho username, email hoặc số điện thoại, xử lý định dạng theo quy tắc rõ ràng.
+
+### BR-386 · A2-Q05.9
+Không cho phép username có định dạng dễ nhầm với email hoặc số điện thoại đăng nhập.
+
+### BR-387 · A2-Q05.10
+Hỗ trợ OTP, Passkey, Magic Link hoặc phương thức không mật khẩu khác theo chính sách cho phép.
+
+### BR-388 · A2-Q05.11
+Không bắt buộc nếu tài khoản có phương thức xác thực thay thế và khôi phục phù hợp với chính sách. Vẫn bắt buộc số điện thoại cá nhân.
+
+### BR-389 · A2-Q05.12
+Hỗ trợ thông qua cơ chế xác thực của thiết bị và hệ điều hành, kết hợp phương thức xác thực phù hợp.
+
+Nghiệm thu đề xuất — Email liên hệ đã xác minh nhưng chưa bật đăng nhập không được dùng đăng nhập.
+
+### BR-390 · A2-Q05.13
+Hỗ trợ các nhà cung cấp được nền tảng cho phép và đã liên kết hợp lệ với tài khoản.
+
+### BR-391 · A2-Q05.14
+Cho phép tiếp tục quy trình kích hoạt nếu có lời mời hợp lệ. Nếu không có lời mời thì không tạo tài khoản.
+
+### BR-392 · A2-Q05.15
+Yêu cầu đăng nhập hoặc xác minh quyền sở hữu tài khoản hiện tại trước khi liên kết.
+
+### BR-393 · A2-Q05.16
+Hỗ trợ Enterprise SSO cho doanh nghiệp, cấu hình nhà cung cấp định danh, phạm vi và chính sách truy cập.
+
+### BR-394 · A2-Q05.17
+Ngừng phương thức xác thực và quyền phụ thuộc vào doanh nghiệp đó, giữ những quan hệ và phương thức độc lập còn hợp lệ.
+
+Nghiệm thu đề xuất — Ngừng SSO tại A vẫn giữ quyền độc lập tại B.
+
+### BR-395 · A2-Q05.18
+Tự động vào Organization đó nếu đủ điều kiện, kiểm tra quyền trước khi mở ứng dụng.
+
+### BR-396 · A2-Q05.19
+Hỗ trợ lựa chọn Organization, ghi nhớ lựa chọn gần nhất hoặc mặc định theo cấu hình và ngữ cảnh đăng nhập.
+
+### BR-397 · A2-Q05.20
+Cho phép truy cập khu vực cá nhân giới hạn, quản lý hồ sơ, bảo mật và các yêu cầu tham gia được phép.
+
+### BR-398 · A2-Q05.21
+Ghi nhớ đích truy cập hợp lệ, xác thực người dùng và kiểm tra Organization, quyền, trạng thái tài nguyên trước khi mở.
+
+### BR-399 · A2-Q05.22
+Từ chối truy cập, thông báo phù hợp và cho phép chọn ứng dụng hoặc doanh nghiệp khác mà người dùng có quyền.
+
+### BR-400 · A2-Q05.23
+Tùy ứng dụng, nhiệm vụ, thiết bị, phạm vi quyền và số lượng chi nhánh hợp lệ.
+
+Nghiệm thu đề xuất — Từ chối liên kết duyệt ca đã mất quyền và không mở nhầm doanh nghiệp khác.
+
+### BR-401 · A2-Q05.24
+Hỗ trợ nhiều phương thức theo chính sách thiết bị và doanh nghiệp.
+
+### BR-402 · A2-Q05.25
+Cho phép khi đã xác định Organization và hoàn thành phương thức xác thực phù hợp.
+
+### BR-403 · A2-Q05.26
+Hỗ trợ chuyển nhanh bằng xác thực cá nhân, kiểm tra phân công, quyền và trạng thái làm việc trước khi chuyển.
+
+### BR-404 · A2-Q05.27
+Cấu hình theo loại đơn, quyền tiếp quản, ca làm việc và quy trình bàn giao, giữ lịch sử người tạo và người tiếp tục xử lý.
+
+### BR-405 · A2-Q05.28
+Hai nghiệp vụ độc lập nhưng có thể cấu hình hướng dẫn hoặc đề nghị mở ca sau khi đăng nhập.
+
+### BR-406 · A2-Q05.29
+Hỗ trợ khóa nhanh, tự khóa theo chính sách, mở khóa bằng xác thực của người hiện tại hoặc chuyển sang người khác có quyền.
+
+### BR-407 · A2-Q05.30
+Quản lý tự xác thực và phê duyệt riêng cho nghiệp vụ được yêu cầu, không làm thay đổi người đang vận hành POS.
+
+### BR-408 · A2-Q05.31
+Hủy hiệu lực phê duyệt nếu nội dung quan trọng đã thay đổi, yêu cầu xác nhận lại.
+
+Nghiệm thu đề xuất — Lan duyệt 150.000 đồng cho DH-1024. Đổi thành 250.000 đồng phải duyệt lại. Nam vẫn là người thao tác.
+
+### BR-409 · A2-Q05.32
+Nhân viên có quyền đăng nhập, chọn chế độ Kiosk. Hệ thống chuyển sang môi trường phục vụ khách có phạm vi giới hạn. Nhân viên xác thực lại khi trở về quản trị.
+
+### BR-410 · A2-Q05.33
+Không, phân biệt người mở chế độ Kiosk, thiết bị tiếp nhận, khách đặt hàng và người xử lý đơn nếu có.
+
+### BR-411 · A2-Q05.34
+Nhân viên có quyền mở chế độ màn hình bếp giới hạn, yêu cầu nhận diện cá nhân đối với các hành động cần truy vết.
+
+### BR-412 · A2-Q05.35
+Được mở hoặc liên kết từ phiên nhân viên đã xác thực, chỉ hiển thị dữ liệu được phép và không cung cấp quyền quản trị.
+
+### BR-413 · A2-Q05.36
+Thiết bị nhận lệnh từ ứng dụng hoặc thành phần kết nối được phép, hoạt động trong phạm vi nghiệp vụ đã xác thực và không có tài khoản người dùng riêng.
+
+### BR-414 · A2-Q05.37
+Hỗ trợ bàn giao cho nhân viên có quyền, giới hạn thời gian chuyển tiếp và dừng chế độ hoạt động khi không còn căn cứ hợp lệ.
+
+Nghiệm thu đề xuất — Khách tại kiosk không thể mở chức năng nhân viên. Máy in không cần đăng nhập riêng.
+
+### BR-415 · A2-Q05.38
+Hỗ trợ chế độ Offline có kiểm soát đối với các ứng dụng và nghiệp vụ được phép.
+
+### BR-416 · A2-Q05.39
+Cho phép duy trì hoạt động trong thời gian và phạm vi được chính sách Offline cho phép, áp dụng trên thiết bị đủ điều kiện.
+
+### BR-417 · A2-Q05.40
+Chỉ hỗ trợ người dùng đã xác thực trực tuyến trước đó, trên thiết bị được phép và trong thời hạn ủy quyền Offline còn hiệu lực.
+
+### BR-418 · A2-Q05.41
+Chỉ những nhân viên đã được cho phép và có căn cứ xác thực Offline còn hiệu lực trên thiết bị đó.
+
+### BR-419 · A2-Q05.42
+Xác định danh sách nghiệp vụ Offline theo ứng dụng, vai trò, thiết bị và mức độ rủi ro.
+
+### BR-420 · A2-Q05.43
+Giới hạn thời hạn quyền Offline, kiểm tra lại ngay khi kết nối được khôi phục, chấm dứt quyền không còn hợp lệ và rà soát giao dịch phát sinh trong thời gian mất kết nối.
+
+Nghiệm thu đề xuất — Chặn đăng nhập lại ngoại tuyến khi quyền hết hạn. Kiểm tra lại phân công bị đình chỉ khi có mạng.
+
+### BR-421 · A2-Q05.44
+Hiển thị thông báo chung phù hợp trước khi xác minh được danh tính, tránh tiết lộ sự tồn tại của tài khoản.
+
+### BR-422 · A2-Q05.45
+Áp dụng giới hạn thử lại, thời gian chờ, xác minh bổ sung hoặc đình chỉ tạm thời theo mức độ rủi ro.
+
+### BR-423 · A2-Q05.46
+Đánh giá tình huống và áp dụng biện pháp phù hợp như thông báo, xác thực bổ sung, hạn chế truy cập hoặc đình chỉ tạm thời.
+
+### BR-424 · A2-Q05.47
+Cấu hình xác thực bổ sung theo nghiệp vụ, giá trị giao dịch, vai trò và mức độ rủi ro.
+
+### BR-425 · A2-Q05.48
+Hỗ trợ thông báo theo chính sách bảo mật, loại tài khoản và mức độ rủi ro. Các trường hợp bắt buộc không được tự ý tắt.
+
+### BR-426 · A2-Q05.49
+Lưu đầy đủ các sự kiện xác thực cần thiết phục vụ kiểm tra và xử lý sự cố. Ghi nhận kết quả, đăng nhập ngoại tuyến và đổi người thao tác POS. Không lưu mật khẩu, PIN, OTP hay bí mật xác thực trong nhật ký nghiệp vụ.
+
+Nghiệm thu đề xuất — Ghi lần xác thực thất bại mà không lưu PIN.
+
+### BR-427 · A2-Q02.35
+Mã hóa toàn bộ thông tin người dùng khi lưu trong cơ sở dữ liệu của mọi ứng dụng, bao gồm quản trị viên, nhân viên và khách hàng. Đặc biệt bảo vệ số điện thoại, email, số căn cước công dân (CCCD) và bản chụp giấy tờ nếu có lưu. Áp dụng cùng yêu cầu với dữ liệu lịch sử và bản sao.
+
+Tình huống nghiệm thu đề xuất — Kiểm tra bản xuất cơ sở dữ liệu và bản sao lưu không chứa giá trị hồ sơ thử nghiệm ở dạng rõ, kể cả điện thoại, email và CCCD. Tra cứu đúng quyền, đăng nhập và phát hiện trùng vẫn hoạt động. Người thiếu quyền không thể lấy giá trị gốc.
+
 ## 4. Vấn đề còn mở và rủi ro
-- A2-Q05/A2-Q07 · BR-273–BR-275. Cần chốt cách nhân viên đăng nhập và bàn giao kiosk, màn hình không có người trực và cách thiết bị ngoại vi không có màn hình đăng nhập dùng phiên nhân viên. Tài khoản dịch vụ vẫn dành cho tích hợp.
+- A2-Q06–07 · Chốt chính sách xác thực, điều kiện thiết bị, thời hạn bàn giao và hiệu lực ngoại tuyến. Chốt danh sách thao tác ngoại tuyến theo từng module.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.

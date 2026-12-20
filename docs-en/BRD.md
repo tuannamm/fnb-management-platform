@@ -1204,7 +1204,7 @@ Separate privileged platform administration accounts from personal business acco
 Prohibit shared personal accounts. Support shared devices with individual staff identification.
 
 ### BR-274 · A2-Q01.31
-Devices have no independent login accounts. All devices must sign in using employee accounts.
+Devices have no separate login accounts. Staff authenticate to operate terminals or open restricted modes. Displays may link to an authenticated session. Screenless peripherals receive authorized commands. (A2-Q05.32–37)
 
 ### BR-275 · A2-Q01.32
 Support service accounts for systems, applications and integration partners with independent permissions and lifecycles.
@@ -1557,8 +1557,176 @@ Record establishment, confirmation, assignments, scope changes, grants, suspensi
 
 Proposed acceptance scenario — An authorized reviewer can trace a report grant to G01.
 
+### BR-378 · A2-Q05.1
+Centralize authentication on the platform and support single sign-on (SSO) across authorized applications. Check access separately for each app.
+
+### BR-379 · A2-Q05.2
+Support a shared portal, application-specific entry points and white-label sign-in pages.
+
+### BR-380 · A2-Q05.3
+Resolve the organization before or after authentication according to entry point and method.
+
+### BR-381 · A2-Q05.4
+Use centralized business identity with controlled SSO and policy-based reauthentication. Keep customer identity separate.
+
+### BR-382 · A2-Q05.5
+Use a separate portal, privileged accounts, authentication policies and sessions.
+
+Proposed acceptance scenario — A valid business session does not open the privileged portal.
+
+### BR-383 · A2-Q05.6
+Allow methods by account type, app and policy, including password login, OTP, email links, employee code with personal PIN, passkeys, QR confirmation, linked providers and enterprise SSO.
+
+### BR-384 · A2-Q05.7
+Only verified identifiers enabled for login qualify.
+
+### BR-385 · A2-Q05.8
+Use one field for username, email or phone with deterministic format handling.
+
+### BR-386 · A2-Q05.9
+Disallow formats easily confused with login emails or phone numbers.
+
+### BR-387 · A2-Q05.10
+Allow OTP, passkeys, magic links and other permitted passwordless methods according to policy.
+
+### BR-388 · A2-Q05.11
+Allow alternatives when both authentication and recovery satisfy policy. The personal phone requirement remains.
+
+### BR-389 · A2-Q05.12
+Support device and operating system biometrics with an appropriate authenticator.
+
+Proposed acceptance scenario — A verified contact email without login permission cannot sign in.
+
+### BR-390 · A2-Q05.13
+Support approved providers with verified account links.
+
+### BR-391 · A2-Q05.14
+Continue activation only with a valid invitation. Do not create an account otherwise.
+
+### BR-392 · A2-Q05.15
+Require login or proof of control of the existing account before linking.
+
+### BR-393 · A2-Q05.16
+Support enterprise SSO with configured providers, scope and policies.
+
+### BR-394 · A2-Q05.17
+End the dependent login method and rights. Preserve valid independent relationships and methods.
+
+Proposed acceptance scenario — Ending SSO at A preserves independent access at B.
+
+### BR-395 · A2-Q05.18
+Enter it automatically if eligible and check access before opening an app.
+
+### BR-396 · A2-Q05.19
+Support selection, last-used organization or a configured default according to context and policy.
+
+### BR-397 · A2-Q05.20
+Allow limited personal profile, security and eligible join-request functions.
+
+### BR-398 · A2-Q05.21
+Retain the valid destination and check authentication, organization, permissions and resource state before opening it.
+
+### BR-399 · A2-Q05.22
+Deny entry with an appropriate notice and offer other authorized apps or organizations.
+
+### BR-400 · A2-Q05.23
+Determine selection by app, task, device, permissions and eligible branch count.
+
+Proposed acceptance scenario — Deny a stale shift approval link without redirecting to another employer.
+
+### BR-401 · A2-Q05.24
+Support multiple POS authentication methods under device and organization policy.
+
+### BR-402 · A2-Q05.25
+Resolve the organization first and require appropriate authentication.
+
+### BR-403 · A2-Q05.26
+Authenticate the incoming person and verify assignment, permissions and working status before switching.
+
+### BR-404 · A2-Q05.27
+Configure by order type, takeover rights, shift and handover process. Retain creator and subsequent operator history.
+
+### BR-405 · A2-Q05.28
+Keep sign-in and shift opening separate. Allow configured prompts to open a shift after login.
+
+### BR-406 · A2-Q05.29
+Support quick lock, policy-based automatic lock, authenticated unlock and switching to another authorized operator.
+
+### BR-407 · A2-Q05.30
+The manager authenticates personally and approves only the specified action. The POS operator remains unchanged.
+
+### BR-408 · A2-Q05.31
+Invalidate prior approval and require confirmation again.
+
+Proposed acceptance scenario — Lan approves VND 150,000 for DH-1024. Changing to VND 250,000 requires new approval. Nam remains the operator.
+
+### BR-409 · A2-Q05.32
+Authorized staff sign in and open a restricted customer mode. Require staff reauthentication to return to administration.
+
+### BR-410 · A2-Q05.33
+Distinguish the staff member opening the kiosk, receiving device, ordering customer and any order handler.
+
+### BR-411 · A2-Q05.34
+Authorized staff open a restricted kitchen display mode. Identify individual operators for actions requiring attribution.
+
+### BR-412 · A2-Q05.35
+Open or link them from authenticated staff sessions. Limit displayed data and exclude administrative controls.
+
+### BR-413 · A2-Q05.36
+Accept commands from authorized apps or connectors within authenticated operations without separate user accounts.
+
+### BR-414 · A2-Q05.37
+Allow handover to authorized staff with a bounded transition. Stop the mode when authorization lapses.
+
+Proposed acceptance scenario — A kiosk customer cannot access staff controls. A printer requires no employee login of its own.
+
+### BR-415 · A2-Q05.38
+Support controlled offline operation only for eligible apps and activities.
+
+### BR-416 · A2-Q05.39
+Limit continued operation to eligible devices and the time and scope allowed by offline policy.
+
+### BR-417 · A2-Q05.40
+Require previous online authentication, an authorized device and unexpired offline authorization.
+
+### BR-418 · A2-Q05.41
+Allow only approved employees with valid offline authentication eligibility for that device.
+
+### BR-419 · A2-Q05.42
+Define an allowlist by app, role, device and risk.
+
+### BR-420 · A2-Q05.43
+Bound offline grants, revalidate immediately on reconnect, terminate invalid access and review offline transactions.
+
+Proposed acceptance scenario — Deny offline restart after the grant expires. Recheck suspended assignments on reconnect.
+
+### BR-421 · A2-Q05.44
+Use generic responses before identity verification to avoid revealing whether an account exists.
+
+### BR-422 · A2-Q05.45
+Use risk-based attempt limits, delays, additional verification or temporary suspension.
+
+### BR-423 · A2-Q05.46
+Evaluate risk and notify, request additional verification, restrict access or temporarily suspend as appropriate.
+
+### BR-424 · A2-Q05.47
+Configure additional verification by operation, transaction value, role and risk.
+
+### BR-425 · A2-Q05.48
+Apply notification policies by account type and risk. Mandatory notifications cannot be disabled by users.
+
+### BR-426 · A2-Q05.49
+Record events needed for review and incident handling, including outcomes, offline access and POS operator switches. Exclude passwords, PINs, OTPs and authentication secrets from business logs.
+
+Proposed acceptance scenario — Log a failed PIN attempt without the PIN.
+
+### BR-427 · A2-Q02.35
+Encrypt all user information stored in databases across all apps and user types, including administrators, employees and customers. This includes phone numbers, email addresses, citizen ID (CCCD) numbers and any stored copies of ID documents. Apply the same protection to historical and replicated data.
+
+Proposed acceptance scenario — Verify that a database dump and backup contain no plaintext test profile values, including phone, email and CCCD. Authorized lookup, login and duplicate detection still work. Unauthorized users cannot retrieve the values.
+
 ## 4. Open decisions and risks
-- A2-Q05/A2-Q07 · BR-273–BR-275. Define staff sign-in and handover for unattended kiosks and displays, and how peripherals without a login screen use the employee session. Service accounts remain for integrations.
+- A2-Q06–07 · Define credential policy, device eligibility, handover timeouts and offline validity limits. Confirm the offline action list with each module.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.

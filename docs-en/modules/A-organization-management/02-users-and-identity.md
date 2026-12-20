@@ -124,7 +124,7 @@
 
 ### A2-Q01.31 — Are devices given their own login accounts?
 
-**A.** Devices have no independent login accounts. All devices must sign in using employee accounts.
+**A.** Devices have no separate login accounts. Staff authenticate to operate terminals or open restricted modes. Displays may link to an authenticated session. Screenless peripherals receive authorized commands. (A2-Q05.32–37)
 
 ### A2-Q01.32 — How do integrations authenticate?
 
@@ -277,6 +277,12 @@ Lá Tea creates LT-042 and sends an invitation. Hà confirms through U01. Lá Te
 ### A2-Q02.34 — How are correction, download and deletion requests handled?
 
 **C.** Verify requests, classify data, process within responsibility and retention rules, and communicate the outcome.
+
+### A2-Q02.35 — How must user information be stored in the database?
+
+**Confirmed.** Encrypt all user information stored in databases across all apps and user types, including administrators, employees and customers. This includes phone numbers, email addresses, citizen ID (CCCD) numbers and any stored copies of ID documents. Apply the same protection to historical and replicated data.
+
+Implementation proposal — Encrypt fields before storage with authenticated encryption. Manage keys separately. Protect backups and avoid plaintext copies in search indexes and logs. For password and PIN verification, use salted one-way password hashing.
 
 #### Example · Profile boundaries
 
@@ -590,3 +596,208 @@ U01 · Hà
 ```
 
 On 01/07, Hà loses shift approval at CN03. Her investor access and CN01 work continue while independently valid.
+
+## A2-Q05 — Login and authentication
+
+### A2-Q05.1 — How do business users sign in across apps?
+
+**C.** Centralize authentication on the platform and support single sign-on (SSO) across authorized applications. Check access separately for each app.
+
+### A2-Q05.2 — Where can users sign in?
+
+**C.** Support a shared portal, application-specific entry points and white-label sign-in pages.
+
+### A2-Q05.3 — When is the organization selected?
+
+**C.** Resolve the organization before or after authentication according to entry point and method.
+
+### A2-Q05.4 — Can white-label apps share sign-in?
+
+**C.** Use centralized business identity with controlled SSO and policy-based reauthentication. Keep customer identity separate.
+
+### A2-Q05.5 — How do Platform Admins sign in?
+
+**B.** Use a separate portal, privileged accounts, authentication policies and sessions.
+
+### A2-Q05.6 — Which methods are supported?
+
+**C.** Allow methods by account type, app and policy, including password login, OTP, email links, employee code with personal PIN, passkeys, QR confirmation, linked providers and enterprise SSO.
+
+### A2-Q05.7 — Which phones and emails can be used?
+
+**C.** Only verified identifiers enabled for login qualify.
+
+### A2-Q05.8 — Can users enter several identifier types in one field?
+
+**B.** Use one field for username, email or phone with deterministic format handling.
+
+### A2-Q05.9 — Can usernames resemble email addresses or phone numbers?
+
+**B.** Disallow formats easily confused with login emails or phone numbers.
+
+### A2-Q05.10 — Is passwordless login supported?
+
+**C.** Allow OTP, passkeys, magic links and other permitted passwordless methods according to policy.
+
+### A2-Q05.11 — Is a traditional password required?
+
+**B.** Allow alternatives when both authentication and recovery satisfy policy. The personal phone requirement remains.
+
+### A2-Q05.12 — Can users authenticate with biometrics?
+
+**B.** Support device and operating system biometrics with an appropriate authenticator.
+
+### A2-Q05.13 — Can users sign in through third parties?
+
+**B.** Support approved providers with verified account links.
+
+### A2-Q05.14 — What if a first-time provider user lacks a business account?
+
+**C.** Continue activation only with a valid invitation. Do not create an account otherwise.
+
+### A2-Q05.15 — Is a matching provider email enough to link accounts?
+
+**B.** Require login or proof of control of the existing account before linking.
+
+### A2-Q05.16 — Can organizations use their own identity provider?
+
+**B.** Support enterprise SSO with configured providers, scope and policies.
+
+### A2-Q05.17 — What if corporate SSO access ends?
+
+**C.** End the dependent login method and rights. Preserve valid independent relationships and methods.
+
+### A2-Q05.18 — What if only one organization is eligible?
+
+**B.** Enter it automatically if eligible and check access before opening an app.
+
+### A2-Q05.19 — What if multiple organizations are eligible?
+
+**C.** Support selection, last-used organization or a configured default according to context and policy.
+
+### A2-Q05.20 — What if no membership is valid?
+
+**C.** Allow limited personal profile, security and eligible join-request functions.
+
+### A2-Q05.21 — How are deep links handled?
+
+**C.** Retain the valid destination and check authentication, organization, permissions and resource state before opening it.
+
+### A2-Q05.22 — What if application access is denied?
+
+**C.** Deny entry with an appropriate notice and offer other authorized apps or organizations.
+
+### A2-Q05.23 — When must users choose a branch?
+
+**C.** Determine selection by app, task, device, permissions and eligible branch count.
+
+### A2-Q05.24 — Which POS login methods are allowed?
+
+**C.** Support multiple POS authentication methods under device and organization policy.
+
+### A2-Q05.25 — Can an employee code be used at the shared portal?
+
+**C.** Resolve the organization first and require appropriate authentication.
+
+### A2-Q05.26 — How can staff switch POS operators quickly?
+
+**C.** Authenticate the incoming person and verify assignment, permissions and working status before switching.
+
+### A2-Q05.27 — Who takes over open orders?
+
+**C.** Configure by order type, takeover rights, shift and handover process. Retain creator and subsequent operator history.
+
+### A2-Q05.28 — Does signing in open a cash shift?
+
+**C.** Keep sign-in and shift opening separate. Allow configured prompts to open a shift after login.
+
+### A2-Q05.29 — How is a POS locked and unlocked?
+
+**C.** Support quick lock, policy-based automatic lock, authenticated unlock and switching to another authorized operator.
+
+### A2-Q05.30 — How does a manager approve a POS action?
+
+**C.** The manager authenticates personally and approves only the specified action. The POS operator remains unchanged.
+
+### A2-Q05.31 — What if important transaction details change?
+
+**B.** Invalidate prior approval and require confirmation again.
+
+### A2-Q05.32 — How is a self-service kiosk started?
+
+**B.** Authorized staff sign in and open a restricted customer mode. Require staff reauthentication to return to administration.
+
+### A2-Q05.33 — Who is credited for kiosk orders?
+
+**B.** Distinguish the staff member opening the kiosk, receiving device, ordering customer and any order handler.
+
+### A2-Q05.34 — How is a kitchen display used?
+
+**C.** Authorized staff open a restricted kitchen display mode. Identify individual operators for actions requiring attribution.
+
+### A2-Q05.35 — How do queue and customer displays operate?
+
+**B.** Open or link them from authenticated staff sessions. Limit displayed data and exclude administrative controls.
+
+### A2-Q05.36 — How do peripherals without login screens work?
+
+**B.** Accept commands from authorized apps or connectors within authenticated operations without separate user accounts.
+
+### A2-Q05.37 — What happens when the opening employee ends a shift?
+
+**C.** Allow handover to authorized staff with a bounded transition. Stop the mode when authorization lapses.
+
+### A2-Q05.38 — Can apps operate offline?
+
+**C.** Support controlled offline operation only for eligible apps and activities.
+
+### A2-Q05.39 — What if connectivity drops during a session?
+
+**C.** Limit continued operation to eligible devices and the time and scope allowed by offline policy.
+
+### A2-Q05.40 — Can users sign in offline after restarting the app?
+
+**C.** Require previous online authentication, an authorized device and unexpired offline authorization.
+
+### A2-Q05.41 — Can POS operators switch while offline?
+
+**C.** Allow only approved employees with valid offline authentication eligibility for that device.
+
+### A2-Q05.42 — Which functions are available offline?
+
+**C.** Define an allowlist by app, role, device and risk.
+
+### A2-Q05.43 — What if access is revoked while a device is offline?
+
+**C.** Bound offline grants, revalidate immediately on reconnect, terminate invalid access and review offline transactions.
+
+### A2-Q05.44 — How are login errors displayed?
+
+**C.** Use generic responses before identity verification to avoid revealing whether an account exists.
+
+### A2-Q05.45 — How are repeated failures handled?
+
+**C.** Use risk-based attempt limits, delays, additional verification or temporary suspension.
+
+### A2-Q05.46 — How are unusual sign-ins handled?
+
+**C.** Evaluate risk and notify, request additional verification, restrict access or temporarily suspend as appropriate.
+
+### A2-Q05.47 — When is reauthentication required?
+
+**C.** Configure additional verification by operation, transaction value, role and risk.
+
+### A2-Q05.48 — Are new device logins reported?
+
+**C.** Apply notification policies by account type and risk. Mandatory notifications cannot be disabled by users.
+
+### A2-Q05.49 — Which authentication events are retained?
+
+**C.** Record events needed for review and incident handling, including outcomes, offline access and POS operator switches. Exclude passwords, PINs, OTPs and authentication secrets from business logs.
+
+```text
+POS · CN03
+├── Operator switch · Hà locks, Nam authenticates and takes over
+├── Refund approval · Lan approves one request, Nam remains operator
+└── Offline restart · Check prior online authentication, device and grant validity
+```
