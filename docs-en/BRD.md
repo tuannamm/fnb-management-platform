@@ -1,5 +1,5 @@
 # F&B PRO — Business Requirements Document (BRD)
-**Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md)
+**Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
 ## 1. Business need
 Independent venues, chains and franchise operators need to manage different brands on a shared platform. A person may manage one business and work for another. Access must reflect the organization in use. Businesses need to manage their own staff without asking the platform team to create each account.
@@ -1102,6 +1102,114 @@ Authorized parties can suspend a defined scope immediately, record the reason an
 Log grants, changes, usage, denials, exports, onward sharing, suspension and revocation with actor, active and owning organizations, resource, grant source, action, time, result and relevant reasons.
 
 Proposed acceptance scenario — After ordering expires, permit receipt of a shipment already sent under a valid settlement grant, but reject a new order.
+
+### BR-244 · A2-Q01.1
+Manage accounts centrally on the platform and link them to organizations.
+
+### BR-245 · A2-Q01.2
+Use one personal business account per person platform-wide and handle duplicates through a controlled process.
+
+### BR-246 · A2-Q01.3
+Manage accounts and employee records independently and allow linking.
+
+### BR-247 · A2-Q01.4
+Manage every account–organization relationship independently.
+
+### BR-248 · A2-Q01.5
+Keep one current membership per account and organization with multiple roles, scopes and participation history.
+
+### BR-249 · A2-Q01.6
+An employee link is optional depending on the relationship.
+
+Proposed acceptance scenario — An investor may have a membership without an employee record.
+
+### BR-250 · A2-Q01.7
+Generate a unique account ID that stays fixed throughout the account’s lifetime.
+
+### BR-251 · A2-Q01.8
+Support phone, email, username and links to external identity providers.
+
+### BR-252 · A2-Q01.9
+Allow users without a personal phone if suitable login and recovery alternatives exist.
+
+### BR-253 · A2-Q01.10
+Support multiple addresses and numbers with primary or secondary designation, verification status and purpose.
+
+### BR-254 · A2-Q01.11
+Each verified login email or phone belongs to one business account at a time.
+
+### BR-255 · A2-Q01.12
+Support platform and organization-scoped usernames with explicit login context.
+
+### BR-256 · A2-Q01.13
+Allow configured organization-scoped codes with appropriate authentication.
+
+Proposed acceptance scenario — Two organizations use NV001. Resolve it only in the selected organization.
+
+### BR-257 · A2-Q01.14
+Create the local employee record and invite the person to confirm the link.
+
+### BR-258 · A2-Q01.15
+Show local invitation delivery and processing status without revealing global account existence.
+
+### BR-259 · A2-Q01.16
+Show organization, brand, branch, position, intended scope and inviter.
+
+### BR-260 · A2-Q01.17
+Allow acceptance, refusal, wrong-recipient reports and requests for further verification.
+
+### BR-261 · A2-Q01.18
+Keep the local employee record without activating the link or granting access.
+
+### BR-262 · A2-Q01.19
+Stop automatic linking and verify the identity conflict.
+
+### BR-263 · A2-Q01.20
+Verify and release identifiers through a controlled process that protects the old account and enables eligible reuse.
+
+### BR-264 · A2-Q01.21
+Verify ownership, resolve conflicts and preserve history through a controlled merge.
+
+Proposed acceptance scenario — If email and phone point to different accounts, do not link either automatically or reveal the other employer.
+
+### BR-265 · A2-Q01.22
+Allow HR records, assignments and applicable internal processes before account provisioning.
+
+### BR-266 · A2-Q01.23
+Use one primary employee record per organization with multiple assignments, positions, contracts and employment periods.
+
+### BR-267 · A2-Q01.24
+End employment and revoke related rights locally. Retain the account and other valid independent relationships.
+
+### BR-268 · A2-Q01.25
+Verify the prior record, record a new employment period, relink if needed and grant access for the current job.
+
+### BR-269 · A2-Q01.26
+Keep records independent. Support field-specific update requests with appropriate confirmation.
+
+Proposed acceptance scenario — Editing the phone in LT-042 leaves U01 sign-in unchanged.
+
+### BR-270 · A2-Q01.27
+Separate business and customer accounts by purpose, permissions and data. Permit verified identity links when needed.
+
+### BR-271 · A2-Q01.28
+Allow shared sign-in identity where permitted. Separate profiles, data and benefits by brand or loyalty program.
+
+Proposed acceptance scenario — Shared sign-in does not reveal another brand’s purchase history.
+
+### BR-272 · A2-Q01.29
+Separate privileged platform administration accounts from personal business accounts.
+
+### BR-273 · A2-Q01.30
+Prohibit shared personal accounts. Support shared devices with individual staff identification.
+
+### BR-274 · A2-Q01.31
+Give devices their own identities, operating scopes and states independent of user accounts.
+
+### BR-275 · A2-Q01.32
+Support service accounts for systems, applications and integration partners with independent permissions and lifecycles.
+
+Proposed acceptance scenario — Two cashiers share a POS terminal. Attribute each refund to its individual operator.
 
 ## 4. Open decisions and risks
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.

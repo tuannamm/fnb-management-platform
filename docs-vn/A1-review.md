@@ -25,6 +25,8 @@ Cả 12 chủ đề đã có quyết định. Đã đối chiếu 243 mã yêu c
 
 ### R01 · A.2 · Tài khoản đã tồn tại (BR-01, BR-02, BR-226)
 
+**Đã chốt mô hình liên kết.** Xem [A2-Q01.14–21](modules/A-organization-management/02-users-and-identity.md) (BR-257–BR-264). Chi tiết lời mời và khôi phục còn mở tại A2-Q03, A2-Q04 và A2-Q09. Tình huống ban đầu được giữ bên dưới.
+
 B thêm Hà khi Hà đã làm ở A. Quy tắc tạo tài khoản qua quản trị viên và dùng chung một đăng nhập chưa xác định cách đối chiếu danh tính. Đề xuất B tạo hồ sơ làm việc, Hà xác nhận liên kết bằng tài khoản hiện có và B không thấy thông tin về A. Thử trường hợp nhập nhầm số, số đã đổi chủ và lời mời bị từ chối.
 
 ### R02 · A.2/A.3 · Quản trị viên cuối cùng (BR-02, BR-10, BR-164, BR-185, BR-198)

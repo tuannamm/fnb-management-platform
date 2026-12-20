@@ -1,5 +1,5 @@
 # F&B PRO — Start here
-**A.1 · 243 confirmed decisions.** Read the [A.1 review](A1-review.md) before A.2 — Users and identity. [A.1](modules/A-organization-management/01-business-structure.md)
+**Resume at A2-Q02 — User profiles.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -48,7 +48,9 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - A1-Q10 Co-ownership and capital contributions — confirmed (BR-144–BR-173)
   - A1-Q11 Ownership transfers — confirmed (BR-174–BR-207)
   - A1-Q12 Resource sharing across organizations — confirmed (BR-208–BR-243)
-- A.2 Users and identity — next
+- A.2 Users and identity
+  - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Account and identity model — confirmed (BR-244–BR-275)
+  - A2-Q02 User profiles — next
 - A.3 Roles and permissions, including Organization Admin and Owner
 - A.4 Data ownership and sharing
 - A.5 Configuration and inheritance

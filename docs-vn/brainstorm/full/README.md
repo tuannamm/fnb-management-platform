@@ -35,3 +35,7 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [A1-Q11](A1-Q11.md)
 
 - [A1-Q12](A1-Q12.md)
+
+- [A2-Q01](A2-Q01.md)
+
+- [A2-Q02](A2-Q02.md)

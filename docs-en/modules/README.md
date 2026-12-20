@@ -7,7 +7,7 @@
 - M01. Organizations
 - M02. Brands
 - M03. Branches
-- M04. Accounts and permissions
+- M04. Accounts and permissions · [A2-Q01](A-organization-management/02-users-and-identity.md)
 - M05. Audit and oversight
 
 ## B. Products and menus

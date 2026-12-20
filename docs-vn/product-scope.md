@@ -62,6 +62,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M04. Tài khoản và phân quyền
 
+- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Một tài khoản nghiệp vụ cá nhân, liên kết doanh nghiệp và hồ sơ nhân viên độc lập, liên kết có xác minh, tách định danh khách hàng, quản trị đặc quyền, thiết bị và dịch vụ. (BR-244–BR-275)
+
 - Đăng nhập, đăng xuất, xác thực hai lớp, PIN nhân viên, quản lý thiết bị và phiên đăng nhập.
 - Quản lý và tạo vai trò tùy chỉnh. Phân quyền theo chức năng, thao tác, thương hiệu, chi nhánh và quyền xem dữ liệu tài chính. Phê duyệt thao tác nhạy cảm.
 

@@ -81,3 +81,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Quan hệ hợp tác** ghi nhận cách hai doanh nghiệp hợp tác. **Quyền chia sẻ** cho phép thao tác cụ thể trên tài nguyên. Xác nhận quan hệ không tự cấp quyền toàn bộ.
 - **Kho dùng chung** trong một doanh nghiệp có thể dùng chung số dư. **Dùng chung cơ sở kho** giữa các doanh nghiệp vẫn tách sở hữu hàng, số dư và chứng từ.
 - **Lượng có thể cam kết** là lượng nhà cung ứng có thể hứa giao cho đối tác, có thể khác tồn nội bộ. **Chia sẻ tiếp** là cấp quyền giới hạn cho bên thứ ba trong phạm vi quyền gốc cho phép.
+
+## A2-Q01 — Mô hình tài khoản và định danh người dùng
+
+- **Người dùng** là cá nhân. **Tài khoản nghiệp vụ** có mã cố định. **Định danh đăng nhập** như email đã xác minh có thể thay đổi. Số liên hệ không tự cấp quyền đăng nhập hay khôi phục.
+- **Liên kết doanh nghiệp** nối tài khoản với một doanh nghiệp. **Hồ sơ nhân viên** lưu lịch sử làm việc tại đó. **Vai trò** cấp quyền theo phạm vi. Nhà đầu tư có thể có liên kết mà không phải nhân viên. Nhân viên có thể có hồ sơ khi chưa có tài khoản.
+- **Hồ sơ khách hàng** chứa dữ liệu theo thương hiệu hoặc chương trình. **Tư cách thành viên tích điểm** quản lý quyền lợi khách độc lập với quyền làm việc.
+- **Định danh thiết bị** nhận diện máy. **Tài khoản dịch vụ** nhận diện tích hợp. Từng nhân viên vẫn được nhận diện riêng khi dùng chung máy.

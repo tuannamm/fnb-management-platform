@@ -81,3 +81,10 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - A **relationship** records how two organizations cooperate. A **grant** authorizes specific actions on resources. Acceptance alone grants no blanket access.
 - A **shared warehouse** within one organization can have a common balance. **Shared premises** across organizations keep ownership, balances and documents separate.
 - **Available to promise** is what the supplier can commit to a partner. It can differ from internal stock. **Onward sharing** grants a third party limited rights under an authorized original grant.
+
+## A2-Q01 — Account and identity model
+
+- A **user** is a person. A **business account** has a stable ID. **Login identifiers** such as verified email may change. A contact phone alone grants no sign-in or recovery rights.
+- **Organization membership** links an account to one organization. An **employee record** holds local work history. A **role** grants scoped actions. Investors can have membership without employment, while staff can have records without logins.
+- A **customer profile** holds brand or program data. **Loyalty membership** tracks customer benefits independently of work access.
+- A **device identity** identifies equipment. A **service account** identifies an integration. Individual staff remain identifiable on shared terminals.

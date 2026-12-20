@@ -1,5 +1,5 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
-**Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md)
+**Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
 ## 1. Nhu cầu kinh doanh
 Quán độc lập, chuỗi và đơn vị nhượng quyền cần quản lý nhiều thương hiệu trên cùng nền tảng. Một người có thể quản lý quán này và làm việc cho quán khác. Quyền truy cập phải phù hợp với doanh nghiệp đang thao tác. Doanh nghiệp cần tự tạo tài khoản nhân viên mà không phải nhờ đội vận hành nền tảng.
@@ -1102,6 +1102,114 @@ Có, cho phép người có thẩm quyền đình chỉ ngay theo phạm vi, ghi
 Lưu lịch sử đầy đủ đối với việc cấp, sửa, sử dụng, từ chối, xuất dữ liệu, chia sẻ tiếp, đình chỉ và thu hồi quyền. Ghi người thực hiện, doanh nghiệp đang sử dụng và sở hữu tài nguyên, tài nguyên, nguồn quyền, hành động, thời điểm, kết quả và lý do khi cần.
 
 Nghiệm thu đề xuất — Sau khi quyền đặt hàng hết hạn, cho nhận chuyến đã xuất theo quyền đối soát còn hiệu lực và chặn đơn mới.
+
+### BR-244 · A2-Q01.1
+Tài khoản được quản lý tập trung tại Platform và liên kết đến các Organization.
+
+### BR-245 · A2-Q01.2
+Mỗi người sử dụng một tài khoản nghiệp vụ cá nhân xuyên suốt nền tảng, có cơ chế xử lý trường hợp phát sinh tài khoản trùng.
+
+### BR-246 · A2-Q01.3
+Có, quản lý hai đối tượng độc lập và cho phép liên kết.
+
+### BR-247 · A2-Q01.4
+Có, mỗi quan hệ giữa tài khoản và doanh nghiệp được quản lý độc lập.
+
+### BR-248 · A2-Q01.5
+Một Membership hiện hành cho mỗi cặp Account và Organization, bên trong có thể chứa nhiều vai trò, phạm vi và lịch sử tham gia.
+
+### BR-249 · A2-Q01.6
+Không bắt buộc, tùy bản chất quan hệ với doanh nghiệp.
+
+Nghiệm thu đề xuất — Nhà đầu tư có thể có liên kết doanh nghiệp mà không có hồ sơ nhân viên.
+
+### BR-250 · A2-Q01.7
+Mã định danh duy nhất do hệ thống sinh ra, không thay đổi trong suốt vòng đời tài khoản.
+
+### BR-251 · A2-Q01.8
+Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài.
+
+### BR-252 · A2-Q01.9
+Không bắt buộc nếu người dùng có phương thức đăng nhập và khôi phục phù hợp khác.
+
+### BR-253 · A2-Q01.10
+Cho phép nhiều email và số điện thoại, phân biệt thông tin chính, phụ, trạng thái xác minh và mục đích sử dụng.
+
+### BR-254 · A2-Q01.11
+Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm.
+
+### BR-255 · A2-Q01.12
+Hỗ trợ cả username toàn nền tảng và username nội bộ theo Organization, phân biệt rõ phạm vi đăng nhập.
+
+### BR-256 · A2-Q01.13
+Cho phép sử dụng trong phạm vi doanh nghiệp khi được cấu hình, kết hợp phương thức xác thực phù hợp.
+
+Nghiệm thu đề xuất — Hai doanh nghiệp dùng NV001. Chỉ tra mã trong doanh nghiệp đã chọn.
+
+### BR-257 · A2-Q01.14
+Tạo hồ sơ nhân viên tại doanh nghiệp và thực hiện quy trình mời liên kết có xác nhận.
+
+### BR-258 · A2-Q01.15
+Hiển thị kết quả gửi lời mời và trạng thái xử lý trong doanh nghiệp hiện tại, không tiết lộ sự tồn tại của tài khoản toàn cục.
+
+### BR-259 · A2-Q01.16
+Xem tên doanh nghiệp, thương hiệu, chi nhánh, vị trí công việc, phạm vi dự kiến và người gửi lời mời.
+
+### BR-260 · A2-Q01.17
+Chấp nhận, từ chối, báo cáo lời mời sai người hoặc yêu cầu xác minh thêm.
+
+### BR-261 · A2-Q01.18
+Giữ hồ sơ nhân viên tại doanh nghiệp, không kích hoạt liên kết và quyền truy cập.
+
+### BR-262 · A2-Q01.19
+Dừng tự động liên kết, đưa vào quy trình xác minh xung đột định danh.
+
+### BR-263 · A2-Q01.20
+Có quy trình xác minh và giải phóng định danh, bảo vệ tài khoản cũ và cho phép tái sử dụng số khi đủ điều kiện.
+
+### BR-264 · A2-Q01.21
+Có quy trình hợp nhất được kiểm soát, xác minh quyền sở hữu các tài khoản, xử lý xung đột và giữ lịch sử.
+
+Nghiệm thu đề xuất — Nếu email và số điện thoại trỏ đến hai tài khoản, không tự liên kết với bên nào hay tiết lộ nơi làm việc khác.
+
+### BR-265 · A2-Q01.22
+Có, cho phép quản lý hồ sơ nhân sự, phân công và các nghiệp vụ nội bộ phù hợp trước khi cấp tài khoản.
+
+### BR-266 · A2-Q01.23
+Một hồ sơ nhân sự chính trong doanh nghiệp, hỗ trợ nhiều phân công, vị trí, hợp đồng và đợt làm việc độc lập.
+
+### BR-267 · A2-Q01.24
+Kết thúc quan hệ làm việc và thu hồi quyền liên quan tại doanh nghiệp đó, giữ tài khoản và các quan hệ độc lập còn hợp lệ.
+
+### BR-268 · A2-Q01.25
+Xác minh hồ sơ cũ, ghi nhận đợt làm việc mới, tái liên kết nếu cần và cấp lại quyền theo công việc hiện tại.
+
+### BR-269 · A2-Q01.26
+Quản lý độc lập, cho phép đề nghị cập nhật từng thông tin và yêu cầu xác nhận phù hợp.
+
+Nghiệm thu đề xuất — Sửa số liên hệ LT-042 không đổi cách đăng nhập U01.
+
+### BR-270 · A2-Q01.27
+Tách tài khoản nghiệp vụ và tài khoản khách hàng về mục đích, quyền và dữ liệu. Cho phép liên kết danh tính có xác minh khi phát sinh nhu cầu.
+
+### BR-271 · A2-Q01.28
+Hỗ trợ danh tính đăng nhập dùng chung khi được phép, nhưng tách hồ sơ khách hàng, dữ liệu và quyền lợi theo phạm vi thương hiệu hoặc chương trình thành viên.
+
+Nghiệm thu đề xuất — Dùng chung đăng nhập không làm lộ lịch sử mua của thương hiệu khác.
+
+### BR-272 · A2-Q01.29
+Tách tài khoản quản trị Platform đặc quyền khỏi tài khoản nghiệp vụ cá nhân.
+
+### BR-273 · A2-Q01.30
+Không cho phép sử dụng chung tài khoản cá nhân. Hỗ trợ thiết bị dùng chung với định danh nhân viên riêng.
+
+### BR-274 · A2-Q01.31
+Có, thiết bị có định danh riêng, phạm vi hoạt động và trạng thái độc lập với tài khoản người dùng.
+
+### BR-275 · A2-Q01.32
+Có, hỗ trợ Service Account dành cho hệ thống, ứng dụng và đối tác tích hợp, quản lý quyền và vòng đời riêng.
+
+Nghiệm thu đề xuất — Hai thu ngân dùng chung máy POS. Truy từng lần hoàn tiền về đúng người thao tác.
 
 ## 4. Vấn đề còn mở và rủi ro
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
