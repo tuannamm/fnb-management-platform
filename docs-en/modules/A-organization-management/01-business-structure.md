@@ -424,3 +424,45 @@ The earlier two-warehouse example for one drink was rejected under A1-Q07.13. So
 ### A1-Q07.20 — When can a warehouse be deleted?
 
 **C.** Only warehouses without business data may be permanently deleted. Otherwise resolve balances, documents and links before archiving.
+
+### A1-Q07.21 — How is a warehouse assigned when a branch enables inventory tracking?
+
+**C.** Choose automatic creation of a new warehouse or link an existing authorized warehouse.
+
+### A1-Q07.22 — Can a branch configure several supply warehouses?
+
+**C.** Configure multiple central warehouses per branch with priorities and ingredient coverage.
+
+### A1-Q07.23 — Can a branch purchase directly from external suppliers?
+
+**C.** Configure direct purchasing by branch and ingredient.
+
+### A1-Q07.24 — How are internal replenishment requests created?
+
+**C.** Support manual entry, suggested quantities, automatic drafts and automatic submission.
+
+### A1-Q07.25 — Can requests follow a recurring schedule?
+
+**B.** Schedule requests daily, weekly, monthly or on selected weekdays.
+
+### A1-Q07.26 — What happens if the supplying warehouse cannot fill the request?
+
+**C.** Allow partial fulfillment and keep the balance open for later supply or routing to another eligible central warehouse.
+
+### A1-Q07.27 — How are replenishment limits applied?
+
+**C.** Configure limits by branch, ingredient and period. Exceeding the limit requires approval.
+
+### A1-Q07.28 — May a branch return ingredients to a central warehouse?
+
+**B.** Allow returns with a reason, item condition, quality inspection and receipt confirmation.
+
+#### Example of supply relationships
+
+```text
+W01 · Branch warehouse
+├── Coffee  ── CW01 (1), CW02 (2)
+└── Fruit ── Local supplier if permitted
+```
+
+The numbers indicate supply priority. Supply links determine where W01 requests replenishment. The warehouse used for each dish still follows A1-Q07.13–14.

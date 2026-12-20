@@ -392,6 +392,46 @@ Chỉ xóa vĩnh viễn kho chưa phát sinh dữ liệu nghiệp vụ. Các tr�
 
 Nghiệm thu đề xuất — Chặn xóa vĩnh viễn kho từng có giao dịch dù tồn đã về 0.
 
+### BR-79 · A1-Q07.21
+Cho phép chọn tự động tạo kho mới hoặc liên kết kho hiện có theo quyền.
+
+Nghiệm thu đề xuất — Kiểm tra liên kết kho hiện có không nhân đôi số tồn.
+
+### BR-80 · A1-Q07.22
+Cấu hình nhiều kho tổng cung ứng cho từng chi nhánh, có thứ tự ưu tiên và phạm vi nguyên liệu.
+
+Nghiệm thu đề xuất — Bỏ qua kho ưu tiên cao hơn nếu kho đó không cung ứng nguyên liệu được yêu cầu.
+
+### BR-81 · A1-Q07.23
+Cấu hình quyền mua trực tiếp từ nhà cung cấp theo từng chi nhánh và nguyên liệu.
+
+Nghiệm thu đề xuất — Cho một chi nhánh mua trái cây tại địa phương nhưng bắt buộc lấy cà phê từ kho tổng.
+
+### BR-82 · A1-Q07.24
+Hỗ trợ tạo thủ công, gợi ý số lượng, tự tạo phiếu nháp và tự gửi yêu cầu.
+
+Nghiệm thu đề xuất — Phiếu nháp tự động chưa được gửi. Yêu cầu tự gửi vẫn theo quy tắc duyệt và chưa làm thay đổi tồn.
+
+### BR-83 · A1-Q07.25
+Hỗ trợ đặt hàng theo ngày, tuần, tháng hoặc các ngày cụ thể trong tuần.
+
+Nghiệm thu đề xuất — Với lịch thứ Hai và thứ Năm, kiểm tra thứ Ba không phát sinh yêu cầu theo lịch.
+
+### BR-84 · A1-Q07.26
+Cho cấp một phần, giữ phần thiếu để cấp bổ sung hoặc điều phối từ kho tổng khác đủ điều kiện.
+
+Nghiệm thu đề xuất — Yêu cầu 25 lít, cấp 15 lít thì chỉ còn 10 lít cần cấp. Phân biệt với thiếu hàng trong lúc giao nhận.
+
+### BR-85 · A1-Q07.27
+Cấu hình hạn mức theo chi nhánh, nguyên liệu và thời gian. Vượt hạn mức phải được phê duyệt.
+
+Nghiệm thu đề xuất — Yêu cầu tự gửi vượt hạn mức phải chờ duyệt.
+
+### BR-86 · A1-Q07.28
+Cho phép trả hàng về kho tổng, ghi nhận lý do, tình trạng nguyên liệu, kiểm tra chất lượng và xác nhận nhận lại.
+
+Nghiệm thu đề xuất — Kiểm tra phiếu trả có tình trạng lúc gửi và kết quả kiểm tra khi nhận.
+
 ## 4. Vấn đề còn mở và rủi ro
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.

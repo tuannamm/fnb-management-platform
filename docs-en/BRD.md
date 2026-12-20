@@ -392,6 +392,46 @@ Only warehouses without business data may be permanently deleted. Otherwise reso
 
 Proposed acceptance scenario — Block permanent deletion of a previously used warehouse even when its balance is zero.
 
+### BR-79 · A1-Q07.21
+Choose automatic creation of a new warehouse or link an existing authorized warehouse.
+
+Proposed acceptance scenario — Verify that linking an existing warehouse creates no duplicate stock.
+
+### BR-80 · A1-Q07.22
+Configure multiple central warehouses per branch with priorities and ingredient coverage.
+
+Proposed acceptance scenario — Exclude a higher-priority warehouse that does not supply the requested ingredient.
+
+### BR-81 · A1-Q07.23
+Configure direct purchasing by branch and ingredient.
+
+Proposed acceptance scenario — Allow local fruit purchases while restricting coffee to internal replenishment at the same branch.
+
+### BR-82 · A1-Q07.24
+Support manual entry, suggested quantities, automatic drafts and automatic submission.
+
+Proposed acceptance scenario — An automatic draft stays unsent. Automatic submission still follows approval rules and does not itself move stock.
+
+### BR-83 · A1-Q07.25
+Schedule requests daily, weekly, monthly or on selected weekdays.
+
+Proposed acceptance scenario — For a Monday and Thursday schedule, check that Tuesday triggers no scheduled request.
+
+### BR-84 · A1-Q07.26
+Allow partial fulfillment and keep the balance open for later supply or routing to another eligible central warehouse.
+
+Proposed acceptance scenario — For 25 L requested and 15 L supplied, only 10 L remain to be sourced. Distinguish this from a shortage during delivery.
+
+### BR-85 · A1-Q07.27
+Configure limits by branch, ingredient and period. Exceeding the limit requires approval.
+
+Proposed acceptance scenario — An automatically submitted request exceeding the limit must wait for approval.
+
+### BR-86 · A1-Q07.28
+Allow returns with a reason, item condition, quality inspection and receipt confirmation.
+
+Proposed acceptance scenario — Verify that a return records the condition at dispatch and inspection outcome at receipt.
+
 ## 4. Open decisions and risks
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.

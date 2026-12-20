@@ -42,7 +42,7 @@ mindmap
   - A1-Q04 Doanh nghiệp và thương hiệu — đã chốt
   - A1-Q05 Thương hiệu và chi nhánh — đã chốt
   - A1-Q06 Địa điểm vật lý và chi nhánh — đã chốt
-  - A1-Q07 Kho tổng và kho chi nhánh — đã chốt
+  - A1-Q07 Kho tổng, kho chi nhánh, cấp và trả hàng — đã chốt (BR-59–BR-86)
   - A1-Q08 Bếp trung tâm và đơn vị sản xuất — tiếp theo
   - A1-Q09 Nhượng quyền
   - A1-Q10 Đồng sở hữu và góp vốn

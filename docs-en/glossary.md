@@ -32,6 +32,9 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 
 ## Warehouses and replenishment
 
+- **Supply priority** ranks eligible warehouses for a branch and ingredient. **Outstanding quantity** is the amount still to be supplied. A **receipt discrepancy** is a difference between dispatched and received quantities.
+- **Automatic replenishment** can suggest quantities, prepare drafts or submit requests. A **replenishment limit** sets the threshold above which approval is required.
+
 - **Warehouse** tracks quantities and movements at a physical location. A **storage area** is an optional subdivision. A **Warehouse Manager** manages assigned warehouses.
 - A **central warehouse** supplies other warehouses. A **branch warehouse** serves a branch. A **shared warehouse** has one balance accessible by multiple authorized units.
 - A **replenishment request** asks for supplies. A **stock transfer** moves stock between warehouses. A **purchase order** requests goods from a supplier. **Consumption** records ingredients used for preparation.

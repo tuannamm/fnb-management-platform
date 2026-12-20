@@ -32,6 +32,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## Kho và cấp nguyên liệu
 
+- **Ưu tiên cung ứng** là thứ tự xét các kho đủ điều kiện cho từng chi nhánh và nguyên liệu. **Lượng còn thiếu cần cấp** là phần chưa được cung ứng. **Chênh lệch giao nhận** là phần lệch giữa lượng đã xuất và thực nhận.
+- **Bổ sung hàng tự động** có thể gợi ý số lượng, tạo nháp hoặc gửi yêu cầu. **Hạn mức cấp hàng** là ngưỡng mà khi vượt phải có phê duyệt.
+
 - **Warehouse (kho)** theo dõi số lượng và biến động hàng tại địa điểm vật lý. **Storage Area (khu vực lưu trữ)** là phần tùy chọn bên trong kho. **Warehouse Manager (thủ kho)** quản lý các kho được giao.
 - **Kho tổng** cấp hàng cho các kho khác. **Kho chi nhánh** phục vụ chi nhánh. **Kho dùng chung** có một số dư cho nhiều đơn vị được cấp quyền.
 - **Yêu cầu cấp hàng** ghi nhận nhu cầu nguyên liệu. **Điều chuyển** chuyển hàng giữa các kho. **Đơn mua hàng** đặt hàng từ nhà cung cấp. **Tiêu hao** ghi nhận nguyên liệu dùng để chế biến.

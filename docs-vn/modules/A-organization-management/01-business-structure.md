@@ -424,3 +424,45 @@ Ví dụ trước đây trừ hai kho cho cùng một ly đã bị loại theo A
 ### A1-Q07.20 — Khi nào được xóa kho?
 
 **C.** Chỉ xóa vĩnh viễn kho chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác phải xử lý tồn, chứng từ và liên kết trước khi lưu trữ.
+
+### A1-Q07.21 — Khi tạo chi nhánh có bật quản lý kho, thiết lập kho thế nào?
+
+**C.** Cho phép chọn tự động tạo kho mới hoặc liên kết kho hiện có theo quyền.
+
+### A1-Q07.22 — Chi nhánh được cấu hình những kho tổng nào để cấp hàng?
+
+**C.** Cấu hình nhiều kho tổng cung ứng cho từng chi nhánh, có thứ tự ưu tiên và phạm vi nguyên liệu.
+
+### A1-Q07.23 — Chi nhánh có được mua trực tiếp từ nhà cung cấp bên ngoài không?
+
+**C.** Cấu hình quyền mua trực tiếp từ nhà cung cấp theo từng chi nhánh và nguyên liệu.
+
+### A1-Q07.24 — Tạo yêu cầu cấp hàng nội bộ bằng cách nào?
+
+**C.** Hỗ trợ tạo thủ công, gợi ý số lượng, tự tạo phiếu nháp và tự gửi yêu cầu.
+
+### A1-Q07.25 — Có hỗ trợ đặt hàng định kỳ không?
+
+**B.** Hỗ trợ đặt hàng theo ngày, tuần, tháng hoặc các ngày cụ thể trong tuần.
+
+### A1-Q07.26 — Khi kho tổng không đủ hàng thì xử lý thế nào?
+
+**C.** Cho cấp một phần, giữ phần thiếu để cấp bổ sung hoặc điều phối từ kho tổng khác đủ điều kiện.
+
+### A1-Q07.27 — Hạn mức yêu cầu cấp hàng được áp dụng thế nào?
+
+**C.** Cấu hình hạn mức theo chi nhánh, nguyên liệu và thời gian. Vượt hạn mức phải được phê duyệt.
+
+### A1-Q07.28 — Chi nhánh có được trả nguyên liệu về kho tổng không?
+
+**B.** Cho phép trả hàng về kho tổng, ghi nhận lý do, tình trạng nguyên liệu, kiểm tra chất lượng và xác nhận nhận lại.
+
+#### Ví dụ quan hệ cung ứng
+
+```text
+W01 · Kho chi nhánh
+├── Cà phê  ── CW01 (1), CW02 (2)
+└── Trái cây ── Nhà cung cấp địa phương nếu được phép
+```
+
+Các số thể hiện thứ tự ưu tiên cấp hàng. Liên kết cung ứng xác định nơi W01 yêu cầu bổ sung nguyên liệu. Kho trừ tồn cho từng món vẫn theo A1-Q07.13–14.
