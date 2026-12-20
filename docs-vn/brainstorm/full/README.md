@@ -23,3 +23,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [A1-Q05 · Thương hiệu và chi nhánh](A1-Q05.md)
 
 - [A1-Q06](A1-Q06.md)
+
+- [A1-Q07](A1-Q07.md)

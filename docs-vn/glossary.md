@@ -30,6 +30,13 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Operating Hours** là giờ hoạt động. **Service Area** là vùng phục vụ. **Business Date** là ngày kinh doanh theo mốc riêng của chi nhánh, vẫn giữ thời điểm giao dịch thực.
 - **Lifecycle Status** là trạng thái quản trị, **Operational Status** là tình trạng phục vụ hiện tại và **Channel Status** là trạng thái nhận đơn từng kênh.
 
+## Kho và cấp nguyên liệu
+
+- **Warehouse (kho)** theo dõi số lượng và biến động hàng tại địa điểm vật lý. **Storage Area (khu vực lưu trữ)** là phần tùy chọn bên trong kho. **Warehouse Manager (thủ kho)** quản lý các kho được giao.
+- **Kho tổng** cấp hàng cho các kho khác. **Kho chi nhánh** phục vụ chi nhánh. **Kho dùng chung** có một số dư cho nhiều đơn vị được cấp quyền.
+- **Yêu cầu cấp hàng** ghi nhận nhu cầu nguyên liệu. **Điều chuyển** chuyển hàng giữa các kho. **Đơn mua hàng** đặt hàng từ nhà cung cấp. **Tiêu hao** ghi nhận nguyên liệu dùng để chế biến.
+- **On-hand** là tồn thực tế. **Available** là tồn khả dụng. **Reserved** là hàng giữ trước. **In-transit** là hàng đã xuất chưa nhận. **Quarantine**, **Damaged** và **Expired** lần lượt là hàng chờ kiểm tra, hư hỏng và hết hạn.
+
 ## Người dùng và quyền
 - **User (người dùng)** là danh tính cá nhân trên hệ thống. **Membership** trong nhóm A là quan hệ tham gia doanh nghiệp. Thành viên chương trình khách hàng thân thiết thuộc M31.
 - **Platform Admin (quản trị viên nền tảng)** tạo doanh nghiệp và tài khoản Organization Admin. **Organization Admin (quản trị viên doanh nghiệp)** tạo tài khoản nhân viên và là vai trò duy nhất quản lý hồ sơ chủ thể trong doanh nghiệp.

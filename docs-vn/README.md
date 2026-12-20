@@ -1,5 +1,5 @@
 # F&B PRO — Bắt đầu từ đây
-**Tiếp tục tại A1-Q07 — Kho tổng và kho chi nhánh.** Xem quyết định A1-Q01 đến A1-Q06 trong [A.1](modules/A-organization-management/01-business-structure.md).
+**Tiếp tục tại A1-Q08 — Bếp trung tâm và đơn vị sản xuất.** Xem quyết định A1-Q01 đến A1-Q07 trong [A.1](modules/A-organization-management/01-business-structure.md).
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -42,8 +42,8 @@ mindmap
   - A1-Q04 Doanh nghiệp và thương hiệu — đã chốt
   - A1-Q05 Thương hiệu và chi nhánh — đã chốt
   - A1-Q06 Địa điểm vật lý và chi nhánh — đã chốt
-  - A1-Q07 Kho tổng và kho chi nhánh — tiếp theo
-  - A1-Q08 Bếp trung tâm và đơn vị sản xuất
+  - A1-Q07 Kho tổng và kho chi nhánh — đã chốt
+  - A1-Q08 Bếp trung tâm và đơn vị sản xuất — tiếp theo
   - A1-Q09 Nhượng quyền
   - A1-Q10 Đồng sở hữu và góp vốn
   - A1-Q11 Chuyển nhượng quyền sở hữu

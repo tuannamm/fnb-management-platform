@@ -292,7 +292,108 @@ Only never-used locations with no business data may be deleted. Otherwise resolv
 
 Proposed acceptance scenario — Allow deletion of an unused empty location. Reject deletion of a previously used location even after unlinking.
 
+### BR-59 · A1-Q07.1
+The organization manages warehouses and grants operating units access.
+
+Proposed acceptance scenario — Create a central warehouse without creating a sales branch.
+
+### BR-60 · A1-Q07.2
+Multiple central warehouses may serve different regions or operating needs.
+
+Proposed acceptance scenario — Set up separate northern and southern hubs.
+
+### BR-61 · A1-Q07.3
+A branch can use multiple peer warehouses. Operational settings determine the stock source.
+
+Proposed acceptance scenario — Configure separate kitchen and bar warehouses without requiring a default.
+
+### BR-62 · A1-Q07.4
+Authorized branches across brands within one organization can share a warehouse.
+
+Proposed acceptance scenario — A shared balance of 20 L counts once in the consolidated report.
+
+### BR-63 · A1-Q07.5
+Each physical warehouse belongs to one location. A location can contain multiple warehouses.
+
+Proposed acceptance scenario — Keep two warehouses at the same address distinct.
+
+### BR-64 · A1-Q07.6
+Storage areas within a warehouse are optional.
+
+Proposed acceptance scenario — Operate a small warehouse without defining shelves.
+
+### BR-65 · A1-Q07.7
+No. A branch may operate without inventory tracking. When enabled it may use dedicated or authorized shared warehouses.
+
+Proposed acceptance scenario — Create a branch without a warehouse and operate with tracking disabled.
+
+### BR-66 · A1-Q07.8
+A virtual branch may use its own warehouse, a shared warehouse or the fulfillment unit’s warehouse.
+
+Proposed acceptance scenario — Verify an online order can use the fulfilling store’s warehouse.
+
+### BR-67 · A1-Q07.9
+Each warehouse manages stock for only one legal entity at a time.
+
+Proposed acceptance scenario — Use separate warehouses for two entities at the same location.
+
+### BR-68 · A1-Q07.10
+Organization Admin and users with the corresponding warehouse management permission.
+
+Proposed acceptance scenario — Deny warehouse creation to a user with view access only.
+
+### BR-69 · A1-Q07.11
+A Warehouse Manager can manage multiple assigned warehouses.
+
+Proposed acceptance scenario — Assign two warehouses and deny management of a third unassigned warehouse.
+
+### BR-70 · A1-Q07.12
+Control access separately for each warehouse action.
+
+Proposed acceptance scenario — Allow a branch to request supplies without granting permission to issue stock from the hub.
+
+### BR-71 · A1-Q07.13
+No. All ingredients for a given dish must be deducted from one warehouse.
+
+Proposed acceptance scenario — Do not deduct coffee from W01 and milk from W03 for the same drink. Transfer the milk first if needed.
+
+### BR-72 · A1-Q07.14
+Default to the fulfillment branch. Allow alternative sourcing based on ingredients and actual operations, subject to the single-warehouse rule per dish.
+
+Proposed acceptance scenario — For a sale by M02 fulfilled by M01, record consumption once at the selected source.
+
+### BR-73 · A1-Q07.15
+Configure blocking, warnings or permission-controlled negative stock by warehouse and ingredient.
+
+Proposed acceptance scenario — Reject an unauthorized negative issue without drawing from another warehouse.
+
+### BR-74 · A1-Q07.16
+Reserve ingredients and finished goods according to the workflow.
+
+Proposed acceptance scenario — Reserve goods for a future bakery order and verify availability reflects the reservation.
+
+### BR-75 · A1-Q07.17
+Allow transfers among authorized warehouses within an organization, including peers, with separate controls across legal entities.
+
+Proposed acceptance scenario — Check both branch-to-hub returns and branch-to-branch transfers.
+
+### BR-76 · A1-Q07.18
+Support requests, configurable approval, dispatch, transit, partial receipt, discrepancy handling and completion.
+
+Proposed acceptance scenario — A request for 10 kg does not increase destination stock. After dispatch and receipt of 8 kg, add only 8 kg and track the remaining 2 kg.
+
+### BR-77 · A1-Q07.19
+Track on-hand, available, reserved, in-transit, quarantine, damaged and expired quantities.
+
+Proposed acceptance scenario — Exclude in-transit goods from destination availability before receipt.
+
+### BR-78 · A1-Q07.20
+Only warehouses without business data may be permanently deleted. Otherwise resolve balances, documents and links before archiving.
+
+Proposed acceptance scenario — Block permanent deletion of a previously used warehouse even when its balance is zero.
+
 ## 4. Open decisions and risks
+- A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
 - A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.
 - A1-Q09. Franchise proposals must respect exclusive use by the owning organization. Cross-organization use would require revisiting A1-Q04.2.

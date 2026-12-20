@@ -194,6 +194,9 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 ### M27. Tồn kho
 
+- [A1-Q07](modules/A-organization-management/01-business-structure.md) Quản lý tồn kho là tùy chọn theo chi nhánh. Doanh nghiệp quản lý kho tổng, kho chi nhánh và kho dùng chung. Mỗi kho vật lý thuộc một địa điểm và quản lý hàng của một chủ thể tại một thời điểm.
+- Chi nhánh yêu cầu kho tổng cấp nguyên liệu qua điều chuyển. Theo dõi phê duyệt, xuất, nhận từng phần và chênh lệch. Mỗi món trừ từ một kho, mặc định theo chi nhánh thực hiện. Xem BR-59 đến BR-78.
+
 - Nhiều kho mỗi chi nhánh, nhập, xuất, điều chuyển, kiểm kê, điều chỉnh, hủy và ghi nhận hao hụt.
 - Theo dõi lô, cảnh báo sắp hết hàng và hết hạn, thẻ kho, lịch sử biến động, tồn lý thuyết và thực tế.
 
@@ -376,5 +379,5 @@ Khách chọn món, đến lấy hoặc giao hàng và cách thanh toán trên w
 
 - Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
 - Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
-- A1-Q07. Kho tổng và kho chi nhánh liên kết với địa điểm và quyền sử dụng tồn kho thế nào?
+- A1-Q08. Bếp trung tâm và đơn vị sản xuất nhận nguyên liệu và cấp hàng cho chi nhánh thế nào?
 - Có thêm nhóm AI độc lập? Các ý tưởng gồm hỏi đáp dữ liệu bằng ngôn ngữ tự nhiên, dự báo doanh thu và nguyên liệu, đề xuất nhập hàng, phát hiện thất thoát, tối ưu menu, phân tích phản hồi, tạo menu từ ảnh hoặc PDF, nhận diện hóa đơn nhập hàng và trợ lý vận hành.

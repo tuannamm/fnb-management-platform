@@ -325,3 +325,102 @@ L01 là một hồ sơ dùng chung. Với M01, L01 và L02 ngang cấp. Chức n
 ### A1-Q06.14 — Khi nào được xóa vĩnh viễn địa điểm?
 
 **C.** Chỉ xóa vĩnh viễn địa điểm chưa từng sử dụng và chưa có dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ sau khi xử lý liên kết đang hoạt động.
+
+## A1-Q07 — Kho tổng và kho chi nhánh (đã chốt)
+
+Ví dụ cấp nguyên liệu nội bộ trong cùng một chủ thể. Chi nhánh đặt nguyên liệu từ kho tổng bằng yêu cầu điều chuyển. Yêu cầu này khác với đơn mua hàng của nhà cung cấp và nghiệp vụ trừ nguyên liệu khi làm món.
+
+```text
+ABC F&B
+├── W04 · Kho tổng (L02)
+│   ├── Cấp hàng cho W01
+│   └── Cấp hàng cho W02
+├── M01 · Chi nhánh 01
+│   └── W01 · Kho pha chế (L01)
+└── M02 · Chi nhánh 02
+    └── W02 · Kho pha chế (L03)
+```
+
+M01 yêu cầu 10 kg cà phê từ W04. Sau bước duyệt nếu có, W04 xuất 10 kg. W01 nhận 8 kg. Nếu còn đợt giao, 2 kg còn lại vẫn đang chuyển. Nếu bên giao đã giao xong, đưa 2 kg vào xử lý chênh lệch. Khi pha món từ W01, trừ nguyên liệu tại W01, không trừ lần nữa ở W04.
+
+Ví dụ trước đây trừ hai kho cho cùng một ly đã bị loại theo A1-Q07.13. Cấu hình nguồn tại A1-Q07.14 phải cho ra một kho duy nhất cho mỗi món. Các món khác nhau trong một đơn có thể dùng các kho khác nhau.
+
+### A1-Q07.1 — Kho thuộc cấp quản lý nào?
+
+**C.** Organization quản lý kho và cấp quyền sử dụng cho từng đơn vị.
+
+### A1-Q07.2 — Một doanh nghiệp có thể có bao nhiêu kho tổng?
+
+**B.** Cho phép nhiều kho tổng theo khu vực hoặc nhu cầu vận hành.
+
+### A1-Q07.3 — Một chi nhánh dùng được bao nhiêu kho?
+
+**C.** Chi nhánh có thể dùng nhiều kho ngang cấp. Nguồn trừ tồn do cấu hình nghiệp vụ xác định.
+
+### A1-Q07.4 — Nhiều chi nhánh có được dùng chung kho không?
+
+**C.** Các chi nhánh thuộc nhiều thương hiệu trong cùng doanh nghiệp có thể dùng chung kho theo quyền.
+
+### A1-Q07.5 — Kho vật lý liên kết với địa điểm thế nào?
+
+**A.** Mỗi kho vật lý thuộc một Location. Một Location có thể có nhiều kho.
+
+### A1-Q07.6 — Có quản lý khu vực lưu trữ trong kho không?
+
+**B.** Cho phép thiết lập khu vực lưu trữ tùy chọn trong kho.
+
+### A1-Q07.7 — Chi nhánh có bắt buộc có kho riêng không?
+
+**C.** Không. Chi nhánh có thể hoạt động mà không bật quản lý tồn kho. Khi bật, có thể dùng kho riêng hoặc kho chung theo quyền.
+
+### A1-Q07.8 — Chi nhánh trực tuyến dùng kho nào?
+
+**C.** Chi nhánh trực tuyến có thể dùng kho riêng, kho chung hoặc kho của đơn vị thực hiện.
+
+### A1-Q07.9 — Một kho có quản lý hàng cho nhiều chủ thể kinh doanh không?
+
+**A.** Mỗi kho chỉ quản lý hàng thuộc một chủ thể kinh doanh tại một thời điểm.
+
+### A1-Q07.10 — Ai được tạo và quản lý kho?
+
+**C.** Organization Admin và người được cấp quyền quản lý kho tương ứng.
+
+### A1-Q07.11 — Một thủ kho có thể quản lý nhiều kho không?
+
+**C.** Warehouse Manager có thể quản lý nhiều kho được phân công.
+
+### A1-Q07.12 — Phân quyền kho chi tiết đến đâu?
+
+**B.** Phân quyền riêng cho từng thao tác kho.
+
+### A1-Q07.13 — Một món có thể trừ nguyên liệu từ nhiều kho không?
+
+**A.** Không. Toàn bộ nguyên liệu của một món phải được trừ từ cùng một kho.
+
+### A1-Q07.14 — Khi nơi bán và nơi thực hiện khác nhau, dùng kho nào?
+
+**C.** Mặc định theo chi nhánh thực hiện. Cho phép cấu hình nguồn khác theo nguyên liệu và nghiệp vụ thực tế, tuân thủ nguyên tắc một món trừ từ một kho.
+
+### A1-Q07.15 — Xử lý thiếu nguyên liệu thế nào?
+
+**C.** Cấu hình chặn, cảnh báo hoặc cho phép tồn âm theo quyền, theo từng kho và nguyên liệu.
+
+### A1-Q07.16 — Có thể giữ trước những loại hàng nào?
+
+**C.** Cho giữ trước nguyên vật liệu và thành phẩm theo nghiệp vụ.
+
+### A1-Q07.17 — Hỗ trợ điều chuyển theo những hướng nào?
+
+**C.** Cho phép điều chuyển giữa các kho được cấp quyền cùng doanh nghiệp, kể cả kho ngang cấp. Áp dụng kiểm soát riêng khi khác chủ thể.
+
+### A1-Q07.18 — Kiểm soát điều chuyển kho thế nào?
+
+**C.** Hỗ trợ yêu cầu cấp hàng, phê duyệt theo cấu hình, xuất, vận chuyển, nhận từng phần, xử lý chênh lệch và hoàn tất.
+
+### A1-Q07.19 — Theo dõi những trạng thái tồn nào?
+
+**C.** Theo dõi tồn thực tế, khả dụng, giữ trước, đang chuyển, chờ kiểm tra, hư hỏng và hết hạn.
+
+### A1-Q07.20 — Khi nào được xóa kho?
+
+**C.** Chỉ xóa vĩnh viễn kho chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác phải xử lý tồn, chứng từ và liên kết trước khi lưu trữ.

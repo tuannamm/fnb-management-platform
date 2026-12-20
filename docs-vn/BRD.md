@@ -292,7 +292,108 @@ Chỉ xóa vĩnh viễn địa điểm chưa từng sử dụng và chưa có d�
 
 Nghiệm thu đề xuất — Cho xóa địa điểm trống chưa dùng. Chặn xóa địa điểm từng sử dụng dù đã gỡ liên kết.
 
+### BR-59 · A1-Q07.1
+Organization quản lý kho và cấp quyền sử dụng cho từng đơn vị.
+
+Nghiệm thu đề xuất — Tạo kho tổng mà không cần tạo chi nhánh bán hàng.
+
+### BR-60 · A1-Q07.2
+Cho phép nhiều kho tổng theo khu vực hoặc nhu cầu vận hành.
+
+Nghiệm thu đề xuất — Thiết lập hai kho tổng miền Bắc và miền Nam.
+
+### BR-61 · A1-Q07.3
+Chi nhánh có thể dùng nhiều kho ngang cấp. Nguồn trừ tồn do cấu hình nghiệp vụ xác định.
+
+Nghiệm thu đề xuất — Thiết lập kho bếp và kho quầy riêng mà không bắt buộc chọn kho mặc định.
+
+### BR-62 · A1-Q07.4
+Các chi nhánh thuộc nhiều thương hiệu trong cùng doanh nghiệp có thể dùng chung kho theo quyền.
+
+Nghiệm thu đề xuất — Báo cáo hợp nhất chỉ tính một lần số dư 20 lít dùng chung.
+
+### BR-63 · A1-Q07.5
+Mỗi kho vật lý thuộc một Location. Một Location có thể có nhiều kho.
+
+Nghiệm thu đề xuất — Tách riêng số tồn của hai kho tại cùng địa điểm.
+
+### BR-64 · A1-Q07.6
+Cho phép thiết lập khu vực lưu trữ tùy chọn trong kho.
+
+Nghiệm thu đề xuất — Vận hành kho nhỏ mà không cần khai báo kệ.
+
+### BR-65 · A1-Q07.7
+Không. Chi nhánh có thể hoạt động mà không bật quản lý tồn kho. Khi bật, có thể dùng kho riêng hoặc kho chung theo quyền.
+
+Nghiệm thu đề xuất — Tạo chi nhánh chưa có kho và vận hành khi tắt quản lý tồn.
+
+### BR-66 · A1-Q07.8
+Chi nhánh trực tuyến có thể dùng kho riêng, kho chung hoặc kho của đơn vị thực hiện.
+
+Nghiệm thu đề xuất — Kiểm tra đơn online có thể dùng kho của quán thực hiện.
+
+### BR-67 · A1-Q07.9
+Mỗi kho chỉ quản lý hàng thuộc một chủ thể kinh doanh tại một thời điểm.
+
+Nghiệm thu đề xuất — Dùng hai kho riêng cho hai chủ thể tại cùng địa điểm.
+
+### BR-68 · A1-Q07.10
+Organization Admin và người được cấp quyền quản lý kho tương ứng.
+
+Nghiệm thu đề xuất — Chặn người chỉ có quyền xem tạo kho.
+
+### BR-69 · A1-Q07.11
+Warehouse Manager có thể quản lý nhiều kho được phân công.
+
+Nghiệm thu đề xuất — Giao hai kho và chặn quản lý kho thứ ba chưa được giao.
+
+### BR-70 · A1-Q07.12
+Phân quyền riêng cho từng thao tác kho.
+
+Nghiệm thu đề xuất — Cho chi nhánh yêu cầu cấp hàng mà không cấp quyền xuất kho tổng.
+
+### BR-71 · A1-Q07.13
+Không. Toàn bộ nguyên liệu của một món phải được trừ từ cùng một kho.
+
+Nghiệm thu đề xuất — Không trừ cà phê ở W01 và sữa ở W03 cho cùng một ly. Nếu cần, điều chuyển sữa về W01 trước.
+
+### BR-72 · A1-Q07.14
+Mặc định theo chi nhánh thực hiện. Cho phép cấu hình nguồn khác theo nguyên liệu và nghiệp vụ thực tế, tuân thủ nguyên tắc một món trừ từ một kho.
+
+Nghiệm thu đề xuất — Với đơn M02 bán và M01 thực hiện, chỉ ghi nhận tiêu hao một lần ở nguồn đã chọn.
+
+### BR-73 · A1-Q07.15
+Cấu hình chặn, cảnh báo hoặc cho phép tồn âm theo quyền, theo từng kho và nguyên liệu.
+
+Nghiệm thu đề xuất — Chặn xuất âm khi không có quyền và không tự trừ kho khác.
+
+### BR-74 · A1-Q07.16
+Cho giữ trước nguyên vật liệu và thành phẩm theo nghiệp vụ.
+
+Nghiệm thu đề xuất — Giữ hàng cho đơn bánh hẹn trước và kiểm tra số khả dụng đã tính lượng giữ.
+
+### BR-75 · A1-Q07.17
+Cho phép điều chuyển giữa các kho được cấp quyền cùng doanh nghiệp, kể cả kho ngang cấp. Áp dụng kiểm soát riêng khi khác chủ thể.
+
+Nghiệm thu đề xuất — Kiểm tra trả hàng về kho tổng và chuyển ngang giữa hai kho chi nhánh.
+
+### BR-76 · A1-Q07.18
+Hỗ trợ yêu cầu cấp hàng, phê duyệt theo cấu hình, xuất, vận chuyển, nhận từng phần, xử lý chênh lệch và hoàn tất.
+
+Nghiệm thu đề xuất — Yêu cầu 10 kg chưa làm tăng tồn kho đích. Sau khi xuất và nhận 8 kg, chỉ cộng 8 kg, theo dõi 2 kg còn lại.
+
+### BR-77 · A1-Q07.19
+Theo dõi tồn thực tế, khả dụng, giữ trước, đang chuyển, chờ kiểm tra, hư hỏng và hết hạn.
+
+Nghiệm thu đề xuất — Không tính hàng đang chuyển vào số khả dụng ở kho đích trước khi nhận.
+
+### BR-78 · A1-Q07.20
+Chỉ xóa vĩnh viễn kho chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác phải xử lý tồn, chứng từ và liên kết trước khi lưu trữ.
+
+Nghiệm thu đề xuất — Chặn xóa vĩnh viễn kho từng có giao dịch dù tồn đã về 0.
+
 ## 4. Vấn đề còn mở và rủi ro
+- A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
 - A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
 - A1-Q09. Mô hình nhượng quyền cần tuân thủ quyền sử dụng độc quyền của doanh nghiệp sở hữu. Muốn cho doanh nghiệp khác sử dụng phải xem xét lại A1-Q04.2.

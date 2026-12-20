@@ -325,3 +325,102 @@ L01 is one shared record. M01 uses L01 and L02 as peers. Each link specifies its
 ### A1-Q06.14 — When may a location be permanently deleted?
 
 **C.** Only never-used locations with no business data may be deleted. Otherwise resolve active links before archiving.
+
+## A1-Q07 — Central and branch warehouses (confirmed)
+
+Example of internal replenishment within one legal entity. Branches request ingredients from central warehouses through stock transfers. A transfer request is separate from a supplier purchase order and from consumption during preparation.
+
+```text
+ABC F&B
+├── W04 · Central warehouse (L02)
+│   ├── Supplies W01
+│   └── Supplies W02
+├── M01 · Branch 01
+│   └── W01 · Bar stock (L01)
+└── M02 · Branch 02
+    └── W02 · Bar stock (L03)
+```
+
+M01 requests 10 kg of coffee from W04. After any required approval, W04 dispatches 10 kg. W01 receives 8 kg. The remaining 2 kg stay in transit if another delivery is expected, or enter discrepancy handling if delivery is complete. W01 supplies the ingredients for drinks prepared there. W04 does not record a second issue for those drinks.
+
+The earlier two-warehouse example for one drink was rejected under A1-Q07.13. Source configuration under A1-Q07.14 must resolve to one warehouse per dish. Different dishes in one order may use different warehouses.
+
+### A1-Q07.1 — Who manages warehouses?
+
+**C.** The organization manages warehouses and grants operating units access.
+
+### A1-Q07.2 — How many central warehouses can an organization have?
+
+**B.** Multiple central warehouses may serve different regions or operating needs.
+
+### A1-Q07.3 — How many warehouses may a branch use?
+
+**C.** A branch can use multiple peer warehouses. Operational settings determine the stock source.
+
+### A1-Q07.4 — Can branches share a warehouse?
+
+**C.** Authorized branches across brands within one organization can share a warehouse.
+
+### A1-Q07.5 — How does a physical warehouse relate to a location?
+
+**A.** Each physical warehouse belongs to one location. A location can contain multiple warehouses.
+
+### A1-Q07.6 — Are internal storage areas supported?
+
+**B.** Storage areas within a warehouse are optional.
+
+### A1-Q07.7 — Must every branch have its own warehouse?
+
+**C.** No. A branch may operate without inventory tracking. When enabled it may use dedicated or authorized shared warehouses.
+
+### A1-Q07.8 — How does a virtual branch source stock?
+
+**C.** A virtual branch may use its own warehouse, a shared warehouse or the fulfillment unit’s warehouse.
+
+### A1-Q07.9 — Can one warehouse hold stock for several legal entities?
+
+**A.** Each warehouse manages stock for only one legal entity at a time.
+
+### A1-Q07.10 — Who can create and manage warehouses?
+
+**C.** Organization Admin and users with the corresponding warehouse management permission.
+
+### A1-Q07.11 — Can a Warehouse Manager manage several warehouses?
+
+**C.** A Warehouse Manager can manage multiple assigned warehouses.
+
+### A1-Q07.12 — How granular are warehouse permissions?
+
+**B.** Control access separately for each warehouse action.
+
+### A1-Q07.13 — Can one dish consume ingredients from multiple warehouses?
+
+**A.** No. All ingredients for a given dish must be deducted from one warehouse.
+
+### A1-Q07.14 — Which warehouse is used when sales and fulfillment differ?
+
+**C.** Default to the fulfillment branch. Allow alternative sourcing based on ingredients and actual operations, subject to the single-warehouse rule per dish.
+
+### A1-Q07.15 — How are shortages handled?
+
+**C.** Configure blocking, warnings or permission-controlled negative stock by warehouse and ingredient.
+
+### A1-Q07.16 — What can be reserved?
+
+**C.** Reserve ingredients and finished goods according to the workflow.
+
+### A1-Q07.17 — Which transfer directions are supported?
+
+**C.** Allow transfers among authorized warehouses within an organization, including peers, with separate controls across legal entities.
+
+### A1-Q07.18 — How are transfers controlled?
+
+**C.** Support requests, configurable approval, dispatch, transit, partial receipt, discrepancy handling and completion.
+
+### A1-Q07.19 — Which stock states are supported?
+
+**C.** Track on-hand, available, reserved, in-transit, quarantine, damaged and expired quantities.
+
+### A1-Q07.20 — When can a warehouse be deleted?
+
+**C.** Only warehouses without business data may be permanently deleted. Otherwise resolve balances, documents and links before archiving.

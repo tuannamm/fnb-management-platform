@@ -30,6 +30,13 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - **Operating Hours** define availability. **Service Area** defines geographic coverage. **Business Date** groups activity by a branch cutoff while preserving transaction timestamps.
 - **Lifecycle Status** tracks administrative state, **Operational Status** tracks current service and **Channel Status** tracks each channel’s availability.
 
+## Warehouses and replenishment
+
+- **Warehouse** tracks quantities and movements at a physical location. A **storage area** is an optional subdivision. A **Warehouse Manager** manages assigned warehouses.
+- A **central warehouse** supplies other warehouses. A **branch warehouse** serves a branch. A **shared warehouse** has one balance accessible by multiple authorized units.
+- A **replenishment request** asks for supplies. A **stock transfer** moves stock between warehouses. A **purchase order** requests goods from a supplier. **Consumption** records ingredients used for preparation.
+- **On-hand** describes goods physically present. **Available** is usable stock. **Reserved** is held for a need. **In-transit** is dispatched but not yet received. **Quarantine**, **damaged** and **expired** distinguish pending inspection, damage and expiry.
+
 ## People and access
 - **User** is a person’s account. **Membership** here means the link between a user and an organization. Customer loyalty membership belongs to M31.
 - **Platform Admin** creates organizations and provisions Organization Admin accounts. **Organization Admin** creates staff accounts and exclusively manages the organization’s legal entity records.

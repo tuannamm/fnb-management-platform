@@ -194,6 +194,9 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 
 ### M27. Stock control
 
+- [A1-Q07](modules/A-organization-management/01-business-structure.md) Inventory tracking is optional per branch. The organization manages central, branch and shared warehouses. Each physical warehouse uses one location and manages goods for one legal entity at a time.
+- Branches request supplies from central warehouses via transfers. Track approvals, dispatch, partial receipts and discrepancies. Use one source warehouse per dish, defaulting to the fulfillment branch. See BR-59 through BR-78.
+
 - Multiple stores per branch, receipts, issues, transfers, counts, adjustments, disposal and losses.
 - Lot tracking, low stock and expiry alerts, stock cards, movement history and theoretical versus actual stock.
 
@@ -376,5 +379,5 @@ Start with M01–M05 as a proposed sequence. Each specification covers purpose, 
 
 - Should the platform include a chart of accounts, double-entry bookkeeping and formal financial statements? The proposal favors internal finance and accounting integrations.
 - Should HR extend to recruitment, advanced contracts, insurance and complex payroll? Prioritize staff, shifts, attendance, pay and F&B performance for discussion.
-- A1-Q07. How do central and branch warehouses relate to locations and inventory permissions?
+- A1-Q08. How do central kitchens and production units draw ingredients and supply branches?
 - Should AI form a separate group? Ideas include natural-language business queries, revenue and ingredient forecasts, purchasing suggestions, loss detection, menu optimization, feedback analysis, menu extraction from images or PDFs, purchase invoice recognition and an operations assistant.
