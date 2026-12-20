@@ -1327,11 +1327,6 @@ Verify requests, classify data, process within responsibility and retention rule
 
 Proposed acceptance scenario — After a rename, the original receipt retains the recorded name.
 
-### BR-310 · PA-Q01.1
-Use one business account and one sign-in to access authorized apps in the selected organization. Show only permitted apps in the launcher and enforce the same limits on direct links. Reevaluate access when switching organizations.
-
-Proposed acceptance scenario — Hà has HR access at A and only POS access at B. After switching to B, a saved HR link cannot open HR under B. BR-02 still governs staff account creation.
-
 ## 4. Open decisions and risks
 - A2-Q05/A2-Q07 · BR-273–BR-275. Define staff sign-in and handover for unattended kiosks and displays, and how peripherals without a login screen use the employee session. Service accounts remain for integrations.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.

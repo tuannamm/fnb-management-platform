@@ -1327,11 +1327,6 @@ Xác minh yêu cầu chỉnh sửa, tải xuống hoặc xóa, phân loại dữ
 
 Nghiệm thu đề xuất — Sau khi đổi tên, phiếu cũ vẫn giữ tên đã ghi nhận.
 
-### BR-310 · PA-Q01.1
-Dùng một tài khoản nghiệp vụ và một lần đăng nhập để mở các ứng dụng được phép trong doanh nghiệp đang chọn. Chỉ hiện ứng dụng được cấp quyền trên màn hình chọn ứng dụng và áp dụng cùng giới hạn khi truy cập bằng liên kết trực tiếp. Kiểm tra lại quyền khi chuyển doanh nghiệp.
-
-Nghiệm thu đề xuất — Hà có quyền nhân sự tại A và chỉ được dùng POS tại B. Khi chuyển sang B, liên kết nhân sự đã lưu không mở được ứng dụng nhân sự trong B. BR-02 vẫn áp dụng cho việc tạo tài khoản nhân viên.
-
 ## 4. Vấn đề còn mở và rủi ro
 - A2-Q05/A2-Q07 · BR-273–BR-275. Cần chốt cách nhân viên đăng nhập và bàn giao kiosk, màn hình không có người trực và cách thiết bị ngoại vi không có màn hình đăng nhập dùng phiên nhân viên. Tài khoản dịch vụ vẫn dành cho tích hợp.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
