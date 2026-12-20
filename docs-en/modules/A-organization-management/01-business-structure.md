@@ -123,7 +123,9 @@ Brand Admin (Minh)
 
 ### A1-Q04.2 — Who may own and use a brand?
 
-**A.** Exactly one organization owns the brand. Only that organization may use it.
+**A1-Q09.1 · C.** Exactly one organization owns each brand. Other organizations may use it only within the scope and term of a franchise grant.
+
+> Superseded decision — **A.** Exactly one organization owns the brand. Only that organization may use it.
 
 ### A1-Q04.3 — How are brands organized?
 
@@ -583,3 +585,151 @@ W02 · Cold store ─┘                     ├── CN01 · Sales
 ```
 
 A production order may use W01 and W02. A dish sold by CN01 still uses one source warehouse under A1-Q07.13. Inputs from other locations require a confirmed transfer receipt first.
+
+## A1-Q09 — Franchising
+
+### A1-Q09.1 — Which franchise model applies?
+
+**C.** Keep one original brand and grant other organizations scoped rights to use it.
+
+### A1-Q09.2 — Is franchising mandatory?
+
+**B.** Franchising is optional.
+
+### A1-Q09.3 — Can one organization be both franchisor and franchisee?
+
+**B.** Allow both roles by brand and agreement.
+
+### A1-Q09.4 — Can a franchisee work with multiple owners?
+
+**C.** Allow brands from multiple organizations.
+
+### A1-Q09.5 — Can company-operated and franchised branches coexist?
+
+**B.** Track the operating model per branch under the same brand.
+
+### A1-Q09.6 — May a franchisee grant further rights?
+
+**C.** Require express authorization and limit subfranchising by scope, term and depth within the original grant.
+
+### A1-Q09.7 — Is a franchise agreement required?
+
+**B.** Require a valid agreement before enabling franchise rights.
+
+### A1-Q09.8 — How many brands can an agreement cover?
+
+**C.** A framework agreement can have separate terms for each brand.
+
+### A1-Q09.9 — How many branches can an agreement cover?
+
+**C.** Allow one or more branches and additions during the term subject to configured conditions.
+
+### A1-Q09.10 — Which parties and records are tracked?
+
+**C.** Record each organization and its signing legal entity, representatives, attachments, versions and change history.
+
+### A1-Q09.11 — How is franchise scope limited?
+
+**C.** Configure brand, territory, branch count, business format, sales channel and term.
+
+### A1-Q09.12 — How is territorial exclusivity handled?
+
+**C.** Configure overlap warnings, blocking or exception approval according to the terms.
+
+### A1-Q09.13 — Who approves a new branch?
+
+**C.** Allow self-activation within scope or require approval according to the agreement. Always check limits.
+
+### A1-Q09.14 — Who runs daily operations?
+
+**C.** The franchisee runs operations. The franchisor may monitor or intervene only as specifically authorized.
+
+### A1-Q09.15 — Who manages staff?
+
+**C.** The franchisee creates and manages staff. The franchisor may be authorized to check training, certifications and compliance.
+
+### A1-Q09.16 — What can the brand owner control?
+
+**C.** Configure controls independently by operational area.
+
+### A1-Q09.17 — How do standards apply?
+
+**C.** Each standard can be mandatory, adjustable within limits, subject to approval, recommended or locally managed.
+
+### A1-Q09.18 — How are standards updated?
+
+**C.** Track versions, effective dates, scope, deployment confirmations and approved exceptions.
+
+### A1-Q09.19 — May a branch sell local products?
+
+**C.** The agreement can prohibit, permit or require approval of local products.
+
+### A1-Q09.20 — What can the franchisor access?
+
+**C.** Default to no sharing. Grant access by brand, branch, data type, action and time.
+
+### A1-Q09.21 — Can the franchisor see customer details?
+
+**C.** Reporting grants default to aggregates. Identifying data requires separate permission and applicable processing conditions.
+
+### A1-Q09.22 — Where do loyalty programs apply?
+
+**C.** Support local programs, brand-wide programs or both.
+
+### A1-Q09.23 — How are brand sales reported?
+
+**C.** Provide authorized separate and combined views for company-operated branches, franchises and the network without double counting.
+
+### A1-Q09.24 — Must franchisees source from the franchisor?
+
+**C.** Configure sourcing obligations by ingredient, ingredient group, product and agreement.
+
+### A1-Q09.25 — How are orders from another organization supplied?
+
+**C.** Support sales, consignment and other configured arrangements under established relationships. Track each party’s documents and inventory separately.
+
+### A1-Q09.26 — Can franchisees run their own warehouses and kitchens?
+
+**C.** Allow their own central warehouses and kitchens within brand standards and agreement scope.
+
+### A1-Q09.27 — How are franchise fees managed?
+
+**C.** Support multiple fee types, formulas and billing cycles.
+
+### A1-Q09.28 — How are balances reconciled?
+
+**C.** Support reconciliation periods, confirmation by both parties, adjustments, disputes, outstanding balances and payment history.
+
+### A1-Q09.29 — Which agreement states are supported?
+
+**C.** Support Draft, Pending Approval, Approved, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Rejected and Cancelled before activation.
+
+### A1-Q09.30 — How are terms changed or renewed?
+
+**C.** Support amendments, versions, renewals, effective dates and full history.
+
+### A1-Q09.31 — What can be suspended for a violation?
+
+**C.** Limit suspension to authorized branches, functions, brands or agreements.
+
+### A1-Q09.32 — What happens at expiry or termination?
+
+**C.** Revoke brand use, handle pending operations, preserve history and allow a switch to another authorized brand.
+
+### A1-Q09.33 — What data remains accessible after exit?
+
+**C.** Retain history per policy, revoke operational access and restrict lookups to reconciliation, review or outstanding obligations.
+
+#### Operating example
+
+```text
+A · Mây Group
+├── M01 · Mây Coffee (CN01, CN02)
+└── F01 · B may use M01 at CN03 and CN04
+
+B · An Phú
+├── CN03, CN04 · M01 under F01
+└── CN05 · B01, owned by B
+```
+
+B operates all three branches. F01 conveys no rights over CN05. Access to sales reports does not grant warehouse access or make B a co-owner of M01.

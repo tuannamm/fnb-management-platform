@@ -7,7 +7,7 @@ These are product terms. See [A.1](modules/A-organization-management/01-business
 - **Tenant** identifies the data isolation boundary. Each tenant corresponds to exactly one organization and vice versa (A1-Q02.1).
 - **Organization** is the business managed within that boundary. It may manage multiple legal entities.
 - **Legal Entity** identifies the party named on a transaction. This product label includes individual operators and household businesses and does not assert legal personality.
-- **Brand** is the identity guests recognize. Each brand belongs exclusively to one organization. Brands are independent peers. Every branch must belong to a brand (A1-Q04).
+- **Brand** is the identity guests recognize. Brands are peers. Each branch belongs to one brand at a time. Exactly one organization owns each brand. Other organizations may use it only within the scope and term of a franchise grant. (A1-Q04, A1-Q09)
 - **Branch** is an operating unit. **Location** is an independent physical site managed by the organization. Multiple branches can share it. A branch’s sites are peers (A1-Q06).
 - **Address** describes a location. Different locations can share an address. Internal handoff points are not managed separately.
 - **Branch–location link** defines the functions a branch uses at a site, such as preparation or pickup. Resource access is separate.
@@ -57,3 +57,9 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - A **production unit** is the team responsible for making goods. A **central kitchen** is a production unit serving other sites. The **location** identifies where production happens, the **warehouse** tracks stock and the **branch** handles sales.
 - **Production demand** describes a need. A **production order** specifies planned output. A **batch** records one run and its actual yield. An order for 100 L split into four runs of 25, 25, 25 and 23 L yields 98 L.
 - **Intermediate goods** such as sauce are inputs for further preparation. **Finished goods** such as packaged cookies are ready for sale.
+
+## Franchising
+
+- A **brand owner** controls the original brand. A **franchisor** grants rights to a **franchisee**. An authorized franchisee may become a **subfranchisor** within its grant without acquiring ownership.
+- A **franchise agreement** records the parties, signing entities, terms and scope. The **operator** runs the branch. Its responsible legal entity can differ from the signatory.
+- **Network sales** count each branch transaction once. **Royalties** are franchise fees calculated under agreed terms, distinct from platform charges.

@@ -36,7 +36,7 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M02. Brands
 
-- [A1-Q04](modules/A-organization-management/01-business-structure.md) An organization may own any number of independent brands for its exclusive use. Each branch requires a brand. A draft may have no branches.
+- [A1-Q04](modules/A-organization-management/01-business-structure.md) An organization may own any number of independent brands. Each branch requires a brand. A draft brand may have no branches. Exactly one organization owns each brand. Other organizations may use it only within the scope and term of a franchise grant.
 - Only Organization Admin can create brands after setup. Initial provisioning by Platform Admin follows A1-Q02.3. Support creation from scratch, copying, templates and data import. Brand Admin manages one or more assigned brands within the organization. Within one organization, brand data is separate by default. Sharing is configurable by data type.
 - Each brand can configure POS, management, staff, website and customer interfaces separately. Support version history, preview, scheduled activation and restoration of previous names and identities. Only a draft with no business data may be permanently deleted. All other brands may only be archived.
 
@@ -297,7 +297,7 @@ Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
 
 ### M44. Chains and franchises
 
-Franchise features are proposals pending A1-Q09. A1-Q04.2 excludes brand use by another organization.
+[A1-Q09](modules/A-organization-management/01-business-structure.md) Optional franchising uses the original brand and a valid agreement. Scope, branch activation, standards, data access, sourcing, fees and exit are governed separately. See BR-16 and BR-111 through BR-143.
 
 - Centrally manage brands, company-owned branches, franchisees and head office and branch permissions.
 - Synchronize menus, pricing and recipes. Manage branch exceptions, approvals, operating standards, consolidated reporting and franchise fees.

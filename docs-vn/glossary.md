@@ -7,7 +7,7 @@
 - **Tenant (không gian dữ liệu)** xác định phạm vi cô lập dữ liệu. Mỗi Tenant tương ứng một Organization và ngược lại (A1-Q02.1).
 - **Organization (doanh nghiệp hoặc tổ chức kinh doanh)** là đơn vị được quản trị trong phạm vi đó. Một Organization có thể quản lý nhiều Legal Entity.
 - **Legal Entity (chủ thể kinh doanh)** là bên đứng tên giao dịch. Trong sản phẩm, thuật ngữ này bao gồm cả cá nhân và hộ kinh doanh, không mặc định mọi chủ thể đều có tư cách pháp nhân.
-- **Brand (thương hiệu)** là tên và hình ảnh khách hàng nhận biết. Chỉ một doanh nghiệp sở hữu và sử dụng mỗi thương hiệu. Các thương hiệu độc lập, ngang cấp. Mọi chi nhánh phải thuộc một thương hiệu (A1-Q04).
+- **Thương hiệu** là nhận diện khách hàng biết đến. Các thương hiệu ngang cấp. Mỗi chi nhánh thuộc một thương hiệu tại một thời điểm. Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền. (A1-Q04, A1-Q09)
 - **Branch (chi nhánh)** là đơn vị vận hành. **Location (địa điểm)** là nơi vật lý độc lập do doanh nghiệp quản lý. Nhiều chi nhánh có thể dùng chung một địa điểm. Các địa điểm của một chi nhánh ngang cấp (A1-Q06).
 - **Address (địa chỉ)** mô tả địa điểm. Nhiều địa điểm có thể trùng địa chỉ. Không quản lý riêng điểm bàn giao bên trong.
 - **Liên kết chi nhánh – địa điểm** xác định các chức năng chi nhánh dùng tại đó, ví dụ chế biến hoặc nhận hàng. Quyền sử dụng tài nguyên được quản lý riêng.
@@ -57,3 +57,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Đơn vị sản xuất** là bộ phận chịu trách nhiệm làm ra sản phẩm. **Bếp trung tâm** là đơn vị sản xuất phục vụ các điểm khác. **Địa điểm** cho biết nơi sản xuất, **kho** theo dõi tồn và **chi nhánh** phụ trách bán hàng.
 - **Nhu cầu sản xuất** cho biết cần làm gì. **Lệnh sản xuất** xác định sản lượng dự kiến. **Mẻ sản xuất** ghi nhận từng lần làm và lượng thực thu. Lệnh 100 L chia thành bốn mẻ thu được 25, 25, 25 và 23 L thì tổng thực thu là 98 L.
 - **Bán thành phẩm** như sốt được dùng để chế biến tiếp. **Thành phẩm** như bánh quy đóng gói đã sẵn sàng để bán.
+
+## Nhượng quyền thương hiệu
+
+- **Chủ thương hiệu** quản lý thương hiệu gốc. **Bên nhượng quyền** cấp quyền cho **bên nhận quyền**. Bên nhận quyền được phép **nhượng quyền thứ cấp** trong giới hạn được cấp mà không trở thành chủ thương hiệu.
+- **Thỏa thuận nhượng quyền** ghi nhận các bên, chủ thể ký, điều khoản và phạm vi. **Đơn vị vận hành** quản lý chi nhánh. Chủ thể pháp lý phụ trách chi nhánh có thể khác chủ thể ký.
+- **Doanh số toàn mạng lưới** chỉ tính mỗi giao dịch một lần. **Royalty** là phí nhượng quyền tính theo thỏa thuận, tách biệt với phí nền tảng.

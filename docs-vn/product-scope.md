@@ -36,7 +36,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M02. Thương hiệu
 
-- [A1-Q04](modules/A-organization-management/01-business-structure.md) Một doanh nghiệp có thể sở hữu không giới hạn thương hiệu độc lập và chỉ doanh nghiệp đó được sử dụng. Mọi chi nhánh phải thuộc thương hiệu. Thương hiệu nháp có thể chưa có chi nhánh.
+- [A1-Q04](modules/A-organization-management/01-business-structure.md) Doanh nghiệp có thể sở hữu nhiều thương hiệu độc lập, không giới hạn số lượng. Mỗi chi nhánh phải có thương hiệu. Thương hiệu nháp có thể chưa có chi nhánh. Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền.
 - Sau khởi tạo, chỉ Organization Admin được tạo thương hiệu. Platform Admin có thể thiết lập thương hiệu đầu tiên khi khởi tạo theo A1-Q02.3. Hỗ trợ tạo mới, sao chép, dùng mẫu và nhập dữ liệu. Brand Admin quản lý một hoặc nhiều thương hiệu được phân công trong doanh nghiệp. Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
 - Mỗi thương hiệu được tùy biến riêng từng giao diện POS, quản trị, nhân viên, website và ứng dụng khách hàng. Cho phép đổi tên và nhận diện, lưu phiên bản, xem trước, hẹn lịch áp dụng và khôi phục phiên bản cũ. Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.
 
@@ -297,7 +297,7 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 
 ### M44. Chuỗi và nhượng quyền
 
-Các chức năng nhượng quyền là đề xuất chờ A1-Q09. A1-Q04.2 không cho phép doanh nghiệp khác sử dụng thương hiệu.
+[A1-Q09](modules/A-organization-management/01-business-structure.md) Nhượng quyền là tùy chọn, dùng thương hiệu gốc theo thỏa thuận hợp lệ. Quản lý riêng phạm vi, kích hoạt chi nhánh, tiêu chuẩn, quyền dữ liệu, cung ứng, phí và kết thúc thỏa thuận. Xem BR-16 và BR-111 đến BR-143.
 
 - Quản lý tập trung nhiều thương hiệu, chi nhánh trực thuộc, đối tác nhượng quyền và quyền của trụ sở và chi nhánh.
 - Đồng bộ menu, giá, công thức, ngoại lệ chi nhánh, phê duyệt thay đổi, theo dõi tiêu chuẩn vận hành, báo cáo hợp nhất và phí nhượng quyền.

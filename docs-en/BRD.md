@@ -78,9 +78,9 @@ An organization can own multiple brands without a business-level cap.
 Proposed acceptance scenario — Add a second brand without creating another organization.
 
 ### BR-16 · A1-Q04.2
-Exactly one organization owns the brand. Only that organization may use it.
+Exactly one organization owns each brand. Other organizations may use it only within the scope and term of a franchise grant. (A1-Q09.1)
 
-Proposed acceptance scenario — Reject use by another organization even when both have the same owner.
+Proposed acceptance scenario — Allow B to use M01 under F01 at CN03. Reject use outside F01 even with a common owner.
 
 ### BR-17 · A1-Q04.3
 Brands are independent peers. There is no parent brand, sub-brand or brand group.
@@ -552,12 +552,177 @@ Only drafts without business data may be deleted. Otherwise deactivate or archiv
 
 Proposed acceptance scenario — A unit with a recorded batch retains its history after archiving.
 
+### BR-111 · A1-Q09.1
+Keep one original brand and grant other organizations scoped rights to use it.
+
+Proposed acceptance scenario — B uses A’s M01 through F01 without copying M01.
+
+### BR-112 · A1-Q09.2
+Franchising is optional.
+
+Proposed acceptance scenario — A chain can operate only its own branches.
+
+### BR-113 · A1-Q09.3
+Allow both roles by brand and agreement.
+
+Proposed acceptance scenario — B licenses M01 from A and grants rights to B01.
+
+### BR-114 · A1-Q09.4
+Allow brands from multiple organizations.
+
+Proposed acceptance scenario — B can hold separate grants from A and C.
+
+### BR-115 · A1-Q09.5
+Track the operating model per branch under the same brand.
+
+Proposed acceptance scenario — M01 includes company-operated CN01 and franchised CN03.
+
+### BR-116 · A1-Q09.6
+Require express authorization and limit subfranchising by scope, term and depth within the original grant.
+
+Proposed acceptance scenario — Reject a downstream term extending beyond the original grant.
+
+### BR-117 · A1-Q09.7
+Require a valid agreement before enabling franchise rights.
+
+Proposed acceptance scenario — A draft grants no rights.
+
+### BR-118 · A1-Q09.8
+A framework agreement can have separate terms for each brand.
+
+Proposed acceptance scenario — Changing M01 terms leaves M02 unchanged.
+
+### BR-119 · A1-Q09.9
+Allow one or more branches and additions during the term subject to configured conditions.
+
+Proposed acceptance scenario — Allow a second branch under a two-branch limit.
+
+### BR-120 · A1-Q09.10
+Record each organization and its signing legal entity, representatives, attachments, versions and change history.
+
+Proposed acceptance scenario — Distinguish the signatory from the branch’s responsible entity.
+
+### BR-121 · A1-Q09.11
+Configure brand, territory, branch count, business format, sales channel and term.
+
+Proposed acceptance scenario — A physical-only grant excludes a virtual branch.
+
+### BR-122 · A1-Q09.12
+Configure overlap warnings, blocking or exception approval according to the terms.
+
+Proposed acceptance scenario — An overlap requiring approval cannot bypass review.
+
+### BR-123 · A1-Q09.13
+Allow self-activation within scope or require approval according to the agreement. Always check limits.
+
+Proposed acceptance scenario — Reject a third branch under a two-branch limit even with self-activation.
+
+### BR-124 · A1-Q09.14
+The franchisee runs operations. The franchisor may monitor or intervene only as specifically authorized.
+
+Proposed acceptance scenario — Report access alone cannot edit an order.
+
+### BR-125 · A1-Q09.15
+The franchisee creates and manages staff. The franchisor may be authorized to check training, certifications and compliance.
+
+Proposed acceptance scenario — Certification review alone cannot create staff accounts.
+
+### BR-126 · A1-Q09.16
+Configure controls independently by operational area.
+
+Proposed acceptance scenario — Enforce recipes while leaving shifts to the operator.
+
+### BR-127 · A1-Q09.17
+Each standard can be mandatory, adjustable within limits, subject to approval, recommended or locally managed.
+
+Proposed acceptance scenario — A price outside the permitted range goes through the configured exception process.
+
+### BR-128 · A1-Q09.18
+Track versions, effective dates, scope, deployment confirmations and approved exceptions.
+
+Proposed acceptance scenario — An exception for CN03 does not affect CN04.
+
+### BR-129 · A1-Q09.19
+The agreement can prohibit, permit or require approval of local products.
+
+Proposed acceptance scenario — An item requiring approval remains off sale until approved.
+
+### BR-130 · A1-Q09.20
+Default to no sharing. Grant access by brand, branch, data type, action and time.
+
+Proposed acceptance scenario — Access to CN03 and CN04 excludes CN05.
+
+### BR-131 · A1-Q09.21
+Reporting grants default to aggregates. Identifying data requires separate permission and applicable processing conditions.
+
+Proposed acceptance scenario — An aggregate report omits customer phone numbers.
+
+### BR-132 · A1-Q09.22
+Support local programs, brand-wide programs or both.
+
+Proposed acceptance scenario — Operate a local program alongside a network program.
+
+### BR-133 · A1-Q09.23
+Provide authorized separate and combined views for company-operated branches, franchises and the network without double counting.
+
+Proposed acceptance scenario — CN03 and CN04 contribute VND 12m and 8m once each, totaling VND 20m.
+
+### BR-134 · A1-Q09.24
+Configure sourcing obligations by ingredient, ingredient group, product and agreement.
+
+Proposed acceptance scenario — Require branded beans and permit local ice.
+
+### BR-135 · A1-Q09.25
+Support sales, consignment and other configured arrangements under established relationships. Track each party’s documents and inventory separately.
+
+Proposed acceptance scenario — Ordering 20 kg of coffee grants no direct issue rights at the supplier warehouse.
+
+### BR-136 · A1-Q09.26
+Allow their own central warehouses and kitchens within brand standards and agreement scope.
+
+Proposed acceptance scenario — A franchisee may prepare only authorized products for the brand.
+
+### BR-137 · A1-Q09.27
+Support multiple fee types, formulas and billing cycles.
+
+Proposed acceptance scenario — Configure a one-time fee alongside a recurring royalty.
+
+### BR-138 · A1-Q09.28
+Support reconciliation periods, confirmation by both parties, adjustments, disputes, outstanding balances and payment history.
+
+Proposed acceptance scenario — Trace a disputed amount through adjustment and payment.
+
+### BR-139 · A1-Q09.29
+Support Draft, Pending Approval, Approved, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Rejected and Cancelled before activation.
+
+Proposed acceptance scenario — Cancel a scheduled agreement before it takes effect.
+
+### BR-140 · A1-Q09.30
+Support amendments, versions, renewals, effective dates and full history.
+
+Proposed acceptance scenario — Retrieve the terms valid before renewal.
+
+### BR-141 · A1-Q09.31
+Limit suspension to authorized branches, functions, brands or agreements.
+
+Proposed acceptance scenario — Suspending CN03 alone leaves CN04 operational.
+
+### BR-142 · A1-Q09.32
+Revoke brand use, handle pending operations, preserve history and allow a switch to another authorized brand.
+
+Proposed acceptance scenario — Stop new M01 orders while handling prepaid orders under transition terms.
+
+### BR-143 · A1-Q09.33
+Retain history per policy, revoke operational access and restrict lookups to reconciliation, review or outstanding obligations.
+
+Proposed acceptance scenario — Retaining old sales does not restore partner access to live operations.
+
 ## 4. Open decisions and risks
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
 - A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.
-- A1-Q09. Franchise proposals must respect exclusive use by the owning organization. Cross-organization use would require revisiting A1-Q04.2.
+- M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
 - A1-Q12. Define who may authorize sharing, what may be shared and how access is revoked. Until then, keep data separate.

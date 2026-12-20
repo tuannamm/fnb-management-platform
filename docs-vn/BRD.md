@@ -78,9 +78,9 @@ Một doanh nghiệp có thể sở hữu nhiều thương hiệu, không giới
 Nghiệm thu đề xuất — Tạo thương hiệu thứ hai trong cùng doanh nghiệp.
 
 ### BR-16 · A1-Q04.2
-Mỗi thương hiệu thuộc đúng một doanh nghiệp. Chỉ doanh nghiệp đó được sử dụng thương hiệu.
+Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền. (A1-Q09.1)
 
-Nghiệm thu đề xuất — Từ chối doanh nghiệp khác sử dụng thương hiệu kể cả khi có chung chủ.
+Nghiệm thu đề xuất — Cho B dùng M01 theo F01 tại CN03. Từ chối sử dụng ngoài F01 dù hai bên có chung chủ sở hữu.
 
 ### BR-17 · A1-Q04.3
 Các thương hiệu độc lập, ngang cấp. Không tổ chức theo thương hiệu mẹ, thương hiệu con hay nhóm thương hiệu.
@@ -552,12 +552,177 @@ Chỉ xóa bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trườn
 
 Nghiệm thu đề xuất — Đơn vị đã có mẻ sản xuất vẫn giữ lịch sử sau khi lưu trữ.
 
+### BR-111 · A1-Q09.1
+Một thương hiệu gốc, cho phép cấp quyền sử dụng cho Organization khác.
+
+Nghiệm thu đề xuất — B sử dụng M01 của A qua F01 mà không sao chép M01.
+
+### BR-112 · A1-Q09.2
+Nhượng quyền hoàn toàn tùy chọn.
+
+Nghiệm thu đề xuất — Chuỗi có thể chỉ vận hành các chi nhánh của mình.
+
+### BR-113 · A1-Q09.3
+Một doanh nghiệp có thể vừa nhượng quyền vừa nhận quyền tùy theo thương hiệu và thỏa thuận.
+
+Nghiệm thu đề xuất — B nhận quyền M01 từ A và cấp quyền B01.
+
+### BR-114 · A1-Q09.4
+Nhiều thương hiệu từ nhiều doanh nghiệp khác nhau.
+
+Nghiệm thu đề xuất — B có thể nhận quyền riêng từ A và C.
+
+### BR-115 · A1-Q09.5
+Một thương hiệu có thể có cả chi nhánh tự vận hành và nhượng quyền. Ghi nhận hình thức vận hành từng chi nhánh.
+
+Nghiệm thu đề xuất — M01 có CN01 tự vận hành và CN03 nhượng quyền.
+
+### BR-116 · A1-Q09.6
+Chỉ cho nhượng quyền thứ cấp khi được cấp quyền rõ ràng, giới hạn phạm vi, thời gian và số cấp trong quyền gốc.
+
+Nghiệm thu đề xuất — Từ chối thời hạn cấp lại vượt quá quyền gốc.
+
+### BR-117 · A1-Q09.7
+Có, phải tồn tại thỏa thuận hợp lệ trước khi kích hoạt quyền nhượng quyền.
+
+Nghiệm thu đề xuất — Bản nháp chưa cấp quyền.
+
+### BR-118 · A1-Q09.8
+Một thỏa thuận khung có thể chứa nhiều nhóm điều khoản, mỗi nhóm quản lý một thương hiệu độc lập.
+
+Nghiệm thu đề xuất — Đổi điều khoản M01 không ảnh hưởng M02.
+
+### BR-119 · A1-Q09.9
+Một hoặc nhiều chi nhánh, cho phép bổ sung trong thời gian hiệu lực theo điều kiện đã cấu hình.
+
+Nghiệm thu đề xuất — Cho thêm chi nhánh thứ hai khi hạn mức là hai.
+
+### BR-120 · A1-Q09.10
+Lưu doanh nghiệp, chủ thể pháp lý ký kết của từng bên, người đại diện, hồ sơ đính kèm, phiên bản và lịch sử thay đổi.
+
+Nghiệm thu đề xuất — Phân biệt chủ thể ký với chủ thể phụ trách chi nhánh.
+
+### BR-121 · A1-Q09.11
+Cấu hình theo thương hiệu, địa lý, số lượng chi nhánh, loại hình kinh doanh, kênh bán và thời gian.
+
+Nghiệm thu đề xuất — Quyền chỉ mở cửa hàng vật lý không bao gồm chi nhánh ảo.
+
+### BR-122 · A1-Q09.12
+Cấu hình cảnh báo, chặn hoặc duyệt ngoại lệ khi phạm vi độc quyền chồng lấn theo điều khoản.
+
+Nghiệm thu đề xuất — Phạm vi chồng lấn cần duyệt không được bỏ qua bước xét duyệt.
+
+### BR-123 · A1-Q09.13
+Cấu hình theo thỏa thuận, cho phép tự kích hoạt trong phạm vi hoặc yêu cầu phê duyệt. Luôn kiểm tra giới hạn.
+
+Nghiệm thu đề xuất — Chặn chi nhánh thứ ba khi hạn mức là hai dù được tự kích hoạt.
+
+### BR-124 · A1-Q09.14
+Bên nhận quyền quản lý chính, bên nhượng quyền có các quyền giám sát hoặc can thiệp được cấp cụ thể.
+
+Nghiệm thu đề xuất — Quyền xem báo cáo không cho phép sửa đơn.
+
+### BR-125 · A1-Q09.15
+Bên nhận quyền tạo và quản lý, bên nhượng quyền có thể được cấp quyền kiểm tra đào tạo, chứng nhận và tuân thủ.
+
+Nghiệm thu đề xuất — Quyền kiểm tra chứng nhận không cho phép tạo tài khoản nhân viên.
+
+### BR-126 · A1-Q09.16
+Cấu hình quyền kiểm soát độc lập cho từng nhóm nghiệp vụ.
+
+Nghiệm thu đề xuất — Bắt buộc tuân thủ công thức nhưng để đơn vị vận hành xếp ca.
+
+### BR-127 · A1-Q09.17
+Mỗi tiêu chuẩn có chính sách riêng gồm bắt buộc, điều chỉnh trong giới hạn, yêu cầu phê duyệt, khuyến nghị hoặc tự quản lý.
+
+Nghiệm thu đề xuất — Giá ngoài khoảng cho phép đi qua quy trình ngoại lệ đã cấu hình.
+
+### BR-128 · A1-Q09.18
+Hỗ trợ phiên bản, ngày hiệu lực, phạm vi áp dụng, xác nhận triển khai và ngoại lệ được duyệt.
+
+Nghiệm thu đề xuất — Ngoại lệ của CN03 không áp dụng cho CN04.
+
+### BR-129 · A1-Q09.19
+Thỏa thuận có thể cấm, cho phép hoặc yêu cầu duyệt sản phẩm riêng.
+
+Nghiệm thu đề xuất — Món cần duyệt chưa được bán trước khi phê duyệt.
+
+### BR-130 · A1-Q09.20
+Mặc định không chia sẻ. Cấp quyền chi tiết theo thương hiệu, chi nhánh, loại dữ liệu, hành động và thời gian.
+
+Nghiệm thu đề xuất — Quyền trên CN03 và CN04 không bao gồm CN05.
+
+### BR-131 · A1-Q09.21
+Mặc định chỉ xem dữ liệu tổng hợp khi được cấp quyền báo cáo. Truy cập thông tin định danh cần phạm vi cho phép riêng và đáp ứng điều kiện xử lý dữ liệu áp dụng.
+
+Nghiệm thu đề xuất — Báo cáo tổng hợp không hiển thị số điện thoại khách.
+
+### BR-132 · A1-Q09.22
+Hỗ trợ chương trình riêng, chương trình toàn thương hiệu và kết hợp cả hai.
+
+Nghiệm thu đề xuất — Vận hành chương trình riêng song song với chương trình toàn thương hiệu.
+
+### BR-133 · A1-Q09.23
+Cho phép xem riêng và tổng hợp các chi nhánh tự vận hành, nhượng quyền và toàn mạng lưới theo quyền truy cập, tránh tính trùng.
+
+Nghiệm thu đề xuất — CN03 và CN04 đóng góp 12 và 8 triệu đồng, tổng 20 triệu đồng, mỗi khoản chỉ tính một lần.
+
+### BR-134 · A1-Q09.24
+Cấu hình nghĩa vụ nhập hàng theo nguyên liệu, nhóm nguyên liệu, sản phẩm và thỏa thuận.
+
+Nghiệm thu đề xuất — Bắt buộc dùng hạt cà phê chỉ định và cho mua đá tại địa phương.
+
+### BR-135 · A1-Q09.25
+Hỗ trợ nhiều hình thức cung ứng theo quan hệ được thiết lập, gồm mua bán, ký gửi hoặc hình thức được cấu hình phù hợp. Theo dõi riêng chứng từ và tồn kho của từng bên.
+
+Nghiệm thu đề xuất — Đặt 20 kg cà phê không cấp quyền tự xuất kho của bên cung ứng.
+
+### BR-136 · A1-Q09.26
+Bên nhận quyền có thể tổ chức kho tổng và bếp trung tâm riêng trong phạm vi tiêu chuẩn thương hiệu và thỏa thuận.
+
+Nghiệm thu đề xuất — Bên nhận quyền chỉ được chế biến các sản phẩm được phép cho thương hiệu.
+
+### BR-137 · A1-Q09.27
+Hỗ trợ nhiều loại phí, công thức và chu kỳ tính phí.
+
+Nghiệm thu đề xuất — Cấu hình phí ban đầu cùng phí định kỳ theo doanh thu.
+
+### BR-138 · A1-Q09.28
+Hỗ trợ kỳ đối soát, xác nhận hai bên, điều chỉnh, khiếu nại, công nợ và lịch sử thanh toán.
+
+Nghiệm thu đề xuất — Truy vết khoản khiếu nại qua điều chỉnh và thanh toán.
+
+### BR-139 · A1-Q09.29
+Hỗ trợ bản nháp, chờ phê duyệt, đã phê duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt trước hạn, bị từ chối và đã hủy trước hiệu lực.
+
+Nghiệm thu đề xuất — Hủy thỏa thuận đã lên lịch trước ngày hiệu lực.
+
+### BR-140 · A1-Q09.30
+Hỗ trợ phụ lục, phiên bản, gia hạn, ngày hiệu lực và lưu lịch sử đầy đủ.
+
+Nghiệm thu đề xuất — Tra cứu điều khoản có hiệu lực trước khi gia hạn.
+
+### BR-141 · A1-Q09.31
+Cho phép đình chỉ theo chi nhánh, chức năng, thương hiệu hoặc thỏa thuận tùy phạm vi được phép.
+
+Nghiệm thu đề xuất — Chỉ đình chỉ CN03 thì CN04 vẫn hoạt động.
+
+### BR-142 · A1-Q09.32
+Thu hồi quyền sử dụng thương hiệu, xử lý các nghiệp vụ còn tồn đọng, bảo toàn lịch sử và cho phép chuyển sang thương hiệu hợp lệ khác.
+
+Nghiệm thu đề xuất — Dừng đơn mới dưới M01 và xử lý đơn trả trước theo điều khoản chuyển tiếp.
+
+### BR-143 · A1-Q09.33
+Giữ lịch sử theo chính sách lưu trữ, thu hồi quyền truy cập vận hành và giới hạn quyền tra cứu phục vụ đối soát, kiểm tra hoặc nghĩa vụ còn tồn tại.
+
+Nghiệm thu đề xuất — Giữ lịch sử bán hàng không khôi phục quyền vận hành của đối tác.
+
 ## 4. Vấn đề còn mở và rủi ro
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
 - A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
-- A1-Q09. Mô hình nhượng quyền cần tuân thủ quyền sử dụng độc quyền của doanh nghiệp sở hữu. Muốn cho doanh nghiệp khác sử dụng phải xem xét lại A1-Q04.2.
+- M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.
 - A1-Q12. Cần xác định ai được duyệt chia sẻ, phạm vi dữ liệu và cách thu hồi quyền. Trong lúc chưa chốt, dữ liệu vẫn tách biệt.

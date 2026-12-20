@@ -123,7 +123,9 @@ Brand Admin (Minh)
 
 ### A1-Q04.2 — Ai được sở hữu và sử dụng thương hiệu?
 
-**A.** Mỗi thương hiệu thuộc đúng một doanh nghiệp. Chỉ doanh nghiệp đó được sử dụng thương hiệu.
+**A1-Q09.1 · C.** Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền.
+
+> Quyết định cũ đã được thay thế — **A.** Mỗi thương hiệu thuộc đúng một doanh nghiệp. Chỉ doanh nghiệp đó được sử dụng thương hiệu.
 
 ### A1-Q04.3 — Các thương hiệu được tổ chức thế nào?
 
@@ -583,3 +585,151 @@ W02 · Kho lạnh ─┘                        ├── CN01 · Bán hàng
 ```
 
 Một lệnh sản xuất có thể lấy từ W01 và W02. Mỗi món bán tại CN01 vẫn trừ từ một kho theo A1-Q07.13. Nguyên liệu từ địa điểm khác phải được điều chuyển và xác nhận nhận hàng trước khi sử dụng.
+
+## A1-Q09 — Nhượng quyền thương hiệu
+
+### A1-Q09.1 — Hệ thống sử dụng mô hình nhượng quyền nào?
+
+**C.** Một thương hiệu gốc, cho phép cấp quyền sử dụng cho Organization khác.
+
+### A1-Q09.2 — Có bắt buộc mọi doanh nghiệp sử dụng chức năng nhượng quyền không?
+
+**B.** Nhượng quyền hoàn toàn tùy chọn.
+
+### A1-Q09.3 — Một doanh nghiệp có thể đồng thời là bên nhượng quyền và bên nhận quyền không?
+
+**B.** Một doanh nghiệp có thể vừa nhượng quyền vừa nhận quyền tùy theo thương hiệu và thỏa thuận.
+
+### A1-Q09.4 — Một doanh nghiệp có thể nhận nhượng quyền từ nhiều chủ thương hiệu không?
+
+**C.** Nhiều thương hiệu từ nhiều doanh nghiệp khác nhau.
+
+### A1-Q09.5 — Một thương hiệu có thể đồng thời có chi nhánh tự vận hành và chi nhánh nhượng quyền không?
+
+**B.** Một thương hiệu có thể có cả chi nhánh tự vận hành và nhượng quyền. Ghi nhận hình thức vận hành từng chi nhánh.
+
+### A1-Q09.6 — Có hỗ trợ nhượng quyền thứ cấp không?
+
+**C.** Chỉ cho nhượng quyền thứ cấp khi được cấp quyền rõ ràng, giới hạn phạm vi, thời gian và số cấp trong quyền gốc.
+
+### A1-Q09.7 — Có bắt buộc tạo Franchise Agreement trên hệ thống không?
+
+**B.** Có, phải tồn tại thỏa thuận hợp lệ trước khi kích hoạt quyền nhượng quyền.
+
+### A1-Q09.8 — Một thỏa thuận có thể bao gồm bao nhiêu thương hiệu?
+
+**C.** Một thỏa thuận khung có thể chứa nhiều nhóm điều khoản, mỗi nhóm quản lý một thương hiệu độc lập.
+
+### A1-Q09.9 — Một thỏa thuận có thể áp dụng cho bao nhiêu chi nhánh?
+
+**C.** Một hoặc nhiều chi nhánh, cho phép bổ sung trong thời gian hiệu lực theo điều kiện đã cấu hình.
+
+### A1-Q09.10 — Có quản lý chủ thể pháp lý tham gia thỏa thuận không?
+
+**C.** Lưu doanh nghiệp, chủ thể pháp lý ký kết của từng bên, người đại diện, hồ sơ đính kèm, phiên bản và lịch sử thay đổi.
+
+### A1-Q09.11 — Có giới hạn phạm vi nhượng quyền không?
+
+**C.** Cấu hình theo thương hiệu, địa lý, số lượng chi nhánh, loại hình kinh doanh, kênh bán và thời gian.
+
+### A1-Q09.12 — Có hỗ trợ nhượng quyền độc quyền theo khu vực không?
+
+**C.** Cấu hình cảnh báo, chặn hoặc duyệt ngoại lệ khi phạm vi độc quyền chồng lấn theo điều khoản.
+
+### A1-Q09.13 — Khi mở chi nhánh nhượng quyền mới, ai có quyền phê duyệt?
+
+**C.** Cấu hình theo thỏa thuận, cho phép tự kích hoạt trong phạm vi hoặc yêu cầu phê duyệt. Luôn kiểm tra giới hạn.
+
+### A1-Q09.14 — Ai quản lý hoạt động hằng ngày của chi nhánh nhượng quyền?
+
+**C.** Bên nhận quyền quản lý chính, bên nhượng quyền có các quyền giám sát hoặc can thiệp được cấp cụ thể.
+
+### A1-Q09.15 — Ai quản lý nhân viên của chi nhánh nhượng quyền?
+
+**C.** Bên nhận quyền tạo và quản lý, bên nhượng quyền có thể được cấp quyền kiểm tra đào tạo, chứng nhận và tuân thủ.
+
+### A1-Q09.16 — Chủ thương hiệu được kiểm soát những nội dung nào?
+
+**C.** Cấu hình quyền kiểm soát độc lập cho từng nhóm nghiệp vụ.
+
+### A1-Q09.17 — Các tiêu chuẩn của thương hiệu được áp dụng thế nào?
+
+**C.** Mỗi tiêu chuẩn có chính sách riêng gồm bắt buộc, điều chỉnh trong giới hạn, yêu cầu phê duyệt, khuyến nghị hoặc tự quản lý.
+
+### A1-Q09.18 — Khi chủ thương hiệu cập nhật tiêu chuẩn, hệ thống đồng bộ thế nào?
+
+**C.** Hỗ trợ phiên bản, ngày hiệu lực, phạm vi áp dụng, xác nhận triển khai và ngoại lệ được duyệt.
+
+### A1-Q09.19 — Chi nhánh nhượng quyền có được bán sản phẩm riêng không?
+
+**C.** Thỏa thuận có thể cấm, cho phép hoặc yêu cầu duyệt sản phẩm riêng.
+
+### A1-Q09.20 — Bên nhượng quyền được xem dữ liệu nào của bên nhận quyền?
+
+**C.** Mặc định không chia sẻ. Cấp quyền chi tiết theo thương hiệu, chi nhánh, loại dữ liệu, hành động và thời gian.
+
+### A1-Q09.21 — Bên nhượng quyền có được xem thông tin chi tiết khách hàng không?
+
+**C.** Mặc định chỉ xem dữ liệu tổng hợp khi được cấp quyền báo cáo. Truy cập thông tin định danh cần phạm vi cho phép riêng và đáp ứng điều kiện xử lý dữ liệu áp dụng.
+
+### A1-Q09.22 — Chương trình thành viên được quản lý ở cấp nào?
+
+**C.** Hỗ trợ chương trình riêng, chương trình toàn thương hiệu và kết hợp cả hai.
+
+### A1-Q09.23 — Báo cáo doanh thu toàn thương hiệu được tổng hợp thế nào?
+
+**C.** Cho phép xem riêng và tổng hợp các chi nhánh tự vận hành, nhượng quyền và toàn mạng lưới theo quyền truy cập, tránh tính trùng.
+
+### A1-Q09.24 — Bên nhận quyền có bắt buộc nhập nguyên liệu từ bên nhượng quyền không?
+
+**C.** Cấu hình nghĩa vụ nhập hàng theo nguyên liệu, nhóm nguyên liệu, sản phẩm và thỏa thuận.
+
+### A1-Q09.25 — Khi chi nhánh nhượng quyền đặt hàng từ kho của doanh nghiệp khác, hệ thống xử lý thế nào?
+
+**C.** Hỗ trợ nhiều hình thức cung ứng theo quan hệ được thiết lập, gồm mua bán, ký gửi hoặc hình thức được cấu hình phù hợp. Theo dõi riêng chứng từ và tồn kho của từng bên.
+
+### A1-Q09.26 — Bên nhận quyền có thể tự tổ chức kho tổng và bếp trung tâm riêng không?
+
+**C.** Bên nhận quyền có thể tổ chức kho tổng và bếp trung tâm riêng trong phạm vi tiêu chuẩn thương hiệu và thỏa thuận.
+
+### A1-Q09.27 — Hệ thống có quản lý phí nhượng quyền không?
+
+**C.** Hỗ trợ nhiều loại phí, công thức và chu kỳ tính phí.
+
+### A1-Q09.28 — Có quản lý đối soát và công nợ nhượng quyền không?
+
+**C.** Hỗ trợ kỳ đối soát, xác nhận hai bên, điều chỉnh, khiếu nại, công nợ và lịch sử thanh toán.
+
+### A1-Q09.29 — Thỏa thuận nhượng quyền có những trạng thái nào?
+
+**C.** Hỗ trợ bản nháp, chờ phê duyệt, đã phê duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt trước hạn, bị từ chối và đã hủy trước hiệu lực.
+
+### A1-Q09.30 — Có quản lý gia hạn và thay đổi điều khoản không?
+
+**C.** Hỗ trợ phụ lục, phiên bản, gia hạn, ngày hiệu lực và lưu lịch sử đầy đủ.
+
+### A1-Q09.31 — Khi phát sinh vi phạm tại một chi nhánh, phạm vi đình chỉ được xác định thế nào?
+
+**C.** Cho phép đình chỉ theo chi nhánh, chức năng, thương hiệu hoặc thỏa thuận tùy phạm vi được phép.
+
+### A1-Q09.32 — Khi thỏa thuận hết hiệu lực hoặc chấm dứt, chi nhánh được xử lý thế nào?
+
+**C.** Thu hồi quyền sử dụng thương hiệu, xử lý các nghiệp vụ còn tồn đọng, bảo toàn lịch sử và cho phép chuyển sang thương hiệu hợp lệ khác.
+
+### A1-Q09.33 — Dữ liệu sau khi kết thúc nhượng quyền được xử lý thế nào?
+
+**C.** Giữ lịch sử theo chính sách lưu trữ, thu hồi quyền truy cập vận hành và giới hạn quyền tra cứu phục vụ đối soát, kiểm tra hoặc nghĩa vụ còn tồn tại.
+
+#### Ví dụ vận hành
+
+```text
+A · Mây Group
+├── M01 · Mây Coffee (CN01, CN02)
+└── F01 · B được dùng M01 tại CN03 và CN04
+
+B · An Phú
+├── CN03, CN04 · M01 theo F01
+└── CN05 · B01 thuộc B
+```
+
+B vận hành cả ba chi nhánh. F01 không cấp quyền trên CN05. Quyền xem báo cáo bán hàng không cấp quyền truy cập kho hay biến B thành đồng sở hữu M01.
