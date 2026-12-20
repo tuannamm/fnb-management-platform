@@ -87,4 +87,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Người dùng** là cá nhân. **Tài khoản nghiệp vụ** có mã cố định. **Định danh đăng nhập** như email đã xác minh có thể thay đổi. Số liên hệ không tự cấp quyền đăng nhập hay khôi phục.
 - **Liên kết doanh nghiệp** nối tài khoản với một doanh nghiệp. **Hồ sơ nhân viên** lưu lịch sử làm việc tại đó. **Vai trò** cấp quyền theo phạm vi. Nhà đầu tư có thể có liên kết mà không phải nhân viên. Nhân viên có thể có hồ sơ khi chưa có tài khoản.
 - **Hồ sơ khách hàng** chứa dữ liệu theo thương hiệu hoặc chương trình. **Tư cách thành viên tích điểm** quản lý quyền lợi khách độc lập với quyền làm việc.
-- **Định danh thiết bị** nhận diện máy. **Tài khoản dịch vụ** nhận diện tích hợp. Từng nhân viên vẫn được nhận diện riêng khi dùng chung máy.
+- **Đăng ký thiết bị** giúp quản lý máy. Thiết bị dùng tài khoản đăng nhập riêng của từng nhân viên. **Tài khoản dịch vụ** dùng cho tích hợp.
+
+## A2-Q02 — Hồ sơ người dùng
+
+- **Personal Profile** là hồ sơ cá nhân của chủ tài khoản. **Membership Profile** mô tả người đó tại từng doanh nghiệp, kể cả người không phải nhân viên. **Employee Profile** quản lý quan hệ lao động. **Customer Profile** thuộc phạm vi thương hiệu hoặc chương trình.
+- **Username** duy nhất toàn nền tảng. **Mã nhân viên** theo doanh nghiệp. Tên hiển thị có thể trùng. Ngoài số điện thoại cá nhân bắt buộc, có thể thêm số khác. Liên hệ, đăng nhập và khôi phục là các mục đích riêng.

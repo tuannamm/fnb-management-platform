@@ -1130,16 +1130,16 @@ Mã định danh duy nhất do hệ thống sinh ra, không thay đổi trong su
 Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài.
 
 ### BR-252 · A2-Q01.9
-Không bắt buộc nếu người dùng có phương thức đăng nhập và khôi phục phù hợp khác.
+Mọi người dùng nghiệp vụ phải có số điện thoại cá nhân.
 
 ### BR-253 · A2-Q01.10
-Cho phép nhiều email và số điện thoại, phân biệt thông tin chính, phụ, trạng thái xác minh và mục đích sử dụng.
+Mỗi tài khoản được có nhiều email và số điện thoại, phân biệt chính, phụ, trạng thái xác minh và mục đích sử dụng.
 
 ### BR-254 · A2-Q01.11
 Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm.
 
 ### BR-255 · A2-Q01.12
-Hỗ trợ cả username toàn nền tảng và username nội bộ theo Organization, phân biệt rõ phạm vi đăng nhập.
+Username phải duy nhất trên toàn nền tảng. Mã nhân viên vẫn theo phạm vi doanh nghiệp tại BR-256.
 
 ### BR-256 · A2-Q01.13
 Cho phép sử dụng trong phạm vi doanh nghiệp khi được cấu hình, kết hợp phương thức xác thực phù hợp.
@@ -1204,14 +1204,131 @@ Tách tài khoản quản trị Platform đặc quyền khỏi tài khoản nghi
 Không cho phép sử dụng chung tài khoản cá nhân. Hỗ trợ thiết bị dùng chung với định danh nhân viên riêng.
 
 ### BR-274 · A2-Q01.31
-Có, thiết bị có định danh riêng, phạm vi hoạt động và trạng thái độc lập với tài khoản người dùng.
+Không cấp tài khoản đăng nhập riêng cho thiết bị. Mọi thiết bị phải đăng nhập bằng tài khoản nhân viên.
 
 ### BR-275 · A2-Q01.32
 Có, hỗ trợ Service Account dành cho hệ thống, ứng dụng và đối tác tích hợp, quản lý quyền và vòng đời riêng.
 
 Nghiệm thu đề xuất — Hai thu ngân dùng chung máy POS. Truy từng lần hoàn tiền về đúng người thao tác.
 
+### BR-276 · A2-Q02.1
+Hồ sơ cá nhân toàn nền tảng kết hợp hồ sơ theo từng doanh nghiệp, hồ sơ nhân sự và hồ sơ khách hàng độc lập.
+
+### BR-277 · A2-Q02.2
+Mỗi liên kết doanh nghiệp có một hồ sơ hiển thị riêng (Membership Profile), kể cả với người không phải nhân viên.
+
+### BR-278 · A2-Q02.3
+Hỗ trợ thông tin cơ bản, cá nhân, liên hệ, địa chỉ, bản địa hóa, tùy chọn, quyền riêng tư và trạng thái xác minh. Phân biệt trường bắt buộc, tùy chọn và nhạy cảm.
+
+### BR-279 · A2-Q02.4
+Yêu cầu tên hiển thị, số điện thoại cá nhân bắt buộc theo BR-252 và chỉ những thông tin khác cần thiết để đăng nhập, xác thực và khôi phục tài khoản.
+
+### BR-280 · A2-Q02.5
+Có, phân biệt mức độ hoàn thiện theo từng mục đích sử dụng và yêu cầu nghiệp vụ.
+
+Nghiệm thu đề xuất — Thiếu số điện thoại cá nhân thì chưa kích hoạt. Thiếu thông tin nhận lương không tự chặn bán hàng.
+
+### BR-281 · A2-Q02.6
+Phân biệt họ tên, tên thường dùng, tên nội bộ, tên trên hồ sơ lao động, tên phục vụ khách và tên khách hàng theo phạm vi. Username dùng để đăng nhập.
+
+### BR-282 · A2-Q02.7
+Hỗ trợ họ tên đầy đủ và các thành phần tên tùy chọn, cho phép hiển thị theo ngôn ngữ và nhu cầu sử dụng.
+
+### BR-283 · A2-Q02.8
+Cho phép trùng tên, cảnh báo khi cần và sử dụng thêm mã nhân viên hoặc thông tin phân biệt phù hợp.
+
+### BR-284 · A2-Q02.9
+Có, phân biệt ảnh cá nhân, ảnh làm việc và ảnh hiển thị công khai.
+
+### BR-285 · A2-Q02.10
+Doanh nghiệp cấu hình chính sách đối với tên và ảnh sử dụng trong phạm vi của mình, cho phép tự chỉnh sửa, yêu cầu duyệt hoặc chỉ quản trị viên được sửa.
+
+### BR-286 · A2-Q02.11
+Hỗ trợ ảnh mặc định, chữ viết tắt, biểu tượng vai trò hoặc cấu hình nhận diện của doanh nghiệp. Không lấy ảnh ngoài phạm vi được phép.
+
+Nghiệm thu đề xuất — Phân biệt hai nhân viên tên Nam bằng NV001 và NV028.
+
+### BR-287 · A2-Q02.12
+Quản lý độc lập theo mục đích, phạm vi, trạng thái xác minh và quyền sử dụng.
+
+### BR-288 · A2-Q02.13
+Hỗ trợ nhiều địa chỉ theo loại và mục đích sử dụng.
+
+### BR-289 · A2-Q02.14
+Chỉ thu thập khi nghiệp vụ cần, quản lý trong phạm vi hồ sơ bảo mật riêng với quyền truy cập và thời gian lưu trữ phù hợp.
+
+### BR-290 · A2-Q02.15
+Quản lý theo hồ sơ thanh toán riêng, phân biệt mục đích nhận lương, nhận lợi nhuận, hoàn ứng và các khoản thanh toán khác.
+
+### BR-291 · A2-Q02.16
+Quản lý liên hệ khẩn cấp trong hồ sơ nhân sự từng doanh nghiệp.
+
+Nghiệm thu đề xuất — Đổi số công việc không làm đổi số đăng nhập.
+
+### BR-292 · A2-Q02.17
+Người dùng sở hữu tài khoản, các trường đặc biệt phải qua xác minh hoặc quy trình hỗ trợ được kiểm soát.
+
+### BR-293 · A2-Q02.18
+Không, chỉ quản lý hồ sơ thuộc doanh nghiệp của mình và gửi yêu cầu cập nhật khi cần.
+
+### BR-294 · A2-Q02.19
+Cho phép lựa chọn từng trường thông tin được phép chia sẻ, xem trước và xác nhận trước khi tạo bản sao tại doanh nghiệp.
+
+### BR-295 · A2-Q02.20
+Cho phép đề nghị cập nhật đến các doanh nghiệp được lựa chọn, theo từng trường và chính sách phê duyệt.
+
+### BR-296 · A2-Q02.21
+Cấu hình theo trường dữ liệu, mức độ nhạy cảm, vai trò người sửa và chính sách doanh nghiệp.
+
+### BR-297 · A2-Q02.22
+Phát hiện xung đột phiên bản, hiển thị thay đổi và yêu cầu xác nhận lại khi cần.
+
+### BR-298 · A2-Q02.23
+Có, áp dụng cho những trường nghiệp vụ phù hợp, hỗ trợ ngày hiệu lực và lịch sử thay đổi.
+
+Nghiệm thu đề xuất — Đề nghị đổi A thành B phát hiện giá trị hiện tại đã đổi sang C trước khi duyệt.
+
+### BR-299 · A2-Q02.24
+Cấu hình theo từng trường dữ liệu, đối tượng xem, mục đích và phạm vi được phân quyền.
+
+### BR-300 · A2-Q02.25
+Danh bạ nội bộ có phạm vi theo doanh nghiệp, thương hiệu, chi nhánh, phòng ban và quyền được phép.
+
+### BR-301 · A2-Q02.26
+Cấu hình theo từng thương hiệu, chi nhánh, kênh bán và giao diện sử dụng.
+
+### BR-302 · A2-Q02.27
+Sử dụng giá trị thay thế đã cấu hình an toàn hoặc ẩn trường thông tin đó.
+
+Nghiệm thu đề xuất — Ẩn tên công khai bị thiếu để tránh lộ email đăng nhập.
+
+### BR-303 · A2-Q02.28
+Hỗ trợ tùy chọn cá nhân toàn nền tảng và tùy chọn riêng theo doanh nghiệp, ứng dụng hoặc thiết bị khi phù hợp.
+
+### BR-304 · A2-Q02.29
+Phân biệt cấu hình bắt buộc của doanh nghiệp, tùy chọn được phép cá nhân hóa và giá trị mặc định.
+
+### BR-305 · A2-Q02.30
+Đồng bộ theo từng loại tùy chọn, phân biệt cấu hình theo tài khoản, ứng dụng và thiết bị.
+
+Nghiệm thu đề xuất — POS dùng chung không áp dụng tùy chọn cá nhân của thu ngân trước cho phiên tiếp theo.
+
+### BR-306 · A2-Q02.31
+Lưu lịch sử theo trường dữ liệu và mức độ nhạy cảm, gồm người thực hiện, thời gian, nguồn thay đổi, phê duyệt và thông tin trước sau phù hợp.
+
+### BR-307 · A2-Q02.32
+Bảo toàn thông tin tại thời điểm phát sinh đối với chứng từ và dữ liệu cần truy vết, cho phép hiển thị tên hiện tại trên các giao diện phù hợp.
+
+### BR-308 · A2-Q02.33
+Ngừng chia sẻ và cập nhật thông tin cá nhân theo quan hệ đã kết thúc, giữ hồ sơ nghiệp vụ cần thiết theo chính sách lưu trữ và quyền truy cập còn hiệu lực.
+
+### BR-309 · A2-Q02.34
+Xác minh yêu cầu chỉnh sửa, tải xuống hoặc xóa, phân loại dữ liệu, xử lý theo phạm vi trách nhiệm và chính sách lưu trữ áp dụng, thông báo kết quả.
+
+Nghiệm thu đề xuất — Sau khi đổi tên, phiếu cũ vẫn giữ tên đã ghi nhận.
+
 ## 4. Vấn đề còn mở và rủi ro
+- A2-Q05/A2-Q07 · BR-273–BR-275. Cần chốt cách nhân viên đăng nhập và bàn giao kiosk, màn hình không có người trực và cách thiết bị ngoại vi không có màn hình đăng nhập dùng phiên nhân viên. Tài khoản dịch vụ vẫn dành cho tích hợp.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.

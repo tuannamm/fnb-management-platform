@@ -36,11 +36,11 @@
 
 ### A2-Q01.9 — Is a personal phone mandatory?
 
-**B.** Allow users without a personal phone if suitable login and recovery alternatives exist.
+**A.** Every business user must have a personal phone number.
 
 ### A2-Q01.10 — Can an account have multiple emails and phones?
 
-**B.** Support multiple addresses and numbers with primary or secondary designation, verification status and purpose.
+**B.** Allow multiple emails and phone numbers per account, with primary or secondary designation, verification status and purpose.
 
 ### A2-Q01.11 — Can a login email or phone identify several business accounts?
 
@@ -48,7 +48,7 @@
 
 ### A2-Q01.12 — Are usernames globally unique?
 
-**C.** Support platform and organization-scoped usernames with explicit login context.
+**A.** Usernames must be unique across the entire platform. Employee codes remain organization-scoped under BR-256.
 
 ### A2-Q01.13 — Can staff sign in using employee codes?
 
@@ -122,9 +122,9 @@
 
 **B.** Prohibit shared personal accounts. Support shared devices with individual staff identification.
 
-### A2-Q01.31 — Do devices have identities?
+### A2-Q01.31 — Are devices given their own login accounts?
 
-**B.** Give devices their own identities, operating scopes and states independent of user accounts.
+**A.** Devices have no independent login accounts. All devices must sign in using employee accounts.
 
 ### A2-Q01.32 — How do integrations authenticate?
 
@@ -139,3 +139,155 @@ U01 · Hà
 ```
 
 Lá Tea creates LT-042 and sends an invitation. Hà confirms through U01. Lá Tea sees only its own invitation and employment data. Declining leaves LT-042 without access. A new user activates an administrator-provisioned account under BR-02.
+
+## A2-Q02 — User profiles
+
+### A2-Q02.1 — How are profiles organized?
+
+**C.** Maintain a platform personal profile and independent membership, employee and customer profiles.
+
+### A2-Q02.2 — Does each organization membership have a display profile?
+
+**B.** Provide one Membership Profile per membership, including for non-employees.
+
+### A2-Q02.3 — Which personal information groups are supported?
+
+**C.** Support basic and personal details, contacts, addresses, localization, preferences, privacy and verification status. Distinguish mandatory, optional and sensitive fields.
+
+### A2-Q02.4 — What is required to activate a business account?
+
+**B.** Require a display name, the mandatory personal phone number under BR-252 and only other information needed for login, authentication and recovery.
+
+### A2-Q02.5 — How is completeness assessed?
+
+**C.** Evaluate completeness separately for each purpose and business process.
+
+### A2-Q02.6 — How are names distinguished?
+
+**C.** Support full, preferred, internal, employment, customer-facing and customer profile names by purpose and scope. A username identifies a login.
+
+### A2-Q02.7 — How are personal names stored?
+
+**C.** Support a full name and optional components with locale- and purpose-specific display.
+
+### A2-Q02.8 — Must display names be unique?
+
+**C.** Allow duplicates, warn when needed and disambiguate using employee codes or suitable details.
+
+### A2-Q02.9 — Can photos vary by organization?
+
+**B.** Separate personal, work and public photos.
+
+### A2-Q02.10 — Who controls local names and photos?
+
+**C.** Organizations may allow self-editing, require approval or restrict editing to administrators within their scope.
+
+### A2-Q02.11 — How are missing avatars handled?
+
+**C.** Use defaults, initials, role icons or organization branding without borrowing unauthorized photos.
+
+### A2-Q02.12 — How are phone and email uses distinguished?
+
+**C.** Track purpose, scope, verification status and permissions independently per contact.
+
+### A2-Q02.13 — Can a person have several addresses?
+
+**B.** Support multiple addresses by type and purpose.
+
+### A2-Q02.14 — Where are identity documents stored?
+
+**C.** Collect only when needed and use separate protected records with appropriate access and retention.
+
+### A2-Q02.15 — Where are bank details managed?
+
+**C.** Use separate payment profiles by purpose including payroll, profit distributions, reimbursements and other payments.
+
+### A2-Q02.16 — Where are emergency contacts managed?
+
+**B.** Manage emergency contacts within each organization’s employee record.
+
+### A2-Q02.17 — Who edits the personal profile?
+
+**B.** The account holder edits it. Special fields require verification or controlled support.
+
+### A2-Q02.18 — May an Organization Admin edit the global profile?
+
+**B.** Limit administrators to local profiles and allow requests for updates.
+
+### A2-Q02.19 — Can existing information be reused when joining?
+
+**C.** Allow selection, preview and confirmation of permitted fields before copying them locally.
+
+### A2-Q02.20 — Do personal changes propagate automatically?
+
+**C.** Allow field-specific requests to selected organizations under their approval policies.
+
+### A2-Q02.21 — How are employee updates approved?
+
+**C.** Configure approval by field, sensitivity, editor role and organization policy.
+
+### A2-Q02.22 — What if concurrent edits conflict?
+
+**C.** Detect version conflicts, show changes and require reconfirmation where needed.
+
+### A2-Q02.23 — Can changes be scheduled?
+
+**B.** Support effective dates and history for eligible business fields.
+
+### A2-Q02.24 — How is visibility controlled?
+
+**C.** Configure visibility by field, audience, purpose and authorized scope.
+
+### A2-Q02.25 — Is an internal directory supported?
+
+**C.** Scope the directory by organization, brand, branch, department and permission.
+
+### A2-Q02.26 — What can customers see about staff?
+
+**C.** Configure customer-facing staff details by brand, branch, channel and interface.
+
+### A2-Q02.27 — What if permitted public details are missing?
+
+**C.** Use a configured safe fallback or hide the field.
+
+### A2-Q02.28 — Where do personal preferences apply?
+
+**C.** Support platform-wide preferences and overrides per organization, app or device where appropriate.
+
+### A2-Q02.29 — Which settings take precedence?
+
+**C.** Distinguish mandatory organization settings, permitted personalization and defaults.
+
+### A2-Q02.30 — Which preferences follow users across devices?
+
+**C.** Synchronize by preference type and distinguish account, application and device settings.
+
+### A2-Q02.31 — What change history is retained?
+
+**C.** Track actor, time, source, approval and appropriate before and after values per field and sensitivity.
+
+### A2-Q02.32 — How do renamed users appear in history?
+
+**C.** Preserve original details on documents and traceable transactions. Show current names on appropriate interfaces.
+
+### A2-Q02.33 — What happens when a relationship ends?
+
+**C.** Stop sharing and updates based on that relationship. Retain necessary business records under applicable retention policies and remaining permissions.
+
+### A2-Q02.34 — How are correction, download and deletion requests handled?
+
+**C.** Verify requests, classify data, process within responsibility and retention rules, and communicate the outcome.
+
+#### Example · Profile boundaries
+
+```text
+U01 · Personal profile · Hà
+├── Mây Coffee · Membership Profile · Hà
+│   └── Employee MC-018 · Nguyễn Thu Hà
+└── Lá Tea · Membership Profile · Hà Nguyễn
+    └── Employee LT-042 · Public label “Shift manager”
+
+Customer profile · Thu
+```
+
+Changing the preferred name in U01 does not automatically rewrite employer records, customer profiles or historical documents.

@@ -1130,16 +1130,16 @@ Generate a unique account ID that stays fixed throughout the account’s lifetim
 Support phone, email, username and links to external identity providers.
 
 ### BR-252 · A2-Q01.9
-Allow users without a personal phone if suitable login and recovery alternatives exist.
+Every business user must have a personal phone number.
 
 ### BR-253 · A2-Q01.10
-Support multiple addresses and numbers with primary or secondary designation, verification status and purpose.
+Allow multiple emails and phone numbers per account, with primary or secondary designation, verification status and purpose.
 
 ### BR-254 · A2-Q01.11
 Each verified login email or phone belongs to one business account at a time.
 
 ### BR-255 · A2-Q01.12
-Support platform and organization-scoped usernames with explicit login context.
+Usernames must be unique across the entire platform. Employee codes remain organization-scoped under BR-256.
 
 ### BR-256 · A2-Q01.13
 Allow configured organization-scoped codes with appropriate authentication.
@@ -1204,14 +1204,131 @@ Separate privileged platform administration accounts from personal business acco
 Prohibit shared personal accounts. Support shared devices with individual staff identification.
 
 ### BR-274 · A2-Q01.31
-Give devices their own identities, operating scopes and states independent of user accounts.
+Devices have no independent login accounts. All devices must sign in using employee accounts.
 
 ### BR-275 · A2-Q01.32
 Support service accounts for systems, applications and integration partners with independent permissions and lifecycles.
 
 Proposed acceptance scenario — Two cashiers share a POS terminal. Attribute each refund to its individual operator.
 
+### BR-276 · A2-Q02.1
+Maintain a platform personal profile and independent membership, employee and customer profiles.
+
+### BR-277 · A2-Q02.2
+Provide one Membership Profile per membership, including for non-employees.
+
+### BR-278 · A2-Q02.3
+Support basic and personal details, contacts, addresses, localization, preferences, privacy and verification status. Distinguish mandatory, optional and sensitive fields.
+
+### BR-279 · A2-Q02.4
+Require a display name, the mandatory personal phone number under BR-252 and only other information needed for login, authentication and recovery.
+
+### BR-280 · A2-Q02.5
+Evaluate completeness separately for each purpose and business process.
+
+Proposed acceptance scenario — A missing phone prevents activation. Incomplete payroll data alone does not block POS work.
+
+### BR-281 · A2-Q02.6
+Support full, preferred, internal, employment, customer-facing and customer profile names by purpose and scope. A username identifies a login.
+
+### BR-282 · A2-Q02.7
+Support a full name and optional components with locale- and purpose-specific display.
+
+### BR-283 · A2-Q02.8
+Allow duplicates, warn when needed and disambiguate using employee codes or suitable details.
+
+### BR-284 · A2-Q02.9
+Separate personal, work and public photos.
+
+### BR-285 · A2-Q02.10
+Organizations may allow self-editing, require approval or restrict editing to administrators within their scope.
+
+### BR-286 · A2-Q02.11
+Use defaults, initials, role icons or organization branding without borrowing unauthorized photos.
+
+Proposed acceptance scenario — Distinguish two employees named Nam using NV001 and NV028.
+
+### BR-287 · A2-Q02.12
+Track purpose, scope, verification status and permissions independently per contact.
+
+### BR-288 · A2-Q02.13
+Support multiple addresses by type and purpose.
+
+### BR-289 · A2-Q02.14
+Collect only when needed and use separate protected records with appropriate access and retention.
+
+### BR-290 · A2-Q02.15
+Use separate payment profiles by purpose including payroll, profit distributions, reimbursements and other payments.
+
+### BR-291 · A2-Q02.16
+Manage emergency contacts within each organization’s employee record.
+
+Proposed acceptance scenario — Changing a work contact does not change the login phone.
+
+### BR-292 · A2-Q02.17
+The account holder edits it. Special fields require verification or controlled support.
+
+### BR-293 · A2-Q02.18
+Limit administrators to local profiles and allow requests for updates.
+
+### BR-294 · A2-Q02.19
+Allow selection, preview and confirmation of permitted fields before copying them locally.
+
+### BR-295 · A2-Q02.20
+Allow field-specific requests to selected organizations under their approval policies.
+
+### BR-296 · A2-Q02.21
+Configure approval by field, sensitivity, editor role and organization policy.
+
+### BR-297 · A2-Q02.22
+Detect version conflicts, show changes and require reconfirmation where needed.
+
+### BR-298 · A2-Q02.23
+Support effective dates and history for eligible business fields.
+
+Proposed acceptance scenario — A pending change from A to B detects an intervening change to C before approval.
+
+### BR-299 · A2-Q02.24
+Configure visibility by field, audience, purpose and authorized scope.
+
+### BR-300 · A2-Q02.25
+Scope the directory by organization, brand, branch, department and permission.
+
+### BR-301 · A2-Q02.26
+Configure customer-facing staff details by brand, branch, channel and interface.
+
+### BR-302 · A2-Q02.27
+Use a configured safe fallback or hide the field.
+
+Proposed acceptance scenario — Hide a missing public name instead of exposing a login email.
+
+### BR-303 · A2-Q02.28
+Support platform-wide preferences and overrides per organization, app or device where appropriate.
+
+### BR-304 · A2-Q02.29
+Distinguish mandatory organization settings, permitted personalization and defaults.
+
+### BR-305 · A2-Q02.30
+Synchronize by preference type and distinguish account, application and device settings.
+
+Proposed acceptance scenario — A shared POS does not carry the previous cashier’s personal settings into the next session.
+
+### BR-306 · A2-Q02.31
+Track actor, time, source, approval and appropriate before and after values per field and sensitivity.
+
+### BR-307 · A2-Q02.32
+Preserve original details on documents and traceable transactions. Show current names on appropriate interfaces.
+
+### BR-308 · A2-Q02.33
+Stop sharing and updates based on that relationship. Retain necessary business records under applicable retention policies and remaining permissions.
+
+### BR-309 · A2-Q02.34
+Verify requests, classify data, process within responsibility and retention rules, and communicate the outcome.
+
+Proposed acceptance scenario — After a rename, the original receipt retains the recorded name.
+
 ## 4. Open decisions and risks
+- A2-Q05/A2-Q07 · BR-273–BR-275. Define staff sign-in and handover for unattended kiosks and displays, and how peripherals without a login screen use the employee session. Service accounts remain for integrations.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.

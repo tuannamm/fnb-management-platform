@@ -87,4 +87,9 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - A **user** is a person. A **business account** has a stable ID. **Login identifiers** such as verified email may change. A contact phone alone grants no sign-in or recovery rights.
 - **Organization membership** links an account to one organization. An **employee record** holds local work history. A **role** grants scoped actions. Investors can have membership without employment, while staff can have records without logins.
 - A **customer profile** holds brand or program data. **Loyalty membership** tracks customer benefits independently of work access.
-- A **device identity** identifies equipment. A **service account** identifies an integration. Individual staff remain identifiable on shared terminals.
+- **Device registration** tracks equipment. Devices use individual employee logins. **Service accounts** identify integrations.
+
+## A2-Q02 — User profiles
+
+- A **Personal Profile** belongs to the account holder. Each **Membership Profile** describes the person in one organization, including non-employees. An **Employee Profile** describes employment. A **Customer Profile** is scoped to a brand or program.
+- A **username** is unique platform-wide. An **employee code** is local. Display names may repeat. A required personal phone can coexist with additional numbers. Contact, login and recovery purposes remain distinct.

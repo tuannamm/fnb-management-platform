@@ -62,7 +62,8 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M04. Accounts and permissions
 
-- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account, independent memberships and employee records, verified linking, separate customer, privileged, device and service identities. (BR-244–BR-275)
+- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account with a required personal phone, multiple contact methods and globally unique usernames. Independent memberships and employee records, verified linking, separate customer, privileged and service accounts. Devices use employee logins. (BR-244–BR-275)
+- [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Manage personal, membership, employee and customer profiles, scoped edits, visibility, personalization, history and data requests. (BR-276–BR-309)
 
 - Sign-in, sign-out, two-factor authentication, staff PINs, devices and sessions.
 - Manage and customize roles. Scope access by feature, action, brand, branch and financial data visibility. Approve sensitive actions.
