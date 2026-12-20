@@ -8,8 +8,8 @@ Nam (User)
 └── Lá Tea       ── Nhân viên
 
 Platform Admin
-└── Tạo tài khoản Organization Admin
-    └── Organization Admin tạo tài khoản nhân viên
+└── Cấp tài khoản Organization Admin đầu tiên
+    └── Organization Admin hoặc người được ủy quyền tạo tài khoản nhân viên theo phạm vi
 ```
 
 ### A1-Q01.1 — Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp độc lập không?
@@ -18,7 +18,7 @@ Platform Admin
 
 ### A1-Q01.2 — Ai tạo tài khoản trong doanh nghiệp?
 
-Người dùng phía doanh nghiệp không tự đăng ký. Platform Admin chỉ tạo tài khoản quản trị viên doanh nghiệp (Organization Admin). Quản trị viên doanh nghiệp tạo tài khoản nhân viên trong doanh nghiệp mình.
+Người dùng nghiệp vụ không được tự đăng ký. Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp quản lý việc bổ sung quản trị viên. Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi cho phép. (A2-Q03.1–2)
 
 Việc khởi tạo doanh nghiệp được quy định tại A1-Q02.3. Quan hệ giữa vai trò Organization Admin và Owner vẫn chưa chốt. Đăng ký thành viên của khách hàng là nghiệp vụ riêng.
 

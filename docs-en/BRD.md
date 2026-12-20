@@ -19,7 +19,7 @@ The scenarios illustrate the intended outcome. They have not been executed again
 One account can own and join several independent organizations. Verify that Nam can use the same account for Mây Coffee and Bếp Nhà without receiving duplicate accounts.
 
 ### BR-02 · A1-Q01.2
-Business users cannot self-register. Platform Admin creates only Organization Admin accounts for businesses. Each Organization Admin creates staff accounts within their organization.
+Business users cannot self-register. Platform Admin provisions the first Organization Admin. The organization manages subsequent administrators. Organization Admins and their explicitly authorized delegates can create staff accounts within scope. (A2-Q03.1–2)
 Verify that Platform Admin can provision the Mây Coffee administrator but cannot directly create a cashier. The administrator can create a cashier at Mây Coffee and cannot do so at Bếp Nhà without separate authority.
 
 ### BR-03 · A1-Q01.3
@@ -1326,6 +1326,114 @@ Stop sharing and updates based on that relationship. Retain necessary business r
 Verify requests, classify data, process within responsibility and retention rules, and communicate the outcome.
 
 Proposed acceptance scenario — After a rename, the original receipt retains the recorded name.
+
+### BR-310 · A2-Q03.1
+Platform Admin provisions the first Organization Admin. The organization manages additional administrators.
+
+### BR-311 · A2-Q03.2
+Organization Admins and people they explicitly authorize may create staff accounts within the delegated scope.
+
+### BR-312 · A2-Q03.3
+Allow requests, but require approval by an authorized party before granting those privileges.
+
+### BR-313 · A2-Q03.4
+Require one for staff. Owners, investors and other authorized participants can use their relevant relationship record.
+
+### BR-314 · A2-Q03.5
+Allow early preparation and verification with scheduled access.
+
+Proposed acceptance scenario — A delegate limited to CN01 cannot provision a CN02 cashier.
+
+### BR-315 · A2-Q03.6
+Support manual and bulk creation, Excel/CSV import, existing employee records, HR integrations and authorized APIs under the same authorization and verification rules.
+
+### BR-316 · A2-Q03.7
+Collect the minimum for the purpose. Require a name, organization context, applicable relationship record and a phone or email for remote delivery.
+
+### BR-317 · A2-Q03.8
+Require it before completing business account activation.
+
+### BR-318 · A2-Q03.9
+Allow system suggestions, administrator assignment or user choice at activation. Enforce platform-wide uniqueness.
+
+### BR-319 · A2-Q03.10
+Preview row-level validation, allow correction and let the operator process the complete valid batch or just valid rows without revealing other organizations.
+
+Proposed acceptance scenario — Allow an email invitation before phone entry, but block activation until personal phone verification.
+
+### BR-320 · A2-Q03.11
+Support configurable SMS, email, Zalo where integrated, in-app invitations for existing users, personal QR codes and single-use links.
+
+### BR-321 · A2-Q03.12
+Allow in-store activation with recipient verification.
+
+### BR-322 · A2-Q03.13
+Configure validity by invitation type, privilege level and platform policy.
+
+### BR-323 · A2-Q03.14
+Limit resends, invalidate previous activation credentials and retain history.
+
+### BR-324 · A2-Q03.15
+Authorized revocation takes immediate effect.
+
+### BR-325 · A2-Q03.16
+Invalidate the old invitation, recheck details and reissue. If accepted, follow the incorrect-link procedure.
+
+### BR-326 · A2-Q03.17
+Bind each invitation to a specific recipient or record.
+
+Proposed acceptance scenario — A replaced invitation cannot be used after correcting the recipient.
+
+### BR-327 · A2-Q03.18
+Users set their own authentication methods after verification during activation.
+
+### BR-328 · A2-Q03.19
+Verify the personal phone before completing activation.
+
+### BR-329 · A2-Q03.20
+Verify email for login, recovery and operations requiring verified email.
+
+### BR-330 · A2-Q03.21
+Apply the steps appropriate to the account type, including invitation validation, scope review, verification, acceptance, minimum profile, authentication setup, applicable terms, activation and access checks.
+
+### BR-331 · A2-Q03.22
+No. Sign in, confirm the link and meet any additional organization requirements.
+
+### BR-332 · A2-Q03.23
+Save eligible progress and repeat expired verification steps.
+
+### BR-333 · A2-Q03.24
+Require an effective membership, role, scope and applicable conditions.
+
+Proposed acceptance scenario — Friday activation does not enable POS before Monday’s assignment starts.
+
+### BR-334 · A2-Q03.25
+Configure approval by initiator, account type, proposed role, scope and privilege level.
+
+### BR-335 · A2-Q03.26
+Track invitation status separately from account status.
+
+### BR-336 · A2-Q03.27
+Support Draft, Pending Approval, Ready, Sent, Pending Verification, Accepted, Declined, Expired, Revoked, Delivery Failed and Verification Required for additional checks.
+
+### BR-337 · A2-Q03.28
+Invalidate the invitation, retain necessary records and history, allow reissue and apply retention policy to unactivated records.
+
+Proposed acceptance scenario — An expired invitation at B leaves the active account at A intact.
+
+### BR-338 · A2-Q03.29
+Immediately suspend affected access, verify the incident, revoke the incorrect link, review activity and relink under control. Preserve unrelated valid relationships.
+
+### BR-339 · A2-Q03.30
+Cancel the invitation or revoke local access, update recruitment status and preserve necessary history.
+
+### BR-340 · A2-Q03.31
+Recheck the grant basis and approval authority. Allow reassignment to an eligible manager.
+
+### BR-341 · A2-Q03.32
+Record creation, approvals, delivery, resends, verification, refusals, revocation, activation and exceptions. Exclude passwords, OTPs and activation secrets from business logs.
+
+Proposed acceptance scenario — Record a verification event without its OTP.
 
 ## 4. Open decisions and risks
 - A2-Q05/A2-Q07 · BR-273–BR-275. Define staff sign-in and handover for unattended kiosks and displays, and how peripherals without a login screen use the employee session. Service accounts remain for integrations.

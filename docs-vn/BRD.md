@@ -19,7 +19,7 @@ Các tình huống minh họa kết quả mong đợi. Chưa có kiểm thử tr
 Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp độc lập. Kiểm tra Nam dùng cùng tài khoản cho Mây Coffee và Bếp Nhà mà không cần tài khoản thứ hai.
 
 ### BR-02 · A1-Q01.2
-Người dùng phía doanh nghiệp không tự đăng ký. Platform Admin chỉ tạo tài khoản quản trị viên doanh nghiệp. Quản trị viên doanh nghiệp tạo tài khoản nhân viên trong doanh nghiệp mình.
+Người dùng nghiệp vụ không được tự đăng ký. Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp quản lý việc bổ sung quản trị viên. Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi cho phép. (A2-Q03.1–2)
 Kiểm tra Platform Admin tạo được quản trị viên Mây Coffee nhưng không thể trực tiếp tạo thu ngân. Quản trị viên này tạo được thu ngân tại Mây Coffee và không thể tạo tại Bếp Nhà nếu chưa được cấp quyền riêng.
 
 ### BR-03 · A1-Q01.3
@@ -1326,6 +1326,114 @@ Ngừng chia sẻ và cập nhật thông tin cá nhân theo quan hệ đã kế
 Xác minh yêu cầu chỉnh sửa, tải xuống hoặc xóa, phân loại dữ liệu, xử lý theo phạm vi trách nhiệm và chính sách lưu trữ áp dụng, thông báo kết quả.
 
 Nghiệm thu đề xuất — Sau khi đổi tên, phiếu cũ vẫn giữ tên đã ghi nhận.
+
+### BR-310 · A2-Q03.1
+Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp tự quản lý việc bổ sung quản trị viên.
+
+### BR-311 · A2-Q03.2
+Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi được giao.
+
+### BR-312 · A2-Q03.3
+Có thể tạo đề nghị nhưng phải được người có thẩm quyền phê duyệt trước khi cấp quyền.
+
+### BR-313 · A2-Q03.4
+Bắt buộc với nhân viên, các đối tượng khác như Owner, Investor hoặc người được ủy quyền có thể sử dụng hồ sơ quan hệ tương ứng.
+
+### BR-314 · A2-Q03.5
+Có thể chuẩn bị tài khoản trước, hoàn thành xác minh và lên lịch hiệu lực quyền truy cập.
+
+Nghiệm thu đề xuất — Người chỉ được ủy quyền tại CN01 không thể cấp tài khoản thu ngân CN02.
+
+### BR-315 · A2-Q03.6
+Hỗ trợ thủ công, hàng loạt, nhập Excel/CSV, cấp từ hồ sơ nhân viên, tích hợp HR và API được phép. Mọi cách đều tuân thủ thẩm quyền và xác minh.
+
+### BR-316 · A2-Q03.7
+Chỉ yêu cầu thông tin tối thiểu theo mục đích gồm tên, doanh nghiệp, hồ sơ quan hệ phù hợp và số điện thoại hoặc email khi gửi lời mời từ xa.
+
+### BR-317 · A2-Q03.8
+Phải có số điện thoại cá nhân trước khi hoàn tất kích hoạt tài khoản nghiệp vụ.
+
+### BR-318 · A2-Q03.9
+Hỗ trợ hệ thống gợi ý, quản trị viên đặt hoặc người dùng lựa chọn trong quá trình kích hoạt. Username phải duy nhất toàn nền tảng.
+
+### BR-319 · A2-Q03.10
+Kiểm tra trước, hiển thị kết quả từng dòng, cho phép sửa lỗi và lựa chọn xử lý toàn bộ hoặc các dòng hợp lệ. Không tiết lộ doanh nghiệp khác.
+
+Nghiệm thu đề xuất — Cho mời qua email trước khi nhập số, chặn hoàn tất kích hoạt đến khi xác minh số cá nhân.
+
+### BR-320 · A2-Q03.11
+Cấu hình SMS, email, Zalo khi có tích hợp, thông báo trong ứng dụng cho người đã có tài khoản, QR cá nhân và liên kết dùng một lần.
+
+### BR-321 · A2-Q03.12
+Có, hỗ trợ quy trình kích hoạt tại cửa hàng với xác minh người nhận.
+
+### BR-322 · A2-Q03.13
+Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách nền tảng.
+
+### BR-323 · A2-Q03.14
+Có, áp dụng giới hạn gửi lại, vô hiệu hóa thông tin kích hoạt cũ và lưu lịch sử.
+
+### BR-324 · A2-Q03.15
+Có, người có thẩm quyền được phép thu hồi và lời mời mất hiệu lực ngay.
+
+### BR-325 · A2-Q03.16
+Vô hiệu hóa lời mời cũ, kiểm tra lại thông tin và phát hành lời mời mới. Nếu đã chấp nhận, xử lý theo quy trình liên kết sai người.
+
+### BR-326 · A2-Q03.17
+Không, mỗi lời mời cấp tài khoản phải gắn với một người nhận hoặc hồ sơ cụ thể.
+
+Nghiệm thu đề xuất — Sau khi sửa người nhận, lời mời cũ không dùng được.
+
+### BR-327 · A2-Q03.18
+Người dùng tự thiết lập phương thức xác thực trong quá trình kích hoạt sau khi xác minh.
+
+### BR-328 · A2-Q03.19
+Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất kích hoạt.
+
+### BR-329 · A2-Q03.20
+Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh.
+
+### BR-330 · A2-Q03.21
+Thực hiện các bước phù hợp với loại tài khoản gồm kiểm tra lời mời, xem phạm vi, xác minh, xác nhận tham gia, hoàn thành hồ sơ tối thiểu, thiết lập xác thực, xác nhận điều khoản áp dụng, kích hoạt và kiểm tra quyền.
+
+### BR-331 · A2-Q03.22
+Không, đăng nhập tài khoản hiện hữu, xác nhận liên kết và hoàn thành các điều kiện bổ sung của doanh nghiệp nếu có.
+
+### BR-332 · A2-Q03.23
+Có, lưu tiến độ các bước phù hợp và yêu cầu xác minh lại những bước đã hết hiệu lực.
+
+### BR-333 · A2-Q03.24
+Chỉ được truy cập khi Membership, vai trò, phạm vi và điều kiện hiệu lực cho phép.
+
+Nghiệm thu đề xuất — Kích hoạt thứ Sáu chưa cho bán hàng trước khi phân công có hiệu lực thứ Hai.
+
+### BR-334 · A2-Q03.25
+Cấu hình theo người khởi tạo, loại tài khoản, vai trò dự kiến, phạm vi và mức độ đặc quyền.
+
+### BR-335 · A2-Q03.26
+Quản lý trạng thái lời mời độc lập với trạng thái tài khoản.
+
+### BR-336 · A2-Q03.27
+Hỗ trợ nháp, chờ duyệt, sẵn sàng gửi, đã gửi, chờ xác minh, đã chấp nhận, từ chối, hết hạn, thu hồi, gửi thất bại và cần xác minh bổ sung.
+
+### BR-337 · A2-Q03.28
+Giữ hồ sơ nghiệp vụ và lịch sử cần thiết, vô hiệu hóa lời mời, cho phép phát hành lại và xử lý hồ sơ chưa kích hoạt theo chính sách lưu trữ.
+
+Nghiệm thu đề xuất — Lời mời hết hạn tại B không làm gián đoạn tài khoản đang dùng tại A.
+
+### BR-338 · A2-Q03.29
+Đình chỉ ngay quyền truy cập liên quan, xác minh sự cố, thu hồi liên kết sai, rà soát hoạt động đã phát sinh và thực hiện liên kết lại có kiểm soát. Giữ các quan hệ hợp lệ không liên quan.
+
+### BR-339 · A2-Q03.30
+Hủy lời mời hoặc thu hồi quyền tại doanh nghiệp, cập nhật trạng thái tuyển dụng và bảo toàn lịch sử cần thiết.
+
+### BR-340 · A2-Q03.31
+Kiểm tra lại căn cứ cấp quyền, thẩm quyền phê duyệt và cho phép chuyển trách nhiệm quản lý lời mời cho người phù hợp.
+
+### BR-341 · A2-Q03.32
+Lưu lịch sử khởi tạo, phê duyệt, gửi lời mời, gửi lại, xác minh, từ chối, thu hồi, kích hoạt và xử lý ngoại lệ. Không lưu mật khẩu, OTP và bí mật kích hoạt trong nhật ký nghiệp vụ.
+
+Nghiệm thu đề xuất — Ghi nhận sự kiện xác minh mà không lưu mã OTP.
 
 ## 4. Vấn đề còn mở và rủi ro
 - A2-Q05/A2-Q07 · BR-273–BR-275. Cần chốt cách nhân viên đăng nhập và bàn giao kiosk, màn hình không có người trực và cách thiết bị ngoại vi không có màn hình đăng nhập dùng phiên nhân viên. Tài khoản dịch vụ vẫn dành cho tích hợp.

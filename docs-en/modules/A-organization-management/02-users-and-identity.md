@@ -291,3 +291,144 @@ Customer profile · Thu
 ```
 
 Changing the preferred name in U01 does not automatically rewrite employer records, customer profiles or historical documents.
+
+## A2-Q03 — Account provisioning and activation
+
+### A2-Q03.1 — How many administrators does Platform Admin provision at setup?
+
+**C.** Platform Admin provisions the first Organization Admin. The organization manages additional administrators.
+
+### A2-Q03.2 — Who can create staff accounts?
+
+**C.** Organization Admins and people they explicitly authorize may create staff accounts within the delegated scope.
+
+### A2-Q03.3 — May delegates request privileges beyond their own?
+
+**C.** Allow requests, but require approval by an authorized party before granting those privileges.
+
+### A2-Q03.4 — Is an employee record required first?
+
+**C.** Require one for staff. Owners, investors and other authorized participants can use their relevant relationship record.
+
+### A2-Q03.5 — Can accounts be prepared before the start date?
+
+**C.** Allow early preparation and verification with scheduled access.
+
+### A2-Q03.6 — Which provisioning methods are supported?
+
+**C.** Support manual and bulk creation, Excel/CSV import, existing employee records, HR integrations and authorized APIs under the same authorization and verification rules.
+
+### A2-Q03.7 — Which details are required at creation?
+
+**C.** Collect the minimum for the purpose. Require a name, organization context, applicable relationship record and a phone or email for remote delivery.
+
+### A2-Q03.8 — When is a personal phone number required?
+
+**C.** Require it before completing business account activation.
+
+### A2-Q03.9 — Who chooses the username?
+
+**C.** Allow system suggestions, administrator assignment or user choice at activation. Enforce platform-wide uniqueness.
+
+### A2-Q03.10 — How are import errors handled?
+
+**C.** Preview row-level validation, allow correction and let the operator process the complete valid batch or just valid rows without revealing other organizations.
+
+### A2-Q03.11 — How can invitations be delivered?
+
+**C.** Support configurable SMS, email, Zalo where integrated, in-app invitations for existing users, personal QR codes and single-use links.
+
+### A2-Q03.12 — Can activation occur on site?
+
+**B.** Allow in-store activation with recipient verification.
+
+### A2-Q03.13 — How long is an invitation valid?
+
+**C.** Configure validity by invitation type, privilege level and platform policy.
+
+### A2-Q03.14 — Can invitations be resent?
+
+**C.** Limit resends, invalidate previous activation credentials and retain history.
+
+### A2-Q03.15 — Can an unused invitation be revoked?
+
+**B.** Authorized revocation takes immediate effect.
+
+### A2-Q03.16 — What if the delivery address or number changes?
+
+**B.** Invalidate the old invitation, recheck details and reissue. If accepted, follow the incorrect-link procedure.
+
+### A2-Q03.17 — Can several employees share one invitation?
+
+**B.** Bind each invitation to a specific recipient or record.
+
+### A2-Q03.18 — Who sets initial authentication methods?
+
+**C.** Users set their own authentication methods after verification during activation.
+
+### A2-Q03.19 — Must the phone be verified?
+
+**B.** Verify the personal phone before completing activation.
+
+### A2-Q03.20 — When is email verification mandatory?
+
+**C.** Verify email for login, recovery and operations requiring verified email.
+
+### A2-Q03.21 — How is a new account activated?
+
+**C.** Apply the steps appropriate to the account type, including invitation validation, scope review, verification, acceptance, minimum profile, authentication setup, applicable terms, activation and access checks.
+
+### A2-Q03.22 — Must existing users reactivate?
+
+**B.** No. Sign in, confirm the link and meet any additional organization requirements.
+
+### A2-Q03.23 — Can activation be resumed?
+
+**B.** Save eligible progress and repeat expired verification steps.
+
+### A2-Q03.24 — Does activation immediately grant application access?
+
+**B.** Require an effective membership, role, scope and applicable conditions.
+
+### A2-Q03.25 — When is provisioning approval needed?
+
+**C.** Configure approval by initiator, account type, proposed role, scope and privilege level.
+
+### A2-Q03.26 — Are invitation and account states independent?
+
+**B.** Track invitation status separately from account status.
+
+### A2-Q03.27 — Which invitation states are supported?
+
+**C.** Support Draft, Pending Approval, Ready, Sent, Pending Verification, Accepted, Declined, Expired, Revoked, Delivery Failed and Verification Required for additional checks.
+
+### A2-Q03.28 — What happens on expiry?
+
+**C.** Invalidate the invitation, retain necessary records and history, allow reissue and apply retention policy to unactivated records.
+
+### A2-Q03.29 — How is an incorrect link resolved?
+
+**C.** Immediately suspend affected access, verify the incident, revoke the incorrect link, review activity and relink under control. Preserve unrelated valid relationships.
+
+### A2-Q03.30 — What if a new hire never starts?
+
+**C.** Cancel the invitation or revoke local access, update recruitment status and preserve necessary history.
+
+### A2-Q03.31 — What if the inviter leaves before activation?
+
+**C.** Recheck the grant basis and approval authority. Allow reassignment to an eligible manager.
+
+### A2-Q03.32 — Which provisioning events are audited?
+
+**C.** Record creation, approvals, delivery, resends, verification, refusals, revocation, activation and exceptions. Exclude passwords, OTPs and activation secrets from business logs.
+
+```text
+Staff record
+├── No access needed · Keep local record only
+└── Personal invitation
+    ├── New user · Verify personal phone and activate
+    ├── Existing user · Sign in and confirm membership
+    └── Identity conflict · Hold for verification
+```
+
+HR and branch managers need explicit delegation. Their job titles alone do not grant provisioning rights.

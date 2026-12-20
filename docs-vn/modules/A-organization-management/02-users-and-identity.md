@@ -291,3 +291,144 @@ Hồ sơ khách hàng · Thu
 ```
 
 Đổi tên thường dùng tại U01 không tự ghi đè hồ sơ của doanh nghiệp, hồ sơ khách hàng hoặc chứng từ cũ.
+
+## A2-Q03 — Khởi tạo và kích hoạt tài khoản
+
+### A2-Q03.1 — Platform Admin có thể tạo bao nhiêu tài khoản Organization Admin khi khởi tạo doanh nghiệp?
+
+**C.** Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp tự quản lý việc bổ sung quản trị viên.
+
+### A2-Q03.2 — Ai có quyền tạo tài khoản nhân viên trong doanh nghiệp?
+
+**C.** Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi được giao.
+
+### A2-Q03.3 — Có cho phép người được ủy quyền tạo tài khoản có quyền cao hơn chính họ không?
+
+**C.** Có thể tạo đề nghị nhưng phải được người có thẩm quyền phê duyệt trước khi cấp quyền.
+
+### A2-Q03.4 — Có bắt buộc tạo Employee Profile trước khi cấp tài khoản không?
+
+**C.** Bắt buộc với nhân viên, các đối tượng khác như Owner, Investor hoặc người được ủy quyền có thể sử dụng hồ sơ quan hệ tương ứng.
+
+### A2-Q03.5 — Có cho phép tạo tài khoản trước ngày nhân viên bắt đầu làm việc không?
+
+**C.** Có thể chuẩn bị tài khoản trước, hoàn thành xác minh và lên lịch hiệu lực quyền truy cập.
+
+### A2-Q03.6 — Hệ thống hỗ trợ những phương thức khởi tạo tài khoản nào?
+
+**C.** Hỗ trợ thủ công, hàng loạt, nhập Excel/CSV, cấp từ hồ sơ nhân viên, tích hợp HR và API được phép. Mọi cách đều tuân thủ thẩm quyền và xác minh.
+
+### A2-Q03.7 — Khi tạo tài khoản nhân viên, quản trị viên cần nhập những thông tin gì?
+
+**C.** Chỉ yêu cầu thông tin tối thiểu theo mục đích gồm tên, doanh nghiệp, hồ sơ quan hệ phù hợp và số điện thoại hoặc email khi gửi lời mời từ xa.
+
+### A2-Q03.8 — Số điện thoại cá nhân bắt buộc tại thời điểm nào?
+
+**C.** Phải có số điện thoại cá nhân trước khi hoàn tất kích hoạt tài khoản nghiệp vụ.
+
+### A2-Q03.9 — Username được tạo như thế nào?
+
+**C.** Hỗ trợ hệ thống gợi ý, quản trị viên đặt hoặc người dùng lựa chọn trong quá trình kích hoạt. Username phải duy nhất toàn nền tảng.
+
+### A2-Q03.10 — Khi tạo hàng loạt tài khoản, nếu có dữ liệu lỗi thì xử lý thế nào?
+
+**C.** Kiểm tra trước, hiển thị kết quả từng dòng, cho phép sửa lỗi và lựa chọn xử lý toàn bộ hoặc các dòng hợp lệ. Không tiết lộ doanh nghiệp khác.
+
+### A2-Q03.11 — Hỗ trợ gửi lời mời qua những kênh nào?
+
+**C.** Cấu hình SMS, email, Zalo khi có tích hợp, thông báo trong ứng dụng cho người đã có tài khoản, QR cá nhân và liên kết dùng một lần.
+
+### A2-Q03.12 — Có hỗ trợ kích hoạt tài khoản trực tiếp tại cửa hàng không?
+
+**B.** Có, hỗ trợ quy trình kích hoạt tại cửa hàng với xác minh người nhận.
+
+### A2-Q03.13 — Lời mời kích hoạt có thời hạn bao lâu?
+
+**C.** Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách nền tảng.
+
+### A2-Q03.14 — Có cho phép gửi lại lời mời không?
+
+**C.** Có, áp dụng giới hạn gửi lại, vô hiệu hóa thông tin kích hoạt cũ và lưu lịch sử.
+
+### A2-Q03.15 — Có cho phép hủy hoặc thu hồi lời mời chưa được sử dụng không?
+
+**B.** Có, người có thẩm quyền được phép thu hồi và lời mời mất hiệu lực ngay.
+
+### A2-Q03.16 — Khi quản trị viên sửa số điện thoại hoặc email nhận lời mời thì sao?
+
+**B.** Vô hiệu hóa lời mời cũ, kiểm tra lại thông tin và phát hành lời mời mới. Nếu đã chấp nhận, xử lý theo quy trình liên kết sai người.
+
+### A2-Q03.17 — Có cho phép sử dụng một lời mời chung cho nhiều nhân viên không?
+
+**B.** Không, mỗi lời mời cấp tài khoản phải gắn với một người nhận hoặc hồ sơ cụ thể.
+
+### A2-Q03.18 — Ai là người thiết lập mật khẩu ban đầu?
+
+**C.** Người dùng tự thiết lập phương thức xác thực trong quá trình kích hoạt sau khi xác minh.
+
+### A2-Q03.19 — Có bắt buộc xác minh số điện thoại trước khi kích hoạt không?
+
+**B.** Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất kích hoạt.
+
+### A2-Q03.20 — Có bắt buộc xác minh email không?
+
+**C.** Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh.
+
+### A2-Q03.21 — Quy trình kích hoạt tài khoản mới bao gồm những bước nào?
+
+**C.** Thực hiện các bước phù hợp với loại tài khoản gồm kiểm tra lời mời, xem phạm vi, xác minh, xác nhận tham gia, hoàn thành hồ sơ tối thiểu, thiết lập xác thực, xác nhận điều khoản áp dụng, kích hoạt và kiểm tra quyền.
+
+### A2-Q03.22 — Người đã có tài khoản khi nhận lời mời mới có phải kích hoạt lại tài khoản không?
+
+**B.** Không, đăng nhập tài khoản hiện hữu, xác nhận liên kết và hoàn thành các điều kiện bổ sung của doanh nghiệp nếu có.
+
+### A2-Q03.23 — Có cho phép người dùng tạm dừng và tiếp tục kích hoạt sau không?
+
+**B.** Có, lưu tiến độ các bước phù hợp và yêu cầu xác minh lại những bước đã hết hiệu lực.
+
+### A2-Q03.24 — Sau khi kích hoạt tài khoản thành công, người dùng có được truy cập ngay tất cả ứng dụng không?
+
+**B.** Chỉ được truy cập khi Membership, vai trò, phạm vi và điều kiện hiệu lực cho phép.
+
+### A2-Q03.25 — Có cần phê duyệt trước khi cấp tài khoản nhân viên không?
+
+**C.** Cấu hình theo người khởi tạo, loại tài khoản, vai trò dự kiến, phạm vi và mức độ đặc quyền.
+
+### A2-Q03.26 — Có cần quản lý trạng thái lời mời độc lập với trạng thái tài khoản không?
+
+**B.** Quản lý trạng thái lời mời độc lập với trạng thái tài khoản.
+
+### A2-Q03.27 — Lời mời có những trạng thái nào?
+
+**C.** Hỗ trợ nháp, chờ duyệt, sẵn sàng gửi, đã gửi, chờ xác minh, đã chấp nhận, từ chối, hết hạn, thu hồi, gửi thất bại và cần xác minh bổ sung.
+
+### A2-Q03.28 — Khi lời mời hết hạn, tài khoản chưa kích hoạt được xử lý thế nào?
+
+**C.** Giữ hồ sơ nghiệp vụ và lịch sử cần thiết, vô hiệu hóa lời mời, cho phép phát hành lại và xử lý hồ sơ chưa kích hoạt theo chính sách lưu trữ.
+
+### A2-Q03.29 — Khi phát hiện lời mời đã được liên kết sai người, hệ thống xử lý thế nào?
+
+**C.** Đình chỉ ngay quyền truy cập liên quan, xác minh sự cố, thu hồi liên kết sai, rà soát hoạt động đã phát sinh và thực hiện liên kết lại có kiểm soát. Giữ các quan hệ hợp lệ không liên quan.
+
+### A2-Q03.30 — Khi nhân viên được tạo tài khoản nhưng không đến nhận việc thì sao?
+
+**C.** Hủy lời mời hoặc thu hồi quyền tại doanh nghiệp, cập nhật trạng thái tuyển dụng và bảo toàn lịch sử cần thiết.
+
+### A2-Q03.31 — Khi người tạo lời mời nghỉ việc trước khi người nhận kích hoạt thì sao?
+
+**C.** Kiểm tra lại căn cứ cấp quyền, thẩm quyền phê duyệt và cho phép chuyển trách nhiệm quản lý lời mời cho người phù hợp.
+
+### A2-Q03.32 — Có quản lý lịch sử toàn bộ quá trình cấp và kích hoạt tài khoản không?
+
+**C.** Lưu lịch sử khởi tạo, phê duyệt, gửi lời mời, gửi lại, xác minh, từ chối, thu hồi, kích hoạt và xử lý ngoại lệ. Không lưu mật khẩu, OTP và bí mật kích hoạt trong nhật ký nghiệp vụ.
+
+```text
+Hồ sơ nhân viên
+├── Chưa cần truy cập · Chỉ giữ hồ sơ nội bộ
+└── Lời mời cá nhân
+    ├── Người mới · Xác minh số điện thoại cá nhân và kích hoạt
+    ├── Đã có tài khoản · Đăng nhập và xác nhận liên kết
+    └── Xung đột định danh · Chờ xác minh
+```
+
+HR và quản lý chi nhánh phải được ủy quyền cụ thể. Chức danh không tự cấp quyền tạo tài khoản.

@@ -44,7 +44,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## Người dùng và quyền
 - **User (người dùng)** là danh tính cá nhân trên hệ thống. **Membership** trong nhóm A là quan hệ tham gia doanh nghiệp. Thành viên chương trình khách hàng thân thiết thuộc M31.
-- **Platform Admin (quản trị viên nền tảng)** tạo doanh nghiệp và tài khoản Organization Admin. **Organization Admin (quản trị viên doanh nghiệp)** tạo tài khoản nhân viên và là vai trò duy nhất quản lý hồ sơ chủ thể trong doanh nghiệp.
+- Người dùng nghiệp vụ không được tự đăng ký. Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp quản lý việc bổ sung quản trị viên. Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi cho phép. (A2-Q03.1–2) Chỉ Organization Admin quản lý hồ sơ chủ thể pháp lý (BR-10).
 - **Owner (chủ sở hữu)** thể hiện quan hệ sở hữu. Việc chủ sở hữu có đồng thời được cấp vai trò Organization Admin hay không còn mở đến A.3.
 
 ## Cấu hình và quyết định
@@ -97,3 +97,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## PA-Q01 · Ứng dụng
 
 **Ứng dụng** là nơi người dùng mở để làm việc. **Module** nhóm các chức năng nghiệp vụ. **App Launcher** là màn hình liệt kê các ứng dụng được phép theo doanh nghiệp đang chọn. Quyền mở ứng dụng không tự cấp mọi thao tác bên trong.
+
+## A2-Q03 — Khởi tạo và kích hoạt tài khoản
+
+**Khởi tạo** chuẩn bị tài khoản cho một người cụ thể. **Lời mời** yêu cầu xác nhận. **Kích hoạt** đưa tài khoản vào sử dụng. **Quyền truy cập thực tế** còn phụ thuộc vào liên kết, vai trò, phạm vi và thời điểm.

@@ -37,7 +37,7 @@ A café can combine counter service, table service, online orders and sales of f
 - [A1-Q03](modules/A-organization-management/01-business-structure.md) Only Organization Admin manages legal entity records, including document versions, validity and expiry alerts. Setup is optional until required. Support entity-based access and reporting. Each branch has at most one primary entity, selected by branch, brand then organization precedence. Changes require approval, allow scheduling and preserve history.
 - Owner accounts and ownership transfers.
 - One account can own and join multiple organizations with independent roles, including employment elsewhere. [A1-Q01](modules/A-organization-management/01-business-structure.md)
-- Business users cannot self-register. Platform Admin creates only Organization Admin accounts for businesses. Each Organization Admin creates staff accounts for their own organization.
+- Business users cannot self-register. Platform Admin provisions the first Organization Admin. The organization manages subsequent administrators. Organization Admins and their explicitly authorized delegates can create staff accounts within scope. (A2-Q03.1–2)
 - [A1-Q02](modules/A-organization-management/01-business-structure.md) Each tenant corresponds to one organization and vice versa. Individuals, household businesses, companies and other organizations are supported. Platform Admin can create an empty organization or include its first brand and branch. Sharing requires explicit permission even with a common owner.
 
 ### M02. Brands
@@ -61,6 +61,8 @@ A café can combine counter service, table service, online orders and sales of f
 - Inherit brand settings, configure overrides, pause orders or suspend operations.
 
 ### M04. Accounts and permissions
+
+- [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Scoped provisioning, individual invitations, mandatory personal phone verification, activation, approvals and audit. (BR-310–BR-341)
 
 - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account with a required personal phone, multiple contact methods and globally unique usernames. Independent memberships and employee records, verified linking, separate customer, privileged and service accounts. Devices use employee logins. (BR-244–BR-275)
 - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Manage personal, membership, employee and customer profiles, scoped edits, visibility, personalization, history and data requests. (BR-276–BR-309)

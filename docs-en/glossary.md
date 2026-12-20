@@ -44,7 +44,7 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 
 ## People and access
 - **User** is a person’s account. **Membership** here means the link between a user and an organization. Customer loyalty membership belongs to M31.
-- **Platform Admin** creates organizations and provisions Organization Admin accounts. **Organization Admin** creates staff accounts and exclusively manages the organization’s legal entity records.
+- Business users cannot self-register. Platform Admin provisions the first Organization Admin. The organization manages subsequent administrators. Organization Admins and their explicitly authorized delegates can create staff accounts within scope. (A2-Q03.1–2) Only Organization Admin manages legal entity records (BR-10).
 - **Owner** refers to ownership. Whether ownership also grants the Organization Admin role remains open for A.3.
 
 ## Configuration and decisions
@@ -97,3 +97,7 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 ## PA-Q01 · Apps
 
 An **app** is a user-facing entry point. A **module** groups business capabilities. The **app launcher** lists permitted apps for the selected organization. Access to an app alone does not authorize every action within it.
+
+## A2-Q03 — Account provisioning and activation
+
+**Provisioning** prepares access for a named person. An **invitation** requests confirmation. **Activation** enables the account. **Effective access** still depends on membership, roles, scope and timing.

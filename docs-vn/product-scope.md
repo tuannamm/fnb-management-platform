@@ -37,7 +37,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A1-Q03](modules/A-organization-management/01-business-structure.md) Chỉ Organization Admin quản lý hồ sơ chủ thể, gồm phiên bản tài liệu, thời hạn và cảnh báo hết hạn. Có thể khai báo sau khi khởi tạo, trước khi nghiệp vụ cần đến. Hỗ trợ phân quyền và báo cáo theo chủ thể. Mỗi chi nhánh có tối đa một chủ thể chính, ưu tiên cấu hình chi nhánh, rồi thương hiệu, rồi doanh nghiệp. Thay đổi cần phê duyệt, cho phép hẹn giờ và bảo toàn lịch sử.
 - Tài khoản chủ sở hữu và chuyển quyền sở hữu.
 - Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp với vai trò độc lập, kể cả làm nhân viên ở doanh nghiệp khác. [A1-Q01](modules/A-organization-management/01-business-structure.md)
-- Người dùng phía doanh nghiệp không tự đăng ký. Platform Admin chỉ tạo tài khoản quản trị viên doanh nghiệp (Organization Admin). Quản trị viên doanh nghiệp tạo tài khoản nhân viên trong doanh nghiệp mình.
+- Người dùng nghiệp vụ không được tự đăng ký. Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp quản lý việc bổ sung quản trị viên. Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi cho phép. (A2-Q03.1–2)
 - [A1-Q02](modules/A-organization-management/01-business-structure.md) Một Tenant tương ứng một Organization. Hệ thống hỗ trợ cá nhân, hộ kinh doanh, công ty và tổ chức khác. Platform Admin có thể tạo Organization trống hoặc kèm thương hiệu và chi nhánh đầu tiên. Chia sẻ dữ liệu cần cấp quyền rõ ràng, kể cả khi chung chủ.
 
 ### M02. Thương hiệu
@@ -61,6 +61,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - Kế thừa cấu hình thương hiệu, thiết lập ngoại lệ, tạm ngưng nhận đơn hoặc tạm ngưng hoạt động.
 
 ### M04. Tài khoản và phân quyền
+
+- [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Cấp tài khoản theo phạm vi, lời mời cá nhân, xác minh bắt buộc số điện thoại cá nhân, kích hoạt, phê duyệt và truy vết. (BR-310–BR-341)
 
 - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Một tài khoản nghiệp vụ cá nhân, bắt buộc số điện thoại cá nhân, hỗ trợ nhiều liên hệ và username duy nhất toàn nền tảng. Liên kết và hồ sơ nhân viên độc lập, liên kết có xác minh, tách tài khoản khách hàng, quản trị đặc quyền và dịch vụ. Thiết bị dùng tài khoản nhân viên. (BR-244–BR-275)
 - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Quản lý hồ sơ cá nhân, liên kết doanh nghiệp, nhân sự và khách hàng, quyền sửa và hiển thị, cá nhân hóa, lịch sử và yêu cầu dữ liệu. (BR-276–BR-309)

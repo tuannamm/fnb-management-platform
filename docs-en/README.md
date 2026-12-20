@@ -1,5 +1,5 @@
 # F&B PRO — Start here
-**Resume at A2-Q03 — Account provisioning and activation.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at A2-Q04 — Organization membership.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -51,7 +51,8 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
 - A.2 Users and identity
   - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Account and identity model — confirmed (BR-244–BR-275)
   - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) User profiles — confirmed (BR-276–BR-309)
-  - A2-Q03 Account provisioning and activation — next
+  - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Account provisioning and activation — confirmed (BR-310–BR-341)
+  - A2-Q04 Organization membership — next
 - A.3 Roles and permissions, including Organization Admin and Owner
 - A.4 Data ownership and sharing
 - A.5 Configuration and inheritance

@@ -43,3 +43,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [PA-Q01](PA-Q01.md)
 
 - [A2-Q03](A2-Q03.md)
+
+- [A2-Q04](A2-Q04.md)

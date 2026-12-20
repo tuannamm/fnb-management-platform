@@ -8,8 +8,8 @@ Nam (User)
 └── Lá Tea       ── Employee
 
 Platform Admin
-└── Creates Organization Admin account
-    └── Organization Admin creates staff accounts
+└── Provisions first Organization Admin
+    └── Organization Admin or scoped delegate creates staff accounts
 ```
 
 ### A1-Q01.1 — Can one account own and join multiple independent organizations?
@@ -18,7 +18,7 @@ Platform Admin
 
 ### A1-Q01.2 — Who creates business accounts?
 
-Business users cannot self-register. Platform Admin creates only Organization Admin accounts for businesses. Each Organization Admin creates staff accounts for their own organization.
+Business users cannot self-register. Platform Admin provisions the first Organization Admin. The organization manages subsequent administrators. Organization Admins and their explicitly authorized delegates can create staff accounts within scope. (A2-Q03.1–2)
 
 Creating an organization is covered by A1-Q02.3. Whether the Organization Admin and Owner roles coincide remains open. Customer membership enrollment is a separate process.
 

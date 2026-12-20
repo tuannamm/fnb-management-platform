@@ -1,5 +1,5 @@
 # F&B PRO — Bắt đầu từ đây
-**Tiếp tục tại A2-Q03 — Khởi tạo và kích hoạt tài khoản.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A2-Q04 — Liên kết và tham gia doanh nghiệp.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -51,7 +51,8 @@ mindmap
 - A.2 Người dùng và danh tính
   - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Mô hình tài khoản và định danh người dùng — đã chốt (BR-244–BR-275)
   - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Hồ sơ người dùng — đã chốt (BR-276–BR-309)
-  - A2-Q03 Khởi tạo và kích hoạt tài khoản — tiếp theo
+  - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Khởi tạo và kích hoạt tài khoản — đã chốt (BR-310–BR-341)
+  - A2-Q04 Liên kết và tham gia doanh nghiệp — tiếp theo
 - A.3 Vai trò và phân quyền, gồm quan hệ giữa Organization Admin và Owner
 - A.4 Quyền sở hữu và chia sẻ dữ liệu
 - A.5 Cấu hình và kế thừa
