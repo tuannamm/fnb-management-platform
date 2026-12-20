@@ -69,3 +69,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 - **Chủ sở hữu** có phần sở hữu được ghi nhận. **Bên góp vốn** cam kết đóng góp vào một phạm vi cụ thể, có thể không có tài khoản và không sở hữu doanh nghiệp.
 - **Vốn cam kết** là mức đã hứa góp. **Vốn thực góp** là giá trị đã góp. **Vốn còn thiếu** là phần cam kết chưa hoàn thành.
 - **Quyền hưởng lợi** xác định phần được hưởng. **Đã phân bổ** là khoản đã xác định cho từng bên, **đã trả** là khoản đã thanh toán. **Quyền biểu quyết** quy định cách tham gia quyết định. **Quyền truy cập** xác định thao tác của tài khoản và được cấp riêng.
+
+## Chuyển nhượng quyền sở hữu
+
+- **Bên chuyển** chuyển các quyền xác định cho **bên nhận**. **Giữ quyền** dành riêng phần quyền trong thời gian xét duyệt, chưa làm thay đổi chủ sở hữu.
+- **Có hiệu lực** nghĩa là quyền đã chuyển. **Hoàn tất** nghĩa là đã bàn giao và xử lý xong nghĩa vụ liên quan.
+- **Chi nhánh kế nhiệm** là hồ sơ mới tại doanh nghiệp nhận, liên kết với chi nhánh cũ để truy vết. Liên kết này không tự cấp quyền xem lịch sử.

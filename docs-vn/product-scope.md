@@ -27,6 +27,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M01. Doanh nghiệp
 
+- [A1-Q11](modules/A-organization-management/01-business-structure.md) Quản lý chuyển nhượng, phê duyệt, thanh toán, hồ sơ kế nhiệm, phạm vi dữ liệu và bàn giao vận hành. Xem BR-174 đến BR-207.
+
 - [A1-Q10](modules/A-organization-management/01-business-structure.md) Quản lý góp vốn là tùy chọn. Tách riêng sở hữu, vốn góp, hưởng lợi, biểu quyết và truy cập. Quản lý phạm vi thỏa thuận, định giá, tiến độ góp, phân bổ, giao diện nhà đầu tư, phê duyệt và rút vốn. Xem BR-144 đến BR-173.
 
 - Thông tin doanh nghiệp, nhiều thương hiệu, pháp nhân, thông tin xuất hóa đơn và cơ cấu tổ chức.

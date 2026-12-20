@@ -867,6 +867,120 @@ End entitlements on the effective date, revoke related access, retain history an
 
 Proposed acceptance scenario — Removing investor access leaves an independent staff assignment intact.
 
+### BR-174 · A1-Q11.1
+Optionally manage proposals, approvals, confirmations, handover and completion.
+
+### BR-175 · A1-Q11.2
+Support organization and legal entity interests, brands, branches, warehouse and production operations and assets, capital interests, profit rights, voting rights, franchise rights and project participation, subject to eligibility.
+
+### BR-176 · A1-Q11.3
+Allow full transfers and partial transfers of divisible rights.
+
+### BR-177 · A1-Q11.4
+Support sales, gifts, inheritance, restructuring, internal transfers and other permitted forms.
+
+### BR-178 · A1-Q11.5
+Allow multiple transferors and recipients with an explicit allocation for each.
+
+Proposed acceptance scenario — Three sellers allocate their holdings to two buyers.
+
+### BR-179 · A1-Q11.6
+Identify transferred and retained rights and associated obligations separately.
+
+### BR-180 · A1-Q11.7
+Accept capital value, ownership units, percentage points of total rights or a percentage of the current holding. Show before and after values for confirmation.
+
+### BR-181 · A1-Q11.8
+Apply agreement conditions, identify the responsible party and obtain required approvals.
+
+### BR-182 · A1-Q11.9
+Track original capital, valuation, transfer price and actual payments independently.
+
+### BR-183 · A1-Q11.10
+Configure eligible members, response deadlines and exercise conditions under the agreement.
+
+### BR-184 · A1-Q11.11
+Reserve rights on submission for approval and recheck before execution. Drafts reserve nothing. Release reservations on cancellation, rejection or expiry.
+
+Proposed acceptance scenario — Reserve 25 of Lan’s 35 points. Reject another 15. Cancelling the first request releases 25.
+
+### BR-185 · A1-Q11.12
+Keep the organization when only its owners change. Use a new or existing receiving organization when operations move to another business.
+
+### BR-186 · A1-Q11.13
+Close the original operating record. Create a successor branch in the receiving organization and link both through the handover record.
+
+### BR-187 · A1-Q11.14
+Require ownership or valid brand usage rights.
+
+### BR-188 · A1-Q11.15
+Inventory dependencies and resolve each branch, agreement, usage right and related dataset before transfer. Maintain one owner at a time.
+
+### BR-189 · A1-Q11.16
+Check transfer clauses, required approvals and valid recipient rights before continued operation under the brand.
+
+Proposed acceptance scenario — Block sales under M01 until the successor has valid rights.
+
+### BR-190 · A1-Q11.17
+Support transaction-specific checklists, additional items, assignees, evidence, status and confirmation by both parties.
+
+### BR-191 · A1-Q11.18
+Capture book balances, physical counts and discrepancies. Confirm transferred quantities, values, lots and expiry dates.
+
+### BR-192 · A1-Q11.19
+Transfer only specified items and quantities within scope.
+
+### BR-193 · A1-Q11.20
+Define fulfillment, financial responsibility and reconciliation by order group.
+
+### BR-194 · A1-Q11.21
+Classify each balance and confirm responsibility, transfer conditions, amount and evidence.
+
+### BR-195 · A1-Q11.22
+Preserve employment history, end affected assignments and establish confirmed new employment and access. Keep independent assignments.
+
+Proposed acceptance scenario — Record 18 kg received against 20 kg on the books and preserve CN04 assignments.
+
+### BR-196 · A1-Q11.23
+Separate data by default. Transfer only permitted summaries or approved detail.
+
+### BR-197 · A1-Q11.24
+Apply program ownership, data permissions, relevant conditions and responsibility for customer benefits.
+
+### BR-198 · A1-Q11.25
+Recipients use their own accounts with new grants. Revoke affected old grants and reconfigure integration access. Never hand over personal passwords.
+
+### BR-199 · A1-Q11.26
+Preserve original entities and transaction dates. Allow continuous outlet reporting only with adequate access.
+
+Proposed acceptance scenario — CN03 handover grants no access to CN04 or personal passwords.
+
+### BR-200 · A1-Q11.27
+Require the right holder or authorized representative and check ownership, scope and transaction conditions.
+
+### BR-201 · A1-Q11.28
+Configure approvals by transaction type, transferors, recipients, co-owners, franchisors and other authorized parties.
+
+### BR-202 · A1-Q11.29
+Support immediate, scheduled and conditional execution. Recheck prerequisites before execution.
+
+### BR-203 · A1-Q11.30
+Support deposits, installments, outstanding balances, payment conditions, evidence and confirmation of completion.
+
+### BR-204 · A1-Q11.31
+Support Draft, Pending Confirmation, Pending Approval, Approved, Pending Conditions, Scheduled, Processing, Effective, Completed, Rejected, Cancelled, Expired, Suspended and Failed. Skip inapplicable steps.
+
+### BR-205 · A1-Q11.32
+Keep core ownership changes consistent. Record failures, recover or compensate related steps and allow controlled resumption.
+
+### BR-206 · A1-Q11.33
+Allow conditional cancellation before effectiveness. Afterward require an approved correction or reverse transaction with history.
+
+### BR-207 · A1-Q11.34
+Only delete drafts without approvals, documents, payments or business data. Preserve all other history.
+
+Proposed acceptance scenario — After effectiveness, correct via an approved reversal and retain the original transfer.
+
 ## 4. Open decisions and risks
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
@@ -874,6 +988,6 @@ Proposed acceptance scenario — Removing investor access leaves an independent 
 - A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
-- A1-Q10. Define detailed formulas and accounting in finance. A1-Q11 covers transfers between parties.
+- A1-Q10. Define detailed formulas and accounting in finance.
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
 - A1-Q12. Define who may authorize sharing, what may be shared and how access is revoked. Until then, keep data separate.

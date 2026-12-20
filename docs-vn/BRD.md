@@ -867,6 +867,120 @@ Kết thúc quyền lợi theo ngày hiệu lực, thu hồi quyền truy cập 
 
 Nghiệm thu đề xuất — Thu hồi quyền nhà đầu tư vẫn giữ phân công nhân viên độc lập.
 
+### BR-174 · A1-Q11.1
+Tùy chọn quản lý toàn bộ quy trình từ đề nghị, phê duyệt, xác nhận, bàn giao đến hoàn tất.
+
+### BR-175 · A1-Q11.2
+Hỗ trợ chuyển phần sở hữu doanh nghiệp và chủ thể pháp lý, thương hiệu, chi nhánh, quyền vận hành và tài sản kho, đơn vị sản xuất, vốn góp, quyền hưởng lợi, biểu quyết, nhượng quyền và phần tham gia dự án theo điều kiện từng loại.
+
+### BR-176 · A1-Q11.3
+Hỗ trợ toàn bộ hoặc một phần đối với các quyền có thể phân chia.
+
+### BR-177 · A1-Q11.4
+Hỗ trợ mua bán, tặng cho, thừa kế, tái cơ cấu, chuyển giao nội bộ và các hình thức được phép khác.
+
+### BR-178 · A1-Q11.5
+Hỗ trợ nhiều bên chuyển và nhiều bên nhận, xác định phần chuyển của từng bên.
+
+Nghiệm thu đề xuất — Ba bên bán phân bổ phần sở hữu cho hai bên mua.
+
+### BR-179 · A1-Q11.6
+Xác định riêng từng quyền được chuyển, quyền được giữ lại và nghĩa vụ đi kèm.
+
+### BR-180 · A1-Q11.7
+Theo giá trị vốn, số đơn vị sở hữu, điểm phần trăm trên tổng quyền hoặc tỷ lệ trên phần đang nắm giữ. Hiển thị trước và sau chuyển để xác nhận.
+
+### BR-181 · A1-Q11.8
+Theo điều kiện thỏa thuận, yêu cầu xác định bên tiếp tục chịu nghĩa vụ và phê duyệt khi cần.
+
+### BR-182 · A1-Q11.9
+Quản lý độc lập giá trị vốn gốc, giá trị được định giá, giá chuyển nhượng và số tiền thực thanh toán.
+
+### BR-183 · A1-Q11.10
+Cấu hình theo thỏa thuận, danh sách người có quyền ưu tiên, thời hạn phản hồi và điều kiện thực hiện.
+
+### BR-184 · A1-Q11.11
+Giữ phần quyền khi gửi phê duyệt và kiểm tra lại trước khi thực hiện. Bản nháp chưa giữ quyền. Giải phóng khi hủy, từ chối hoặc hết hạn.
+
+Nghiệm thu đề xuất — Giữ 25 trong 35 điểm phần trăm của Lan. Chặn yêu cầu thêm 15 điểm. Hủy yêu cầu đầu thì giải phóng 25 điểm.
+
+### BR-185 · A1-Q11.12
+Giữ Organization nếu đơn vị kinh doanh tiếp tục tồn tại và chỉ thay đổi chủ sở hữu. Tạo Organization mới hoặc sử dụng Organization nhận hiện có khi chuyển hoạt động sang doanh nghiệp khác.
+
+### BR-186 · A1-Q11.13
+Đóng hồ sơ hoạt động cũ, tạo hồ sơ Branch kế nhiệm tại Organization nhận và liên kết bằng hồ sơ bàn giao.
+
+### BR-187 · A1-Q11.14
+Chỉ cho phép khi người nhận sở hữu thương hiệu hoặc có quyền sử dụng hợp lệ.
+
+### BR-188 · A1-Q11.15
+Lập danh sách phụ thuộc và xác định phương án xử lý riêng cho từng chi nhánh, thỏa thuận, quyền sử dụng và dữ liệu liên quan trước khi chuyển. Mỗi thương hiệu chỉ có một chủ sở hữu tại một thời điểm.
+
+### BR-189 · A1-Q11.16
+Kiểm tra điều khoản chuyển giao, phê duyệt của bên có thẩm quyền và xác lập quyền sử dụng hợp lệ cho bên nhận trước khi tiếp tục hoạt động dưới thương hiệu đó.
+
+Nghiệm thu đề xuất — Chặn bán dưới M01 đến khi bên nhận có quyền hợp lệ.
+
+### BR-190 · A1-Q11.17
+Hỗ trợ mẫu bàn giao theo loại giao dịch, bổ sung hạng mục, người phụ trách, chứng từ, trạng thái và xác nhận hai bên.
+
+### BR-191 · A1-Q11.18
+Chốt tồn sổ, kiểm kê thực tế, ghi nhận chênh lệch và xác nhận số lượng, giá trị, lô, hạn sử dụng được bàn giao.
+
+### BR-192 · A1-Q11.19
+Chỉ bàn giao các mặt hàng và số lượng được xác định thuộc phạm vi chuyển nhượng.
+
+### BR-193 · A1-Q11.20
+Cho phép cấu hình theo từng nhóm đơn, xác định bên thực hiện, bên chịu trách nhiệm tài chính và phương án đối soát.
+
+### BR-194 · A1-Q11.21
+Phân loại từng khoản, xác nhận bên chịu trách nhiệm, điều kiện chuyển giao, số dư và hồ sơ liên quan.
+
+### BR-195 · A1-Q11.22
+Giữ hồ sơ lịch sử tại doanh nghiệp cũ, kết thúc phân công liên quan và thiết lập quan hệ làm việc, quyền truy cập mới khi được xác nhận. Giữ các phân công độc lập.
+
+Nghiệm thu đề xuất — Ghi nhận nhận 18 kg so với 20 kg trên sổ và giữ phân công tại CN04.
+
+### BR-196 · A1-Q11.23
+Mặc định tách biệt, chỉ bàn giao phạm vi dữ liệu được phép, có thể là báo cáo tổng hợp hoặc dữ liệu chi tiết đã được phê duyệt.
+
+### BR-197 · A1-Q11.24
+Xử lý theo chủ thể quản lý chương trình, phạm vi quyền sử dụng dữ liệu, điều kiện áp dụng và trách nhiệm đối với quyền lợi khách hàng.
+
+### BR-198 · A1-Q11.25
+Bên nhận sử dụng tài khoản của mình, được cấp quyền mới. Thu hồi các quyền cũ thuộc phạm vi bàn giao và thiết lập lại các quyền truy cập tích hợp cần thiết. Không bàn giao mật khẩu cá nhân.
+
+### BR-199 · A1-Q11.26
+Giữ nguyên dữ liệu theo chủ thể và thời điểm phát sinh, hỗ trợ báo cáo liên tục theo cửa hàng khi người xem có đủ quyền.
+
+Nghiệm thu đề xuất — Bàn giao CN03 không cấp quyền xem CN04 hay chuyển mật khẩu cá nhân.
+
+### BR-200 · A1-Q11.27
+Chủ thể có quyền chuyển nhượng hoặc người được ủy quyền theo phạm vi, kết hợp kiểm tra quyền sở hữu và điều kiện giao dịch.
+
+### BR-201 · A1-Q11.28
+Cấu hình theo loại giao dịch, bên chuyển, bên nhận, đồng sở hữu, bên nhượng quyền và các bên có thẩm quyền liên quan.
+
+### BR-202 · A1-Q11.29
+Hỗ trợ chuyển ngay, lên lịch hoặc hiệu lực khi hoàn thành các điều kiện tiên quyết, đồng thời kiểm tra lại trước khi thực hiện.
+
+### BR-203 · A1-Q11.30
+Hỗ trợ đặt cọc, nhiều đợt thanh toán, công nợ, điều kiện thanh toán, chứng từ và xác nhận hoàn tất.
+
+### BR-204 · A1-Q11.31
+Hỗ trợ bản nháp, chờ xác nhận, chờ duyệt, đã duyệt, chờ đủ điều kiện, chờ thời điểm hiệu lực, đang thực hiện, đã chuyển quyền, hoàn tất, từ chối, hủy, hết hạn, tạm dừng và thất bại. Bỏ qua bước không áp dụng.
+
+### BR-205 · A1-Q11.32
+Bảo đảm phần thay đổi quyền sở hữu cốt lõi được thực hiện nhất quán, cho phép khôi phục hoặc xử lý bù các bước liên quan, ghi nhận lỗi và hỗ trợ tiếp tục có kiểm soát.
+
+### BR-206 · A1-Q11.33
+Cho phép hủy trước hiệu lực theo điều kiện. Sau hiệu lực phải thực hiện giao dịch điều chỉnh hoặc chuyển ngược có phê duyệt và giữ lịch sử.
+
+### BR-207 · A1-Q11.34
+Chỉ cho phép xóa bản nháp chưa phát sinh phê duyệt, chứng từ, thanh toán hoặc dữ liệu nghiệp vụ. Các giao dịch còn lại phải giữ lịch sử.
+
+Nghiệm thu đề xuất — Sau hiệu lực, điều chỉnh bằng giao dịch chuyển ngược đã duyệt và giữ giao dịch gốc.
+
 ## 4. Vấn đề còn mở và rủi ro
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
@@ -874,6 +988,6 @@ Nghiệm thu đề xuất — Thu hồi quyền nhà đầu tư vẫn giữ phâ
 - A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
-- A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính. A1-Q11 xử lý chuyển nhượng giữa các bên.
+- A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.
 - A1-Q12. Cần xác định ai được duyệt chia sẻ, phạm vi dữ liệu và cách thu hồi quyền. Trong lúc chưa chốt, dữ liệu vẫn tách biệt.

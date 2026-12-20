@@ -868,3 +868,150 @@ An Phú
 ```
 
 Lan chiếm 40% vốn cam kết và 25% vốn thực góp. Nếu tỷ lệ hưởng lợi 35% đã có hiệu lực, Lan được phân bổ 35 triệu trong 100 triệu đồng đã duyệt chia. Theo dõi riêng khoản thực trả. G01 không tự cấp quyền xem CN04 hay thay đổi chủ thương hiệu và quyền nhượng quyền.
+
+## A1-Q11 — Chuyển nhượng quyền sở hữu
+
+### A1-Q11.1 — Có hỗ trợ chức năng chuyển nhượng quyền sở hữu không?
+
+**C.** Tùy chọn quản lý toàn bộ quy trình từ đề nghị, phê duyệt, xác nhận, bàn giao đến hoàn tất.
+
+### A1-Q11.2 — Hệ thống hỗ trợ chuyển nhượng những đối tượng nào?
+
+**C.** Hỗ trợ chuyển phần sở hữu doanh nghiệp và chủ thể pháp lý, thương hiệu, chi nhánh, quyền vận hành và tài sản kho, đơn vị sản xuất, vốn góp, quyền hưởng lợi, biểu quyết, nhượng quyền và phần tham gia dự án theo điều kiện từng loại.
+
+### A1-Q11.3 — Có hỗ trợ chuyển nhượng một phần không?
+
+**B.** Hỗ trợ toàn bộ hoặc một phần đối với các quyền có thể phân chia.
+
+### A1-Q11.4 — Hỗ trợ những hình thức chuyển giao nào?
+
+**C.** Hỗ trợ mua bán, tặng cho, thừa kế, tái cơ cấu, chuyển giao nội bộ và các hình thức được phép khác.
+
+### A1-Q11.5 — Có hỗ trợ một giao dịch chuyển nhượng cho nhiều người nhận không?
+
+**C.** Hỗ trợ nhiều bên chuyển và nhiều bên nhận, xác định phần chuyển của từng bên.
+
+### A1-Q11.6 — Các quyền có bắt buộc chuyển đồng thời không?
+
+**C.** Xác định riêng từng quyền được chuyển, quyền được giữ lại và nghĩa vụ đi kèm.
+
+### A1-Q11.7 — Hệ thống cho phép nhập giá trị chuyển nhượng theo cách nào?
+
+**C.** Theo giá trị vốn, số đơn vị sở hữu, điểm phần trăm trên tổng quyền hoặc tỷ lệ trên phần đang nắm giữ. Hiển thị trước và sau chuyển để xác nhận.
+
+### A1-Q11.8 — Có cho phép chuyển nhượng khi chưa góp đủ vốn cam kết không?
+
+**C.** Theo điều kiện thỏa thuận, yêu cầu xác định bên tiếp tục chịu nghĩa vụ và phê duyệt khi cần.
+
+### A1-Q11.9 — Khi giá chuyển nhượng khác giá trị vốn góp ban đầu, hệ thống xử lý thế nào?
+
+**C.** Quản lý độc lập giá trị vốn gốc, giá trị được định giá, giá chuyển nhượng và số tiền thực thanh toán.
+
+### A1-Q11.10 — Có hỗ trợ quyền ưu tiên mua của các thành viên hiện hữu không?
+
+**C.** Cấu hình theo thỏa thuận, danh sách người có quyền ưu tiên, thời hạn phản hồi và điều kiện thực hiện.
+
+### A1-Q11.11 — Ngăn chặn việc chuyển nhượng vượt quá phần quyền đang nắm giữ thế nào?
+
+**B.** Giữ phần quyền khi gửi phê duyệt và kiểm tra lại trước khi thực hiện. Bản nháp chưa giữ quyền. Giải phóng khi hủy, từ chối hoặc hết hạn.
+
+### A1-Q11.12 — Khi chuyển toàn bộ quyền sở hữu doanh nghiệp, có tạo Organization mới không?
+
+**C.** Giữ Organization nếu đơn vị kinh doanh tiếp tục tồn tại và chỉ thay đổi chủ sở hữu. Tạo Organization mới hoặc sử dụng Organization nhận hiện có khi chuyển hoạt động sang doanh nghiệp khác.
+
+### A1-Q11.13 — Khi chuyển nhượng chi nhánh sang Organization khác, hệ thống xử lý hồ sơ chi nhánh thế nào?
+
+**B.** Đóng hồ sơ hoạt động cũ, tạo hồ sơ Branch kế nhiệm tại Organization nhận và liên kết bằng hồ sơ bàn giao.
+
+### A1-Q11.14 — Có cho phép người nhận tiếp tục sử dụng thương hiệu cũ không?
+
+**C.** Chỉ cho phép khi người nhận sở hữu thương hiệu hoặc có quyền sử dụng hợp lệ.
+
+### A1-Q11.15 — Khi chuyển nhượng toàn bộ thương hiệu, các chi nhánh và thỏa thuận liên quan được xử lý thế nào?
+
+**C.** Lập danh sách phụ thuộc và xác định phương án xử lý riêng cho từng chi nhánh, thỏa thuận, quyền sử dụng và dữ liệu liên quan trước khi chuyển. Mỗi thương hiệu chỉ có một chủ sở hữu tại một thời điểm.
+
+### A1-Q11.16 — Khi chuyển nhượng cửa hàng đang hoạt động theo mô hình Franchise thì sao?
+
+**C.** Kiểm tra điều khoản chuyển giao, phê duyệt của bên có thẩm quyền và xác lập quyền sử dụng hợp lệ cho bên nhận trước khi tiếp tục hoạt động dưới thương hiệu đó.
+
+### A1-Q11.17 — Có cần chức năng quản lý danh sách bàn giao không?
+
+**C.** Hỗ trợ mẫu bàn giao theo loại giao dịch, bổ sung hạng mục, người phụ trách, chứng từ, trạng thái và xác nhận hai bên.
+
+### A1-Q11.18 — Hàng tồn kho được bàn giao như thế nào?
+
+**C.** Chốt tồn sổ, kiểm kê thực tế, ghi nhận chênh lệch và xác nhận số lượng, giá trị, lô, hạn sử dụng được bàn giao.
+
+### A1-Q11.19 — Khi kho được dùng chung cho nhiều chi nhánh thì sao?
+
+**C.** Chỉ bàn giao các mặt hàng và số lượng được xác định thuộc phạm vi chuyển nhượng.
+
+### A1-Q11.20 — Đơn hàng chưa hoàn thành tại thời điểm chuyển nhượng được xử lý thế nào?
+
+**C.** Cho phép cấu hình theo từng nhóm đơn, xác định bên thực hiện, bên chịu trách nhiệm tài chính và phương án đối soát.
+
+### A1-Q11.21 — Công nợ và nghĩa vụ tài chính được xử lý thế nào?
+
+**C.** Phân loại từng khoản, xác nhận bên chịu trách nhiệm, điều kiện chuyển giao, số dư và hồ sơ liên quan.
+
+### A1-Q11.22 — Nhân viên của chi nhánh chuyển nhượng được xử lý thế nào?
+
+**C.** Giữ hồ sơ lịch sử tại doanh nghiệp cũ, kết thúc phân công liên quan và thiết lập quan hệ làm việc, quyền truy cập mới khi được xác nhận. Giữ các phân công độc lập.
+
+### A1-Q11.23 — Bên nhận được truy cập dữ liệu kinh doanh lịch sử đến mức nào?
+
+**C.** Mặc định tách biệt, chỉ bàn giao phạm vi dữ liệu được phép, có thể là báo cáo tổng hợp hoặc dữ liệu chi tiết đã được phê duyệt.
+
+### A1-Q11.24 — Dữ liệu khách hàng và chương trình thành viên được xử lý thế nào?
+
+**C.** Xử lý theo chủ thể quản lý chương trình, phạm vi quyền sử dụng dữ liệu, điều kiện áp dụng và trách nhiệm đối với quyền lợi khách hàng.
+
+### A1-Q11.25 — Hệ thống có được chuyển giao tài khoản đăng nhập và mật khẩu không?
+
+**B.** Bên nhận sử dụng tài khoản của mình, được cấp quyền mới. Thu hồi các quyền cũ thuộc phạm vi bàn giao và thiết lập lại các quyền truy cập tích hợp cần thiết. Không bàn giao mật khẩu cá nhân.
+
+### A1-Q11.26 — Báo cáo lịch sử sau chuyển nhượng được hiển thị thế nào?
+
+**C.** Giữ nguyên dữ liệu theo chủ thể và thời điểm phát sinh, hỗ trợ báo cáo liên tục theo cửa hàng khi người xem có đủ quyền.
+
+### A1-Q11.27 — Ai có quyền khởi tạo giao dịch chuyển nhượng?
+
+**C.** Chủ thể có quyền chuyển nhượng hoặc người được ủy quyền theo phạm vi, kết hợp kiểm tra quyền sở hữu và điều kiện giao dịch.
+
+### A1-Q11.28 — Giao dịch chuyển nhượng cần những bên nào phê duyệt?
+
+**C.** Cấu hình theo loại giao dịch, bên chuyển, bên nhận, đồng sở hữu, bên nhượng quyền và các bên có thẩm quyền liên quan.
+
+### A1-Q11.29 — Có hỗ trợ lên lịch chuyển nhượng không?
+
+**C.** Hỗ trợ chuyển ngay, lên lịch hoặc hiệu lực khi hoàn thành các điều kiện tiên quyết, đồng thời kiểm tra lại trước khi thực hiện.
+
+### A1-Q11.30 — Có quản lý thanh toán giá trị chuyển nhượng không?
+
+**C.** Hỗ trợ đặt cọc, nhiều đợt thanh toán, công nợ, điều kiện thanh toán, chứng từ và xác nhận hoàn tất.
+
+### A1-Q11.31 — Giao dịch chuyển nhượng có những trạng thái nào?
+
+**C.** Hỗ trợ bản nháp, chờ xác nhận, chờ duyệt, đã duyệt, chờ đủ điều kiện, chờ thời điểm hiệu lực, đang thực hiện, đã chuyển quyền, hoàn tất, từ chối, hủy, hết hạn, tạm dừng và thất bại. Bỏ qua bước không áp dụng.
+
+### A1-Q11.32 — Nếu chuyển nhượng thất bại giữa quá trình thực hiện thì sao?
+
+**C.** Bảo đảm phần thay đổi quyền sở hữu cốt lõi được thực hiện nhất quán, cho phép khôi phục hoặc xử lý bù các bước liên quan, ghi nhận lỗi và hỗ trợ tiếp tục có kiểm soát.
+
+### A1-Q11.33 — Có cho phép hủy giao dịch chuyển nhượng không?
+
+**C.** Cho phép hủy trước hiệu lực theo điều kiện. Sau hiệu lực phải thực hiện giao dịch điều chỉnh hoặc chuyển ngược có phê duyệt và giữ lịch sử.
+
+### A1-Q11.34 — Có cho phép xóa giao dịch chuyển nhượng không?
+
+**C.** Chỉ cho phép xóa bản nháp chưa phát sinh phê duyệt, chứng từ, thanh toán hoặc dữ liệu nghiệp vụ. Các giao dịch còn lại phải giữ lịch sử.
+
+#### Ví dụ · Chỉ chuyển quyền hưởng lợi G01
+
+```text
+30/06 · An Phú 65% · Lan 35% · Hà 0%
+01/07 · An Phú 65% · Lan 25% · Hà 10%
+```
+
+Lan chuyển 10 điểm phần trăm. Nếu chuyển 10% phần đang giữ thì chỉ chuyển 3,5 điểm. Trong ví dụ này, khoản phân bổ tháng 6 và nghĩa vụ góp vốn còn thiếu vẫn thuộc Lan.

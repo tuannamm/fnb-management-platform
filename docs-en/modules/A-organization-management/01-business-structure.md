@@ -868,3 +868,150 @@ An Phú
 ```
 
 Lan represents 40% of commitments and 25% of paid-in capital. An effective 35% profit share yields VND 35m from VND 100m approved for distribution. Track payment separately. G01 alone grants no access to CN04 and changes neither brand ownership nor the franchise grant.
+
+## A1-Q11 — Ownership transfers
+
+### A1-Q11.1 — What transfer workflow is available?
+
+**C.** Optionally manage proposals, approvals, confirmations, handover and completion.
+
+### A1-Q11.2 — What may be transferred?
+
+**C.** Support organization and legal entity interests, brands, branches, warehouse and production operations and assets, capital interests, profit rights, voting rights, franchise rights and project participation, subject to eligibility.
+
+### A1-Q11.3 — Are partial transfers supported?
+
+**B.** Allow full transfers and partial transfers of divisible rights.
+
+### A1-Q11.4 — Which transfer forms are supported?
+
+**C.** Support sales, gifts, inheritance, restructuring, internal transfers and other permitted forms.
+
+### A1-Q11.5 — Can several parties participate?
+
+**C.** Allow multiple transferors and recipients with an explicit allocation for each.
+
+### A1-Q11.6 — Must all rights move together?
+
+**C.** Identify transferred and retained rights and associated obligations separately.
+
+### A1-Q11.7 — How is the portion entered?
+
+**C.** Accept capital value, ownership units, percentage points of total rights or a percentage of the current holding. Show before and after values for confirmation.
+
+### A1-Q11.8 — What if committed capital is unpaid?
+
+**C.** Apply agreement conditions, identify the responsible party and obtain required approvals.
+
+### A1-Q11.9 — How is the transfer price recorded?
+
+**C.** Track original capital, valuation, transfer price and actual payments independently.
+
+### A1-Q11.10 — How are priority purchase rights handled?
+
+**C.** Configure eligible members, response deadlines and exercise conditions under the agreement.
+
+### A1-Q11.11 — How are overlapping transfers prevented?
+
+**B.** Reserve rights on submission for approval and recheck before execution. Drafts reserve nothing. Release reservations on cancellation, rejection or expiry.
+
+### A1-Q11.12 — Does a change of ownership require a new organization?
+
+**C.** Keep the organization when only its owners change. Use a new or existing receiving organization when operations move to another business.
+
+### A1-Q11.13 — How does a branch move across organizations?
+
+**B.** Close the original operating record. Create a successor branch in the receiving organization and link both through the handover record.
+
+### A1-Q11.14 — Can the recipient retain the brand?
+
+**C.** Require ownership or valid brand usage rights.
+
+### A1-Q11.15 — What happens when a brand changes owners?
+
+**C.** Inventory dependencies and resolve each branch, agreement, usage right and related dataset before transfer. Maintain one owner at a time.
+
+### A1-Q11.16 — How does a franchise outlet change hands?
+
+**C.** Check transfer clauses, required approvals and valid recipient rights before continued operation under the brand.
+
+### A1-Q11.17 — How is handover documented?
+
+**C.** Support transaction-specific checklists, additional items, assignees, evidence, status and confirmation by both parties.
+
+### A1-Q11.18 — How is stock handed over?
+
+**C.** Capture book balances, physical counts and discrepancies. Confirm transferred quantities, values, lots and expiry dates.
+
+### A1-Q11.19 — What if a warehouse serves multiple branches?
+
+**C.** Transfer only specified items and quantities within scope.
+
+### A1-Q11.20 — How are open orders handled?
+
+**C.** Define fulfillment, financial responsibility and reconciliation by order group.
+
+### A1-Q11.21 — How are outstanding obligations handled?
+
+**C.** Classify each balance and confirm responsibility, transfer conditions, amount and evidence.
+
+### A1-Q11.22 — What happens to employees?
+
+**C.** Preserve employment history, end affected assignments and establish confirmed new employment and access. Keep independent assignments.
+
+### A1-Q11.23 — What historical data can the recipient access?
+
+**C.** Separate data by default. Transfer only permitted summaries or approved detail.
+
+### A1-Q11.24 — How are customer data and loyalty benefits handled?
+
+**C.** Apply program ownership, data permissions, relevant conditions and responsibility for customer benefits.
+
+### A1-Q11.25 — Can personal login credentials be handed over?
+
+**B.** Recipients use their own accounts with new grants. Revoke affected old grants and reconfigure integration access. Never hand over personal passwords.
+
+### A1-Q11.26 — How are historical results reported?
+
+**C.** Preserve original entities and transaction dates. Allow continuous outlet reporting only with adequate access.
+
+### A1-Q11.27 — Who can initiate a transfer?
+
+**C.** Require the right holder or authorized representative and check ownership, scope and transaction conditions.
+
+### A1-Q11.28 — Who approves a transfer?
+
+**C.** Configure approvals by transaction type, transferors, recipients, co-owners, franchisors and other authorized parties.
+
+### A1-Q11.29 — When can a transfer take effect?
+
+**C.** Support immediate, scheduled and conditional execution. Recheck prerequisites before execution.
+
+### A1-Q11.30 — How are payments managed?
+
+**C.** Support deposits, installments, outstanding balances, payment conditions, evidence and confirmation of completion.
+
+### A1-Q11.31 — Which states apply?
+
+**C.** Support Draft, Pending Confirmation, Pending Approval, Approved, Pending Conditions, Scheduled, Processing, Effective, Completed, Rejected, Cancelled, Expired, Suspended and Failed. Skip inapplicable steps.
+
+### A1-Q11.32 — What if execution fails midway?
+
+**C.** Keep core ownership changes consistent. Record failures, recover or compensate related steps and allow controlled resumption.
+
+### A1-Q11.33 — When may a transfer be cancelled?
+
+**C.** Allow conditional cancellation before effectiveness. Afterward require an approved correction or reverse transaction with history.
+
+### A1-Q11.34 — Which transactions can be deleted?
+
+**C.** Only delete drafts without approvals, documents, payments or business data. Preserve all other history.
+
+#### Example · G01 profit rights only
+
+```text
+30/06 · An Phú 65% · Lan 35% · Hà 0%
+01/07 · An Phú 65% · Lan 25% · Hà 10%
+```
+
+Lan transfers 10 percentage points. Transferring 10% of her holding would move only 3.5 points. Her June allocation and unpaid contribution remain with her in this example.

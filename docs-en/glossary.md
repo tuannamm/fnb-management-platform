@@ -69,3 +69,9 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 - An **owner** has a recorded ownership interest. A **contributor** commits resources to a defined scope. A contributor may have no login and need not own the organization.
 - **Committed capital** is pledged. **Paid-in capital** is the amount contributed. **Outstanding capital** is the remaining commitment.
 - **Profit rights** determine how much a participant may receive. **Allocated** amounts have been assigned, while **paid** amounts have been settled. **Voting rights** govern participation in decisions. **Access rights** govern account actions and require separate grants.
+
+## Ownership transfers
+
+- A **transferor** gives up specified rights to a **recipient**. A **reservation** sets rights aside during review without transferring them.
+- **Effective** means rights have changed hands. **Completed** means handover and related obligations are settled.
+- A **successor branch** is a new record in the receiving organization linked to the old branch for traceability. The link grants no historical access by itself.
