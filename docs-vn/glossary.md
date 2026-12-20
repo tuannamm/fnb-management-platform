@@ -8,7 +8,9 @@
 - **Organization (doanh nghiệp hoặc tổ chức kinh doanh)** là đơn vị được quản trị trong phạm vi đó. Một Organization có thể quản lý nhiều Legal Entity.
 - **Legal Entity (chủ thể kinh doanh)** là bên đứng tên giao dịch. Trong sản phẩm, thuật ngữ này bao gồm cả cá nhân và hộ kinh doanh, không mặc định mọi chủ thể đều có tư cách pháp nhân.
 - **Brand (thương hiệu)** là tên và hình ảnh khách hàng nhận biết. Chỉ một doanh nghiệp sở hữu và sử dụng mỗi thương hiệu. Các thương hiệu độc lập, ngang cấp. Mọi chi nhánh phải thuộc một thương hiệu (A1-Q04).
-- **Branch (chi nhánh)** là đơn vị vận hành. **Location (địa điểm)** là nơi chốn vật lý. Quan hệ giữa hai khái niệm còn mở đến A1-Q06.
+- **Branch (chi nhánh)** là đơn vị vận hành. **Location (địa điểm)** là nơi vật lý độc lập do doanh nghiệp quản lý. Nhiều chi nhánh có thể dùng chung một địa điểm. Các địa điểm của một chi nhánh ngang cấp (A1-Q06).
+- **Address (địa chỉ)** mô tả địa điểm. Nhiều địa điểm có thể trùng địa chỉ. Không quản lý riêng điểm bàn giao bên trong.
+- **Liên kết chi nhánh – địa điểm** xác định các chức năng chi nhánh dùng tại đó, ví dụ chế biến hoặc nhận hàng. Quyền sử dụng tài nguyên được quản lý riêng.
 
 Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng chủ thể A, chi nhánh Quận 3 dùng chủ thể B. Chỉ biết thương hiệu sẽ chưa xác định được bên đứng tên giao dịch.
 

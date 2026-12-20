@@ -8,7 +8,9 @@ These are product terms. See [A.1](modules/A-organization-management/01-business
 - **Organization** is the business managed within that boundary. It may manage multiple legal entities.
 - **Legal Entity** identifies the party named on a transaction. This product label includes individual operators and household businesses and does not assert legal personality.
 - **Brand** is the identity guests recognize. Each brand belongs exclusively to one organization. Brands are independent peers. Every branch must belong to a brand (A1-Q04).
-- **Branch** is an operating unit. **Location** is a physical place. Their relationship remains open until A1-Q06.
+- **Branch** is an operating unit. **Location** is an independent physical site managed by the organization. Multiple branches can share it. A branch’s sites are peers (A1-Q06).
+- **Address** describes a location. Different locations can share an address. Internal handoff points are not managed separately.
+- **Branch–location link** defines the functions a branch uses at a site, such as preparation or pickup. Resource access is separate.
 
 Example. ABC manages the Mây Coffee brand. The District 1 branch uses business A for transactions and the District 3 branch uses business B. A shared brand alone cannot identify the transaction party.
 

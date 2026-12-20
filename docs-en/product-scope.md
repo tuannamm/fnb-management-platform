@@ -45,6 +45,9 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M03. Branches
 
+- [A1-Q06](modules/A-organization-management/01-business-structure.md) Organization-managed locations can serve multiple brands. Branches use peer locations with functions per link and separate resource permissions. Virtual branches need a site only for work requiring one.
+- Use one shared address per location, warn on duplicates, scope visibility by channel and audience and suspend only site-dependent operations during closures. See BR-45 through BR-58 for access, relocation and archival.
+
 - [A1-Q05](modules/A-organization-management/01-business-structure.md) Physical and virtual branches belong to one brand at a time. Support optional groups, delegated creation, cross-brand management within one organization, service modes, independent channels, business dates and three status layers.
 - See BR-27 through BR-44 for setup, operating schedules, routing, controlled conversions, transfers and archival.
 
@@ -373,5 +376,5 @@ Start with M01–M05 as a proposed sequence. Each specification covers purpose, 
 
 - Should the platform include a chart of accounts, double-entry bookkeeping and formal financial statements? The proposal favors internal finance and accounting integrations.
 - Should HR extend to recruitment, advanced contracts, insurance and complex payroll? Prioritize staff, shifts, attendance, pay and F&B performance for discussion.
-- A1-Q06. How do branches map to physical locations?
+- A1-Q07. How do central and branch warehouses relate to locations and inventory permissions?
 - Should AI form a separate group? Ideas include natural-language business queries, revenue and ingredient forecasts, purchasing suggestions, loss detection, menu optimization, feedback analysis, menu extraction from images or PDFs, purchase invoice recognition and an operations assistant.

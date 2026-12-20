@@ -222,8 +222,79 @@ Permanently delete only drafts without business data and archive all others.
 
 Proposed acceptance scenario — Reject deletion after an order.
 
+### BR-45 · A1-Q06.1
+A location is an independent, reusable record.
+
+Proposed acceptance scenario — Link a second branch without duplicating the location.
+
+### BR-46 · A1-Q06.2
+The organization manages its location directory.
+
+Proposed acceptance scenario — Verify the directory is scoped to the current organization.
+
+### BR-47 · A1-Q06.3
+Multiple branches across brands within the same organization can share a location.
+
+Proposed acceptance scenario — Link M01 and T01 to L01 and reject a link from another organization.
+
+### BR-48 · A1-Q06.4
+A physical branch can link to multiple equal locations without primary or secondary designations.
+
+Proposed acceptance scenario — Link L01 and L02 to M01 without choosing a primary location.
+
+### BR-49 · A1-Q06.5
+A virtual branch can be created without a location. Require a physical site only for operations that need one.
+
+Proposed acceptance scenario — Create a virtual branch without a site and require a valid pickup location before confirming collection.
+
+### BR-50 · A1-Q06.6
+Configure multiple simultaneous functions per branch–location link.
+
+Proposed acceptance scenario — Enable pickup at L01 for M01 without enabling it for T01.
+
+### BR-51 · A1-Q06.7
+Use the common location address only. Do not manage separate handoff points within the site.
+
+Proposed acceptance scenario — Verify that pickup uses the location address without requiring a counter or entrance record.
+
+### BR-52 · A1-Q06.8
+Allow matching addresses. Warn and suggest reusing an existing location before creating another.
+
+Proposed acceptance scenario — For two units at the same street address, show the match and allow separate records.
+
+### BR-53 · A1-Q06.9
+Configure visibility by audience and channel for customers, staff, drivers, suppliers and internal systems.
+
+Proposed acceptance scenario — Allow an assigned driver to see a kitchen address hidden from the public store map.
+
+### BR-54 · A1-Q06.10
+Organization Admin and explicitly authorized Brand Admins can create and manage locations.
+
+Proposed acceptance scenario — Deny edits by a Brand Admin without location management permission.
+
+### BR-55 · A1-Q06.11
+Support approved, scheduled relocation with checks on affected orders and preservation of historical records.
+
+Proposed acceptance scenario — For a July 1 move, flag a July 2 pickup booked in June and preserve the original location on completed June sales.
+
+### BR-56 · A1-Q06.12
+Only location information is shared. Resources require separate management and authorization.
+
+Proposed acceptance scenario — Verify that T01 cannot access M01 stock or orders solely because both use L01.
+
+### BR-57 · A1-Q06.13
+Each location has its own schedule and status. Suspend only dependent operations. Channels that can serve from other sites remain available.
+
+Proposed acceptance scenario — Close L01 for maintenance. Block pickup there while delivery from an eligible L02 stays available.
+
+### BR-58 · A1-Q06.14
+Only never-used locations with no business data may be deleted. Otherwise resolve active links before archiving.
+
+Proposed acceptance scenario — Allow deletion of an unused empty location. Reject deletion of a previously used location even after unlinking.
+
 ## 4. Open decisions and risks
-- A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities. Address location mapping in A1-Q06.
+- A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
+- A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.
 - A1-Q09. Franchise proposals must respect exclusive use by the owning organization. Cross-organization use would require revisiting A1-Q04.2.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.

@@ -222,8 +222,79 @@ Chỉ xóa vĩnh viễn bản nháp chưa có dữ liệu nghiệp vụ, các tr
 
 Nghiệm thu đề xuất — Chặn xóa khi đã có đơn.
 
+### BR-45 · A1-Q06.1
+Location là đối tượng độc lập có thể tái sử dụng.
+
+Nghiệm thu đề xuất — Liên kết chi nhánh thứ hai mà không tạo bản sao địa điểm.
+
+### BR-46 · A1-Q06.2
+Organization quản lý danh mục địa điểm.
+
+Nghiệm thu đề xuất — Kiểm tra danh mục theo phạm vi doanh nghiệp hiện tại.
+
+### BR-47 · A1-Q06.3
+Nhiều chi nhánh thuộc nhiều thương hiệu trong cùng doanh nghiệp được dùng chung địa điểm.
+
+Nghiệm thu đề xuất — Liên kết M01 và T01 với L01, từ chối liên kết từ doanh nghiệp khác.
+
+### BR-48 · A1-Q06.4
+Chi nhánh vật lý được liên kết nhiều địa điểm ngang cấp, không phân biệt chính phụ.
+
+Nghiệm thu đề xuất — Liên kết L01 và L02 với M01 mà không yêu cầu chọn địa điểm chính.
+
+### BR-49 · A1-Q06.5
+Chi nhánh trực tuyến không bắt buộc có địa điểm khi khởi tạo. Chỉ yêu cầu địa điểm thực tế khi nghiệp vụ cần.
+
+Nghiệm thu đề xuất — Tạo chi nhánh trực tuyến chưa có địa điểm và yêu cầu nơi nhận hợp lệ trước khi xác nhận khách đến lấy.
+
+### BR-50 · A1-Q06.6
+Cho phép nhiều chức năng đồng thời, cấu hình theo từng liên kết giữa chi nhánh và địa điểm.
+
+Nghiệm thu đề xuất — Bật nhận hàng tại L01 cho M01 mà không tự bật cho T01.
+
+### BR-51 · A1-Q06.7
+Chỉ dùng địa chỉ chung của địa điểm. Không quản lý riêng các điểm bàn giao bên trong.
+
+Nghiệm thu đề xuất — Kiểm tra việc nhận hàng dùng địa chỉ chung mà không yêu cầu tạo hồ sơ quầy hoặc cửa.
+
+### BR-52 · A1-Q06.8
+Cho phép trùng địa chỉ. Cảnh báo và gợi ý dùng lại địa điểm hiện có trước khi tạo mới.
+
+Nghiệm thu đề xuất — Với hai gian cùng số nhà, hiển thị gợi ý và vẫn cho phép tạo hai hồ sơ riêng.
+
+### BR-53 · A1-Q06.9
+Cấu hình hiển thị theo đối tượng và kênh cho khách hàng, nhân viên, tài xế, nhà cung cấp và hệ thống nội bộ.
+
+Nghiệm thu đề xuất — Cho tài xế được phân công xem địa chỉ bếp đã ẩn khỏi bản đồ cửa hàng công khai.
+
+### BR-54 · A1-Q06.10
+Organization Admin và Brand Admin được cấp quyền có thể tạo và quản lý địa điểm.
+
+Nghiệm thu đề xuất — Chặn Brand Admin chưa có quyền quản lý địa điểm sửa hồ sơ.
+
+### BR-55 · A1-Q06.11
+Cho phép chuyển địa điểm có phê duyệt, hẹn lịch hiệu lực, kiểm tra đơn liên quan và bảo toàn lịch sử.
+
+Nghiệm thu đề xuất — Khi chuyển ngày 01/07, nhận diện đơn hẹn lấy ngày 02/07 đặt từ tháng 6 và giữ địa điểm cũ trên đơn đã hoàn thành tháng 6.
+
+### BR-56 · A1-Q06.12
+Chỉ chia sẻ thông tin địa điểm. Tài nguyên được quản lý và cấp quyền riêng.
+
+Nghiệm thu đề xuất — Kiểm tra T01 không thể xem kho hoặc đơn M01 chỉ vì dùng chung L01.
+
+### BR-57 · A1-Q06.13
+Mỗi địa điểm có lịch và trạng thái riêng. Chỉ dừng nghiệp vụ phụ thuộc địa điểm đó. Các kênh có thể phục vụ từ nơi khác vẫn hoạt động.
+
+Nghiệm thu đề xuất — Đóng L01 để bảo trì. Dừng nhận hàng tại đó nhưng vẫn giao từ L02 nếu đủ điều kiện.
+
+### BR-58 · A1-Q06.14
+Chỉ xóa vĩnh viễn địa điểm chưa từng sử dụng và chưa có dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ sau khi xử lý liên kết đang hoạt động.
+
+Nghiệm thu đề xuất — Cho xóa địa điểm trống chưa dùng. Chặn xóa địa điểm từng sử dụng dù đã gỡ liên kết.
+
 ## 4. Vấn đề còn mở và rủi ro
-- A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện. Quan hệ với địa điểm thuộc A1-Q06.
+- A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
+- A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
 - A1-Q09. Mô hình nhượng quyền cần tuân thủ quyền sử dụng độc quyền của doanh nghiệp sở hữu. Muốn cho doanh nghiệp khác sử dụng phải xem xét lại A1-Q04.2.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.

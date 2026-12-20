@@ -45,6 +45,9 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M03. Chi nhánh
 
+- [A1-Q06](modules/A-organization-management/01-business-structure.md) Địa điểm do doanh nghiệp quản lý, có thể dùng chung giữa các thương hiệu. Các địa điểm ngang cấp, cấu hình chức năng theo liên kết và cấp quyền tài nguyên riêng. Chi nhánh trực tuyến chỉ cần địa điểm khi nghiệp vụ yêu cầu.
+- Mỗi địa điểm dùng một địa chỉ chung, cảnh báo khi trùng, hiển thị theo kênh và đối tượng. Khi đóng địa điểm chỉ dừng nghiệp vụ phụ thuộc. Xem BR-45 đến BR-58 về phân quyền, chuyển địa điểm và lưu trữ.
+
 - [A1-Q05](modules/A-organization-management/01-business-structure.md) Chi nhánh vật lý và trực tuyến thuộc một thương hiệu tại một thời điểm. Hỗ trợ nhóm tùy chọn, cấp quyền tạo, quản lý liên thương hiệu cùng doanh nghiệp, hình thức phục vụ, kênh độc lập, ngày kinh doanh và ba lớp trạng thái.
 - Xem BR-27 đến BR-44 về khởi tạo, lịch hoạt động, điều phối, chuyển đổi có kiểm soát, chuyển thương hiệu và lưu trữ.
 
@@ -373,5 +376,5 @@ Khách chọn món, đến lấy hoặc giao hàng và cách thanh toán trên w
 
 - Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
 - Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
-- A1-Q06. Các chi nhánh liên kết với địa điểm vật lý thế nào?
+- A1-Q07. Kho tổng và kho chi nhánh liên kết với địa điểm và quyền sử dụng tồn kho thế nào?
 - Có thêm nhóm AI độc lập? Các ý tưởng gồm hỏi đáp dữ liệu bằng ngôn ngữ tự nhiên, dự báo doanh thu và nguyên liệu, đề xuất nhập hàng, phát hiện thất thoát, tối ưu menu, phân tích phản hồi, tạo menu từ ảnh hoặc PDF, nhận diện hóa đơn nhập hàng và trợ lý vận hành.

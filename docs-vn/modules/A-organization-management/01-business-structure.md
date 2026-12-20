@@ -256,3 +256,72 @@ Ví dụ điều phối theo cấu hình. Thương hiệu có thể bán online 
 ### A1-Q05.18 — Khi nào được xóa chi nhánh?
 
 **C.** Chỉ xóa vĩnh viễn bản nháp chưa có dữ liệu nghiệp vụ, các trường hợp khác chỉ lưu trữ.
+
+## A1-Q06 — Địa điểm vật lý và chi nhánh (đã chốt)
+
+```text
+ABC F&B
+├── Mây Coffee · M01
+│   ├── L01 · Nhận hàng và chế biến
+│   └── L02 · Chế biến và giao hàng
+└── Lá Tea · T01
+    └── L01 · Chế biến
+```
+
+L01 là một hồ sơ dùng chung. Với M01, L01 và L02 ngang cấp. Chức năng được xác định theo từng liên kết. Việc dùng chung địa điểm không cấp quyền dùng bếp hay kho.
+
+### A1-Q06.1 — Location có phải đối tượng độc lập không?
+
+**B.** Location là đối tượng độc lập có thể tái sử dụng.
+
+### A1-Q06.2 — Danh mục địa điểm thuộc cấp nào?
+
+**A.** Organization quản lý danh mục địa điểm.
+
+### A1-Q06.3 — Chi nhánh nào được dùng chung địa điểm?
+
+**C.** Nhiều chi nhánh thuộc nhiều thương hiệu trong cùng doanh nghiệp được dùng chung địa điểm.
+
+### A1-Q06.4 — Một chi nhánh vật lý có thể liên kết bao nhiêu địa điểm?
+
+**C.** Chi nhánh vật lý được liên kết nhiều địa điểm ngang cấp, không phân biệt chính phụ.
+
+### A1-Q06.5 — Khi nào chi nhánh trực tuyến cần địa điểm?
+
+**B.** Chi nhánh trực tuyến không bắt buộc có địa điểm khi khởi tạo. Chỉ yêu cầu địa điểm thực tế khi nghiệp vụ cần.
+
+### A1-Q06.6 — Một địa điểm có thể có nhiều chức năng không?
+
+**B.** Cho phép nhiều chức năng đồng thời, cấu hình theo từng liên kết giữa chi nhánh và địa điểm.
+
+### A1-Q06.7 — Có quản lý điểm bàn giao bên trong địa điểm không?
+
+**A.** Chỉ dùng địa chỉ chung của địa điểm. Không quản lý riêng các điểm bàn giao bên trong.
+
+### A1-Q06.8 — Các địa điểm có được trùng địa chỉ không?
+
+**C.** Cho phép trùng địa chỉ. Cảnh báo và gợi ý dùng lại địa điểm hiện có trước khi tạo mới.
+
+### A1-Q06.9 — Ai có thể xem địa chỉ?
+
+**C.** Cấu hình hiển thị theo đối tượng và kênh cho khách hàng, nhân viên, tài xế, nhà cung cấp và hệ thống nội bộ.
+
+### A1-Q06.10 — Ai được tạo và quản lý địa điểm?
+
+**B.** Organization Admin và Brand Admin được cấp quyền có thể tạo và quản lý địa điểm.
+
+### A1-Q06.11 — Chi nhánh có thể chuyển địa điểm không?
+
+**C.** Cho phép chuyển địa điểm có phê duyệt, hẹn lịch hiệu lực, kiểm tra đơn liên quan và bảo toàn lịch sử.
+
+### A1-Q06.12 — Dùng chung địa điểm có tự động dùng chung tài nguyên không?
+
+**B.** Chỉ chia sẻ thông tin địa điểm. Tài nguyên được quản lý và cấp quyền riêng.
+
+### A1-Q06.13 — Khi địa điểm ngừng hoạt động thì xử lý thế nào?
+
+**B.** Mỗi địa điểm có lịch và trạng thái riêng. Chỉ dừng nghiệp vụ phụ thuộc địa điểm đó. Các kênh có thể phục vụ từ nơi khác vẫn hoạt động.
+
+### A1-Q06.14 — Khi nào được xóa vĩnh viễn địa điểm?
+
+**C.** Chỉ xóa vĩnh viễn địa điểm chưa từng sử dụng và chưa có dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ sau khi xử lý liên kết đang hoạt động.

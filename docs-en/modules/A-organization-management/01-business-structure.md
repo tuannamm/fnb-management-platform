@@ -256,3 +256,72 @@ Example of configured routing. A brand can start online without a physical store
 ### A1-Q05.18 — When can a branch be deleted?
 
 **C.** Permanently delete only drafts without business data and archive all others.
+
+## A1-Q06 — Physical locations and branches (confirmed)
+
+```text
+ABC F&B
+├── Mây Coffee · M01
+│   ├── L01 · Pickup and preparation
+│   └── L02 · Preparation and delivery
+└── Lá Tea · T01
+    └── L01 · Preparation
+```
+
+L01 is one shared record. M01 uses L01 and L02 as peers. Each link specifies its own functions. The shared site grants no kitchen or inventory rights.
+
+### A1-Q06.1 — Is Location a separate record?
+
+**B.** A location is an independent, reusable record.
+
+### A1-Q06.2 — Who manages the location directory?
+
+**A.** The organization manages its location directory.
+
+### A1-Q06.3 — Which branches can share a location?
+
+**C.** Multiple branches across brands within the same organization can share a location.
+
+### A1-Q06.4 — How many locations can a physical branch use?
+
+**C.** A physical branch can link to multiple equal locations without primary or secondary designations.
+
+### A1-Q06.5 — When does a virtual branch need a location?
+
+**B.** A virtual branch can be created without a location. Require a physical site only for operations that need one.
+
+### A1-Q06.6 — Can a location serve multiple functions?
+
+**B.** Configure multiple simultaneous functions per branch–location link.
+
+### A1-Q06.7 — Are handoff points tracked inside a location?
+
+**A.** Use the common location address only. Do not manage separate handoff points within the site.
+
+### A1-Q06.8 — Can locations share an address?
+
+**C.** Allow matching addresses. Warn and suggest reusing an existing location before creating another.
+
+### A1-Q06.9 — Who can see the address?
+
+**C.** Configure visibility by audience and channel for customers, staff, drivers, suppliers and internal systems.
+
+### A1-Q06.10 — Who can create and manage locations?
+
+**B.** Organization Admin and explicitly authorized Brand Admins can create and manage locations.
+
+### A1-Q06.11 — Can a branch relocate?
+
+**C.** Support approved, scheduled relocation with checks on affected orders and preservation of historical records.
+
+### A1-Q06.12 — Does sharing a location share resources?
+
+**B.** Only location information is shared. Resources require separate management and authorization.
+
+### A1-Q06.13 — What happens during a location closure?
+
+**B.** Each location has its own schedule and status. Suspend only dependent operations. Channels that can serve from other sites remain available.
+
+### A1-Q06.14 — When may a location be permanently deleted?
+
+**C.** Only never-used locations with no business data may be deleted. Otherwise resolve active links before archiving.
