@@ -4,6 +4,8 @@ Bản 0.1 là đề xuất để thảo luận. PRO bao gồm toàn bộ năng l
 
 ## 8 giao diện sử dụng
 
+[PA-Q01.1](product-architecture.md) đã chốt truy cập theo doanh nghiệp đang chọn (BR-310). Ranh giới ứng dụng còn mở.
+
 Các giao diện phân theo trải nghiệm và có thể được gộp khi triển khai.
 
 - APP-01 Platform Admin dành cho đội ngũ vận hành nền tảng.

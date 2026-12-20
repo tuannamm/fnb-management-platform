@@ -93,3 +93,7 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 
 - A **Personal Profile** belongs to the account holder. Each **Membership Profile** describes the person in one organization, including non-employees. An **Employee Profile** describes employment. A **Customer Profile** is scoped to a brand or program.
 - A **username** is unique platform-wide. An **employee code** is local. Display names may repeat. A required personal phone can coexist with additional numbers. Contact, login and recovery purposes remain distinct.
+
+## PA-Q01 · Apps
+
+An **app** is a user-facing entry point. A **module** groups business capabilities. The **app launcher** lists permitted apps for the selected organization. Access to an app alone does not authorize every action within it.

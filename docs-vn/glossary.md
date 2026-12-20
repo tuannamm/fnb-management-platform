@@ -93,3 +93,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 - **Personal Profile** là hồ sơ cá nhân của chủ tài khoản. **Membership Profile** mô tả người đó tại từng doanh nghiệp, kể cả người không phải nhân viên. **Employee Profile** quản lý quan hệ lao động. **Customer Profile** thuộc phạm vi thương hiệu hoặc chương trình.
 - **Username** duy nhất toàn nền tảng. **Mã nhân viên** theo doanh nghiệp. Tên hiển thị có thể trùng. Ngoài số điện thoại cá nhân bắt buộc, có thể thêm số khác. Liên hệ, đăng nhập và khôi phục là các mục đích riêng.
+
+## PA-Q01 · Ứng dụng
+
+**Ứng dụng** là nơi người dùng mở để làm việc. **Module** nhóm các chức năng nghiệp vụ. **App Launcher** là màn hình liệt kê các ứng dụng được phép theo doanh nghiệp đang chọn. Quyền mở ứng dụng không tự cấp mọi thao tác bên trong.

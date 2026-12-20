@@ -4,6 +4,8 @@ Version 0.1 is a discussion draft. PRO covers all proposed capabilities. Package
 
 ## 8 user interfaces
 
+[PA-Q01.1](product-architecture.md) confirms access by active organization (BR-310). App boundaries remain open.
+
 These interfaces reflect user journeys and may be combined during implementation.
 
 - APP-01 Platform Admin serves platform operators.
