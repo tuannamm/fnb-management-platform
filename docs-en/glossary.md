@@ -101,3 +101,9 @@ An **app** is a user-facing entry point. A **module** groups business capabiliti
 ## A2-Q03 — Account provisioning and activation
 
 **Provisioning** prepares access for a named person. An **invitation** requests confirmation. **Activation** enables the account. **Effective access** still depends on membership, roles, scope and timing.
+
+## A2-Q04 — Organization membership
+
+- An **invitation** comes from the organization. A **join request** comes from an existing user and requires approval. Neither alone grants access.
+- A **relationship** explains why someone participates. A **participation period** records when. A **position** names the job. An **assignment** defines duties, unit and schedule.
+- A **role** groups permissions. A **permission** authorizes an action. **Data scope** limits the records involved. A **grant source** explains why that permission applies.

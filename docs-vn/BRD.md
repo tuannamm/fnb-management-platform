@@ -1435,6 +1435,128 @@ Lưu lịch sử khởi tạo, phê duyệt, gửi lời mời, gửi lại, xá
 
 Nghiệm thu đề xuất — Ghi nhận sự kiện xác minh mà không lưu mã OTP.
 
+### BR-342 · A2-Q04.1
+Cho phép nhiều loại quan hệ cùng tồn tại trong một Membership, quản lý độc lập từng quan hệ.
+
+### BR-343 · A2-Q04.2
+Phân biệt sở hữu, đầu tư, lao động, quản trị, đại diện, hợp tác độc lập, cố vấn và quan hệ khác được cấu hình với vai trò phân quyền.
+
+### BR-344 · A2-Q04.3
+Có mã định danh độc lập, duy nhất và ổn định trong suốt vòng đời liên kết.
+
+### BR-345 · A2-Q04.4
+Có, cho phép tồn tại Membership đang chờ phân công hoặc chỉ được sử dụng các chức năng cá nhân được phép.
+
+### BR-346 · A2-Q04.5
+Không đặt giới hạn nghiệp vụ cố định, hỗ trợ kiểm soát nếu phát sinh dấu hiệu bất thường.
+
+Nghiệm thu đề xuất — Một liên kết có cả quan hệ lao động và đầu tư độc lập.
+
+### BR-347 · A2-Q04.6
+Khi tài khoản đã được xác định và người nhận xác nhận tham gia hoặc hoàn tất quy trình xác lập quan hệ hợp lệ.
+
+### BR-348 · A2-Q04.7
+Sử dụng lại Membership hiện tại, đối chiếu nội dung lời mời và xử lý riêng các quan hệ, phân công hoặc quyền bổ sung.
+
+### BR-349 · A2-Q04.8
+Phát hiện nội dung trùng lặp, sử dụng lại yêu cầu đang tồn tại hoặc cho phép cập nhật có kiểm soát.
+
+### BR-350 · A2-Q04.9
+Khi doanh nghiệp bật tính năng, người đã có tài khoản nghiệp vụ được gửi yêu cầu qua mã hoặc liên kết do doanh nghiệp cấp. Phải phê duyệt và xác nhận cá nhân. QR không tự cấp quyền.
+
+### BR-351 · A2-Q04.10
+Có, xác minh và liên kết với hồ sơ hiện có, giữ lịch sử nhân sự trước khi cấp tài khoản.
+
+### BR-352 · A2-Q04.11
+Cảnh báo trùng lặp, cho người có thẩm quyền xác minh, lựa chọn hồ sơ chính hoặc thực hiện hợp nhất có kiểm soát.
+
+Nghiệm thu đề xuất — Nhận CN03 và từ chối CN04 mà không tạo trùng liên kết hay tiết lộ doanh nghiệp khác.
+
+### BR-353 · A2-Q04.12
+Nhiều đơn vị thuộc doanh nghiệp, theo từng phân công và phạm vi được phép.
+
+### BR-354 · A2-Q04.13
+Cho phép xác định đơn vị làm việc chính theo nhu cầu nghiệp vụ, không bắt buộc cho mọi người và không tự động cấp thêm quyền.
+
+### BR-355 · A2-Q04.14
+Có ngày giờ bắt đầu, kết thúc, lịch hiệu lực và hỗ trợ phân công không xác định thời hạn.
+
+### BR-356 · A2-Q04.15
+Hỗ trợ yêu cầu điều động, thời gian, phạm vi công việc, phê duyệt và tự động kết thúc phân công khi hết hạn.
+
+### BR-357 · A2-Q04.16
+Kết thúc phân công cũ theo ngày hiệu lực, tạo phân công mới, xử lý quyền liên quan và bảo toàn lịch sử.
+
+### BR-358 · A2-Q04.17
+Nhiều chức vụ theo phạm vi và thời gian, hỗ trợ kiểm tra xung đột trách nhiệm.
+
+Nghiệm thu đề xuất — Điều động ba ngày hết hạn mà không kết thúc phân công dài hạn.
+
+### BR-359 · A2-Q04.18
+Hỗ trợ nhiều nguồn cấp quyền, mỗi nguồn có căn cứ, phạm vi và thời gian hiệu lực riêng.
+
+### BR-360 · A2-Q04.19
+Thu hồi quyền phát sinh từ quan hệ đã kết thúc, đánh giá lại những nguồn quyền còn hiệu lực.
+
+### BR-361 · A2-Q04.20
+Chỉ tạo hoặc kích hoạt liên kết truy cập khi có nhu cầu, được cấp quyền và hoàn thành xác nhận phù hợp.
+
+### BR-362 · A2-Q04.21
+Phân biệt quyền truy cập qua quan hệ hợp tác A1-Q12 và Membership trực tiếp. Chỉ tạo Membership trực tiếp khi có căn cứ độc lập hoặc nhu cầu phù hợp được phê duyệt.
+
+Nghiệm thu đề xuất — Kết thúc nhiệm vụ quản lý vẫn giữ báo cáo nhà đầu tư được cấp độc lập.
+
+### BR-363 · A2-Q04.22
+Quản lý chờ duyệt, chờ hiệu lực, đang hoạt động, tạm đình chỉ có thể kích hoạt lại, hết hạn, đã kết thúc, từ chối và hủy trước hiệu lực. Tách trạng thái liên kết khỏi tài khoản, lời mời, quan hệ lao động và phân công.
+
+### BR-364 · A2-Q04.23
+Hỗ trợ có thời hạn, không xác định thời hạn và phụ thuộc vào hiệu lực của quan hệ làm căn cứ.
+
+### BR-365 · A2-Q04.24
+Phát hiện xung đột trước khi hết hạn, yêu cầu xử lý phạm vi và thời hạn còn hợp lệ, không tự mở rộng quyền vượt quá căn cứ hiện có.
+
+### BR-366 · A2-Q04.25
+Có, đình chỉ theo quan hệ, phân công, vai trò, đơn vị hoặc phạm vi nghiệp vụ được phép.
+
+### BR-367 · A2-Q04.26
+Chỉ đình chỉ trong Organization liên quan, giữ các quan hệ hợp lệ tại doanh nghiệp khác.
+
+### BR-368 · A2-Q04.27
+Cấu hình theo lý do đình chỉ và điều kiện khôi phục, kiểm tra lại các nguồn quyền trước khi kích hoạt. Không khôi phục quyền đã hết hạn.
+
+Nghiệm thu đề xuất — Chỉ khôi phục quyền tại CN01 sau đình chỉ nếu phân công còn hiệu lực.
+
+### BR-369 · A2-Q04.28
+Được gửi yêu cầu rời khỏi doanh nghiệp, hỗ trợ quy trình xác nhận, xử lý trách nhiệm và bàn giao theo loại quan hệ.
+
+### BR-370 · A2-Q04.29
+Kiểm tra toàn bộ các phụ thuộc có liên quan theo loại vai trò và phạm vi trách nhiệm. Chuyển công việc tồn đọng mà không buộc giữ quyền của người đã nghỉ.
+
+### BR-371 · A2-Q04.30
+Thu hồi quyền và vô hiệu hóa các phiên hoặc ngữ cảnh truy cập liên quan đến doanh nghiệp đó, giữ những phiên độc lập còn hợp lệ.
+
+### BR-372 · A2-Q04.31
+Chỉ cho phép xóa bản ghi tạo nhầm chưa phát sinh hiệu lực, quyền truy cập hoặc dữ liệu nghiệp vụ, các trường hợp khác kết thúc và lưu lịch sử theo chính sách.
+
+### BR-373 · A2-Q04.32
+Sử dụng lại định danh Membership phù hợp, ghi nhận đợt tham gia mới, thực hiện xác nhận và cấp lại quyền theo điều kiện hiện tại.
+
+### BR-374 · A2-Q04.33
+Sử dụng Membership đang tồn tại, bổ sung quan hệ lao động và phân công mới sau khi được xác nhận.
+
+Nghiệm thu đề xuất — Thu ngân quay lại làm việc không tự nhận lại quyền quản lý cũ.
+
+### BR-375 · A2-Q04.34
+Người dùng được xem danh sách của mình. Doanh nghiệp chỉ được xem quan hệ thuộc phạm vi của mình. Trường hợp hỗ trợ hoặc kiểm tra đặc biệt cần quyền hợp lệ và lưu lịch sử.
+
+### BR-376 · A2-Q04.35
+Hỗ trợ xem tổng hợp quan hệ tham gia, phân công, quyền hiệu lực, nguồn cấp quyền, thời hạn và lý do có quyền theo phạm vi người xem được phép.
+
+### BR-377 · A2-Q04.36
+Lưu lịch sử thiết lập, xác nhận, phân công, thay đổi phạm vi, cấp quyền, đình chỉ, khôi phục, bàn giao, kết thúc và tái tham gia.
+
+Nghiệm thu đề xuất — Người có quyền kiểm tra truy được quyền xem báo cáo về G01.
+
 ## 4. Vấn đề còn mở và rủi ro
 - A2-Q05/A2-Q07 · BR-273–BR-275. Cần chốt cách nhân viên đăng nhập và bàn giao kiosk, màn hình không có người trực và cách thiết bị ngoại vi không có màn hình đăng nhập dùng phiên nhân viên. Tài khoản dịch vụ vẫn dành cho tích hợp.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.

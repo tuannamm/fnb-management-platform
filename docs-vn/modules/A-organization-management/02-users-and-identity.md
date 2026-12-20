@@ -432,3 +432,161 @@ Hồ sơ nhân viên
 ```
 
 HR và quản lý chi nhánh phải được ủy quyền cụ thể. Chức danh không tự cấp quyền tạo tài khoản.
+
+## A2-Q04 — Liên kết và tham gia doanh nghiệp
+
+### A2-Q04.1 — Một Membership có thể chứa nhiều loại quan hệ với doanh nghiệp không?
+
+**B.** Cho phép nhiều loại quan hệ cùng tồn tại trong một Membership, quản lý độc lập từng quan hệ.
+
+### A2-Q04.2 — Hệ thống hỗ trợ những loại quan hệ thành viên nào?
+
+**C.** Phân biệt sở hữu, đầu tư, lao động, quản trị, đại diện, hợp tác độc lập, cố vấn và quan hệ khác được cấu hình với vai trò phân quyền.
+
+### A2-Q04.3 — Membership có mã định danh riêng không?
+
+**C.** Có mã định danh độc lập, duy nhất và ổn định trong suốt vòng đời liên kết.
+
+### A2-Q04.4 — Hệ thống có hỗ trợ Membership không có quyền truy cập nghiệp vụ không?
+
+**B.** Có, cho phép tồn tại Membership đang chờ phân công hoặc chỉ được sử dụng các chức năng cá nhân được phép.
+
+### A2-Q04.5 — Có giới hạn số lượng doanh nghiệp mà một tài khoản được tham gia không?
+
+**C.** Không đặt giới hạn nghiệp vụ cố định, hỗ trợ kiểm soát nếu phát sinh dấu hiệu bất thường.
+
+### A2-Q04.6 — Membership được tạo tại thời điểm nào?
+
+**C.** Khi tài khoản đã được xác định và người nhận xác nhận tham gia hoặc hoàn tất quy trình xác lập quan hệ hợp lệ.
+
+### A2-Q04.7 — Khi người dùng đã có Membership tại doanh nghiệp và nhận lời mời mới thì sao?
+
+**C.** Sử dụng lại Membership hiện tại, đối chiếu nội dung lời mời và xử lý riêng các quan hệ, phân công hoặc quyền bổ sung.
+
+### A2-Q04.8 — Khi hai người quản lý cùng gửi lời mời trùng nhau thì xử lý thế nào?
+
+**C.** Phát hiện nội dung trùng lặp, sử dụng lại yêu cầu đang tồn tại hoặc cho phép cập nhật có kiểm soát.
+
+### A2-Q04.9 — Người dùng có thể chủ động yêu cầu tham gia doanh nghiệp không?
+
+**C.** Khi doanh nghiệp bật tính năng, người đã có tài khoản nghiệp vụ được gửi yêu cầu qua mã hoặc liên kết do doanh nghiệp cấp. Phải phê duyệt và xác nhận cá nhân. QR không tự cấp quyền.
+
+### A2-Q04.10 — Có hỗ trợ liên kết tài khoản với hồ sơ nhân viên đã tồn tại từ trước không?
+
+**B.** Có, xác minh và liên kết với hồ sơ hiện có, giữ lịch sử nhân sự trước khi cấp tài khoản.
+
+### A2-Q04.11 — Khi phát hiện một người có nhiều hồ sơ Employee trong cùng doanh nghiệp, hệ thống xử lý thế nào?
+
+**C.** Cảnh báo trùng lặp, cho người có thẩm quyền xác minh, lựa chọn hồ sơ chính hoặc thực hiện hợp nhất có kiểm soát.
+
+### A2-Q04.12 — Một Membership có thể được phân công tại nhiều đơn vị vận hành không?
+
+**C.** Nhiều đơn vị thuộc doanh nghiệp, theo từng phân công và phạm vi được phép.
+
+### A2-Q04.13 — Có cần xác định đơn vị làm việc chính không?
+
+**C.** Cho phép xác định đơn vị làm việc chính theo nhu cầu nghiệp vụ, không bắt buộc cho mọi người và không tự động cấp thêm quyền.
+
+### A2-Q04.14 — Có hỗ trợ thời gian hiệu lực riêng cho từng phân công không?
+
+**C.** Có ngày giờ bắt đầu, kết thúc, lịch hiệu lực và hỗ trợ phân công không xác định thời hạn.
+
+### A2-Q04.15 — Có hỗ trợ điều động nhân viên tạm thời sang chi nhánh khác không?
+
+**C.** Hỗ trợ yêu cầu điều động, thời gian, phạm vi công việc, phê duyệt và tự động kết thúc phân công khi hết hạn.
+
+### A2-Q04.16 — Khi nhân viên chuyển hẳn sang chi nhánh khác thì sao?
+
+**C.** Kết thúc phân công cũ theo ngày hiệu lực, tạo phân công mới, xử lý quyền liên quan và bảo toàn lịch sử.
+
+### A2-Q04.17 — Có cho phép một người giữ nhiều chức vụ đồng thời không?
+
+**C.** Nhiều chức vụ theo phạm vi và thời gian, hỗ trợ kiểm tra xung đột trách nhiệm.
+
+### A2-Q04.18 — Quyền của một Membership được hình thành từ đâu?
+
+**C.** Hỗ trợ nhiều nguồn cấp quyền, mỗi nguồn có căn cứ, phạm vi và thời gian hiệu lực riêng.
+
+### A2-Q04.19 — Khi một quan hệ tham gia kết thúc, quyền được xử lý thế nào?
+
+**C.** Thu hồi quyền phát sinh từ quan hệ đã kết thúc, đánh giá lại những nguồn quyền còn hiệu lực.
+
+### A2-Q04.20 — Quyền sở hữu hoặc góp vốn có tự động tạo Membership được phép đăng nhập doanh nghiệp không?
+
+**C.** Chỉ tạo hoặc kích hoạt liên kết truy cập khi có nhu cầu, được cấp quyền và hoàn thành xác nhận phù hợp.
+
+### A2-Q04.21 — Người dùng của Organization đối tác có bắt buộc tạo Membership trực tiếp tại doanh nghiệp được phục vụ không?
+
+**C.** Phân biệt quyền truy cập qua quan hệ hợp tác A1-Q12 và Membership trực tiếp. Chỉ tạo Membership trực tiếp khi có căn cứ độc lập hoặc nhu cầu phù hợp được phê duyệt.
+
+### A2-Q04.22 — Membership có những trạng thái nào?
+
+**C.** Quản lý chờ duyệt, chờ hiệu lực, đang hoạt động, tạm đình chỉ có thể kích hoạt lại, hết hạn, đã kết thúc, từ chối và hủy trước hiệu lực. Tách trạng thái liên kết khỏi tài khoản, lời mời, quan hệ lao động và phân công.
+
+### A2-Q04.23 — Có hỗ trợ Membership có thời hạn không?
+
+**C.** Hỗ trợ có thời hạn, không xác định thời hạn và phụ thuộc vào hiệu lực của quan hệ làm căn cứ.
+
+### A2-Q04.24 — Khi Membership hết hạn nhưng còn quan hệ tham gia độc lập có hiệu lực thì sao?
+
+**C.** Phát hiện xung đột trước khi hết hạn, yêu cầu xử lý phạm vi và thời hạn còn hợp lệ, không tự mở rộng quyền vượt quá căn cứ hiện có.
+
+### A2-Q04.25 — Có hỗ trợ tạm đình chỉ một phần quyền của Membership không?
+
+**B.** Có, đình chỉ theo quan hệ, phân công, vai trò, đơn vị hoặc phạm vi nghiệp vụ được phép.
+
+### A2-Q04.26 — Khi Membership bị đình chỉ toàn bộ, người dùng có truy cập được doanh nghiệp khác không?
+
+**B.** Chỉ đình chỉ trong Organization liên quan, giữ các quan hệ hợp lệ tại doanh nghiệp khác.
+
+### A2-Q04.27 — Có hỗ trợ tự động kích hoạt lại Membership sau khi hết thời gian đình chỉ không?
+
+**C.** Cấu hình theo lý do đình chỉ và điều kiện khôi phục, kiểm tra lại các nguồn quyền trước khi kích hoạt. Không khôi phục quyền đã hết hạn.
+
+### A2-Q04.28 — Người dùng có được chủ động yêu cầu rời khỏi doanh nghiệp không?
+
+**C.** Được gửi yêu cầu rời khỏi doanh nghiệp, hỗ trợ quy trình xác nhận, xử lý trách nhiệm và bàn giao theo loại quan hệ.
+
+### A2-Q04.29 — Khi người dùng rời doanh nghiệp, có cần kiểm tra các nghiệp vụ đang phụ trách không?
+
+**C.** Kiểm tra toàn bộ các phụ thuộc có liên quan theo loại vai trò và phạm vi trách nhiệm. Chuyển công việc tồn đọng mà không buộc giữ quyền của người đã nghỉ.
+
+### A2-Q04.30 — Khi kết thúc Membership, điều gì xảy ra với phiên đăng nhập?
+
+**C.** Thu hồi quyền và vô hiệu hóa các phiên hoặc ngữ cảnh truy cập liên quan đến doanh nghiệp đó, giữ những phiên độc lập còn hợp lệ.
+
+### A2-Q04.31 — Có được phép xóa Membership không?
+
+**C.** Chỉ cho phép xóa bản ghi tạo nhầm chưa phát sinh hiệu lực, quyền truy cập hoặc dữ liệu nghiệp vụ, các trường hợp khác kết thúc và lưu lịch sử theo chính sách.
+
+### A2-Q04.32 — Khi người dùng quay lại doanh nghiệp sau khi Membership đã kết thúc, xử lý thế nào?
+
+**C.** Sử dụng lại định danh Membership phù hợp, ghi nhận đợt tham gia mới, thực hiện xác nhận và cấp lại quyền theo điều kiện hiện tại.
+
+### A2-Q04.33 — Khi một người quay lại làm việc nhưng Membership vẫn còn hiệu lực do là nhà đầu tư thì sao?
+
+**B.** Sử dụng Membership đang tồn tại, bổ sung quan hệ lao động và phân công mới sau khi được xác nhận.
+
+### A2-Q04.34 — Ai được xem danh sách doanh nghiệp mà người dùng đang tham gia?
+
+**C.** Người dùng được xem danh sách của mình. Doanh nghiệp chỉ được xem quan hệ thuộc phạm vi của mình. Trường hợp hỗ trợ hoặc kiểm tra đặc biệt cần quyền hợp lệ và lưu lịch sử.
+
+### A2-Q04.35 — Có cần hiển thị danh sách tất cả quan hệ và quyền mà một người đang có trong doanh nghiệp không?
+
+**C.** Hỗ trợ xem tổng hợp quan hệ tham gia, phân công, quyền hiệu lực, nguồn cấp quyền, thời hạn và lý do có quyền theo phạm vi người xem được phép.
+
+### A2-Q04.36 — Có lưu lịch sử toàn bộ vòng đời Membership không?
+
+**C.** Lưu lịch sử thiết lập, xác nhận, phân công, thay đổi phạm vi, cấp quyền, đình chỉ, khôi phục, bàn giao, kết thúc và tái tham gia.
+
+#### Ví dụ · Kết thúc một quan hệ
+
+```text
+U01 · Hà
+├── M01 · Lá Tea
+│   ├── LT-042 · Quản lý CN03 đến hết 30/06
+│   └── G01 · Báo cáo đầu tư CN03 đã duyệt
+└── M02 · Mây Coffee · Thu ngân CN01
+```
+
+Từ 01/07, Hà mất quyền duyệt ca CN03. Quyền đầu tư và công việc tại CN01 tiếp tục theo các căn cứ độc lập còn hiệu lực.

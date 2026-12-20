@@ -62,6 +62,8 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M04. Accounts and permissions
 
+- [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Membership, approved join requests, assignments, grant sources, suspension, exit and return. (BR-342–BR-377)
+
 - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Scoped provisioning, individual invitations, mandatory personal phone verification, activation, approvals and audit. (BR-310–BR-341)
 
 - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account with a required personal phone, multiple contact methods and globally unique usernames. Independent memberships and employee records, verified linking, separate customer, privileged and service accounts. Devices use employee logins. (BR-244–BR-275)

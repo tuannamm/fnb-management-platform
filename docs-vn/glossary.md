@@ -101,3 +101,9 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A2-Q03 — Khởi tạo và kích hoạt tài khoản
 
 **Khởi tạo** chuẩn bị tài khoản cho một người cụ thể. **Lời mời** yêu cầu xác nhận. **Kích hoạt** đưa tài khoản vào sử dụng. **Quyền truy cập thực tế** còn phụ thuộc vào liên kết, vai trò, phạm vi và thời điểm.
+
+## A2-Q04 — Liên kết và tham gia doanh nghiệp
+
+- **Lời mời** do doanh nghiệp gửi. **Yêu cầu tham gia** do người đã có tài khoản gửi và cần phê duyệt. Cả hai đều không tự cấp quyền.
+- **Quan hệ tham gia** cho biết căn cứ tham gia. **Đợt tham gia** ghi nhận khoảng thời gian. **Chức vụ** là vị trí công việc. **Phân công** xác định nhiệm vụ, đơn vị và lịch hiệu lực.
+- **Vai trò** nhóm các quyền. **Quyền** cho phép thao tác. **Phạm vi dữ liệu** giới hạn các bản ghi liên quan. **Nguồn cấp quyền** giải thích căn cứ có quyền.

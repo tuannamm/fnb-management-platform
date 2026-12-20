@@ -25,7 +25,7 @@ All 12 topics have decisions. The 243 identifiers reconcile. No confirmed rule n
 
 ### R01 · A.2 · Existing login (BR-01, BR-02, BR-226)
 
-**Linking and invitation rules confirmed.** [A2-Q01.14–21, A2-Q03](modules/A-organization-management/02-users-and-identity.md) (BR-257–BR-264, BR-310–BR-341). Membership and recovery details remain open in A2-Q04 and A2-Q09. Original case below.
+**Linking, invitations and membership confirmed.** [A2-Q01.14–21, A2-Q03–04](modules/A-organization-management/02-users-and-identity.md) (BR-257–BR-264, BR-310–BR-377). Recovery details remain open in A2-Q09. Original case below.
 
 B adds Hà as staff while Hà already works for A. The rules require admin provisioning and allow a single login but do not specify identity matching. Proposal: B creates its employment record, Hà confirms the link through her existing account, and B learns nothing about A. Test a mistyped or reassigned phone number and a declined invitation.
 

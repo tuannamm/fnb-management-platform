@@ -62,6 +62,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M04. Tài khoản và phân quyền
 
+- [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết, yêu cầu tham gia có phê duyệt, phân công, nguồn quyền, đình chỉ, rời và quay lại doanh nghiệp. (BR-342–BR-377)
+
 - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Cấp tài khoản theo phạm vi, lời mời cá nhân, xác minh bắt buộc số điện thoại cá nhân, kích hoạt, phê duyệt và truy vết. (BR-310–BR-341)
 
 - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Một tài khoản nghiệp vụ cá nhân, bắt buộc số điện thoại cá nhân, hỗ trợ nhiều liên hệ và username duy nhất toàn nền tảng. Liên kết và hồ sơ nhân viên độc lập, liên kết có xác minh, tách tài khoản khách hàng, quản trị đặc quyền và dịch vụ. Thiết bị dùng tài khoản nhân viên. (BR-244–BR-275)

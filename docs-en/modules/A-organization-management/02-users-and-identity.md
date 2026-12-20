@@ -432,3 +432,161 @@ Staff record
 ```
 
 HR and branch managers need explicit delegation. Their job titles alone do not grant provisioning rights.
+
+## A2-Q04 — Organization membership
+
+### A2-Q04.1 — Can one membership represent multiple relationships?
+
+**B.** Manage concurrent relationships independently within one membership.
+
+### A2-Q04.2 — Which relationships are supported?
+
+**C.** Separate ownership, investment, employment, administration, representation, independent contracting, advisory and other configured relationships from authorization roles.
+
+### A2-Q04.3 — Does membership have an identifier?
+
+**C.** Assign a unique, independent ID stable throughout the membership lifecycle.
+
+### A2-Q04.4 — Can membership exist without a business role?
+
+**B.** Allow pending assignment or access only to permitted personal functions.
+
+### A2-Q04.5 — How many organizations may one account join?
+
+**C.** Set no fixed business cap. Support controls for unusual activity.
+
+### A2-Q04.6 — When is membership established?
+
+**C.** Identify the account first. Establish membership upon confirmed participation or completion of a valid relationship process.
+
+### A2-Q04.7 — How are further invitations handled?
+
+**C.** Reuse current membership and review additional relationships, assignments or rights separately.
+
+### A2-Q04.8 — How are duplicate invitations handled?
+
+**C.** Detect duplicate requests and reuse or update the existing request under control.
+
+### A2-Q04.9 — Can a user request to join?
+
+**C.** When enabled, an existing business account may request access through an organization-issued code or link. Require approval and individual confirmation. A QR code alone grants no access.
+
+### A2-Q04.10 — Can an existing employee record be linked?
+
+**B.** Verify and link the record, preserving prior employment history.
+
+### A2-Q04.11 — How are duplicate employee records handled?
+
+**C.** Warn and allow authorized review, primary record selection or controlled merging.
+
+### A2-Q04.12 — Can one membership cover several units?
+
+**C.** Allow multiple units within the organization according to each assignment and scope.
+
+### A2-Q04.13 — Is a primary work unit required?
+
+**C.** Allow an optional primary work unit for operational purposes without granting additional rights.
+
+### A2-Q04.14 — Can assignment schedules differ?
+
+**C.** Support individual start and end times, schedules and open-ended assignments.
+
+### A2-Q04.15 — How are temporary postings handled?
+
+**C.** Support requests, duration, work scope, approval and automatic expiry.
+
+### A2-Q04.16 — How are permanent branch moves handled?
+
+**C.** End the old assignment on the effective date, create the new one, adjust rights and preserve history.
+
+### A2-Q04.17 — Can a person hold several positions?
+
+**C.** Allow concurrent positions by scope and time with checks for conflicting responsibilities.
+
+### A2-Q04.18 — Where do membership rights originate?
+
+**C.** Track multiple grant sources with individual basis, scope and effective period.
+
+### A2-Q04.19 — What happens when a relationship ends?
+
+**C.** Revoke rights derived from it and reevaluate independent sources still in force.
+
+### A2-Q04.20 — Does ownership or investment grant automatic access?
+
+**C.** Create or activate access only when needed, authorized and appropriately confirmed.
+
+### A2-Q04.21 — Must partner users have direct membership?
+
+**C.** Distinguish A1-Q12 partner access from direct membership. Create direct membership only on independent grounds or for an approved need.
+
+### A2-Q04.22 — Which states apply?
+
+**C.** Track Pending Approval, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Rejected and Cancelled before effectiveness separately from account, invitation, employment and assignment states.
+
+### A2-Q04.23 — Can membership have a limited term?
+
+**C.** Support fixed, indefinite and relationship-dependent terms.
+
+### A2-Q04.24 — What if membership expires before an independent relationship?
+
+**C.** Detect conflicts before expiry and resolve valid scope and timing without automatically extending rights beyond their basis.
+
+### A2-Q04.25 — Can access be suspended partially?
+
+**B.** Allow suspension by relationship, assignment, role, unit or authorized operational scope.
+
+### A2-Q04.26 — Does a full membership suspension affect other organizations?
+
+**B.** Limit suspension to the affected organization and retain valid relationships elsewhere.
+
+### A2-Q04.27 — Can suspended membership resume automatically?
+
+**C.** Configure by reason and recovery conditions. Recheck grant sources before reactivation and exclude expired rights.
+
+### A2-Q04.28 — Can users request departure?
+
+**C.** Allow exit requests, confirmation, responsibility review and handover according to relationship type.
+
+### A2-Q04.29 — What must be reviewed on exit?
+
+**C.** Check operational dependencies by role and responsibility. Reassign outstanding work without requiring continued access by a departed user.
+
+### A2-Q04.30 — What happens to sessions on exit?
+
+**C.** Revoke rights and invalidate affected sessions or organization contexts while preserving independent valid sessions.
+
+### A2-Q04.31 — Can membership be deleted?
+
+**C.** Delete only erroneous records never effective and without access or business data. Otherwise end membership and retain history per policy.
+
+### A2-Q04.32 — What happens when a former member returns?
+
+**C.** Reuse the applicable membership ID, record a new participation period, reconfirm and grant rights under current conditions.
+
+### A2-Q04.33 — What if a returning employee is still an investor?
+
+**B.** Reuse the current membership and add confirmed employment and new assignments.
+
+### A2-Q04.34 — Who sees the list of organizations?
+
+**C.** Users see their own list. Organizations see only their own scope. Exceptional support or review requires authorization and logging.
+
+### A2-Q04.35 — Can effective rights be explained?
+
+**C.** Show relationships, assignments, effective permissions, sources, terms and reasons within the viewer’s scope.
+
+### A2-Q04.36 — What history is retained?
+
+**C.** Record establishment, confirmation, assignments, scope changes, grants, suspension, restoration, handover, exit and rejoining.
+
+#### Example · Partial exit
+
+```text
+U01 · Hà
+├── M01 · Lá Tea
+│   ├── LT-042 · CN03 manager through 30/06
+│   └── G01 · Approved CN03 investment reports
+└── M02 · Mây Coffee · CN01 cashier
+```
+
+On 01/07, Hà loses shift approval at CN03. Her investor access and CN01 work continue while independently valid.

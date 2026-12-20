@@ -1435,6 +1435,128 @@ Record creation, approvals, delivery, resends, verification, refusals, revocatio
 
 Proposed acceptance scenario — Record a verification event without its OTP.
 
+### BR-342 · A2-Q04.1
+Manage concurrent relationships independently within one membership.
+
+### BR-343 · A2-Q04.2
+Separate ownership, investment, employment, administration, representation, independent contracting, advisory and other configured relationships from authorization roles.
+
+### BR-344 · A2-Q04.3
+Assign a unique, independent ID stable throughout the membership lifecycle.
+
+### BR-345 · A2-Q04.4
+Allow pending assignment or access only to permitted personal functions.
+
+### BR-346 · A2-Q04.5
+Set no fixed business cap. Support controls for unusual activity.
+
+Proposed acceptance scenario — One membership holds employment and investment independently.
+
+### BR-347 · A2-Q04.6
+Identify the account first. Establish membership upon confirmed participation or completion of a valid relationship process.
+
+### BR-348 · A2-Q04.7
+Reuse current membership and review additional relationships, assignments or rights separately.
+
+### BR-349 · A2-Q04.8
+Detect duplicate requests and reuse or update the existing request under control.
+
+### BR-350 · A2-Q04.9
+When enabled, an existing business account may request access through an organization-issued code or link. Require approval and individual confirmation. A QR code alone grants no access.
+
+### BR-351 · A2-Q04.10
+Verify and link the record, preserving prior employment history.
+
+### BR-352 · A2-Q04.11
+Warn and allow authorized review, primary record selection or controlled merging.
+
+Proposed acceptance scenario — Accept CN03 and decline CN04 without duplicating membership or disclosing another employer.
+
+### BR-353 · A2-Q04.12
+Allow multiple units within the organization according to each assignment and scope.
+
+### BR-354 · A2-Q04.13
+Allow an optional primary work unit for operational purposes without granting additional rights.
+
+### BR-355 · A2-Q04.14
+Support individual start and end times, schedules and open-ended assignments.
+
+### BR-356 · A2-Q04.15
+Support requests, duration, work scope, approval and automatic expiry.
+
+### BR-357 · A2-Q04.16
+End the old assignment on the effective date, create the new one, adjust rights and preserve history.
+
+### BR-358 · A2-Q04.17
+Allow concurrent positions by scope and time with checks for conflicting responsibilities.
+
+Proposed acceptance scenario — A three-day posting expires without ending the permanent assignment.
+
+### BR-359 · A2-Q04.18
+Track multiple grant sources with individual basis, scope and effective period.
+
+### BR-360 · A2-Q04.19
+Revoke rights derived from it and reevaluate independent sources still in force.
+
+### BR-361 · A2-Q04.20
+Create or activate access only when needed, authorized and appropriately confirmed.
+
+### BR-362 · A2-Q04.21
+Distinguish A1-Q12 partner access from direct membership. Create direct membership only on independent grounds or for an approved need.
+
+Proposed acceptance scenario — Ending management duties leaves independently granted investor reports available.
+
+### BR-363 · A2-Q04.22
+Track Pending Approval, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Rejected and Cancelled before effectiveness separately from account, invitation, employment and assignment states.
+
+### BR-364 · A2-Q04.23
+Support fixed, indefinite and relationship-dependent terms.
+
+### BR-365 · A2-Q04.24
+Detect conflicts before expiry and resolve valid scope and timing without automatically extending rights beyond their basis.
+
+### BR-366 · A2-Q04.25
+Allow suspension by relationship, assignment, role, unit or authorized operational scope.
+
+### BR-367 · A2-Q04.26
+Limit suspension to the affected organization and retain valid relationships elsewhere.
+
+### BR-368 · A2-Q04.27
+Configure by reason and recovery conditions. Recheck grant sources before reactivation and exclude expired rights.
+
+Proposed acceptance scenario — Restore CN01 after suspension only if the assignment is still valid.
+
+### BR-369 · A2-Q04.28
+Allow exit requests, confirmation, responsibility review and handover according to relationship type.
+
+### BR-370 · A2-Q04.29
+Check operational dependencies by role and responsibility. Reassign outstanding work without requiring continued access by a departed user.
+
+### BR-371 · A2-Q04.30
+Revoke rights and invalidate affected sessions or organization contexts while preserving independent valid sessions.
+
+### BR-372 · A2-Q04.31
+Delete only erroneous records never effective and without access or business data. Otherwise end membership and retain history per policy.
+
+### BR-373 · A2-Q04.32
+Reuse the applicable membership ID, record a new participation period, reconfirm and grant rights under current conditions.
+
+### BR-374 · A2-Q04.33
+Reuse the current membership and add confirmed employment and new assignments.
+
+Proposed acceptance scenario — A returning cashier does not regain former management rights.
+
+### BR-375 · A2-Q04.34
+Users see their own list. Organizations see only their own scope. Exceptional support or review requires authorization and logging.
+
+### BR-376 · A2-Q04.35
+Show relationships, assignments, effective permissions, sources, terms and reasons within the viewer’s scope.
+
+### BR-377 · A2-Q04.36
+Record establishment, confirmation, assignments, scope changes, grants, suspension, restoration, handover, exit and rejoining.
+
+Proposed acceptance scenario — An authorized reviewer can trace a report grant to G01.
+
 ## 4. Open decisions and risks
 - A2-Q05/A2-Q07 · BR-273–BR-275. Define staff sign-in and handover for unattended kiosks and displays, and how peripherals without a login screen use the employee session. Service accounts remain for integrations.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
