@@ -64,6 +64,79 @@ Hà · Mây Coffee
 └── Warehouse Manager · K02 (CN02)
 ```
 
-## A3-Q02 — Default role catalog · Open
+## A3-Q02 — Default role catalog · **V1 + Enhance**
 
-Which predefined roles are needed in V1? Role names in examples do not approve a catalog or permission matrix.
+Platform Admin uses a separate privileged account. Owner describes ownership. Neither is an organization role. One member can hold several assignments. Each retains its scope (BR-471).
+
+| Role | Scope options |
+|---|---|
+| Organization Admin | Organization |
+| Brand Admin | Brand |
+| Branch Manager | Branch |
+| HR | Organization, Brand, Branch |
+| Product Manager | Organization, Brand, Branch |
+| Warehouse Manager | Warehouse |
+| Inventory Staff | Warehouse |
+| Accountant | Organization, Brand, Branch |
+| Report Viewer | Organization, Brand, Branch, Warehouse |
+
+### A3-Q02.1 — Does Organization Admin have all business permissions?
+
+**B.** Organization Admin manages settings, structure, accounts, role assignments and security. Other business functions require additional roles. Do not automatically grant payroll, full citizen ID or all reports.
+
+> **V1**
+
+### A3-Q02.2 — How are brands and branches managed?
+
+**B.** Separate Brand Admin and Branch Manager. Brand Admin manages assigned brands and needs explicit delegation for branch creation and location management. Branch Manager operates assigned branches and can request supplies. Only Organization Admin creates new brands after initial setup.
+
+> **V1** · Brand and branch roles · **Enhance** · Regional Manager
+
+### A3-Q02.3 — Can HR invite employees by default?
+
+**B.** HR manages employee records and assignments. Account provisioning, invitations and resends require explicit delegation within scope. HR cannot grant itself administrative privileges.
+
+> **V1** · HR with scoped delegation · **Enhance** · HR Manager and Payroll Officer
+
+### A3-Q02.4 — Who manages warehouses and records movements?
+
+**B.** Separate Warehouse Manager and Inventory Staff. Managers handle supply requests and warehouse operations within assigned warehouses. Staff record receipts, issues and counts there. Recording a discrepancy does not authorize its approval.
+
+> **V1** · Warehouse manager and staff · **Enhance** · purchasing, audit and dedicated approval roles
+
+### A3-Q02.5 — Who manages products and menus?
+
+**B.** Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. Price approval, costs and recipes require separate decisions in the relevant modules.
+
+> **V1** · Product Manager · **Enhance** · separate pricing, menu and recipe roles
+
+### A3-Q02.6 — Who handles accounting and reporting?
+
+**B.** Separate Accountant for receipts, expenses, balances and reconciliation from Report Viewer for permitted aggregate reports. Viewing does not grant export or detailed personal data access. Creating an expense does not grant approval.
+
+> **V1** · Accounting and reporting · **Enhance** · Finance Manager and specialized report roles
+
+### A3-Q02.7 — Is an Employee role required for personal functions?
+
+**B.** Provide limited self-service for an active membership with a valid employee relationship. Restrict access to the employee’s own eligible data without a separate Employee role. Attendance, payroll and leave remain subject to workforce scope decisions.
+
+> **V1**
+
+### A3-Q02.8 — When can a predefined role be assigned?
+
+**B.** Only allow assignment when at least one usable function is available in the intended scope. A catalog entry does not activate an unavailable module.
+
+> **V1**
+
+```text
+Mây Coffee
+├── Nam · Organization Admin + Branch Manager (CN01) + Report Viewer
+├── Hà · Inventory Staff (K01)
+└── Lan · Branch Manager (CN02)
+```
+
+**Enhance** · Marketing Manager, Production Manager, Franchise Manager and Auditor depend on separate workflows.
+
+## A3-Q03 — Permissions and data scope · Open
+
+Define action granularity, scope inheritance, field visibility and explicit delegation. The action matrix and sensitive self-assignment rules are open.

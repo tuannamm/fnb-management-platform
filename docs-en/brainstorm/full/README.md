@@ -55,4 +55,5 @@ Vietnamese source material for human reference. The BRD records the current requ
 
 - [A3-Q01](A3-Q01.md) · Confirmed
 
-- [A3-Q02](A3-Q02.md) · Open
+- [A3-Q02](A3-Q02.md) · Confirmed
+- [A3-Q03](A3-Q03.md) · Open

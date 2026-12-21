@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -87,6 +87,7 @@ A café can combine counter service, table service, online orders and sales of f
 
 - Sign-in, sign-out, two-factor authentication, staff PINs, devices and sessions.
 - [A3-Q01](modules/A-organization-management/03-roles-and-permissions.md) (BR-464–BR-472) · **V1** · Scoped system roles, separate ownership, admin succession and app checks. **Enhance** · Custom roles, dual approval, suggestions and permission preview.
+- [A3-Q02](modules/A-organization-management/03-roles-and-permissions.md) (BR-473–BR-480) · **V1** · Nine predefined organization roles, scoped delegation and limited employee self-service. Assign only usable roles. **Enhance** · Specialized roles.
 
 ### M05. Audit and oversight
 

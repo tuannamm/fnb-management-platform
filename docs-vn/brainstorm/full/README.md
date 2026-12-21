@@ -55,4 +55,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 
 - [A3-Q01](A3-Q01.md) · Đã chốt
 
-- [A3-Q02](A3-Q02.md) · Open
+- [A3-Q02](A3-Q02.md) · Đã chốt
+- [A3-Q03](A3-Q03.md) · Đang mở

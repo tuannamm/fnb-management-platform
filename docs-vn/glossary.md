@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -140,3 +140,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A3-Q01 — Mô hình vai trò và phân quyền
 
 **RBAC** nhóm quyền theo vai trò. **Vai trò hệ thống** do Platform định nghĩa. **Gán vai trò** liên kết thành viên với vai trò và phạm vi. **Chức danh** mô tả công việc và không tự cấp quyền. **Vai trò tùy chỉnh** do doanh nghiệp định nghĩa và thuộc Enhance.
+
+## A3-Q02 — Danh sách vai trò mặc định
+
+**Danh mục vai trò** liệt kê vai trò có sẵn. **Gán vai trò** áp dụng vai trò cho thành viên trong phạm vi cụ thể. **Ủy quyền** cho phép thực hiện thêm trách nhiệm xác định như mời nhân viên. Cách triển khai còn mở. **Tự phục vụ cá nhân** cho nhân viên đủ điều kiện truy cập thông tin của chính mình trong phạm vi cho phép mà không cấp quyền HR.

@@ -6,7 +6,7 @@
 
 ## Cách đọc bản rà soát
 
-Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời trong [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Tình huống nghiệm thu áp dụng cùng giới hạn. Bản rà soát bao phủ các quyết định đã chốt đến A3-Q01. Các module chưa thảo luận vẫn đang mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A3-Q02. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
@@ -38,7 +38,8 @@ Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời
 | A2-Q06 · Mật khẩu, PIN và MFA | 13 | 9 | 5 | 1 |
 | A2-Q07 · Phiên trực tuyến | 1 | 0 | 7 | 0 |
 | A3-Q01 · Mô hình vai trò và phân quyền | 5 | 0 | 4 | 0 |
-| Tổng | 148 | 237 | 76 | 11 |
+| A3-Q02 · Danh sách vai trò mặc định | 3 | 0 | 5 | 0 |
+| Tổng | 151 | 237 | 81 | 11 |
 
 ## Quyết định đã loại
 
@@ -72,3 +73,4 @@ Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời
 | A2-Q06 | BR-436–BR-442, BR-447–BR-448 | BR-428, BR-444–BR-445, BR-450–BR-451 |
 | A2-Q07 | — | BR-456–BR-461, BR-463 |
 | A3-Q01 | — | BR-466, BR-469–BR-471 |
+| A3-Q02 | — | BR-474–BR-478 |

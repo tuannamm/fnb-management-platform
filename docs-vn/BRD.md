@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2837,6 +2837,62 @@ Hiển thị và cho vào ứng dụng khi có ít nhất một chức năng dù
 
 Nghiệm thu đề xuất — Quyền vào HR chưa đủ để xuất danh sách nhân viên hoặc xem CCCD đầy đủ.
 
+### BR-473 · A3-Q02.1
+Organization Admin quản lý cấu hình, cơ cấu doanh nghiệp, tài khoản, gán vai trò và bảo mật. Nghiệp vụ khác cần gán thêm vai trò. Không tự cấp quyền xem lương, CCCD đầy đủ hoặc mọi báo cáo.
+
+> **V1**
+
+Nghiệm thu đề xuất — Quản trị viên chưa có quyền báo cáo không được mở mọi báo cáo.
+
+### BR-474 · A3-Q02.2
+Tách Brand Admin và Branch Manager. Brand Admin quản lý thương hiệu được giao, cần ủy quyền rõ ràng để tạo chi nhánh và quản lý địa điểm. Branch Manager vận hành chi nhánh được giao và có thể yêu cầu cấp hàng. Sau khởi tạo chỉ Organization Admin được tạo thương hiệu mới.
+
+> **V1** · Vai trò thương hiệu và chi nhánh · **Enhance** · Regional Manager
+
+Nghiệm thu đề xuất — Quản lý được giao CN01 và CN02 không được quản lý CN05.
+
+### BR-475 · A3-Q02.3
+HR quản lý hồ sơ và phân công nhân viên. Khởi tạo tài khoản, gửi và gửi lại lời mời cần ủy quyền rõ ràng trong phạm vi được giao. HR không được tự cấp quyền quản trị.
+
+> **V1** · HR kèm ủy quyền đúng phạm vi · **Enhance** · HR Manager và Payroll Officer
+
+Nghiệm thu đề xuất — HR chỉ được ủy quyền ở CN01 không thể mời nhân viên CN02.
+
+### BR-476 · A3-Q02.4
+Tách Warehouse Manager và Inventory Staff. Quản lý kho xử lý yêu cầu cấp hàng và vận hành kho được giao. Nhân viên kho ghi nhận nhập, xuất và kiểm đếm tại kho được giao. Ghi nhận chênh lệch không tự cấp quyền duyệt.
+
+> **V1** · Quản lý và nhân viên kho · **Enhance** · vai trò mua hàng, kiểm kê và duyệt chuyên biệt
+
+Nghiệm thu đề xuất — Xuất 10 kg nhưng nhận 9 kg thì người nhận ghi thực nhận 9 kg và báo thiếu 1 kg, không tự duyệt điều chỉnh.
+
+### BR-477 · A3-Q02.5
+Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan.
+
+> **V1** · Product Manager · **Enhance** · vai trò riêng cho giá, menu và công thức
+
+Nghiệm thu đề xuất — Cập nhật menu không mặc nhiên cho xem giá nhập nguyên liệu.
+
+### BR-478 · A3-Q02.6
+Tách Accountant phụ trách thu chi, công nợ và đối soát với Report Viewer xem báo cáo tổng hợp được phép. Quyền xem không tự cấp quyền xuất hoặc xem dữ liệu cá nhân chi tiết. Tạo khoản chi không tự cấp quyền duyệt.
+
+> **V1** · Kế toán và báo cáo · **Enhance** · Finance Manager và vai trò riêng theo báo cáo
+
+Nghiệm thu đề xuất — Chủ doanh nghiệp chỉ có quyền xem báo cáo không thể lập phiếu chi.
+
+### BR-479 · A3-Q02.7
+Cho phép tự phục vụ giới hạn khi tư cách thành viên đang hoạt động và quan hệ lao động còn hiệu lực. Chỉ truy cập dữ liệu cá nhân của chính mình trong phạm vi được phép, không cần vai trò Employee riêng. Chấm công, lương và nghỉ phép vẫn chờ chốt ở nhóm nhân sự.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nhân viên đủ điều kiện được dùng chức năng cá nhân đã bật mà không có quyền HR.
+
+### BR-480 · A3-Q02.8
+Chỉ cho gán khi có ít nhất một chức năng sử dụng được trong phạm vi dự kiến. Vai trò trong danh mục không kích hoạt module chưa triển khai.
+
+> **V1**
+
+Nghiệm thu đề xuất — Chặn gán Accountant khi chưa có chức năng kế toán nào dùng được.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · Còn mở thứ tự ưu tiên khi đình chỉ khẩn cấp và quy tắc quyền nhạy cảm. Đặc tả quy trình xác minh BR-468 tại quản trị nền tảng.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -2846,5 +2902,5 @@ Nghiệm thu đề xuất — Quyền vào HR chưa đủ để xuất danh sác
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Chưa chốt danh mục vai trò A3-Q02, ủy quyền, ma trận quyền và cách ghi nhận sở hữu.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Còn mở quy tắc thao tác và phạm vi A3-Q03, cơ chế ủy quyền, tự cấp quyền nhạy cảm và ghi nhận sở hữu.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

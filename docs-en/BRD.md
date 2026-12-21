@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2837,6 +2837,62 @@ Show and allow an app when at least one function is usable in the current contex
 
 Proposed acceptance scenario — HR access alone does not permit exporting staff data or viewing full citizen IDs.
 
+### BR-473 · A3-Q02.1
+Organization Admin manages settings, structure, accounts, role assignments and security. Other business functions require additional roles. Do not automatically grant payroll, full citizen ID or all reports.
+
+> **V1**
+
+Proposed acceptance scenario — An administrator without a reporting grant cannot open every report.
+
+### BR-474 · A3-Q02.2
+Separate Brand Admin and Branch Manager. Brand Admin manages assigned brands and needs explicit delegation for branch creation and location management. Branch Manager operates assigned branches and can request supplies. Only Organization Admin creates new brands after initial setup.
+
+> **V1** · Brand and branch roles · **Enhance** · Regional Manager
+
+Proposed acceptance scenario — A manager assigned to CN01 and CN02 cannot manage CN05.
+
+### BR-475 · A3-Q02.3
+HR manages employee records and assignments. Account provisioning, invitations and resends require explicit delegation within scope. HR cannot grant itself administrative privileges.
+
+> **V1** · HR with scoped delegation · **Enhance** · HR Manager and Payroll Officer
+
+Proposed acceptance scenario — An HR user delegated only for CN01 cannot invite staff for CN02.
+
+### BR-476 · A3-Q02.4
+Separate Warehouse Manager and Inventory Staff. Managers handle supply requests and warehouse operations within assigned warehouses. Staff record receipts, issues and counts there. Recording a discrepancy does not authorize its approval.
+
+> **V1** · Warehouse manager and staff · **Enhance** · purchasing, audit and dedicated approval roles
+
+Proposed acceptance scenario — For 10 kg dispatched and 9 kg received, the receiver records 9 kg and reports a 1 kg shortage without approving the adjustment.
+
+### BR-477 · A3-Q02.5
+Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. Price approval, costs and recipes require separate decisions in the relevant modules.
+
+> **V1** · Product Manager · **Enhance** · separate pricing, menu and recipe roles
+
+Proposed acceptance scenario — Updating a menu does not automatically expose ingredient purchase costs.
+
+### BR-478 · A3-Q02.6
+Separate Accountant for receipts, expenses, balances and reconciliation from Report Viewer for permitted aggregate reports. Viewing does not grant export or detailed personal data access. Creating an expense does not grant approval.
+
+> **V1** · Accounting and reporting · **Enhance** · Finance Manager and specialized report roles
+
+Proposed acceptance scenario — A report-only owner cannot post an expense.
+
+### BR-479 · A3-Q02.7
+Provide limited self-service for an active membership with a valid employee relationship. Restrict access to the employee’s own eligible data without a separate Employee role. Attendance, payroll and leave remain subject to workforce scope decisions.
+
+> **V1**
+
+Proposed acceptance scenario — An eligible employee sees their own enabled personal functions without gaining HR access.
+
+### BR-480 · A3-Q02.8
+Only allow assignment when at least one usable function is available in the intended scope. A catalog entry does not activate an unavailable module.
+
+> **V1**
+
+Proposed acceptance scenario — Block assignment of Accountant when no accounting function is available.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · Emergency suspension precedence and sensitive privilege rules remain open. Specify the verification procedure for BR-468 in platform governance.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -2846,5 +2902,5 @@ Proposed acceptance scenario — HR access alone does not permit exporting staff
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q02 role catalog, delegation, role matrix and ownership recording remain open.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q03 action and scope rules, delegation mechanics, sensitive self-assignment and ownership recording remain open.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.
