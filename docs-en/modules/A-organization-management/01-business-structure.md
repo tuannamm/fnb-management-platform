@@ -1,8 +1,8 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
-## A1-Q01 — Accounts and organizations (confirmed)
+## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 
 ```text
 Nam (User)
@@ -36,7 +36,7 @@ Creating an organization is covered by A1-Q02.3. Whether the Organization Admin 
 
 For example, Nam owns Mây Coffee, co-owns Bếp Nhà with Minh and works at Lá Tea. One login lets Nam work across all three. Minh’s access to Bếp Nhà gives him no access to Mây Coffee. Nam has only his assigned staff permissions at Lá Tea.
 
-## A1-Q02 — Tenant and organization (confirmed)
+## A1-Q02 — Tenant and organization (confirmed) · **V1**
 
 ```text
 Platform
@@ -72,7 +72,7 @@ Platform
 
 > **V1**
 
-## A1-Q03 — Organizations and legal entities (confirmed)
+## A1-Q03 — Organizations and legal entities (confirmed) · **V1 + Enhance**
 
 ```text
 ABC F&B (default LE-01)
@@ -131,7 +131,7 @@ ABC F&B (default LE-01)
 
 > **Enhance**
 
-## A1-Q04 — Organizations and brands (confirmed)
+## A1-Q04 — Organizations and brands (confirmed) · **V1 + Enhance**
 
 ```text
 ABC F&B
@@ -221,7 +221,7 @@ Brand Admin (Minh)
 
 > **V1**
 
-## A1-Q05 — Brands and branches (confirmed)
+## A1-Q05 — Brands and branches (confirmed) · **V1 + Enhance**
 
 ```text
 Mây Coffee
@@ -349,7 +349,7 @@ Example of configured routing. A brand can start online without a physical store
 
 > **V1**
 
-## A1-Q06 — Physical locations and branches (confirmed)
+## A1-Q06 — Physical locations and branches (confirmed) · **V1 + Enhance**
 
 ```text
 ABC F&B
@@ -446,7 +446,7 @@ L01 is one shared record. M01 uses L01 and L02 as peers. Each link specifies its
 
 > **V1**
 
-## A1-Q07 — Central and branch warehouses (confirmed)
+## A1-Q07 — Central and branch warehouses (confirmed) · **V1 + Enhance**
 
 Example of internal replenishment within one legal entity. Branches request ingredients from central warehouses through stock transfers. A transfer request is separate from a supplier purchase order and from consumption during preparation.
 
@@ -663,7 +663,7 @@ W02 ── serves sales at CN02
 
 W01 and W02 are peers. Lines show functions and supply relationships.
 
-## A1-Q08 — Central kitchens and production units
+## A1-Q08 — Central kitchens and production units · **Enhance**
 
 ### A1-Q08.1 — Must every organization create a production unit?
 
@@ -808,7 +808,7 @@ W02 · Cold store ─┘                     ├── CN01 · Sales
 
 A production order may use W01 and W02. A dish sold by CN01 still uses one source warehouse under A1-Q07.13. Inputs from other locations require a confirmed transfer receipt first.
 
-## A1-Q09 — Franchising
+## A1-Q09 — Franchising · **Enhance**
 
 ### A1-Q09.1 — Which franchise model applies?
 
@@ -1022,7 +1022,7 @@ B · An Phú
 
 B operates all three branches. F01 conveys no rights over CN05. Access to sales reports does not grant warehouse access or make B a co-owner of M01.
 
-## A1-Q10 — Co-ownership and capital contributions
+## A1-Q10 — Co-ownership and capital contributions · **Enhance**
 
 ### A1-Q10.1 — Must organizations track capital contributions?
 
@@ -1217,7 +1217,7 @@ An Phú
 
 Lan represents 40% of commitments and 25% of paid-in capital. An effective 35% profit share yields VND 35m from VND 100m approved for distribution. Track payment separately. G01 alone grants no access to CN04 and changes neither brand ownership nor the franchise grant.
 
-## A1-Q11 — Ownership transfers
+## A1-Q11 — Ownership transfers · **Enhance**
 
 ### A1-Q11.1 — What transfer workflow is available?
 
@@ -1432,7 +1432,7 @@ Lan represents 40% of commitments and 25% of paid-in capital. An effective 35% p
 
 Lan transfers 10 percentage points. Transferring 10% of her holding would move only 3.5 points. Her June allocation and unpaid contribution remain with her in this example.
 
-## A1-Q12 — Resource sharing across organizations
+## A1-Q12 — Resource sharing across organizations · **Enhance**
 
 ### A1-Q12.1 — When may organizations share resources?
 

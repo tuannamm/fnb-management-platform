@@ -1,6 +1,6 @@
 # Rà soát A.1 · Cấu trúc doanh nghiệp và quyền sở hữu
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Quyết định nghiệp vụ](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Lộ trình đọc](README.md)
 
@@ -8,20 +8,20 @@ Cả 12 chủ đề đã có quyết định. Đã đối chiếu 243 mã yêu c
 
 ## Phạm vi rà soát
 
-| Chủ đề | Yêu cầu | Số lượng |
-|---|---|---:|
-| A1-Q01 | BR-01–BR-03 | 3 |
-| A1-Q02 | BR-04–BR-07 | 4 |
-| A1-Q03 | BR-08–BR-14 | 7 |
-| A1-Q04 | BR-15–BR-26 | 12 |
-| A1-Q05 | BR-27–BR-44 | 18 |
-| A1-Q06 | BR-45–BR-58 | 14 |
-| A1-Q07 | BR-59–BR-88 | 30 |
-| A1-Q08 | BR-89–BR-110 | 22 |
-| A1-Q09 | BR-111–BR-143 | 33 |
-| A1-Q10 | BR-144–BR-173 | 30 |
-| A1-Q11 | BR-174–BR-207 | 34 |
-| A1-Q12 | BR-208–BR-243 | 36 |
+| Chủ đề | Yêu cầu | Số lượng | Ưu tiên |
+|---|---|---:|---|
+| A1-Q01 | BR-01–BR-03 | 3 | **V1** |
+| A1-Q02 | BR-04–BR-07 | 4 | **V1** |
+| A1-Q03 | BR-08–BR-14 | 7 | **V1 + Enhance** |
+| A1-Q04 | BR-15–BR-26 | 12 | **V1 + Enhance** |
+| A1-Q05 | BR-27–BR-44 | 18 | **V1 + Enhance** |
+| A1-Q06 | BR-45–BR-58 | 14 | **V1 + Enhance** |
+| A1-Q07 | BR-59–BR-88 | 30 | **V1 + Enhance** |
+| A1-Q08 | BR-89–BR-110 | 22 | **Enhance** |
+| A1-Q09 | BR-111–BR-143 | 33 | **Enhance** |
+| A1-Q10 | BR-144–BR-173 | 30 | **Enhance** |
+| A1-Q11 | BR-174–BR-207 | 34 | **Enhance** |
+| A1-Q12 | BR-208–BR-243 | 36 | **Enhance** |
 
 ## 1. Ưu tiên khi thảo luận định danh và phân quyền
 

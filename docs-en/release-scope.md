@@ -2,7 +2,7 @@
 
 **Confirmed scope change.** Remove the dedicated POS app (APP-03 and M11) and offline processing across all apps. No offline sign-in, local authorization, offline transactions or deferred replay. The old IDs stay reserved. This also supersedes earlier examples and the relevant A2-Q07 proposals.
 
-**Proposed release priorities.** V1 means required before production for the selected workflows. Enhance means reconsider only if demand warrants it. No future release is promised. For mixed decisions implement only the V1 clause now. The original business rule still defines the target if the feature is adopted. Removed items are excluded even from Enhance.
+**Confirmed release priorities.** V1 is required for the selected workflows. Enhance is optional and carries no delivery commitment. For mixed decisions implement only the V1 clause. Removed items are excluded.
 
 ## How to use this review
 
@@ -43,3 +43,28 @@ Start with the group below, then read the note under each answer in [A.1](module
 - POS login, operator switching, lock and approval · BR-401, BR-403, BR-406, BR-407.
 - Offline access, transactions, revocation and PIN use · BR-415–BR-420, BR-443.
 - BR-23, BR-426, BR-435 and BR-436 retain only their applicable online rules. Earlier POS and offline examples do not apply.
+
+## Enhancement lookup
+
+In the last column only the clause marked Enhance is deferred. Read the exact split in the [BRD](BRD.md).
+
+| Topic | Entirely Enhance | V1 + Enhance |
+|---|---|---|
+| A1-Q01 | — | — |
+| A1-Q02 | — | — |
+| A1-Q03 | BR-14 | BR-08, BR-11–BR-13 |
+| A1-Q04 | BR-24 | BR-16, BR-21–BR-23 |
+| A1-Q05 | BR-30, BR-32–BR-33, BR-38, BR-40–BR-41 | BR-29, BR-31, BR-36, BR-39, BR-42–BR-43 |
+| A1-Q06 | BR-47, BR-49–BR-50, BR-55 | BR-48, BR-52–BR-53, BR-57 |
+| A1-Q07 | BR-60, BR-62, BR-64, BR-66, BR-74, BR-80, BR-83, BR-85–BR-86, BR-88 | BR-61, BR-65, BR-72–BR-73, BR-75–BR-77, BR-79, BR-81–BR-82, BR-84 |
+| A1-Q08 | BR-89–BR-110 | — |
+| A1-Q09 | BR-111–BR-143 | — |
+| A1-Q10 | BR-144–BR-173 | — |
+| A1-Q11 | BR-174–BR-207 | — |
+| A1-Q12 | BR-208–BR-243 | — |
+| A2-Q01 | BR-253, BR-256, BR-264, BR-271, BR-275 | BR-251, BR-266, BR-269–BR-270, BR-273–BR-274 |
+| A2-Q02 | BR-280, BR-284, BR-288–BR-291, BR-294–BR-296, BR-298, BR-300–BR-305 | BR-276, BR-278, BR-281–BR-282, BR-285–BR-286, BR-299 |
+| A2-Q03 | BR-314, BR-319, BR-321, BR-332 | BR-313, BR-315, BR-318, BR-320, BR-322, BR-334, BR-336 |
+| A2-Q04 | BR-350, BR-354, BR-356, BR-362, BR-369, BR-374, BR-376 | BR-343, BR-352, BR-355, BR-363, BR-368 |
+| A2-Q05 | BR-381, BR-387–BR-394, BR-402, BR-404–BR-405, BR-408–BR-414 | BR-378–BR-379, BR-383, BR-423–BR-425 |
+| A2-Q06 | BR-436–BR-442, BR-447–BR-448 | BR-428, BR-444–BR-445, BR-450–BR-451 |

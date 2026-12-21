@@ -1,6 +1,6 @@
 # A.1 review · Business structure and ownership
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Decision record](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Reading map](README.md)
 
@@ -8,20 +8,20 @@ All 12 topics have decisions. The 243 identifiers reconcile. No confirmed rule n
 
 ## Coverage
 
-| Topic | Requirements | Count |
-|---|---|---:|
-| A1-Q01 | BR-01–BR-03 | 3 |
-| A1-Q02 | BR-04–BR-07 | 4 |
-| A1-Q03 | BR-08–BR-14 | 7 |
-| A1-Q04 | BR-15–BR-26 | 12 |
-| A1-Q05 | BR-27–BR-44 | 18 |
-| A1-Q06 | BR-45–BR-58 | 14 |
-| A1-Q07 | BR-59–BR-88 | 30 |
-| A1-Q08 | BR-89–BR-110 | 22 |
-| A1-Q09 | BR-111–BR-143 | 33 |
-| A1-Q10 | BR-144–BR-173 | 30 |
-| A1-Q11 | BR-174–BR-207 | 34 |
-| A1-Q12 | BR-208–BR-243 | 36 |
+| Topic | Requirements | Count | Priority |
+|---|---|---:|---|
+| A1-Q01 | BR-01–BR-03 | 3 | **V1** |
+| A1-Q02 | BR-04–BR-07 | 4 | **V1** |
+| A1-Q03 | BR-08–BR-14 | 7 | **V1 + Enhance** |
+| A1-Q04 | BR-15–BR-26 | 12 | **V1 + Enhance** |
+| A1-Q05 | BR-27–BR-44 | 18 | **V1 + Enhance** |
+| A1-Q06 | BR-45–BR-58 | 14 | **V1 + Enhance** |
+| A1-Q07 | BR-59–BR-88 | 30 | **V1 + Enhance** |
+| A1-Q08 | BR-89–BR-110 | 22 | **Enhance** |
+| A1-Q09 | BR-111–BR-143 | 33 | **Enhance** |
+| A1-Q10 | BR-144–BR-173 | 30 | **Enhance** |
+| A1-Q11 | BR-174–BR-207 | 34 | **Enhance** |
+| A1-Q12 | BR-208–BR-243 | 36 | **Enhance** |
 
 ## 1. Resolve first when discussing identity and access
 

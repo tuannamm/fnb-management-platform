@@ -1,8 +1,8 @@
 # A.1 — Cấu trúc tổ chức và quyền sở hữu
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt)
+## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt) · **V1**
 
 ```text
 Nam (User)
@@ -36,7 +36,7 @@ Việc khởi tạo doanh nghiệp được quy định tại A1-Q02.3. Quan h�
 
 Ví dụ, Nam sở hữu Mây Coffee, đồng sở hữu Bếp Nhà với Minh và làm nhân viên tại Lá Tea. Nam dùng một tài khoản cho cả ba nơi. Quyền tại Bếp Nhà không cho phép Minh truy cập Mây Coffee. Tại Lá Tea, Nam chỉ có quyền nhân viên được giao.
 
-## A1-Q02 — Tenant và Organization (đã chốt)
+## A1-Q02 — Tenant và Organization (đã chốt) · **V1**
 
 ```text
 Platform
@@ -72,7 +72,7 @@ Platform
 
 > **V1**
 
-## A1-Q03 — Doanh nghiệp và chủ thể pháp lý (đã chốt)
+## A1-Q03 — Doanh nghiệp và chủ thể pháp lý (đã chốt) · **V1 + Enhance**
 
 ```text
 ABC F&B (mặc định LE-01)
@@ -131,7 +131,7 @@ ABC F&B (mặc định LE-01)
 
 > **Enhance**
 
-## A1-Q04 — Doanh nghiệp và thương hiệu (đã chốt)
+## A1-Q04 — Doanh nghiệp và thương hiệu (đã chốt) · **V1 + Enhance**
 
 ```text
 ABC F&B
@@ -221,7 +221,7 @@ Brand Admin (Minh)
 
 > **V1**
 
-## A1-Q05 — Thương hiệu và chi nhánh (đã chốt)
+## A1-Q05 — Thương hiệu và chi nhánh (đã chốt) · **V1 + Enhance**
 
 ```text
 Mây Coffee
@@ -349,7 +349,7 @@ Ví dụ điều phối theo cấu hình. Thương hiệu có thể bán online 
 
 > **V1**
 
-## A1-Q06 — Địa điểm vật lý và chi nhánh (đã chốt)
+## A1-Q06 — Địa điểm vật lý và chi nhánh (đã chốt) · **V1 + Enhance**
 
 ```text
 ABC F&B
@@ -446,7 +446,7 @@ L01 là một hồ sơ dùng chung. Với M01, L01 và L02 ngang cấp. Chức n
 
 > **V1**
 
-## A1-Q07 — Kho tổng và kho chi nhánh (đã chốt)
+## A1-Q07 — Kho tổng và kho chi nhánh (đã chốt) · **V1 + Enhance**
 
 Ví dụ cấp nguyên liệu nội bộ trong cùng một chủ thể. Chi nhánh đặt nguyên liệu từ kho tổng bằng yêu cầu điều chuyển. Yêu cầu này khác với đơn mua hàng của nhà cung cấp và nghiệp vụ trừ nguyên liệu khi làm món.
 
@@ -663,7 +663,7 @@ W02 ── phục vụ bán hàng tại CN02
 
 W01 và W02 ngang cấp. Đường nối thể hiện chức năng và quan hệ cung ứng.
 
-## A1-Q08 — Bếp trung tâm và đơn vị sản xuất
+## A1-Q08 — Bếp trung tâm và đơn vị sản xuất · **Enhance**
 
 ### A1-Q08.1 — Có bắt buộc doanh nghiệp phải tạo đơn vị sản xuất không?
 
@@ -808,7 +808,7 @@ W02 · Kho lạnh ─┘                        ├── CN01 · Bán hàng
 
 Một lệnh sản xuất có thể lấy từ W01 và W02. Mỗi món bán tại CN01 vẫn trừ từ một kho theo A1-Q07.13. Nguyên liệu từ địa điểm khác phải được điều chuyển và xác nhận nhận hàng trước khi sử dụng.
 
-## A1-Q09 — Nhượng quyền thương hiệu
+## A1-Q09 — Nhượng quyền thương hiệu · **Enhance**
 
 ### A1-Q09.1 — Hệ thống sử dụng mô hình nhượng quyền nào?
 
@@ -1022,7 +1022,7 @@ B · An Phú
 
 B vận hành cả ba chi nhánh. F01 không cấp quyền trên CN05. Quyền xem báo cáo bán hàng không cấp quyền truy cập kho hay biến B thành đồng sở hữu M01.
 
-## A1-Q10 — Đồng sở hữu và góp vốn
+## A1-Q10 — Đồng sở hữu và góp vốn · **Enhance**
 
 ### A1-Q10.1 — Có bắt buộc doanh nghiệp phải sử dụng chức năng quản lý góp vốn không?
 
@@ -1217,7 +1217,7 @@ An Phú
 
 Lan chiếm 40% vốn cam kết và 25% vốn thực góp. Nếu tỷ lệ hưởng lợi 35% đã có hiệu lực, Lan được phân bổ 35 triệu trong 100 triệu đồng đã duyệt chia. Theo dõi riêng khoản thực trả. G01 không tự cấp quyền xem CN04 hay thay đổi chủ thương hiệu và quyền nhượng quyền.
 
-## A1-Q11 — Chuyển nhượng quyền sở hữu
+## A1-Q11 — Chuyển nhượng quyền sở hữu · **Enhance**
 
 ### A1-Q11.1 — Có hỗ trợ chức năng chuyển nhượng quyền sở hữu không?
 
@@ -1432,7 +1432,7 @@ Lan chiếm 40% vốn cam kết và 25% vốn thực góp. Nếu tỷ lệ hư�
 
 Lan chuyển 10 điểm phần trăm. Nếu chuyển 10% phần đang giữ thì chỉ chuyển 3,5 điểm. Trong ví dụ này, khoản phân bổ tháng 6 và nghĩa vụ góp vốn còn thiếu vẫn thuộc Lan.
 
-## A1-Q12 — Chia sẻ tài nguyên giữa các doanh nghiệp
+## A1-Q12 — Chia sẻ tài nguyên giữa các doanh nghiệp · **Enhance**
 
 ### A1-Q12.1 — Có hỗ trợ chia sẻ tài nguyên giữa các Organization không?
 

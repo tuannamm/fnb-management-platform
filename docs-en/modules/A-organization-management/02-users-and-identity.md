@@ -1,8 +1,8 @@
 # A.2 — Users and identity
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
-## A2-Q01 — Account and identity model
+## A2-Q01 — Account and identity model · **V1 + Enhance**
 
 ### A2-Q01.1 — Where are business accounts managed?
 
@@ -206,7 +206,7 @@ U01 · Hà
 
 Lá Tea creates LT-042 and sends an invitation. Hà confirms through U01. Lá Tea sees only its own invitation and employment data. Declining leaves LT-042 without access. A new user activates an administrator-provisioned account under BR-02.
 
-## A2-Q02 — User profiles
+## A2-Q02 — User profiles · **V1 + Enhance**
 
 ### A2-Q02.1 — How are profiles organized?
 
@@ -434,7 +434,7 @@ Customer profile · Thu
 
 Changing the preferred name in U01 does not automatically rewrite employer records, customer profiles or historical documents.
 
-## A2-Q03 — Account provisioning and activation
+## A2-Q03 — Account provisioning and activation · **V1 + Enhance**
 
 ### A2-Q03.1 — How many administrators does Platform Admin provision at setup?
 
@@ -639,7 +639,7 @@ Staff record
 
 HR and branch managers need explicit delegation. Their job titles alone do not grant provisioning rights.
 
-## A2-Q04 — Organization membership
+## A2-Q04 — Organization membership · **V1 + Enhance**
 
 ### A2-Q04.1 — Can one membership represent multiple relationships?
 
@@ -869,7 +869,7 @@ U01 · Hà
 
 On 01/07, Hà loses shift approval at CN03. Her investor access and CN01 work continue while independently valid.
 
-## A2-Q05 — Login and authentication
+## A2-Q05 — Login and authentication · **V1 + Enhance + Removed**
 
 ### A2-Q05.1 — How do business users sign in across apps?
 
@@ -1165,7 +1165,7 @@ Removed from scope. The former decision is retained in the historical archive.
 
 > **V1**
 
-## A2-Q06 — Passwords, PINs and MFA
+## A2-Q06 — Passwords, PINs and MFA · **V1 + Enhance + Removed**
 
 ### A2-Q06.1 — Who sets password policy?
 
@@ -1343,4 +1343,6 @@ Nam · Platform account
 
 ## A2-Q07 — Online sessions (open)
 
-POS and offline processing are excluded. Business actions require connectivity. Proposed V1 discussion · expiry, sign-out, scoped revocation and safe retry after reconnect. Enhance · managed devices and display handover.
+**V1 discussion** · Session scope, organization changes across tabs, inactivity and absolute limits, current or global sign-out, targeted revocation, expiry during edits and checking uncertain requests after reconnect.
+
+**Enhance candidates** · Remote control of individual sessions, per-organization limits and managed device fleets. No new timeout or revocation policy has been confirmed.

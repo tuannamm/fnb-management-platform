@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at A2-Q07 — Sessions and devices.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at A2-Q07 — Online sessions (open).** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -39,26 +39,26 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
 
 ## Group A discussion plan
 - A.1 Business structure and ownership
-  - A1-Q01 Accounts and organizations — confirmed
-  - A1-Q02 Tenant and organization — confirmed
-  - A1-Q03 Organizations and legal entities — confirmed
-  - A1-Q04 Organizations and brands — confirmed
-  - A1-Q05 Brands and branches — confirmed
-  - A1-Q06 Physical locations and branches — confirmed
-  - A1-Q07 Central and branch warehouses, replenishment and returns — confirmed (BR-59–BR-88)
-  - A1-Q08 Central kitchens and production units — confirmed (BR-89–BR-110)
-  - A1-Q09 Franchising — confirmed (BR-16, BR-111–BR-143)
-  - A1-Q10 Co-ownership and capital contributions — confirmed (BR-144–BR-173)
-  - A1-Q11 Ownership transfers — confirmed (BR-174–BR-207)
-  - A1-Q12 Resource sharing across organizations — confirmed (BR-208–BR-243)
+  - A1-Q01 Accounts and organizations — confirmed · **V1**
+  - A1-Q02 Tenant and organization — confirmed · **V1**
+  - A1-Q03 Organizations and legal entities — confirmed · **V1 + Enhance**
+  - A1-Q04 Organizations and brands — confirmed · **V1 + Enhance**
+  - A1-Q05 Brands and branches — confirmed · **V1 + Enhance**
+  - A1-Q06 Physical locations and branches — confirmed · **V1 + Enhance**
+  - A1-Q07 Central and branch warehouses, replenishment and returns — confirmed (BR-59–BR-88) · **V1 + Enhance**
+  - A1-Q08 Central kitchens and production units — confirmed (BR-89–BR-110) · **Enhance**
+  - A1-Q09 Franchising — confirmed (BR-16, BR-111–BR-143) · **Enhance**
+  - A1-Q10 Co-ownership and capital contributions — confirmed (BR-144–BR-173) · **Enhance**
+  - A1-Q11 Ownership transfers — confirmed (BR-174–BR-207) · **Enhance**
+  - A1-Q12 Resource sharing across organizations — confirmed (BR-208–BR-243) · **Enhance**
 - A.2 Users and identity
-  - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Account and identity model — confirmed (BR-244–BR-275)
-  - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) User profiles — confirmed (BR-276–BR-309, BR-427 · User data encryption)
-  - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Account provisioning and activation — confirmed (BR-310–BR-341)
-  - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Organization membership — confirmed (BR-342–BR-377)
-  - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Login and authentication — confirmed (BR-274, BR-378–BR-426)
-  - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Passwords, PINs and MFA — confirmed (BR-428–BR-455)
-  - A2-Q07 Online sessions — open, revisit V1 first
+  - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Account and identity model — confirmed (BR-244–BR-275) · **V1 + Enhance**
+  - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) User profiles — confirmed (BR-276–BR-309, BR-427 · User data encryption) · **V1 + Enhance**
+  - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Account provisioning and activation — confirmed (BR-310–BR-341) · **V1 + Enhance**
+  - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Organization membership — confirmed (BR-342–BR-377) · **V1 + Enhance**
+  - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Login and authentication — confirmed (BR-274, BR-378–BR-426) · **V1 + Enhance + Removed**
+  - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Passwords, PINs and MFA — confirmed (BR-428–BR-455) · **V1 + Enhance + Removed**
+  - A2-Q07 Online sessions — open · V1 and Enhance under discussion
 - A.3 Roles and permissions, including Organization Admin and Owner
 - A.4 Data ownership and sharing
 - A.5 Configuration and inheritance

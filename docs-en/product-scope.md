@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -29,22 +29,26 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M01. Organizations
 
-- [A1-Q12](modules/A-organization-management/01-business-structure.md) Manage confirmed relationships, scoped grants, partner services, separate stock and documents, reporting, revocation and audit. See BR-208 through BR-243.
+> **V1** · Organization, tenant isolation · **Enhance** · multiple legal entities, capital, transfers and partner sharing
 
-- [A1-Q11](modules/A-organization-management/01-business-structure.md) Manage ownership transfers, approvals, settlements, successor records, data boundaries and operational handover. See BR-174 through BR-207.
+- [A1-Q12](modules/A-organization-management/01-business-structure.md) Manage confirmed relationships, scoped grants, partner services, separate stock and documents, reporting, revocation and audit. See BR-208 through BR-243. · **Enhance**
 
-- [A1-Q10](modules/A-organization-management/01-business-structure.md) Optional contribution tracking separates ownership, contributions, profit rights, voting and account access. Manage agreement scopes, valuation, installments, allocations, investor views, approvals and exit. See BR-144 through BR-173.
+- [A1-Q11](modules/A-organization-management/01-business-structure.md) Manage ownership transfers, approvals, settlements, successor records, data boundaries and operational handover. See BR-174 through BR-207. · **Enhance**
+
+- [A1-Q10](modules/A-organization-management/01-business-structure.md) Optional contribution tracking separates ownership, contributions, profit rights, voting and account access. Manage agreement scopes, valuation, installments, allocations, investor views, approvals and exit. See BR-144 through BR-173. · **Enhance**
 
 - Company profiles, multiple brands, legal entities, billing details and organizational structure.
-- [A1-Q03](modules/A-organization-management/01-business-structure.md) Only Organization Admin manages legal entity records, including document versions, validity and expiry alerts. Setup is optional until required. Support entity-based access and reporting. Each branch has at most one primary entity, selected by branch, brand then organization precedence. Changes require approval, allow scheduling and preserve history.
+- [A1-Q03](modules/A-organization-management/01-business-structure.md) Only Organization Admin manages legal entity records, including document versions, validity and expiry alerts. Setup is optional until required. Support entity-based access and reporting. Each branch has at most one primary entity, selected by branch, brand then organization precedence. Changes require approval, allow scheduling and preserve history. · **V1 + Enhance**
 - Owner accounts and ownership transfers.
 - One account can own and join multiple organizations with independent roles, including employment elsewhere. [A1-Q01](modules/A-organization-management/01-business-structure.md)
 - Business users cannot self-register. Platform Admin provisions the first Organization Admin. The organization manages subsequent administrators. Organization Admins and their explicitly authorized delegates can create staff accounts within scope. (A2-Q03.1–2)
-- [A1-Q02](modules/A-organization-management/01-business-structure.md) Each tenant corresponds to one organization and vice versa. Individuals, household businesses, companies and other organizations are supported. Platform Admin can create an empty organization or include its first brand and branch. Sharing requires explicit permission even with a common owner.
+- [A1-Q02](modules/A-organization-management/01-business-structure.md) Each tenant corresponds to one organization and vice versa. Individuals, household businesses, companies and other organizations are supported. Platform Admin can create an empty organization or include its first brand and branch. Sharing requires explicit permission even with a common owner. · **V1**
 
 ### M02. Brands
 
-- [A1-Q04](modules/A-organization-management/01-business-structure.md) An organization may own any number of independent brands. Each branch requires a brand. A draft brand may have no branches. Exactly one organization owns each brand. Other organizations may use it only within the scope and term of a franchise grant.
+> **V1** · Manual creation, name and logo · **Enhance** · templates, imports and separate themes
+
+- [A1-Q04](modules/A-organization-management/01-business-structure.md) An organization may own any number of independent brands. Each branch requires a brand. A draft brand may have no branches. Exactly one organization owns each brand. Other organizations may use it only within the scope and term of a franchise grant. · **V1 + Enhance**
 - Only Organization Admin can create brands after setup. Initial provisioning by Platform Admin follows A1-Q02.3. Support creation from scratch, copying, templates and data import. Brand Admin manages one or more assigned brands within the organization. Within one organization, brand data is separate by default. Sharing is configurable by data type.
 - Brand identity, separate interface settings, history, preview and restoration. Only empty drafts can be deleted. Archive other brands.
 
@@ -53,10 +57,12 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M03. Branches
 
-- [A1-Q06](modules/A-organization-management/01-business-structure.md) Organization-managed locations can serve multiple brands. Branches use peer locations with functions per link and separate resource permissions. Virtual branches need a site only for work requiring one.
+> **V1** · Physical branches, one location each · **Enhance** · virtual branches, multiple locations and routing
+
+- [A1-Q06](modules/A-organization-management/01-business-structure.md) Organization-managed locations can serve multiple brands. Branches use peer locations with functions per link and separate resource permissions. Virtual branches need a site only for work requiring one. · **V1 + Enhance**
 - Use one shared address per location, warn on duplicates, scope visibility by channel and audience and suspend only site-dependent operations during closures. See BR-45 through BR-58 for access, relocation and archival.
 
-- [A1-Q05](modules/A-organization-management/01-business-structure.md) Physical and virtual branches belong to one brand at a time. Support optional groups, delegated creation, cross-brand management within one organization, service modes, independent channels, business dates and three status layers.
+- [A1-Q05](modules/A-organization-management/01-business-structure.md) Physical and virtual branches belong to one brand at a time. Support optional groups, delegated creation, cross-brand management within one organization, service modes, independent channels, business dates and three status layers. · **V1 + Enhance**
 - See BR-27 through BR-44 for setup, operating schedules, routing, controlled conversions, transfers and archival.
 
 - Create and manage branches, including franchises. Set opening hours, closures, holidays, service areas, time zones and currencies.
@@ -64,16 +70,18 @@ A café can combine counter service, table service, online orders and sales of f
 
 ### M04. Accounts and permissions
 
-- [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Password policy, organization PINs, MFA, step-up, recovery and audit. (BR-428–BR-455)
+> **V1** · Individual invitations, central login, scoped access, required MFA and encryption · **Enhance** · bulk import, enterprise SSO and personal PINs
 
-- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Central login, app access and audit. See individual notes for enhancements and removals (BR-378–BR-426).
+- [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Password policy, organization PINs, MFA, step-up, recovery and audit. (BR-428–BR-455) · **V1 + Enhance + Removed**
 
-- [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Membership, approved join requests, assignments, grant sources, suspension, exit and return. (BR-342–BR-377)
+- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Central login, app access and audit. See individual notes for enhancements and removals (BR-378–BR-426). · **V1 + Enhance + Removed**
 
-- [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Scoped provisioning, individual invitations, mandatory personal phone verification, activation, approvals and audit. (BR-310–BR-341)
+- [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Membership, approved join requests, assignments, grant sources, suspension, exit and return. (BR-342–BR-377) · **V1 + Enhance**
 
-- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account with a required personal phone, multiple contact methods and globally unique usernames. Independent memberships and employee records, verified linking, separate customer, privileged and service accounts. See BR-274 for device access. (BR-244–BR-275)
-- [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Manage personal, membership, employee and customer profiles, scoped edits, visibility, personalization, history and data requests. (BR-276–BR-309, BR-427 · User data encryption)
+- [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Scoped provisioning, individual invitations, mandatory personal phone verification, activation, approvals and audit. (BR-310–BR-341) · **V1 + Enhance**
+
+- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) One personal business account with a required personal phone, multiple contact methods and globally unique usernames. Independent memberships and employee records, verified linking, separate customer, privileged and service accounts. See BR-274 for device access. (BR-244–BR-275) · **V1 + Enhance**
+- [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Manage personal, membership, employee and customer profiles, scoped edits, visibility, personalization, history and data requests. (BR-276–BR-309, BR-427 · User data encryption) · **V1 + Enhance**
 
 - Sign-in, sign-out, two-factor authentication, staff PINs, devices and sessions.
 - Manage and customize roles. Scope access by feature, action, brand, branch and financial data visibility. Approve sensitive actions.
@@ -210,7 +218,9 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 
 ### M27. Stock control
 
-- [A1-Q07](modules/A-organization-management/01-business-structure.md) Inventory tracking is optional per branch. The organization manages central, branch and shared warehouses. Each physical warehouse uses one location and manages goods for one legal entity at a time.
+> **V1** · Manual requests, dispatch, receipt and discrepancy checks · **Enhance** · multiple sources, partial receipt, returns and automation
+
+- [A1-Q07](modules/A-organization-management/01-business-structure.md) Inventory tracking is optional per branch. The organization manages central, branch and shared warehouses. Each physical warehouse uses one location and manages goods for one legal entity at a time. · **V1 + Enhance**
 - Branches request supplies from central warehouses via transfers. Track approvals, dispatch, partial receipts and discrepancies. Use one source warehouse per dish, defaulting to the fulfillment branch. See BR-59 through BR-88.
 - Warehouses are peers. Each can enable multiple independent capabilities and act as a central warehouse through supply relationships.
 - Create or link a warehouse during setup. Configure supply priorities, ingredient coverage, schedules, automation, limits, partial supply, rerouting and returns.
@@ -220,6 +230,8 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 
 ### M28. Purchasing and suppliers
 
+> **V1** · Record purchases · **Enhance** · sourcing rules by ingredient (BR-81)
+
 - Configure direct purchasing by branch and ingredient. (BR-81)
 
 - Supplier profiles, price lists, purchase price comparisons, supplier ratings, requisitions, approvals and purchase orders.
@@ -227,7 +239,9 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 
 ### M29. Production and central kitchens
 
-- [A1-Q08](modules/A-organization-management/01-business-structure.md) Optional organization units can serve authorized brands and branches. Each operates at one site under one legal entity at a time. Production may draw from multiple authorized warehouses. Transfers from other sites require receipt before use. See BR-89 through BR-110.
+> **Enhance** · Production units and central kitchens (A1-Q08)
+
+- [A1-Q08](modules/A-organization-management/01-business-structure.md) Optional organization units can serve authorized brands and branches. Each operates at one site under one legal entity at a time. Production may draw from multiple authorized warehouses. Transfers from other sites require receipt before use. See BR-89 through BR-110. · **Enhance**
 
 - Production plans and orders, preparation, intermediate goods, batches, inputs, outputs and yield.
 - Lot management, branch distribution, traceability and recalls.
@@ -291,6 +305,8 @@ Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
 
 ### M40. White-label management
 
+> **V1** · Brand name and logo · **Enhance** · separate themes for each interface (BR-23)
+
 - Logo, favicon, colors, typography, themes, template library, layouts, banners, domains and branded email.
 - Notification, receipt and QR templates, admin interfaces and mobile branding. Preview, publish and restore versions.
 
@@ -313,7 +329,9 @@ Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
 
 ### M44. Chains and franchises
 
-[A1-Q09](modules/A-organization-management/01-business-structure.md) Optional franchising uses the original brand and a valid agreement. Scope, branch activation, standards, data access, sourcing, fees and exit are governed separately. See BR-16 and BR-111 through BR-143.
+> **V1** · Manage multiple owned branches · **Enhance** · franchise agreements and fees (A1-Q09)
+
+[A1-Q09](modules/A-organization-management/01-business-structure.md) Optional franchising uses the original brand and a valid agreement. Scope, branch activation, standards, data access, sourcing, fees and exit are governed separately. See BR-16 and BR-111 through BR-143. · **Enhance**
 
 - Centrally manage brands, company-owned branches, franchisees and head office and branch permissions.
 - Synchronize menus, pricing and recipes. Manage branch exceptions, approvals, operating standards, consolidated reporting and franchise fees.
@@ -401,5 +419,5 @@ Start with M01–M05 as a proposed sequence. Each specification covers purpose, 
 
 - Should the platform include a chart of accounts, double-entry bookkeeping and formal financial statements? The proposal favors internal finance and accounting integrations.
 - Should HR extend to recruitment, advanced contracts, insurance and complex payroll? Prioritize staff, shifts, attendance, pay and F&B performance for discussion.
-- M29. Define rules for creating, approving and releasing automated production orders in M29.
+- M29. Define rules for creating, approving and releasing automated production orders in M29. · **Enhance**
 - Should AI form a separate group? Ideas include natural-language business queries, revenue and ingredient forecasts, purchasing suggestions, loss detection, menu optimization, feedback analysis, menu extraction from images or PDFs, purchase invoice recognition and an operations assistant.

@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại A2-Q07 — Quản lý phiên đăng nhập và thiết bị.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A2-Q07 — Phiên trực tuyến (đang mở).** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -39,26 +39,26 @@ mindmap
 
 ## Lộ trình thảo luận nhóm A
 - A.1 Cấu trúc tổ chức và quyền sở hữu
-  - A1-Q01 Tài khoản và doanh nghiệp — đã chốt
-  - A1-Q02 Tenant và Organization — đã chốt
-  - A1-Q03 Doanh nghiệp và chủ thể pháp lý — đã chốt
-  - A1-Q04 Doanh nghiệp và thương hiệu — đã chốt
-  - A1-Q05 Thương hiệu và chi nhánh — đã chốt
-  - A1-Q06 Địa điểm vật lý và chi nhánh — đã chốt
-  - A1-Q07 Kho tổng, kho chi nhánh, cấp và trả hàng — đã chốt (BR-59–BR-88)
-  - A1-Q08 Bếp trung tâm và đơn vị sản xuất — đã chốt (BR-89–BR-110)
-  - A1-Q09 Nhượng quyền thương hiệu — đã chốt (BR-16, BR-111–BR-143)
-  - A1-Q10 Đồng sở hữu và góp vốn — đã chốt (BR-144–BR-173)
-  - A1-Q11 Chuyển nhượng quyền sở hữu — đã chốt (BR-174–BR-207)
-  - A1-Q12 Chia sẻ tài nguyên giữa các doanh nghiệp — đã chốt (BR-208–BR-243)
+  - A1-Q01 Tài khoản và doanh nghiệp — đã chốt · **V1**
+  - A1-Q02 Tenant và Organization — đã chốt · **V1**
+  - A1-Q03 Doanh nghiệp và chủ thể pháp lý — đã chốt · **V1 + Enhance**
+  - A1-Q04 Doanh nghiệp và thương hiệu — đã chốt · **V1 + Enhance**
+  - A1-Q05 Thương hiệu và chi nhánh — đã chốt · **V1 + Enhance**
+  - A1-Q06 Địa điểm vật lý và chi nhánh — đã chốt · **V1 + Enhance**
+  - A1-Q07 Kho tổng, kho chi nhánh, cấp và trả hàng — đã chốt (BR-59–BR-88) · **V1 + Enhance**
+  - A1-Q08 Bếp trung tâm và đơn vị sản xuất — đã chốt (BR-89–BR-110) · **Enhance**
+  - A1-Q09 Nhượng quyền thương hiệu — đã chốt (BR-16, BR-111–BR-143) · **Enhance**
+  - A1-Q10 Đồng sở hữu và góp vốn — đã chốt (BR-144–BR-173) · **Enhance**
+  - A1-Q11 Chuyển nhượng quyền sở hữu — đã chốt (BR-174–BR-207) · **Enhance**
+  - A1-Q12 Chia sẻ tài nguyên giữa các doanh nghiệp — đã chốt (BR-208–BR-243) · **Enhance**
 - A.2 Người dùng và danh tính
-  - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Mô hình tài khoản và định danh người dùng — đã chốt (BR-244–BR-275)
-  - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Hồ sơ người dùng — đã chốt (BR-276–BR-309, BR-427 · Mã hóa thông tin người dùng)
-  - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Khởi tạo và kích hoạt tài khoản — đã chốt (BR-310–BR-341)
-  - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết và tham gia doanh nghiệp — đã chốt (BR-342–BR-377)
-  - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập và xác thực — đã chốt (BR-274, BR-378–BR-426)
-  - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Mật khẩu, PIN và MFA — đã chốt (BR-428–BR-455)
-  - A2-Q07 Phiên trực tuyến — đang mở, rà lại V1 trước
+  - [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Mô hình tài khoản và định danh người dùng — đã chốt (BR-244–BR-275) · **V1 + Enhance**
+  - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Hồ sơ người dùng — đã chốt (BR-276–BR-309, BR-427 · Mã hóa thông tin người dùng) · **V1 + Enhance**
+  - [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Khởi tạo và kích hoạt tài khoản — đã chốt (BR-310–BR-341) · **V1 + Enhance**
+  - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết và tham gia doanh nghiệp — đã chốt (BR-342–BR-377) · **V1 + Enhance**
+  - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập và xác thực — đã chốt (BR-274, BR-378–BR-426) · **V1 + Enhance + Đã loại**
+  - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Mật khẩu, PIN và MFA — đã chốt (BR-428–BR-455) · **V1 + Enhance + Đã loại**
+  - A2-Q07 Phiên trực tuyến — đang thảo luận V1 và Enhance
 - A.3 Vai trò và phân quyền, gồm quan hệ giữa Organization Admin và Owner
 - A.4 Quyền sở hữu và chia sẻ dữ liệu
 - A.5 Cấu hình và kế thừa

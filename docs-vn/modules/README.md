@@ -1,15 +1,15 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
 ## A. Tổ chức và quản trị hệ thống
 
-- M01. Doanh nghiệp
-- M02. Thương hiệu
-- M03. Chi nhánh
-- M04. Tài khoản và phân quyền · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md) · [A2-Q05](A-organization-management/02-users-and-identity.md) · [A2-Q06](A-organization-management/02-users-and-identity.md)
+- M01. Doanh nghiệp · **V1** · Doanh nghiệp, cách ly dữ liệu · **Enhance** · nhiều chủ thể pháp lý, góp vốn, chuyển nhượng và chia sẻ đối tác
+- M02. Thương hiệu · **V1** · Tạo thủ công, tên và logo · **Enhance** · mẫu, nhập dữ liệu và giao diện riêng
+- M03. Chi nhánh · **V1** · Chi nhánh thực, mỗi chi nhánh một địa điểm · **Enhance** · chi nhánh ảo, nhiều địa điểm và điều phối đơn
+- M04. Tài khoản và phân quyền · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md) · [A2-Q05](A-organization-management/02-users-and-identity.md) · [A2-Q06](A-organization-management/02-users-and-identity.md) · **V1** · Mời từng người, đăng nhập tập trung, giới hạn quyền, MFA bắt buộc và mã hóa · **Enhance** · nhập hàng loạt, SSO doanh nghiệp và PIN cá nhân
 - M05. Nhật ký và kiểm soát
 
 ## B. Sản phẩm và thực đơn
@@ -47,9 +47,9 @@
 
 - M25. Nguyên vật liệu
 - M26. Công thức và định lượng
-- M27. Tồn kho
-- M28. Mua hàng và nhà cung cấp
-- M29. Sản xuất và bếp trung tâm
+- M27. Tồn kho · **V1** · Yêu cầu thủ công, xuất, nhận và đối chiếu chênh lệch · **Enhance** · nhiều nguồn, nhận từng phần, trả hàng và tự động hóa
+- M28. Mua hàng và nhà cung cấp · **V1** · Ghi nhận nhập mua · **Enhance** · quy tắc nguồn mua theo nguyên liệu (BR-81)
+- M29. Sản xuất và bếp trung tâm · **Enhance** · Đơn vị sản xuất và bếp trung tâm (A1-Q08)
 
 ## G. Khách hàng và marketing
 
@@ -66,14 +66,14 @@
 - M37. Website thương hiệu
 - M38. Đặt hàng online và giao hàng
 - M39. Ứng dụng khách hàng
-- M40. Quản lý White-label
+- M40. Quản lý White-label · **V1** · Tên và logo thương hiệu · **Enhance** · giao diện riêng theo ứng dụng (BR-23)
 
 ## I. Nhân sự và quản lý chuỗi
 
 - M41. Nhân viên
 - M42. Xếp ca và chấm công
 - M43. Lương và hiệu suất
-- M44. Chuỗi và nhượng quyền
+- M44. Chuỗi và nhượng quyền · **V1** · Quản lý nhiều chi nhánh tự vận hành · **Enhance** · hợp đồng và phí nhượng quyền (A1-Q09)
 - M45. Quy trình vận hành và tài sản
 
 ## J. Báo cáo, tích hợp và nền tảng

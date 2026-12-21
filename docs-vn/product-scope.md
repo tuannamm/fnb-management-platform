@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -29,22 +29,26 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M01. Doanh nghiệp
 
-- [A1-Q12](modules/A-organization-management/01-business-structure.md) Quản lý quan hệ đã xác nhận, quyền theo phạm vi, dịch vụ đối tác, tồn kho và chứng từ riêng, báo cáo, thu hồi và truy vết. Xem BR-208 đến BR-243.
+> **V1** · Doanh nghiệp, cách ly dữ liệu · **Enhance** · nhiều chủ thể pháp lý, góp vốn, chuyển nhượng và chia sẻ đối tác
 
-- [A1-Q11](modules/A-organization-management/01-business-structure.md) Quản lý chuyển nhượng, phê duyệt, thanh toán, hồ sơ kế nhiệm, phạm vi dữ liệu và bàn giao vận hành. Xem BR-174 đến BR-207.
+- [A1-Q12](modules/A-organization-management/01-business-structure.md) Quản lý quan hệ đã xác nhận, quyền theo phạm vi, dịch vụ đối tác, tồn kho và chứng từ riêng, báo cáo, thu hồi và truy vết. Xem BR-208 đến BR-243. · **Enhance**
 
-- [A1-Q10](modules/A-organization-management/01-business-structure.md) Quản lý góp vốn là tùy chọn. Tách riêng sở hữu, vốn góp, hưởng lợi, biểu quyết và truy cập. Quản lý phạm vi thỏa thuận, định giá, tiến độ góp, phân bổ, giao diện nhà đầu tư, phê duyệt và rút vốn. Xem BR-144 đến BR-173.
+- [A1-Q11](modules/A-organization-management/01-business-structure.md) Quản lý chuyển nhượng, phê duyệt, thanh toán, hồ sơ kế nhiệm, phạm vi dữ liệu và bàn giao vận hành. Xem BR-174 đến BR-207. · **Enhance**
+
+- [A1-Q10](modules/A-organization-management/01-business-structure.md) Quản lý góp vốn là tùy chọn. Tách riêng sở hữu, vốn góp, hưởng lợi, biểu quyết và truy cập. Quản lý phạm vi thỏa thuận, định giá, tiến độ góp, phân bổ, giao diện nhà đầu tư, phê duyệt và rút vốn. Xem BR-144 đến BR-173. · **Enhance**
 
 - Thông tin doanh nghiệp, nhiều thương hiệu, pháp nhân, thông tin xuất hóa đơn và cơ cấu tổ chức.
-- [A1-Q03](modules/A-organization-management/01-business-structure.md) Chỉ Organization Admin quản lý hồ sơ chủ thể, gồm phiên bản tài liệu, thời hạn và cảnh báo hết hạn. Có thể khai báo sau khi khởi tạo, trước khi nghiệp vụ cần đến. Hỗ trợ phân quyền và báo cáo theo chủ thể. Mỗi chi nhánh có tối đa một chủ thể chính, ưu tiên cấu hình chi nhánh, rồi thương hiệu, rồi doanh nghiệp. Thay đổi cần phê duyệt, cho phép hẹn giờ và bảo toàn lịch sử.
+- [A1-Q03](modules/A-organization-management/01-business-structure.md) Chỉ Organization Admin quản lý hồ sơ chủ thể, gồm phiên bản tài liệu, thời hạn và cảnh báo hết hạn. Có thể khai báo sau khi khởi tạo, trước khi nghiệp vụ cần đến. Hỗ trợ phân quyền và báo cáo theo chủ thể. Mỗi chi nhánh có tối đa một chủ thể chính, ưu tiên cấu hình chi nhánh, rồi thương hiệu, rồi doanh nghiệp. Thay đổi cần phê duyệt, cho phép hẹn giờ và bảo toàn lịch sử. · **V1 + Enhance**
 - Tài khoản chủ sở hữu và chuyển quyền sở hữu.
 - Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp với vai trò độc lập, kể cả làm nhân viên ở doanh nghiệp khác. [A1-Q01](modules/A-organization-management/01-business-structure.md)
 - Người dùng nghiệp vụ không được tự đăng ký. Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp quản lý việc bổ sung quản trị viên. Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi cho phép. (A2-Q03.1–2)
-- [A1-Q02](modules/A-organization-management/01-business-structure.md) Một Tenant tương ứng một Organization. Hệ thống hỗ trợ cá nhân, hộ kinh doanh, công ty và tổ chức khác. Platform Admin có thể tạo Organization trống hoặc kèm thương hiệu và chi nhánh đầu tiên. Chia sẻ dữ liệu cần cấp quyền rõ ràng, kể cả khi chung chủ.
+- [A1-Q02](modules/A-organization-management/01-business-structure.md) Một Tenant tương ứng một Organization. Hệ thống hỗ trợ cá nhân, hộ kinh doanh, công ty và tổ chức khác. Platform Admin có thể tạo Organization trống hoặc kèm thương hiệu và chi nhánh đầu tiên. Chia sẻ dữ liệu cần cấp quyền rõ ràng, kể cả khi chung chủ. · **V1**
 
 ### M02. Thương hiệu
 
-- [A1-Q04](modules/A-organization-management/01-business-structure.md) Doanh nghiệp có thể sở hữu nhiều thương hiệu độc lập, không giới hạn số lượng. Mỗi chi nhánh phải có thương hiệu. Thương hiệu nháp có thể chưa có chi nhánh. Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền.
+> **V1** · Tạo thủ công, tên và logo · **Enhance** · mẫu, nhập dữ liệu và giao diện riêng
+
+- [A1-Q04](modules/A-organization-management/01-business-structure.md) Doanh nghiệp có thể sở hữu nhiều thương hiệu độc lập, không giới hạn số lượng. Mỗi chi nhánh phải có thương hiệu. Thương hiệu nháp có thể chưa có chi nhánh. Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền. · **V1 + Enhance**
 - Sau khởi tạo, chỉ Organization Admin được tạo thương hiệu. Platform Admin có thể thiết lập thương hiệu đầu tiên khi khởi tạo theo A1-Q02.3. Hỗ trợ tạo mới, sao chép, dùng mẫu và nhập dữ liệu. Brand Admin quản lý một hoặc nhiều thương hiệu được phân công trong doanh nghiệp. Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
 - Nhận diện thương hiệu, cấu hình từng giao diện, lịch sử, xem trước và khôi phục. Chỉ xóa nháp chưa có dữ liệu, lưu trữ thương hiệu còn lại.
 
@@ -53,10 +57,12 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M03. Chi nhánh
 
-- [A1-Q06](modules/A-organization-management/01-business-structure.md) Địa điểm do doanh nghiệp quản lý, có thể dùng chung giữa các thương hiệu. Các địa điểm ngang cấp, cấu hình chức năng theo liên kết và cấp quyền tài nguyên riêng. Chi nhánh trực tuyến chỉ cần địa điểm khi nghiệp vụ yêu cầu.
+> **V1** · Chi nhánh thực, mỗi chi nhánh một địa điểm · **Enhance** · chi nhánh ảo, nhiều địa điểm và điều phối đơn
+
+- [A1-Q06](modules/A-organization-management/01-business-structure.md) Địa điểm do doanh nghiệp quản lý, có thể dùng chung giữa các thương hiệu. Các địa điểm ngang cấp, cấu hình chức năng theo liên kết và cấp quyền tài nguyên riêng. Chi nhánh trực tuyến chỉ cần địa điểm khi nghiệp vụ yêu cầu. · **V1 + Enhance**
 - Mỗi địa điểm dùng một địa chỉ chung, cảnh báo khi trùng, hiển thị theo kênh và đối tượng. Khi đóng địa điểm chỉ dừng nghiệp vụ phụ thuộc. Xem BR-45 đến BR-58 về phân quyền, chuyển địa điểm và lưu trữ.
 
-- [A1-Q05](modules/A-organization-management/01-business-structure.md) Chi nhánh vật lý và trực tuyến thuộc một thương hiệu tại một thời điểm. Hỗ trợ nhóm tùy chọn, cấp quyền tạo, quản lý liên thương hiệu cùng doanh nghiệp, hình thức phục vụ, kênh độc lập, ngày kinh doanh và ba lớp trạng thái.
+- [A1-Q05](modules/A-organization-management/01-business-structure.md) Chi nhánh vật lý và trực tuyến thuộc một thương hiệu tại một thời điểm. Hỗ trợ nhóm tùy chọn, cấp quyền tạo, quản lý liên thương hiệu cùng doanh nghiệp, hình thức phục vụ, kênh độc lập, ngày kinh doanh và ba lớp trạng thái. · **V1 + Enhance**
 - Xem BR-27 đến BR-44 về khởi tạo, lịch hoạt động, điều phối, chuyển đổi có kiểm soát, chuyển thương hiệu và lưu trữ.
 
 - Tạo và quản lý chi nhánh, kể cả nhượng quyền. Thiết lập giờ mở cửa, lịch nghỉ, ngày lễ, khu vực phục vụ, múi giờ và tiền tệ.
@@ -64,16 +70,18 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 ### M04. Tài khoản và phân quyền
 
-- [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Chính sách mật khẩu, PIN từng doanh nghiệp, MFA, xác thực tăng cường, khôi phục và truy vết. (BR-428–BR-455)
+> **V1** · Mời từng người, đăng nhập tập trung, giới hạn quyền, MFA bắt buộc và mã hóa · **Enhance** · nhập hàng loạt, SSO doanh nghiệp và PIN cá nhân
 
-- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập tập trung, quyền ứng dụng và truy vết. Xem ghi chú từng mục về nâng cấp và loại bỏ (BR-378–BR-426).
+- [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Chính sách mật khẩu, PIN từng doanh nghiệp, MFA, xác thực tăng cường, khôi phục và truy vết. (BR-428–BR-455) · **V1 + Enhance + Đã loại**
 
-- [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết, yêu cầu tham gia có phê duyệt, phân công, nguồn quyền, đình chỉ, rời và quay lại doanh nghiệp. (BR-342–BR-377)
+- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập tập trung, quyền ứng dụng và truy vết. Xem ghi chú từng mục về nâng cấp và loại bỏ (BR-378–BR-426). · **V1 + Enhance + Đã loại**
 
-- [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Cấp tài khoản theo phạm vi, lời mời cá nhân, xác minh bắt buộc số điện thoại cá nhân, kích hoạt, phê duyệt và truy vết. (BR-310–BR-341)
+- [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết, yêu cầu tham gia có phê duyệt, phân công, nguồn quyền, đình chỉ, rời và quay lại doanh nghiệp. (BR-342–BR-377) · **V1 + Enhance**
 
-- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Một tài khoản nghiệp vụ cá nhân, bắt buộc số điện thoại cá nhân, hỗ trợ nhiều liên hệ và username duy nhất toàn nền tảng. Liên kết và hồ sơ nhân viên độc lập, liên kết có xác minh, tách tài khoản khách hàng, quản trị đặc quyền và dịch vụ. Xem BR-274 về truy cập thiết bị. (BR-244–BR-275)
-- [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Quản lý hồ sơ cá nhân, liên kết doanh nghiệp, nhân sự và khách hàng, quyền sửa và hiển thị, cá nhân hóa, lịch sử và yêu cầu dữ liệu. (BR-276–BR-309, BR-427 · Mã hóa thông tin người dùng)
+- [A2-Q03](modules/A-organization-management/02-users-and-identity.md) Cấp tài khoản theo phạm vi, lời mời cá nhân, xác minh bắt buộc số điện thoại cá nhân, kích hoạt, phê duyệt và truy vết. (BR-310–BR-341) · **V1 + Enhance**
+
+- [A2-Q01](modules/A-organization-management/02-users-and-identity.md) Một tài khoản nghiệp vụ cá nhân, bắt buộc số điện thoại cá nhân, hỗ trợ nhiều liên hệ và username duy nhất toàn nền tảng. Liên kết và hồ sơ nhân viên độc lập, liên kết có xác minh, tách tài khoản khách hàng, quản trị đặc quyền và dịch vụ. Xem BR-274 về truy cập thiết bị. (BR-244–BR-275) · **V1 + Enhance**
+- [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Quản lý hồ sơ cá nhân, liên kết doanh nghiệp, nhân sự và khách hàng, quyền sửa và hiển thị, cá nhân hóa, lịch sử và yêu cầu dữ liệu. (BR-276–BR-309, BR-427 · Mã hóa thông tin người dùng) · **V1 + Enhance**
 
 - Đăng nhập, đăng xuất, xác thực hai lớp, PIN nhân viên, quản lý thiết bị và phiên đăng nhập.
 - Quản lý và tạo vai trò tùy chỉnh. Phân quyền theo chức năng, thao tác, thương hiệu, chi nhánh và quyền xem dữ liệu tài chính. Phê duyệt thao tác nhạy cảm.
@@ -210,7 +218,9 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 ### M27. Tồn kho
 
-- [A1-Q07](modules/A-organization-management/01-business-structure.md) Quản lý tồn kho là tùy chọn theo chi nhánh. Doanh nghiệp quản lý kho tổng, kho chi nhánh và kho dùng chung. Mỗi kho vật lý thuộc một địa điểm và quản lý hàng của một chủ thể tại một thời điểm.
+> **V1** · Yêu cầu thủ công, xuất, nhận và đối chiếu chênh lệch · **Enhance** · nhiều nguồn, nhận từng phần, trả hàng và tự động hóa
+
+- [A1-Q07](modules/A-organization-management/01-business-structure.md) Quản lý tồn kho là tùy chọn theo chi nhánh. Doanh nghiệp quản lý kho tổng, kho chi nhánh và kho dùng chung. Mỗi kho vật lý thuộc một địa điểm và quản lý hàng của một chủ thể tại một thời điểm. · **V1 + Enhance**
 - Chi nhánh yêu cầu kho tổng cấp nguyên liệu qua điều chuyển. Theo dõi phê duyệt, xuất, nhận từng phần và chênh lệch. Mỗi món trừ từ một kho, mặc định theo chi nhánh thực hiện. Xem BR-59 đến BR-88.
 - Các kho ngang cấp. Mỗi kho có thể bật nhiều chức năng độc lập và đóng vai trò kho tổng theo quan hệ cung ứng.
 - Tạo hoặc liên kết kho khi thiết lập. Cấu hình ưu tiên cung ứng, phạm vi nguyên liệu, lịch, tự động hóa, hạn mức, cấp từng phần, điều phối phần thiếu và trả hàng.
@@ -220,6 +230,8 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 ### M28. Mua hàng và nhà cung cấp
 
+> **V1** · Ghi nhận nhập mua · **Enhance** · quy tắc nguồn mua theo nguyên liệu (BR-81)
+
 - Cấu hình quyền mua trực tiếp từ nhà cung cấp theo từng chi nhánh và nguyên liệu. (BR-81)
 
 - Hồ sơ, bảng giá, so sánh giá nhập, đánh giá nhà cung cấp, đề nghị mua, duyệt và đặt hàng.
@@ -227,7 +239,9 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 ### M29. Sản xuất và bếp trung tâm
 
-- [A1-Q08](modules/A-organization-management/01-business-structure.md) Đơn vị sản xuất là tùy chọn của doanh nghiệp, phục vụ các thương hiệu và chi nhánh được cấp quyền. Mỗi đơn vị hoạt động tại một địa điểm với một chủ thể pháp lý tại một thời điểm. Có thể lấy nguyên liệu từ nhiều kho được phép. Hàng từ địa điểm khác phải được xác nhận nhận trước khi dùng. Xem BR-89 đến BR-110.
+> **Enhance** · Đơn vị sản xuất và bếp trung tâm (A1-Q08)
+
+- [A1-Q08](modules/A-organization-management/01-business-structure.md) Đơn vị sản xuất là tùy chọn của doanh nghiệp, phục vụ các thương hiệu và chi nhánh được cấp quyền. Mỗi đơn vị hoạt động tại một địa điểm với một chủ thể pháp lý tại một thời điểm. Có thể lấy nguyên liệu từ nhiều kho được phép. Hàng từ địa điểm khác phải được xác nhận nhận trước khi dùng. Xem BR-89 đến BR-110. · **Enhance**
 
 - Kế hoạch và lệnh sản xuất, sơ chế, bán thành phẩm, sản xuất theo mẻ, đầu vào, đầu ra và tỷ lệ thu hồi.
 - Quản lý lô, phân phối tới chi nhánh, truy xuất nguồn gốc và thu hồi lô.
@@ -291,6 +305,8 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 
 ### M40. Quản lý White-label
 
+> **V1** · Tên và logo thương hiệu · **Enhance** · giao diện riêng theo ứng dụng (BR-23)
+
 - Logo, favicon, màu sắc, kiểu chữ, chủ đề, kho giao diện, bố cục, banner, tên miền và email thương hiệu.
 - Mẫu thông báo, biên nhận và QR, giao diện quản trị và nhận diện di động. Xem trước, công bố và khôi phục phiên bản.
 
@@ -313,7 +329,9 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 
 ### M44. Chuỗi và nhượng quyền
 
-[A1-Q09](modules/A-organization-management/01-business-structure.md) Nhượng quyền là tùy chọn, dùng thương hiệu gốc theo thỏa thuận hợp lệ. Quản lý riêng phạm vi, kích hoạt chi nhánh, tiêu chuẩn, quyền dữ liệu, cung ứng, phí và kết thúc thỏa thuận. Xem BR-16 và BR-111 đến BR-143.
+> **V1** · Quản lý nhiều chi nhánh tự vận hành · **Enhance** · hợp đồng và phí nhượng quyền (A1-Q09)
+
+[A1-Q09](modules/A-organization-management/01-business-structure.md) Nhượng quyền là tùy chọn, dùng thương hiệu gốc theo thỏa thuận hợp lệ. Quản lý riêng phạm vi, kích hoạt chi nhánh, tiêu chuẩn, quyền dữ liệu, cung ứng, phí và kết thúc thỏa thuận. Xem BR-16 và BR-111 đến BR-143. · **Enhance**
 
 - Quản lý tập trung nhiều thương hiệu, chi nhánh trực thuộc, đối tác nhượng quyền và quyền của trụ sở và chi nhánh.
 - Đồng bộ menu, giá, công thức, ngoại lệ chi nhánh, phê duyệt thay đổi, theo dõi tiêu chuẩn vận hành, báo cáo hợp nhất và phí nhượng quyền.
@@ -401,5 +419,5 @@ Khách chọn món, đến lấy hoặc giao hàng và cách thanh toán trên w
 
 - Có cần hệ thống tài khoản kế toán, bút toán kép và báo cáo tài chính chuyên sâu? Đề xuất quản trị nội bộ và tích hợp kế toán chuyên dụng.
 - Có mở rộng nhân sự sang tuyển dụng, hợp đồng chuyên sâu, bảo hiểm và tính lương phức tạp? Đề xuất ưu tiên nhân viên, ca, công, lương và hiệu suất F&B.
-- M29. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
+- M29. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29. · **Enhance**
 - Có thêm nhóm AI độc lập? Các ý tưởng gồm hỏi đáp dữ liệu bằng ngôn ngữ tự nhiên, dự báo doanh thu và nguyên liệu, đề xuất nhập hàng, phát hiện thất thoát, tối ưu menu, phân tích phản hồi, tạo menu từ ảnh hoặc PDF, nhận diện hóa đơn nhập hàng và trợ lý vận hành.

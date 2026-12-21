@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -130,3 +130,7 @@ An **app** is a user-facing entry point. A **module** groups business capabiliti
 ## Release priorities
 
 **V1** is necessary for production. **Enhance** is optional and subject to review. **Removed** is excluded from the product. A mixed item names the V1 subset first.
+
+## A2-Q07 — Terms for discussion
+
+A **session** represents an authenticated sign-in. **Organization access** depends on effective permissions. **Idle timeout** measures inactivity. **Absolute timeout** limits total duration. **Revocation** ends access before normal expiry.

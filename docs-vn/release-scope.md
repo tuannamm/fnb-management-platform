@@ -2,7 +2,7 @@
 
 **Đã chốt thay đổi phạm vi.** Loại ứng dụng POS chuyên dụng (APP-03 và M11) và xử lý ngoại tuyến trên mọi ứng dụng. Không đăng nhập, cấp quyền hay ghi giao dịch ngoại tuyến, không lưu giao dịch chờ phát lại. Giữ mã cũ để đối chiếu. Quyết định này thay thế các ví dụ trước và đề xuất A2-Q07 có liên quan.
 
-**Ưu tiên phát hành đề xuất.** V1 là phần cần hoàn thành trước khi đưa các luồng đã chọn vào vận hành. Enhance chỉ xem xét lại nếu có nhu cầu thực tế, chưa cam kết phát triển. Với quyết định có cả hai nhãn, V1 chỉ làm phần ghi rõ dưới nhãn V1. Quy tắc gốc mô tả đích đến nếu triển khai tính năng. Mục đã loại không nằm trong Enhance.
+**Đã chốt ưu tiên phát hành.** V1 bắt buộc cho các luồng đã chọn. Enhance chỉ cân nhắc khi cần, chưa cam kết triển khai. Với mục hỗn hợp, chỉ thực hiện phần V1. Mục đã loại nằm ngoài sản phẩm.
 
 ## Cách đọc bản rà soát
 
@@ -43,3 +43,28 @@ Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời
 - Đăng nhập, chuyển nhân viên, khóa và duyệt trên POS · BR-401, BR-403, BR-406, BR-407.
 - Truy cập, giao dịch, thu hồi quyền và dùng PIN ngoại tuyến · BR-415–BR-420, BR-443.
 - BR-23, BR-426, BR-435 và BR-436 giữ phần áp dụng trực tuyến. Các ví dụ cũ về POS và ngoại tuyến không còn hiệu lực.
+
+## Tra cứu phần nâng cấp sau
+
+Ở cột cuối chỉ hoãn phần mang nhãn Enhance. Xem ranh giới cụ thể trong [BRD](BRD.md).
+
+| Chủ đề | Hoãn toàn bộ | V1 + Enhance |
+|---|---|---|
+| A1-Q01 | — | — |
+| A1-Q02 | — | — |
+| A1-Q03 | BR-14 | BR-08, BR-11–BR-13 |
+| A1-Q04 | BR-24 | BR-16, BR-21–BR-23 |
+| A1-Q05 | BR-30, BR-32–BR-33, BR-38, BR-40–BR-41 | BR-29, BR-31, BR-36, BR-39, BR-42–BR-43 |
+| A1-Q06 | BR-47, BR-49–BR-50, BR-55 | BR-48, BR-52–BR-53, BR-57 |
+| A1-Q07 | BR-60, BR-62, BR-64, BR-66, BR-74, BR-80, BR-83, BR-85–BR-86, BR-88 | BR-61, BR-65, BR-72–BR-73, BR-75–BR-77, BR-79, BR-81–BR-82, BR-84 |
+| A1-Q08 | BR-89–BR-110 | — |
+| A1-Q09 | BR-111–BR-143 | — |
+| A1-Q10 | BR-144–BR-173 | — |
+| A1-Q11 | BR-174–BR-207 | — |
+| A1-Q12 | BR-208–BR-243 | — |
+| A2-Q01 | BR-253, BR-256, BR-264, BR-271, BR-275 | BR-251, BR-266, BR-269–BR-270, BR-273–BR-274 |
+| A2-Q02 | BR-280, BR-284, BR-288–BR-291, BR-294–BR-296, BR-298, BR-300–BR-305 | BR-276, BR-278, BR-281–BR-282, BR-285–BR-286, BR-299 |
+| A2-Q03 | BR-314, BR-319, BR-321, BR-332 | BR-313, BR-315, BR-318, BR-320, BR-322, BR-334, BR-336 |
+| A2-Q04 | BR-350, BR-354, BR-356, BR-362, BR-369, BR-374, BR-376 | BR-343, BR-352, BR-355, BR-363, BR-368 |
+| A2-Q05 | BR-381, BR-387–BR-394, BR-402, BR-404–BR-405, BR-408–BR-414 | BR-378–BR-379, BR-383, BR-423–BR-425 |
+| A2-Q06 | BR-436–BR-442, BR-447–BR-448 | BR-428, BR-444–BR-445, BR-450–BR-451 |

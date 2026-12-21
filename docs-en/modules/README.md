@@ -1,15 +1,15 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
 ## A. Organization and administration
 
-- M01. Organizations
-- M02. Brands
-- M03. Branches
-- M04. Accounts and permissions · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md) · [A2-Q05](A-organization-management/02-users-and-identity.md) · [A2-Q06](A-organization-management/02-users-and-identity.md)
+- M01. Organizations · **V1** · Organization, tenant isolation · **Enhance** · multiple legal entities, capital, transfers and partner sharing
+- M02. Brands · **V1** · Manual creation, name and logo · **Enhance** · templates, imports and separate themes
+- M03. Branches · **V1** · Physical branches, one location each · **Enhance** · virtual branches, multiple locations and routing
+- M04. Accounts and permissions · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md) · [A2-Q05](A-organization-management/02-users-and-identity.md) · [A2-Q06](A-organization-management/02-users-and-identity.md) · **V1** · Individual invitations, central login, scoped access, required MFA and encryption · **Enhance** · bulk import, enterprise SSO and personal PINs
 - M05. Audit and oversight
 
 ## B. Products and menus
@@ -47,9 +47,9 @@
 
 - M25. Materials
 - M26. Recipes and quantities
-- M27. Stock control
-- M28. Purchasing and suppliers
-- M29. Production and central kitchens
+- M27. Stock control · **V1** · Manual requests, dispatch, receipt and discrepancy checks · **Enhance** · multiple sources, partial receipt, returns and automation
+- M28. Purchasing and suppliers · **V1** · Record purchases · **Enhance** · sourcing rules by ingredient (BR-81)
+- M29. Production and central kitchens · **Enhance** · Production units and central kitchens (A1-Q08)
 
 ## G. Customers and marketing
 
@@ -66,14 +66,14 @@
 - M37. Brand website
 - M38. Online orders and delivery
 - M39. Customer app
-- M40. White-label management
+- M40. White-label management · **V1** · Brand name and logo · **Enhance** · separate themes for each interface (BR-23)
 
 ## I. Workforce and chain management
 
 - M41. Employees
 - M42. Scheduling and attendance
 - M43. Payroll and performance
-- M44. Chains and franchises
+- M44. Chains and franchises · **V1** · Manage multiple owned branches · **Enhance** · franchise agreements and fees (A1-Q09)
 - M45. Operations and assets
 
 ## J. Reporting, integrations and platform

@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -130,3 +130,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## Ưu tiên phát hành
 
 **V1** cần để vận hành thực tế. **Enhance** là phần có thể xem xét sau. **Đã loại** nằm ngoài sản phẩm. Mục hỗn hợp ghi phần V1 trước.
+
+## A2-Q07 — Thuật ngữ thảo luận
+
+**Phiên** biểu thị một lần đăng nhập đã xác thực. **Quyền tại doanh nghiệp** phụ thuộc phân quyền còn hiệu lực. **Hạn không hoạt động** tính từ thao tác gần nhất. **Hạn tối đa** giới hạn tổng thời gian phiên. **Thu hồi** chấm dứt quyền trước hạn.

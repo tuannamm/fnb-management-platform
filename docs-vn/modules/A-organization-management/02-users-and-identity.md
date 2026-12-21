@@ -1,8 +1,8 @@
 # A.2 — Người dùng và định danh
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-## A2-Q01 — Mô hình tài khoản và định danh người dùng
+## A2-Q01 — Mô hình tài khoản và định danh người dùng · **V1 + Enhance**
 
 ### A2-Q01.1 — Tài khoản người dùng nghiệp vụ được quản lý ở cấp nào?
 
@@ -206,7 +206,7 @@ U01 · Hà
 
 Lá Tea tạo LT-042 và gửi lời mời. Hà xác nhận bằng U01. Lá Tea chỉ thấy dữ liệu lời mời và việc làm của mình. Nếu Hà từ chối, LT-042 vẫn chưa có quyền truy cập. Người mới kích hoạt tài khoản do quản trị viên cấp theo BR-02.
 
-## A2-Q02 — Hồ sơ người dùng
+## A2-Q02 — Hồ sơ người dùng · **V1 + Enhance**
 
 ### A2-Q02.1 — Hệ thống quản lý hồ sơ người dùng theo mô hình nào?
 
@@ -434,7 +434,7 @@ Hồ sơ khách hàng · Thu
 
 Đổi tên thường dùng tại U01 không tự ghi đè hồ sơ của doanh nghiệp, hồ sơ khách hàng hoặc chứng từ cũ.
 
-## A2-Q03 — Khởi tạo và kích hoạt tài khoản
+## A2-Q03 — Khởi tạo và kích hoạt tài khoản · **V1 + Enhance**
 
 ### A2-Q03.1 — Platform Admin có thể tạo bao nhiêu tài khoản Organization Admin khi khởi tạo doanh nghiệp?
 
@@ -639,7 +639,7 @@ Hồ sơ nhân viên
 
 HR và quản lý chi nhánh phải được ủy quyền cụ thể. Chức danh không tự cấp quyền tạo tài khoản.
 
-## A2-Q04 — Liên kết và tham gia doanh nghiệp
+## A2-Q04 — Liên kết và tham gia doanh nghiệp · **V1 + Enhance**
 
 ### A2-Q04.1 — Một Membership có thể chứa nhiều loại quan hệ với doanh nghiệp không?
 
@@ -869,7 +869,7 @@ U01 · Hà
 
 Từ 01/07, Hà mất quyền duyệt ca CN03. Quyền đầu tư và công việc tại CN01 tiếp tục theo các căn cứ độc lập còn hiệu lực.
 
-## A2-Q05 — Đăng nhập và xác thực
+## A2-Q05 — Đăng nhập và xác thực · **V1 + Enhance + Đã loại**
 
 ### A2-Q05.1 — Hệ thống sử dụng mô hình đăng nhập nào?
 
@@ -1165,7 +1165,7 @@ Từ 01/07, Hà mất quyền duyệt ca CN03. Quyền đầu tư và công vi�
 
 > **V1**
 
-## A2-Q06 — Mật khẩu, PIN và MFA
+## A2-Q06 — Mật khẩu, PIN và MFA · **V1 + Enhance + Đã loại**
 
 ### A2-Q06.1 — Ai quy định chính sách mật khẩu?
 
@@ -1343,4 +1343,6 @@ Nam · Tài khoản Platform
 
 ## A2-Q07 — Phiên trực tuyến (đang mở)
 
-Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đề xuất bàn cho V1 · hết hạn, đăng xuất, thu hồi đúng phạm vi và thử lại an toàn khi có mạng. Enhance · quản lý thiết bị và bàn giao màn hình.
+**Thảo luận V1** · Phạm vi phiên, đổi doanh nghiệp giữa các tab, hạn không hoạt động và hạn tối đa, đăng xuất tại chỗ hoặc toàn bộ, thu hồi đúng phạm vi, hết hạn khi nhập liệu và kiểm tra kết quả chưa rõ sau khi có mạng.
+
+**Cân nhắc Enhance** · Thu hồi từ xa từng phiên, giới hạn riêng theo doanh nghiệp và quản lý thiết bị tập trung. Chưa chốt thời hạn hoặc chính sách thu hồi mới.
