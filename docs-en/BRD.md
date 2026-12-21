@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2893,6 +2893,69 @@ Only allow assignment when at least one usable function is available in the inte
 
 Proposed acceptance scenario — Block assignment of Accountant when no accounting function is available.
 
+### BR-481 · A3-Q03.1
+Define permissions by resource and action, reusable across apps, screens and APIs. Technical identifiers are illustrative.
+
+> **V1**
+
+Proposed acceptance scenario — An employee.view grant does not authorize employee.update through an API.
+
+### BR-482 · A3-Q03.2
+Check each separately and enforce lifecycle and business constraints even when permission exists.
+
+> **V1**
+
+Proposed acceptance scenario — A brand with transactions must be archived instead of permanently deleted.
+
+### BR-483 · A3-Q03.3
+Define only applicable actions. Separate view, create, update, delete, archive, approve, reject, cancel and export. Define specialized actions in the relevant module.
+
+> **V1** · Separate actions · **Enhance** · configurable approval thresholds and levels
+
+Proposed acceptance scenario — Viewing a report does not permit export. Editing a request does not permit approval.
+
+### BR-484 · A3-Q03.4
+Apply a brand assignment to relevant data of current and future branches in that brand within the role’s permissions. Use branch assignments for a fixed subset. Never infer warehouse operations from branch or brand scope.
+
+> **V1** · Brand inheritance · **Enhance** · custom scope exceptions
+
+Proposed acceptance scenario — Brand A HR covers new CN04. HR assigned only to CN01 and CN02 cannot access CN04.
+
+### BR-485 · A3-Q03.5
+A branch sees its own supply requests and status. Warehouse operations require the appropriate warehouse scope. Supply links alone grant neither full stock visibility nor authority to dispatch.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 cannot see CN02 requests or change central stock merely because both use the same supplier warehouse.
+
+### BR-486 · A3-Q03.6
+Use predefined groups for basic, contact, identity, banking and compensation data. Hide, mask or reveal fields according to permission and scope. Check full access separately, including applicable step-up and audit rules. BR-427 still applies.
+
+> **V1** · Fixed field groups · **Enhance** · custom groups and masking
+
+Proposed acceptance scenario — An HR user with basic access cannot retrieve full citizen IDs through the API.
+
+### BR-487 · A3-Q03.7
+Only Organization Admin may grant or revoke predefined options on a specific role assignment. HR may be delegated staff account creation and invitations including resends. Brand Admin has separate options for branch creation and location management. Limit to assignment scope. Forbid self-delegation and onward delegation. Revoke dependent options with their assignment. Log actor, recipient, scope and time.
+
+> **V1** · Assignment-bound delegation · **Enhance** · temporary delegation and automatic expiry
+
+Proposed acceptance scenario — HR at CN01 and CN02 with invitation delegation at CN01 only cannot invite for CN02.
+
+### BR-488 · A3-Q03.8
+Restrict records before counting, aggregation and pagination in lists, search, filters, dashboards, reports, exports and APIs.
+
+> **V1**
+
+Proposed acceptance scenario — For CN01 revenue of VND 12 million and CN02 revenue of VND 8 million, a CN01-only report totals VND 12 million.
+
+### BR-489 · A3-Q03.9
+Check authority to transfer at the source and receive at the destination at the relevant steps. Different people may perform them. Each module decides whether one authorized person may perform both.
+
+> **V1**
+
+Proposed acceptance scenario — Receiving 9 of 10 kg records a shortage of 1 kg without changing the source dispatch or approving the discrepancy.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · Emergency suspension precedence and sensitive privilege rules remain open. Specify the verification procedure for BR-468 in platform governance.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -2902,5 +2965,5 @@ Proposed acceptance scenario — Block assignment of Accountant when no accounti
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q03 action and scope rules, delegation mechanics, sensitive self-assignment and ownership recording remain open.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q04 role assignment, sensitive self-assignment, conflict handling and ownership recording remain open.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

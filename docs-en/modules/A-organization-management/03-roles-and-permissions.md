@@ -137,6 +137,70 @@ Mây Coffee
 
 **Enhance** · Marketing Manager, Production Manager, Franchise Manager and Auditor depend on separate workflows.
 
-## A3-Q03 — Permissions and data scope · Open
+## A3-Q03 — Permissions and data scope · **V1 + Enhance**
 
-Define action granularity, scope inheritance, field visibility and explicit delegation. The action matrix and sensitive self-assignment rules are open.
+### A3-Q03.1 — What defines a permission?
+
+**B.** Define permissions by resource and action, reusable across apps, screens and APIs. Technical identifiers are illustrative.
+
+> **V1**
+
+### A3-Q03.2 — Are create, update and delete independent?
+
+**B.** Check each separately and enforce lifecycle and business constraints even when permission exists.
+
+> **V1**
+
+### A3-Q03.3 — Which actions require separate permissions?
+
+**C.** Define only applicable actions. Separate view, create, update, delete, archive, approve, reject, cancel and export. Define specialized actions in the relevant module.
+
+> **V1** · Separate actions · **Enhance** · configurable approval thresholds and levels
+
+### A3-Q03.4 — Does brand scope include new branches?
+
+**A.** Apply a brand assignment to relevant data of current and future branches in that brand within the role’s permissions. Use branch assignments for a fixed subset. Never infer warehouse operations from branch or brand scope.
+
+> **V1** · Brand inheritance · **Enhance** · custom scope exceptions
+
+### A3-Q03.5 — What can a supplied branch see?
+
+**B.** A branch sees its own supply requests and status. Warehouse operations require the appropriate warehouse scope. Supply links alone grant neither full stock visibility nor authority to dispatch.
+
+> **V1**
+
+### A3-Q03.6 — Does viewing a profile expose every field?
+
+**B.** Use predefined groups for basic, contact, identity, banking and compensation data. Hide, mask or reveal fields according to permission and scope. Check full access separately, including applicable step-up and audit rules. BR-427 still applies.
+
+> **V1** · Fixed field groups · **Enhance** · custom groups and masking
+
+### A3-Q03.7 — How is delegation represented?
+
+**B.** Only Organization Admin may grant or revoke predefined options on a specific role assignment. HR may be delegated staff account creation and invitations including resends. Brand Admin has separate options for branch creation and location management. Limit to assignment scope. Forbid self-delegation and onward delegation. Revoke dependent options with their assignment. Log actor, recipient, scope and time.
+
+> **V1** · Assignment-bound delegation · **Enhance** · temporary delegation and automatic expiry
+
+### A3-Q03.8 — When is data scope applied?
+
+**A.** Restrict records before counting, aggregation and pagination in lists, search, filters, dashboards, reports, exports and APIs.
+
+> **V1**
+
+### A3-Q03.9 — Who authorizes transfers between scopes?
+
+**B.** Check authority to transfer at the source and receive at the destination at the relevant steps. Different people may perform them. Each module decides whether one authorized person may perform both.
+
+> **V1**
+
+```text
+Hà · Mây Coffee
+├── HR · CN01 · Invitations delegated
+└── HR · CN02 · No invitation delegation
+```
+
+**Enhance** · Bulk assignment simulation and complex conditional policies.
+
+## A3-Q04 — Role assignment, revocation and conflicts · Open
+
+Who grants roles, how should sensitive self-assignment work, and what takes precedence during suspension and restoration?

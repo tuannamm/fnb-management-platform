@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2893,6 +2893,69 @@ Chỉ cho gán khi có ít nhất một chức năng sử dụng được trong 
 
 Nghiệm thu đề xuất — Chặn gán Accountant khi chưa có chức năng kế toán nào dùng được.
 
+### BR-481 · A3-Q03.1
+Xác định quyền theo tài nguyên và hành động, dùng chung giữa ứng dụng, màn hình và API. Tên kỹ thuật chỉ là minh họa.
+
+> **V1**
+
+Nghiệm thu đề xuất — Quyền employee.view không cho phép gọi employee.update qua API.
+
+### BR-482 · A3-Q03.2
+Kiểm tra riêng từng quyền và áp dụng ràng buộc vòng đời, nghiệp vụ ngay cả khi có quyền.
+
+> **V1**
+
+Nghiệm thu đề xuất — Thương hiệu đã có giao dịch phải lưu trữ thay vì xóa vĩnh viễn.
+
+### BR-483 · A3-Q03.3
+Chỉ tạo quyền phù hợp với tài nguyên. Tách xem, tạo, sửa, xóa, lưu trữ, duyệt, từ chối, hủy và xuất dữ liệu. Chốt hành động chuyên biệt tại module tương ứng.
+
+> **V1** · Tách hành động · **Enhance** · tùy chỉnh ngưỡng và cấp duyệt
+
+Nghiệm thu đề xuất — Xem báo cáo không cho phép xuất. Sửa yêu cầu không cho phép duyệt.
+
+### BR-484 · A3-Q03.4
+Áp dụng phân công theo thương hiệu cho dữ liệu phù hợp của chi nhánh hiện tại và mới thuộc thương hiệu đó trong giới hạn vai trò. Muốn giới hạn ở một số chi nhánh cố định thì gán theo chi nhánh. Không suy ra quyền vận hành kho từ quyền thương hiệu hoặc chi nhánh.
+
+> **V1** · Kế thừa theo thương hiệu · **Enhance** · ngoại lệ tùy chỉnh
+
+Nghiệm thu đề xuất — HR của thương hiệu A bao gồm CN04 mới. HR chỉ được gán CN01 và CN02 không thể truy cập CN04.
+
+### BR-485 · A3-Q03.5
+Chi nhánh xem yêu cầu cấp hàng của mình và trạng thái xử lý. Thao tác kho cần phạm vi kho phù hợp. Quan hệ cấp hàng không tự cho phép xem toàn bộ tồn hoặc xuất hàng.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 không thể xem yêu cầu CN02 hoặc sửa tồn kho tổng chỉ vì dùng chung kho cấp hàng.
+
+### BR-486 · A3-Q03.6
+Dùng nhóm trường có sẵn cho dữ liệu cơ bản, liên hệ, định danh, ngân hàng và lương thưởng. Ẩn, che hoặc hiển thị theo quyền và phạm vi. Kiểm tra riêng quyền xem đầy đủ, áp dụng xác thực tăng cường và truy vết khi cần. Vẫn áp dụng BR-427.
+
+> **V1** · Nhóm trường có sẵn · **Enhance** · tùy chỉnh nhóm và cách che
+
+Nghiệm thu đề xuất — HR chỉ có quyền cơ bản không thể lấy CCCD đầy đủ qua API.
+
+### BR-487 · A3-Q03.7
+Chỉ Organization Admin được cấp hoặc thu hồi tùy chọn có sẵn trên từng lần gán vai trò. HR có thể được ủy quyền tạo tài khoản, gửi và gửi lại lời mời nhân viên. Brand Admin có hai tùy chọn riêng để tạo chi nhánh và quản lý địa điểm. Giới hạn trong phạm vi được gán. Cấm tự ủy quyền và ủy quyền tiếp. Thu hồi lần gán thì gỡ cả ủy quyền phụ thuộc. Ghi người thực hiện, người nhận, phạm vi và thời điểm.
+
+> **V1** · Ủy quyền theo lần gán · **Enhance** · ủy quyền tạm thời và tự hết hạn
+
+Nghiệm thu đề xuất — HR tại CN01 và CN02 chỉ được ủy quyền mời ở CN01 không thể mời ở CN02.
+
+### BR-488 · A3-Q03.8
+Giới hạn bản ghi trước khi đếm, tổng hợp và phân trang trên danh sách, tìm kiếm, bộ lọc, dashboard, báo cáo, file xuất và API.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 thu 12 triệu đồng và CN02 thu 8 triệu đồng thì báo cáo chỉ có quyền CN01 hiển thị tổng 12 triệu đồng.
+
+### BR-489 · A3-Q03.9
+Kiểm tra quyền chuyển tại nơi đi và quyền nhận tại nơi đến theo từng bước. Có thể do hai người khác nhau thực hiện. Từng module quyết định một người đủ quyền có được làm cả hai bước hay không.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nhận 9 trong 10 kg thì ghi thiếu 1 kg, không tự sửa phiếu xuất nguồn hoặc duyệt chênh lệch.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · Còn mở thứ tự ưu tiên khi đình chỉ khẩn cấp và quy tắc quyền nhạy cảm. Đặc tả quy trình xác minh BR-468 tại quản trị nền tảng.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -2902,5 +2965,5 @@ Nghiệm thu đề xuất — Chặn gán Accountant khi chưa có chức năng 
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Còn mở quy tắc thao tác và phạm vi A3-Q03, cơ chế ủy quyền, tự cấp quyền nhạy cảm và ghi nhận sở hữu.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Còn mở cấp vai trò, tự cấp quyền nhạy cảm, xử lý xung đột tại A3-Q04 và ghi nhận sở hữu.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

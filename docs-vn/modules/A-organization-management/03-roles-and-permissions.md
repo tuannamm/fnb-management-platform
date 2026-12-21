@@ -137,6 +137,70 @@ Mây Coffee
 
 **Enhance** · Marketing Manager, Production Manager, Franchise Manager và Auditor chỉ xem xét khi có quy trình riêng.
 
-## A3-Q03 — Cấu trúc quyền và phạm vi dữ liệu · Đang thảo luận
+## A3-Q03 — Cấu trúc quyền và phạm vi dữ liệu · **V1 + Enhance**
 
-Chốt mức chi tiết của thao tác, kế thừa phạm vi, quyền xem từng nhóm trường và ủy quyền rõ ràng. Ma trận thao tác và quy tắc tự cấp quyền nhạy cảm vẫn đang mở.
+### A3-Q03.1 — Đơn vị quyền là gì?
+
+**B.** Xác định quyền theo tài nguyên và hành động, dùng chung giữa ứng dụng, màn hình và API. Tên kỹ thuật chỉ là minh họa.
+
+> **V1**
+
+### A3-Q03.2 — Quyền tạo, sửa và xóa có độc lập không?
+
+**B.** Kiểm tra riêng từng quyền và áp dụng ràng buộc vòng đời, nghiệp vụ ngay cả khi có quyền.
+
+> **V1**
+
+### A3-Q03.3 — Hành động nào phải tách quyền?
+
+**C.** Chỉ tạo quyền phù hợp với tài nguyên. Tách xem, tạo, sửa, xóa, lưu trữ, duyệt, từ chối, hủy và xuất dữ liệu. Chốt hành động chuyên biệt tại module tương ứng.
+
+> **V1** · Tách hành động · **Enhance** · tùy chỉnh ngưỡng và cấp duyệt
+
+### A3-Q03.4 — Phạm vi thương hiệu bao gồm chi nhánh mới không?
+
+**A.** Áp dụng phân công theo thương hiệu cho dữ liệu phù hợp của chi nhánh hiện tại và mới thuộc thương hiệu đó trong giới hạn vai trò. Muốn giới hạn ở một số chi nhánh cố định thì gán theo chi nhánh. Không suy ra quyền vận hành kho từ quyền thương hiệu hoặc chi nhánh.
+
+> **V1** · Kế thừa theo thương hiệu · **Enhance** · ngoại lệ tùy chỉnh
+
+### A3-Q03.5 — Chi nhánh nhận hàng được xem gì?
+
+**B.** Chi nhánh xem yêu cầu cấp hàng của mình và trạng thái xử lý. Thao tác kho cần phạm vi kho phù hợp. Quan hệ cấp hàng không tự cho phép xem toàn bộ tồn hoặc xuất hàng.
+
+> **V1**
+
+### A3-Q03.6 — Xem hồ sơ có thấy mọi trường không?
+
+**B.** Dùng nhóm trường có sẵn cho dữ liệu cơ bản, liên hệ, định danh, ngân hàng và lương thưởng. Ẩn, che hoặc hiển thị theo quyền và phạm vi. Kiểm tra riêng quyền xem đầy đủ, áp dụng xác thực tăng cường và truy vết khi cần. Vẫn áp dụng BR-427.
+
+> **V1** · Nhóm trường có sẵn · **Enhance** · tùy chỉnh nhóm và cách che
+
+### A3-Q03.7 — Ủy quyền được quản lý thế nào?
+
+**B.** Chỉ Organization Admin được cấp hoặc thu hồi tùy chọn có sẵn trên từng lần gán vai trò. HR có thể được ủy quyền tạo tài khoản, gửi và gửi lại lời mời nhân viên. Brand Admin có hai tùy chọn riêng để tạo chi nhánh và quản lý địa điểm. Giới hạn trong phạm vi được gán. Cấm tự ủy quyền và ủy quyền tiếp. Thu hồi lần gán thì gỡ cả ủy quyền phụ thuộc. Ghi người thực hiện, người nhận, phạm vi và thời điểm.
+
+> **V1** · Ủy quyền theo lần gán · **Enhance** · ủy quyền tạm thời và tự hết hạn
+
+### A3-Q03.8 — Lọc phạm vi dữ liệu ở bước nào?
+
+**A.** Giới hạn bản ghi trước khi đếm, tổng hợp và phân trang trên danh sách, tìm kiếm, bộ lọc, dashboard, báo cáo, file xuất và API.
+
+> **V1**
+
+### A3-Q03.9 — Ai có quyền chuyển dữ liệu giữa hai phạm vi?
+
+**B.** Kiểm tra quyền chuyển tại nơi đi và quyền nhận tại nơi đến theo từng bước. Có thể do hai người khác nhau thực hiện. Từng module quyết định một người đủ quyền có được làm cả hai bước hay không.
+
+> **V1**
+
+```text
+Hà · Mây Coffee
+├── HR · CN01 · Được ủy quyền mời
+└── HR · CN02 · Không được ủy quyền mời
+```
+
+**Enhance** · Mô phỏng thay đổi hàng loạt và quy tắc điều kiện phức tạp.
+
+## A3-Q04 — Cấp quyền, thu hồi và xử lý xung đột quyền · Đang thảo luận
+
+Ai được gán vai trò, xử lý tự cấp quyền nhạy cảm thế nào và ưu tiên quy tắc nào khi đình chỉ, khôi phục?
