@@ -1,6 +1,6 @@
 # Product and application architecture
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## PA-Q01 — App boundaries
 
@@ -8,7 +8,9 @@
 
 **V1** · Central login. Check access for the selected organization and app, including direct links. Recheck access on organization switch.
 
-**Enhance** · Cross-app SSO (BR-378). The launcher is still a proposal.
+**V1** · Derive app access from usable functions and enforce each action and scope server-side (BR-472). The launcher layout is open.
+
+**Enhance** · Cross-app SSO (BR-378).
 
 Hà has HR access at A and only inventory access at B. Switching to B must block saved HR links. BR-02 governs staff account creation.
 

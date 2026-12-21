@@ -1,6 +1,6 @@
 # A.1 review · Business structure and ownership
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Decision record](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Reading map](README.md)
 
@@ -33,7 +33,7 @@ B adds Hà as staff while Hà already works for A. The rules require admin provi
 
 ### R02 · A.2/A.3 · Last administrator (BR-02, BR-10, BR-164, BR-185, BR-198)
 
-A sale changes the owner but leaves the organization intact. Who can replace the only admin if that person departs or loses access? Contribution grants no automatic admin role. Proposal: verify a successor or use an audited recovery procedure before removing the last admin. Test that a former owner keeps no obsolete access.
+Resolved in BR-464–BR-468. Ordinary handover requires an active successor. Emergency locking remains possible. Platform recovery verification details are open.
 
 ### R03 · A.3/A.4 · Emergency suspension (BR-234–BR-237, BR-239, BR-242)
 

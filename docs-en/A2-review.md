@@ -43,7 +43,7 @@ These are questions for the next reviews. They do not change approved requiremen
 
 | Priority | Decision needed | Failure to prevent |
 |---|---|---|
-| A.3 first · BR-02, BR-310–BR-312, BR-361 | How are Owner and Organization Admin distinguished? Who appoints a successor or handles loss of the last admin? | Ownership alone grants access or a business loses administration. |
+| Platform governance · BR-464–BR-468 | Ownership and handover are settled. Who verifies authority during exceptional recovery and what evidence is required? | Unauthorized takeover of the organization. |
 | A.3 · BR-334, BR-359–BR-360, BR-366 | Who can grant or approve each role? Which restriction prevails when grants overlap or emergency suspension is required? | Self-escalation or continued access through another role. |
 | A.3 · BR-444, BR-449, BR-458 | Which HR and finance permissions are sensitive? When switching to stricter privileges, how is elapsed session time counted? | A long-lived staff session bypasses the stricter limit. |
 | Activation and recovery · BR-263, BR-322, BR-328, BR-451–BR-453 | Choose invitation lifetime, verification channel and accountable recovery process when phone and recovery codes are lost. | A reassigned number gives another person access. |

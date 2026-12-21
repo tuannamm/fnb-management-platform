@@ -1,6 +1,6 @@
 # Rà soát A.1 · Cấu trúc doanh nghiệp và quyền sở hữu
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Quyết định nghiệp vụ](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Lộ trình đọc](README.md)
 
@@ -33,7 +33,7 @@ B thêm Hà khi Hà đã làm ở A. Quy tắc tạo tài khoản qua quản tr�
 
 ### R02 · A.2/A.3 · Quản trị viên cuối cùng (BR-02, BR-10, BR-164, BR-185, BR-198)
 
-Đổi chủ nhưng doanh nghiệp vẫn tồn tại. Ai thay quản trị viên duy nhất nếu người đó rời đi hoặc mất quyền truy cập? Góp vốn không tự cấp quyền quản trị. Đề xuất xác minh người kế nhiệm hoặc dùng quy trình khôi phục có lưu vết trước khi gỡ quản trị viên cuối cùng. Kiểm tra chủ cũ không giữ quyền đã hết căn cứ.
+Đã chốt tại BR-464–BR-468. Bàn giao thông thường cần người kế nhiệm đã kích hoạt. Vẫn cho phép khóa khẩn cấp. Chưa chốt chi tiết xác minh khôi phục qua Platform.
 
 ### R03 · A.3/A.4 · Đình chỉ khẩn cấp (BR-234–BR-237, BR-239, BR-242)
 

@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -47,7 +47,7 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 ## People and access
 - **User** is a person’s account. **Membership** here means the link between a user and an organization. Customer loyalty membership belongs to M31.
 - Business users cannot self-register. Platform Admin provisions the first Organization Admin. The organization manages subsequent administrators. Organization Admins and their explicitly authorized delegates can create staff accounts within scope. (A2-Q03.1–2) Only Organization Admin manages legal entity records (BR-10).
-- **Owner** refers to ownership. Whether ownership also grants the Organization Admin role remains open for A.3.
+- **Owner** denotes ownership. **Organization Admin** is an independently assigned administrative role (BR-464).
 
 ## Configuration and decisions
 - **Default**, **inheritance** and **override** describe a fallback value, its use at a lower level and an authorized local replacement. For the primary entity, branch overrides brand, which overrides organization.
@@ -136,3 +136,7 @@ An **app** is a user-facing entry point. A **module** groups business capabiliti
 A **session** represents an authenticated sign-in. **Organization access** depends on effective permissions. **Idle timeout** measures inactivity. **Absolute timeout** limits total duration. **Revocation** ends access before normal expiry.
 
 **Organization context** identifies the business selected across tabs sharing a session. **Global sign-out** ends all sessions of that account. **Scoped revocation** removes the affected rights across sessions without terminating unrelated access. **Unknown outcome** means the response was lost and the server must be checked before retrying.
+
+## A3-Q01 — Role and permission model
+
+**RBAC** groups permissions into roles. A **system role** is defined by the platform. A **role assignment** binds a membership, role and scope. A **job title** describes work without granting privileges. A **custom role** is organization-defined and deferred.

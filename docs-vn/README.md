@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại A.3 — Vai trò và phân quyền.** [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A3-Q02 — Danh sách vai trò mặc định.** [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -59,7 +59,9 @@ mindmap
   - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập và xác thực — đã chốt (BR-274, BR-378–BR-426) · **V1 + Enhance + Đã loại**
   - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Mật khẩu, PIN và MFA — đã chốt (BR-428–BR-455) · **V1 + Enhance + Đã loại**
   - [A2-Q07](modules/A-organization-management/02-users-and-identity.md) Phiên trực tuyến — đã chốt (BR-456–BR-463) · **V1 + Enhance**
-- A.3 Vai trò và phân quyền, gồm quan hệ giữa Organization Admin và Owner
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) Vai trò và phân quyền
+  - A3-Q01 Mô hình vai trò và phân quyền · đã chốt (BR-464–BR-472) · **V1 + Enhance**
+  - A3-Q02 Danh sách vai trò mặc định · đang thảo luận
 - A.4 Quyền sở hữu và chia sẻ dữ liệu
 - A.5 Cấu hình và kế thừa
 - A.6 Mô hình vận hành chi nhánh

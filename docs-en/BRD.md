@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2774,8 +2774,71 @@ Log successful and failed sign-ins, session creation, reauthentication, local an
 
 Proposed acceptance scenario — An auditor can trace global sign-out without obtaining a reusable session credential.
 
+### BR-464 · A3-Q01.1
+Owner and Organization Admin are independent. A person may hold both. Ownership alone grants no access.
+
+> **V1**
+
+Proposed acceptance scenario — An owner without an administrative assignment cannot edit legal entities.
+
+### BR-465 · A3-Q01.2
+Platform Admin provisions the first Organization Admin. The organization may appoint more. A backup is recommended but optional.
+
+> **V1**
+
+Proposed acceptance scenario — A small café can start with one active administrator.
+
+### BR-466 · A3-Q01.3
+Any active Organization Admin may appoint a member of the same organization after reauthentication. Check required MFA and eligibility before activation. Notify and log the change.
+
+> **V1** · Reauthentication · **Enhance** · two-person approval
+
+Proposed acceptance scenario — An invited successor who has not met MFA requirements cannot administer the organization.
+
+### BR-467 · A3-Q01.4
+Block ordinary departure or removal until an eligible replacement is active. A pending invitation is insufficient.
+
+> **V1**
+
+Proposed acceptance scenario — Lan can hand over only once Nam has activated and meets the security conditions.
+
+### BR-468 · A3-Q01.5
+Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts.
+
+> **V1**
+
+Proposed acceptance scenario — Block a compromised account before a replacement is available and verify the successor separately.
+
+### BR-469 · A3-Q01.6
+Assign platform-defined roles with explicit scope to organization memberships. Use standard permissions. Defer custom roles, cloning, direct individual exceptions, complex inheritance, automated rules, industry templates and copying across organizations.
+
+> **V1** · Predefined scoped roles · **Enhance** · custom roles and individual overrides
+
+Proposed acceptance scenario — Two HR assignments can use the same role with different branch scopes.
+
+### BR-470 · A3-Q01.7
+Assign roles separately from job titles. Changing a title grants no additional permissions. Reevaluate rights dependent on former assignments.
+
+> **V1** · Separate role assignment · **Enhance** · title-based suggestions
+
+Proposed acceptance scenario — Changing an employee title to manager does not grant management access.
+
+### BR-471 · A3-Q01.8
+Evaluate each active assignment with its own scope in the selected organization. Combine only valid grants for the requested action and resource. Never combine one role’s permissions with another role’s scope.
+
+> **V1** · Scoped concurrent roles · **Enhance** · effective access preview
+
+Proposed acceptance scenario — HR at CN01 plus warehouse management at K02 in CN02 does not provide HR access at CN02.
+
+### BR-472 · A3-Q01.9
+Show and allow an app when at least one function is usable in the current context. Validate the action and data scope on every request, including direct links and API calls.
+
+> **V1**
+
+Proposed acceptance scenario — HR access alone does not permit exporting staff data or viewing full citizen IDs.
+
 ## 4. Open decisions and risks
-- [A.2 review](A2-review.md) · Resolve last-admin recovery, grant conflicts and effective privilege rules in A.3.
+- [A.2 review](A2-review.md) · Emergency suspension precedence and sensitive privilege rules remain open. Specify the verification procedure for BR-468 in platform governance.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
@@ -2783,5 +2846,5 @@ Proposed acceptance scenario — An auditor can trace global sign-out without ob
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
-- A.3. Define whether Organization Admin and Owner coincide and who grants ownership. Treating these roles as equivalent prematurely could grant unintended access.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q02 role catalog, delegation, role matrix and ownership recording remain open.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

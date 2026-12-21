@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -86,7 +86,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A2-Q02](modules/A-organization-management/02-users-and-identity.md) Quản lý hồ sơ cá nhân, liên kết doanh nghiệp, nhân sự và khách hàng, quyền sửa và hiển thị, cá nhân hóa, lịch sử và yêu cầu dữ liệu. (BR-276–BR-309, BR-427 · Mã hóa thông tin người dùng) · **V1 + Enhance**
 
 - Đăng nhập, đăng xuất, xác thực hai lớp, PIN nhân viên, quản lý thiết bị và phiên đăng nhập.
-- Quản lý và tạo vai trò tùy chỉnh. Phân quyền theo chức năng, thao tác, thương hiệu, chi nhánh và quyền xem dữ liệu tài chính. Phê duyệt thao tác nhạy cảm.
+- [A3-Q01](modules/A-organization-management/03-roles-and-permissions.md) (BR-464–BR-472) · **V1** · Vai trò hệ thống theo phạm vi, tách sở hữu, bàn giao quản trị và kiểm tra quyền ứng dụng. **Enhance** · Vai trò tự tạo, duyệt hai người, gợi ý và xem trước quyền.
 
 ### M05. Nhật ký và kiểm soát
 

@@ -43,7 +43,7 @@ Các câu hỏi sau dành cho những lượt rà soát tiếp theo. Chưa thay 
 
 | Ưu tiên | Cần quyết định | Rủi ro cần tránh |
 |---|---|---|
-| Mở đầu A.3 · BR-02, BR-310–BR-312, BR-361 | Owner khác Organization Admin thế nào? Ai chỉ định người kế nhiệm hoặc xử lý khi mất quản trị viên cuối cùng? | Tự có quyền nhờ sở hữu hoặc doanh nghiệp mất quyền quản trị. |
+| Quản trị nền tảng · BR-464–BR-468 | Đã chốt sở hữu và bàn giao. Ai xác minh thẩm quyền khôi phục ngoại lệ và cần bằng chứng gì? | Chiếm quyền quản trị doanh nghiệp. |
 | A.3 · BR-334, BR-359–BR-360, BR-366 | Ai được cấp và duyệt từng vai trò? Ưu tiên hạn chế nào khi nhiều nguồn quyền chồng lấn hoặc cần đình chỉ khẩn cấp? | Tự nâng quyền hoặc tiếp tục truy cập qua vai trò khác. |
 | A.3 · BR-444, BR-449, BR-458 | Quyền HR và tài chính nào là nhạy cảm? Khi chuyển sang quyền nghiêm ngặt hơn, tính thời gian đã dùng của phiên ra sao? | Phiên nhân viên kéo dài vượt giới hạn của quyền nhạy cảm. |
 | Kích hoạt và khôi phục · BR-263, BR-322, BR-328, BR-451–BR-453 | Chọn hạn lời mời, kênh xác minh và người chịu trách nhiệm khôi phục khi mất cả điện thoại lẫn mã dự phòng. | Người nhận lại số điện thoại cũ chiếm tài khoản. |

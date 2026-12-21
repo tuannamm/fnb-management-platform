@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -47,7 +47,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## Người dùng và quyền
 - **User (người dùng)** là danh tính cá nhân trên hệ thống. **Membership** trong nhóm A là quan hệ tham gia doanh nghiệp. Thành viên chương trình khách hàng thân thiết thuộc M31.
 - Người dùng nghiệp vụ không được tự đăng ký. Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp quản lý việc bổ sung quản trị viên. Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi cho phép. (A2-Q03.1–2) Chỉ Organization Admin quản lý hồ sơ chủ thể pháp lý (BR-10).
-- **Owner (chủ sở hữu)** thể hiện quan hệ sở hữu. Việc chủ sở hữu có đồng thời được cấp vai trò Organization Admin hay không còn mở đến A.3.
+- **Owner** biểu thị tư cách sở hữu. **Organization Admin** là vai trò quản trị được cấp độc lập (BR-464).
 
 ## Cấu hình và quyết định
 - **Default (mặc định)** là giá trị ban đầu. **Inheritance (kế thừa)** là dùng giá trị từ cấp trên. **Override (ghi đè)** là đặt giá trị riêng theo quyền. Khi chọn chủ thể chính, ưu tiên chi nhánh, rồi thương hiệu, rồi doanh nghiệp.
@@ -136,3 +136,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 **Phiên** biểu thị một lần đăng nhập đã xác thực. **Quyền tại doanh nghiệp** phụ thuộc phân quyền còn hiệu lực. **Hạn không hoạt động** tính từ thao tác gần nhất. **Hạn tối đa** giới hạn tổng thời gian phiên. **Thu hồi** chấm dứt quyền trước hạn.
 
 **Ngữ cảnh doanh nghiệp** xác định doanh nghiệp đang chọn trên các tab cùng phiên. **Đăng xuất mọi nơi** kết thúc mọi phiên của tài khoản. **Thu hồi theo phạm vi** gỡ quyền bị ảnh hưởng trên các phiên và giữ quyền độc lập. **Chưa rõ kết quả** nghĩa là mất phản hồi và cần kiểm tra máy chủ trước khi thử lại.
+
+## A3-Q01 — Mô hình vai trò và phân quyền
+
+**RBAC** nhóm quyền theo vai trò. **Vai trò hệ thống** do Platform định nghĩa. **Gán vai trò** liên kết thành viên với vai trò và phạm vi. **Chức danh** mô tả công việc và không tự cấp quyền. **Vai trò tùy chỉnh** do doanh nghiệp định nghĩa và thuộc Enhance.

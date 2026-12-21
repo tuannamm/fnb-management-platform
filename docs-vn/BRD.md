@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2774,8 +2774,71 @@ Ghi đăng nhập thành công và thất bại, tạo phiên, xác thực lại
 
 Nghiệm thu đề xuất — Người kiểm tra truy vết được lần đăng xuất toàn bộ mà không lấy được thông tin để dùng lại phiên.
 
+### BR-464 · A3-Q01.1
+Owner và Organization Admin độc lập. Một người có thể giữ cả hai tư cách. Chỉ sở hữu doanh nghiệp không tự cấp quyền truy cập.
+
+> **V1**
+
+Nghiệm thu đề xuất — Chủ doanh nghiệp chưa được cấp vai trò quản trị không được sửa chủ thể pháp lý.
+
+### BR-465 · A3-Q01.2
+Platform Admin tạo Organization Admin đầu tiên. Doanh nghiệp có thể bổ nhiệm thêm. Khuyến khích có người dự phòng nhưng không bắt buộc.
+
+> **V1**
+
+Nghiệm thu đề xuất — Quán nhỏ có thể bắt đầu với một quản trị viên đang hoạt động.
+
+### BR-466 · A3-Q01.3
+Mọi Organization Admin đang hoạt động đều có thể bổ nhiệm thành viên cùng doanh nghiệp sau khi xác thực lại. Kiểm tra MFA bắt buộc và điều kiện trước khi kích hoạt. Thông báo và ghi nhật ký thay đổi.
+
+> **V1** · Xác thực lại · **Enhance** · duyệt hai người
+
+Nghiệm thu đề xuất — Người kế nhiệm chưa đủ điều kiện MFA không được quản trị doanh nghiệp.
+
+### BR-467 · A3-Q01.4
+Chặn việc rời hoặc gỡ quyền thông thường cho đến khi người thay thế đã kích hoạt và đủ điều kiện. Chỉ gửi lời mời là chưa đủ.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan chỉ hoàn tất bàn giao sau khi Nam kích hoạt và đáp ứng điều kiện bảo mật.
+
+### BR-468 · A3-Q01.5
+Cho phép khóa khẩn cấp ngay cả với quản trị viên cuối cùng. Hỗ trợ khôi phục ngoại lệ qua Platform sau khi xác minh thẩm quyền và ghi nhật ký. Quy trình này không cho phép Platform Admin tạo tài khoản nhân viên thường.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khóa tài khoản bị chiếm ngay khi chưa có người thay thế và xác minh người kế nhiệm riêng.
+
+### BR-469 · A3-Q01.6
+Gán vai trò do Platform định nghĩa kèm phạm vi rõ ràng cho thành viên doanh nghiệp. Dùng quyền tiêu chuẩn. Hoãn vai trò tự tạo, sao chép, ngoại lệ cá nhân, kế thừa phức tạp, tự động hóa, mẫu theo ngành và sao chép giữa doanh nghiệp.
+
+> **V1** · Vai trò có sẵn theo phạm vi · **Enhance** · vai trò tùy chỉnh và ngoại lệ cá nhân
+
+Nghiệm thu đề xuất — Hai phân công HR có thể dùng cùng vai trò với phạm vi chi nhánh khác nhau.
+
+### BR-470 · A3-Q01.7
+Gán vai trò riêng với chức danh. Đổi chức danh không tự cấp thêm quyền. Đánh giá lại quyền phụ thuộc phân công cũ.
+
+> **V1** · Gán vai trò riêng · **Enhance** · gợi ý theo chức danh
+
+Nghiệm thu đề xuất — Đổi chức danh nhân viên thành quản lý không tự cấp quyền quản lý.
+
+### BR-471 · A3-Q01.8
+Xét từng lần gán còn hiệu lực với phạm vi riêng trong doanh nghiệp đang chọn. Chỉ kết hợp quyền hợp lệ cho đúng thao tác và tài nguyên. Không ghép quyền của vai trò này với phạm vi của vai trò khác.
+
+> **V1** · Nhiều vai trò đúng phạm vi · **Enhance** · xem trước quyền thực tế
+
+Nghiệm thu đề xuất — HR tại CN01 kiêm quản lý kho K02 thuộc CN02 không có quyền HR tại CN02 từ hai phân công này.
+
+### BR-472 · A3-Q01.9
+Hiển thị và cho vào ứng dụng khi có ít nhất một chức năng dùng được trong ngữ cảnh hiện tại. Kiểm tra thao tác và phạm vi dữ liệu ở từng yêu cầu, kể cả liên kết trực tiếp và API.
+
+> **V1**
+
+Nghiệm thu đề xuất — Quyền vào HR chưa đủ để xuất danh sách nhân viên hoặc xem CCCD đầy đủ.
+
 ## 4. Vấn đề còn mở và rủi ro
-- [Rà soát A.2](A2-review.md) · Chốt cách khôi phục quản trị viên cuối cùng, xung đột nguồn quyền và quyền thực tế ở A.3.
+- [Rà soát A.2](A2-review.md) · Còn mở thứ tự ưu tiên khi đình chỉ khẩn cấp và quy tắc quyền nhạy cảm. Đặc tả quy trình xác minh BR-468 tại quản trị nền tảng.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
@@ -2783,5 +2846,5 @@ Nghiệm thu đề xuất — Người kiểm tra truy vết được lần đă
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
-- A.3. Cần xác định Organization Admin và Owner có trùng nhau không và ai được cấp quyền sở hữu. Đồng nhất hai vai trò quá sớm có thể cấp thừa quyền.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Chưa chốt danh mục vai trò A3-Q02, ủy quyền, ma trận quyền và cách ghi nhận sở hữu.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

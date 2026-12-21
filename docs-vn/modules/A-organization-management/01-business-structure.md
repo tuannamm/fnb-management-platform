@@ -1,6 +1,6 @@
 # A.1 — Cấu trúc tổ chức và quyền sở hữu
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt) · **V1**
 
@@ -26,7 +26,7 @@ Người dùng nghiệp vụ không được tự đăng ký. Platform Admin c�
 
 > **V1**
 
-Việc khởi tạo doanh nghiệp được quy định tại A1-Q02.3. Quan hệ giữa vai trò Organization Admin và Owner vẫn chưa chốt. Đăng ký thành viên của khách hàng là nghiệp vụ riêng.
+Việc tạo doanh nghiệp thuộc A1-Q02.3. Sở hữu và quản trị độc lập (BR-464). Đăng ký khách hàng là quy trình riêng.
 
 ### A1-Q01.3 — Một người có thể đồng thời là chủ doanh nghiệp này và nhân viên doanh nghiệp khác không?
 

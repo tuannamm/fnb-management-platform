@@ -52,3 +52,7 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [A2-Q06](A2-Q06.md)
 - [A2-Q07](A2-Q07.md)
   - Thảo luận mới: A2-Q07 quản lý phiên trực tuyến — đã chốt
+
+- [A3-Q01](A3-Q01.md) · Đã chốt
+
+- [A3-Q02](A3-Q02.md) · Open

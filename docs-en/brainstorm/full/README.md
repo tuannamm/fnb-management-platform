@@ -52,3 +52,7 @@ Vietnamese source material for human reference. The BRD records the current requ
 - [A2-Q06](A2-Q06.md)
 - [A2-Q07](A2-Q07.md)
   - New discussion: A2-Q07 online session management — confirmed
+
+- [A3-Q01](A3-Q01.md) · Confirmed
+
+- [A3-Q02](A3-Q02.md) · Open

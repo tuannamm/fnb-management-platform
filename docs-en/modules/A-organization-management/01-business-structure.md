@@ -1,6 +1,6 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 
@@ -26,7 +26,7 @@ Business users cannot self-register. Platform Admin provisions the first Organiz
 
 > **V1**
 
-Creating an organization is covered by A1-Q02.3. Whether the Organization Admin and Owner roles coincide remains open. Customer membership enrollment is a separate process.
+Organization setup is covered by A1-Q02.3. Ownership and administration are independent (BR-464). Customer enrollment is separate.
 
 ### A1-Q01.3 — Can an owner of one organization work as an employee of another?
 

@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at A.3 — Roles and permissions.** [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at A3-Q02 — Default role catalog.** [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -59,7 +59,9 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Login and authentication — confirmed (BR-274, BR-378–BR-426) · **V1 + Enhance + Removed**
   - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Passwords, PINs and MFA — confirmed (BR-428–BR-455) · **V1 + Enhance + Removed**
   - [A2-Q07](modules/A-organization-management/02-users-and-identity.md) Online sessions — confirmed (BR-456–BR-463) · **V1 + Enhance**
-- A.3 Roles and permissions, including Organization Admin and Owner
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) Roles and permissions
+  - A3-Q01 Role and permission model · confirmed (BR-464–BR-472) · **V1 + Enhance**
+  - A3-Q02 Default role catalog · open
 - A.4 Data ownership and sharing
 - A.5 Configuration and inheritance
 - A.6 Branch operations
