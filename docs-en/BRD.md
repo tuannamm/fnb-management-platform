@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q05 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2956,8 +2956,106 @@ Check authority to transfer at the source and receive at the destination at the 
 
 Proposed acceptance scenario — Receiving 9 of 10 kg records a shortage of 1 kg without changing the source dispatch or approving the discrepancy.
 
+### BR-490 · A3-Q04.1
+Only Organization Admin assigns or revokes business roles in the organization. Inviting staff under BR-487 does not grant role administration.
+
+> **V1** · Admin only · **Enhance** · delegated role management
+
+### BR-491 · A3-Q04.2
+Reauthenticate for ordinary roles and log the change. Sensitive roles require another eligible administrator’s approval. Only a sole administrator may use the exception with MFA, a reason, audit and a security notification. Removing or suspending peers to bypass review is prohibited. Neither self-delegation nor bypassing transaction approvals is permitted.
+
+> **V1**
+
+Proposed acceptance scenario — A sole admin assigning Accountant still cannot bypass independent approval.
+
+### BR-492 · A3-Q04.3
+Keep it and its delegations, report the duplicate and create no new assignment. Allow distinct overlapping scopes with a warning. Regranting a revoked role creates a new historical entry.
+
+> **V1**
+
+### BR-493 · A3-Q04.4
+End the old assignment and activate the new one at the same effective time. Preserve history and revoke old dependent delegations. Review any new delegation separately. Concurrent work requires an additional assignment.
+
+> **V1**
+
+### BR-494 · A3-Q04.5
+Show which assignment ended and which rights remain, identifying independent sources only within the operator’s visibility. Do not remove other grants automatically.
+
+> **V1** · Remaining grants · **Enhance** · bulk impact preview
+
+### BR-495 · A3-Q04.6
+A suspension blocks every grant within its target. Check platform account lock, organization membership suspension, scoped suspension and assignment suspension before remaining grants. Suspending one assignment only blocks that source. Preserve unaffected scopes and organizations.
+
+> **V1**
+
+Proposed acceptance scenario — Lan loses CN01 access through both direct and Brand A grants during CN01 suspension. CN02 remains available.
+
+### BR-496 · A3-Q04.7
+Remove only that restriction. Recheck membership, employment, assignments, delegations, validity and all remaining suspensions. Never revive revoked or ended grants. Audit grants, changes, revocations, suspensions and restoration.
+
+> **V1**
+
+### BR-497 · A3-Q04.8
+Use fixed rules per workflow. Where independent review is required, block self-approval across roles and require another eligible approver before completion. Each module specifies the affected transactions.
+
+> **V1** · Fixed rules · **Enhance** · configurable approval chains
+
+### BR-498 · A3-Q05.1
+Show name, employee code if present, unit, account and activation status, roles, scopes and masked login identifiers. No automatic access to detailed HR, home address, full citizen ID, bank or salary data.
+
+> **V1**
+
+### BR-499 · A3-Q05.2
+Branch Manager edits hours and can pause service locally. Brand Admin can view hours and operating status within scope. Managing location records is separate under BR-487.
+
+> **V1** · Local hours · **Enhance** · bulk schedules
+
+### BR-500 · A3-Q05.3
+Show the local roster, employee codes, job titles and work contacts. Never substitute private contacts for missing work contacts. No HR record edits or payroll changes by default.
+
+> **V1**
+
+### BR-501 · A3-Q05.4
+Show full work contacts and mask private contacts. No default full citizen ID, bank or salary access. Entering invitation details grants no right to read them back in full.
+
+> **V1** · Masked private contacts · **Enhance** · purpose-specific full access
+
+### BR-502 · A3-Q05.5
+Branch Manager may pause and resume local availability without changing the shared menu or overriding a higher-level discontinuation. Product Manager manages the menu within scope.
+
+> **V1**
+
+Proposed acceptance scenario — Pausing milk coffee at CN01 leaves CN02 unchanged.
+
+### BR-503 · A3-Q05.6
+Create, edit and archive products within scope. No permanent deletion, cost visibility or automatic price approval. Resolve pricing and recipes in the relevant modules.
+
+> **V1** · Archive · **Enhance** · draft deletion and versioning
+
+### BR-504 · A3-Q05.7
+Allow receipts, issues and counts at assigned warehouses without also assigning Inventory Staff. Discrepancy approval remains a separate action.
+
+> **V1**
+
+### BR-505 · A3-Q05.8
+Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access.
+
+> **V1**
+
+### BR-506 · A3-Q05.9
+Allow scoped reconciliation files for receipts, expenses, balances and reconciliation using permitted fields. Check export separately from viewing. Exclude employee profiles, citizen IDs, logins and full customer lists. Payroll is pending.
+
+> **V1**
+
+### BR-507 · A3-Q05.10
+Filter and view permitted aggregates on screen only. No default file export or access to source documents. Other role permissions retain their own scopes.
+
+> **V1** · On-screen totals · **Enhance** · approved export templates
+
+Proposed acceptance scenario — Hà may export reconciliation at CN01 as Accountant. Brand A Report Viewer cannot extend that export to CN02.
+
 ## 4. Open decisions and risks
-- [A.2 review](A2-review.md) · Emergency suspension precedence and sensitive privilege rules remain open. Specify the verification procedure for BR-468 in platform governance.
+- [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
@@ -2965,5 +3063,5 @@ Proposed acceptance scenario — Receiving 9 of 10 kg records a shortage of 1 kg
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q04 role assignment, sensitive self-assignment, conflict handling and ownership recording remain open.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q06 step-up triggers, sensitive role classification, ownership recording and module-specific approvals remain open.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

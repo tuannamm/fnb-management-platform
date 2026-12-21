@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q05 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -148,3 +148,7 @@ A **session** represents an authenticated sign-in. **Organization access** depen
 ## A3-Q03 — Permissions and data scope
 
 A **resource** is the object of an **action**. **Scope** limits records. **Field access** limits values within each record. **Self** covers eligible personal records only. **Delegation** adds predefined authority to one assignment within its scope.
+
+## A3-Q04 · A3-Q05
+
+**Revocation** ends one grant. **Suspension** temporarily blocks all grants matching its target. **Effective access** is what remains after checking all sources and restrictions. **Self-assignment** grants a role to oneself. **Self-delegation** adds delegated authority to oneself and is prohibited. **Independent approval** requires another eligible actor. A **default permission matrix** describes each role before combining assignments. **Branch availability** controls local service independently of the shared product definition.

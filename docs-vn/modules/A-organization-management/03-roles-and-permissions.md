@@ -201,6 +201,141 @@ Hà · Mây Coffee
 
 **Enhance** · Mô phỏng thay đổi hàng loạt và quy tắc điều kiện phức tạp.
 
-## A3-Q04 — Cấp quyền, thu hồi và xử lý xung đột quyền · Đang thảo luận
+## A3-Q04 — Cấp quyền, thu hồi và xử lý xung đột quyền · **V1 + Enhance**
 
-Ai được gán vai trò, xử lý tự cấp quyền nhạy cảm thế nào và ưu tiên quy tắc nào khi đình chỉ, khôi phục?
+### A3-Q04.1 — Ai được gán vai trò nghiệp vụ cho người khác?
+
+**A.** Chỉ Organization Admin gán và thu hồi vai trò nghiệp vụ trong doanh nghiệp. Việc mời nhân viên theo BR-487 không cấp quyền quản lý vai trò.
+
+> **V1** · Chỉ Admin · **Enhance** · phân cấp gán vai trò
+
+### A3-Q04.2 — Organization Admin có được tự gán vai trò không?
+
+**C.** Vai trò thông thường cần xác thực lại và ghi nhật ký. Vai trò nhạy cảm cần quản trị viên khác đủ điều kiện duyệt. Chỉ quản trị viên duy nhất được dùng ngoại lệ với MFA, lý do, nhật ký và thông báo bảo mật. Cấm gỡ hoặc đình chỉ quản trị viên khác để lách duyệt. Không tự ủy quyền hoặc bỏ qua duyệt giao dịch.
+
+> **V1**
+
+### A3-Q04.3 — Nếu đã có cùng vai trò và phạm vi đang hiệu lực thì sao?
+
+**B.** Giữ lần gán và ủy quyền hiện tại, báo trùng và không tạo mới. Cho phép phạm vi khác có giao nhau kèm cảnh báo. Cấp lại vai trò đã thu hồi tạo lần gán mới và giữ lịch sử.
+
+> **V1**
+
+### A3-Q04.4 — Điều chuyển ảnh hưởng đến phạm vi thế nào?
+
+**C.** Kết thúc phân công cũ và kích hoạt phân công mới cùng thời điểm. Giữ lịch sử và thu hồi ủy quyền phụ thuộc lần gán cũ. Xét riêng ủy quyền mới. Kiêm nhiệm cần bổ sung phân công.
+
+> **V1**
+
+### A3-Q04.5 — Nếu vẫn còn quyền sau khi thu hồi thì sao?
+
+**B.** Thông báo lần gán đã kết thúc và quyền còn lại, chỉ nêu nguồn độc lập trong phạm vi người thao tác được xem. Không tự gỡ nguồn khác.
+
+> **V1** · Nguồn còn lại · **Enhance** · mô phỏng hàng loạt
+
+### A3-Q04.6 — Ưu tiên nào áp dụng khi đình chỉ khẩn cấp?
+
+**B.** Đình chỉ chặn mọi nguồn trong đúng phạm vi bị nhắm tới. Kiểm tra khóa tài khoản Platform, đình chỉ tư cách thành viên, đình chỉ phạm vi và đình chỉ lần gán trước khi xét quyền còn lại. Đình chỉ một lần gán chỉ chặn nguồn đó. Giữ phạm vi và doanh nghiệp không bị ảnh hưởng.
+
+> **V1**
+
+### A3-Q04.7 — Gỡ đình chỉ thế nào?
+
+**B.** Chỉ bỏ giới hạn tương ứng. Kiểm tra lại tư cách thành viên, quan hệ lao động, phân công, ủy quyền, thời hạn và các đình chỉ còn lại. Không khôi phục quyền đã thu hồi hoặc kết thúc. Ghi nhật ký cấp, sửa, thu hồi, đình chỉ và khôi phục.
+
+> **V1**
+
+### A3-Q04.8 — Người tạo có được duyệt giao dịch của mình không?
+
+**B.** Áp dụng quy tắc cố định từng nghiệp vụ. Khi cần duyệt độc lập, chặn tự duyệt dù kiêm nhiệm và cần người khác đủ quyền duyệt trước khi hoàn tất. Từng module chốt giao dịch áp dụng.
+
+> **V1** · Quy tắc cố định · **Enhance** · tùy chỉnh cấp duyệt
+
+```text
+Đang hiệu lực → Đình chỉ → Kiểm tra lại → Mở khi đủ điều kiện
+Đang hiệu lực → Thu hồi hoặc kết thúc → Cần lần gán mới
+```
+
+**Enhance** · Phân công thay thế, tự hết hạn quyền tạm thời, rà soát định kỳ và tùy chỉnh xung đột. Kiểm tra hiệu lực phân công hiện có vẫn thuộc V1.
+
+## A3-Q05 — Ma trận phân quyền mặc định · **V1 + Enhance**
+
+### A3-Q05.1 — Organization Admin được xem gì khi quản lý tài khoản?
+
+**A.** Hiển thị tên, mã nhân viên nếu có, đơn vị, trạng thái tài khoản và kích hoạt, vai trò, phạm vi và định danh đăng nhập đã che. Không tự mở hồ sơ HR chi tiết, địa chỉ cá nhân, CCCD đầy đủ, ngân hàng hoặc lương.
+
+> **V1**
+
+### A3-Q05.2 — Ai quản lý giờ hoạt động của từng chi nhánh?
+
+**B.** Branch Manager sửa giờ và tạm ngừng phục vụ tại chi nhánh. Brand Admin xem giờ và trạng thái vận hành trong phạm vi. Quản lý hồ sơ địa điểm là nghiệp vụ riêng theo BR-487.
+
+> **V1** · Giờ từng quán · **Enhance** · lịch hàng loạt
+
+### A3-Q05.3 — Branch Manager xem được gì về nhân viên?
+
+**B.** Hiển thị danh sách tại chi nhánh, mã nhân viên, chức danh và liên hệ công việc. Không dùng liên hệ cá nhân thay cho liên hệ công việc bị thiếu. Không mặc định sửa hồ sơ HR hoặc thay đổi lương.
+
+> **V1**
+
+### A3-Q05.4 — HR được xem liên hệ nào?
+
+**B.** Hiển thị đầy đủ liên hệ công việc, che liên hệ cá nhân. Không mặc định xem CCCD đầy đủ, ngân hàng hoặc lương. Nhập thông tin để gửi lời mời không cấp quyền đọc lại đầy đủ.
+
+> **V1** · Che liên hệ cá nhân · **Enhance** · xem đầy đủ theo mục đích
+
+### A3-Q05.5 — Ai xử lý món hết hàng tại một quán?
+
+**B.** Branch Manager được tạm dừng và mở bán lại tại quán, không sửa menu chung hoặc vượt trạng thái ngừng kinh doanh ở cấp cao hơn. Product Manager quản lý menu trong phạm vi.
+
+> **V1**
+
+### A3-Q05.6 — Product Manager xử lý món ngừng kinh doanh thế nào?
+
+**B.** Được tạo, sửa và lưu trữ sản phẩm trong phạm vi. Không xóa vĩnh viễn, xem giá vốn hoặc tự có quyền duyệt giá. Giá và công thức chốt tại module liên quan.
+
+> **V1** · Lưu trữ · **Enhance** · xóa nháp và quản lý phiên bản
+
+### A3-Q05.7 — Warehouse Manager có trực tiếp ghi nhận nhập xuất không?
+
+**B.** Được nhập, xuất và kiểm đếm tại kho được giao mà không phải gán thêm Inventory Staff. Duyệt chênh lệch vẫn là thao tác riêng.
+
+> **V1**
+
+### A3-Q05.8 — Inventory Staff được tra cứu gì?
+
+**B.** Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho.
+
+> **V1**
+
+### A3-Q05.9 — Accountant được xuất gì?
+
+**B.** Được xuất file đối soát thu, chi, công nợ và dữ liệu đối soát đúng phạm vi và trường được phép. Kiểm tra quyền xuất riêng với quyền xem. Loại hồ sơ nhân viên, CCCD, tài khoản đăng nhập và toàn bộ danh sách khách hàng. Bảng lương chưa chốt.
+
+> **V1**
+
+### A3-Q05.10 — Report Viewer có quyền gì?
+
+**A.** Chỉ lọc và xem tổng hợp được phép trên màn hình. Không mặc định xuất file hay xem chứng từ gốc. Quyền từ vai trò khác giữ phạm vi riêng.
+
+> **V1** · Tổng hợp trên màn hình · **Enhance** · mẫu xuất được duyệt
+
+### V1 · Quyền mặc định theo vai trò
+
+| Vai trò | Mặc định | Điều kiện bổ sung hoặc giới hạn |
+|---|---|---|
+| Organization Admin | Cơ cấu, chủ thể pháp lý, tài khoản, vai trò, bảo mật | Nghiệp vụ vận hành cần vai trò riêng |
+| Brand Admin | Quản lý thương hiệu được giao, xem giờ chi nhánh và sản phẩm | Tạo chi nhánh và quản lý địa điểm cần ủy quyền BR-487 |
+| Branch Manager | Giờ hoạt động, danh sách nhân viên, trạng thái bán tại quán, yêu cầu cấp hàng | Không gán vai trò hoặc tự có quyền kho |
+| HR | Hồ sơ nhân viên và phân công | Mời tài khoản cần ủy quyền |
+| Product Manager | Sản phẩm, biến thể và menu | Không xóa vĩnh viễn hoặc tự có quyền duyệt giá |
+| Warehouse Manager | Yêu cầu cấp hàng và vận hành kho | Duyệt là quyền riêng |
+| Inventory Staff | Số lượng, nhập xuất và kiểm đếm | Không xem giá vốn hoặc tự duyệt chênh lệch |
+| Accountant | Chứng từ tài chính, đối soát và xuất theo phạm vi | Không xuất toàn bộ dữ liệu cá nhân |
+| Report Viewer | Tổng hợp đã lọc | Không xuất hoặc xem chứng từ gốc |
+
+Tự phục vụ theo BR-479 vẫn độc lập. Áp dụng BR-481–BR-489 cho từng yêu cầu. **Enhance** · Mẫu vai trò và trường tùy chỉnh, so sánh quyền, xem trước và phân công hàng loạt.
+
+## A3-Q06 — Truy cập dữ liệu nhạy cảm và xác thực tăng cường · Đang thảo luận
+
+Thao tác nào cần xác minh lại? Chốt cách che dữ liệu, đổi ngữ cảnh và hết hạn mà không mở rộng quyền.

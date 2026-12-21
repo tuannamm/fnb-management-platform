@@ -1,6 +1,6 @@
 # Rà soát A.1 · Cấu trúc doanh nghiệp và quyền sở hữu
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Quyết định nghiệp vụ](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Lộ trình đọc](README.md)
 
@@ -37,7 +37,7 @@ B thêm Hà khi Hà đã làm ở A. Quy tắc tạo tài khoản qua quản tr�
 
 ### R03 · A.3/A.4 · Đình chỉ khẩn cấp (BR-234–BR-237, BR-239, BR-242)
 
-F01 và S01 cùng cho phép xem một báo cáo. Thu hồi riêng F01 vẫn còn S01. Đình chỉ khẩn cấp áp dụng cho F01 hay mọi đường truy cập báo cáo? Đề xuất ghi rõ đối tượng bị đình chỉ. Thử cả hai tình huống với tác vụ xuất theo lịch và phiên đang mở.
+BR-494–BR-495 phân biệt gỡ nguồn F01 và chặn mọi nguồn trong phạm vi đình chỉ. Kiểm tra lịch xuất và phiên hiện hành khi triển khai chia sẻ đối tác.
 
 ## 2. Cần chốt trước khi triển khai nghiệp vụ liên quan
 

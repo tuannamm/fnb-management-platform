@@ -44,7 +44,7 @@ These are questions for the next reviews. They do not change approved requiremen
 | Priority | Decision needed | Failure to prevent |
 |---|---|---|
 | Platform governance · BR-464–BR-468 | Ownership and handover are settled. Who verifies authority during exceptional recovery and what evidence is required? | Unauthorized takeover of the organization. |
-| A.3 · BR-334, BR-359–BR-360, BR-366 | Who can grant or approve each role? Which restriction prevails when grants overlap or emergency suspension is required? | Self-escalation or continued access through another role. |
+| A3-Q06 · BR-490–BR-495 | Grant and suspension rules are settled. Which assignments are sensitive under BR-491? | Unreviewed self-assignment. |
 | A.3 · BR-444, BR-449, BR-458 | Which HR and finance permissions are sensitive? When switching to stricter privileges, how is elapsed session time counted? | A long-lived staff session bypasses the stricter limit. |
 | Activation and recovery · BR-263, BR-322, BR-328, BR-451–BR-453 | Choose invitation lifetime, verification channel and accountable recovery process when phone and recovery codes are lost. | A reassigned number gives another person access. |
 | Data and audit · BR-309, BR-427, BR-463 | Define retention, audit readers and authorized decryption by purpose. | Logs expose protected data or are kept indefinitely. |

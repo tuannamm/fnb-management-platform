@@ -201,6 +201,141 @@ Hà · Mây Coffee
 
 **Enhance** · Bulk assignment simulation and complex conditional policies.
 
-## A3-Q04 — Role assignment, revocation and conflicts · Open
+## A3-Q04 — Role assignment, revocation and conflicts · **V1 + Enhance**
 
-Who grants roles, how should sensitive self-assignment work, and what takes precedence during suspension and restoration?
+### A3-Q04.1 — Who grants business roles to others?
+
+**A.** Only Organization Admin assigns or revokes business roles in the organization. Inviting staff under BR-487 does not grant role administration.
+
+> **V1** · Admin only · **Enhance** · delegated role management
+
+### A3-Q04.2 — May Organization Admin self-assign?
+
+**C.** Reauthenticate for ordinary roles and log the change. Sensitive roles require another eligible administrator’s approval. Only a sole administrator may use the exception with MFA, a reason, audit and a security notification. Removing or suspending peers to bypass review is prohibited. Neither self-delegation nor bypassing transaction approvals is permitted.
+
+> **V1**
+
+### A3-Q04.3 — What if the same active assignment already exists?
+
+**B.** Keep it and its delegations, report the duplicate and create no new assignment. Allow distinct overlapping scopes with a warning. Regranting a revoked role creates a new historical entry.
+
+> **V1**
+
+### A3-Q04.4 — How does a transfer affect scope?
+
+**C.** End the old assignment and activate the new one at the same effective time. Preserve history and revoke old dependent delegations. Review any new delegation separately. Concurrent work requires an additional assignment.
+
+> **V1**
+
+### A3-Q04.5 — What if rights remain after revocation?
+
+**B.** Show which assignment ended and which rights remain, identifying independent sources only within the operator’s visibility. Do not remove other grants automatically.
+
+> **V1** · Remaining grants · **Enhance** · bulk impact preview
+
+### A3-Q04.6 — What takes precedence in an emergency?
+
+**B.** A suspension blocks every grant within its target. Check platform account lock, organization membership suspension, scoped suspension and assignment suspension before remaining grants. Suspending one assignment only blocks that source. Preserve unaffected scopes and organizations.
+
+> **V1**
+
+### A3-Q04.7 — How is a suspension lifted?
+
+**B.** Remove only that restriction. Recheck membership, employment, assignments, delegations, validity and all remaining suspensions. Never revive revoked or ended grants. Audit grants, changes, revocations, suspensions and restoration.
+
+> **V1**
+
+### A3-Q04.8 — Can a creator approve their own transaction?
+
+**B.** Use fixed rules per workflow. Where independent review is required, block self-approval across roles and require another eligible approver before completion. Each module specifies the affected transactions.
+
+> **V1** · Fixed rules · **Enhance** · configurable approval chains
+
+```text
+Active → Suspended → Recheck → Active if eligible
+Active → Revoked or Ended → New assignment required
+```
+
+**Enhance** · Temporary substitutes, automated expiry of temporary grants, periodic reviews and customized conflicts. Existing assignment validity checks remain V1.
+
+## A3-Q05 — Default permission matrix · **V1 + Enhance**
+
+### A3-Q05.1 — Which employee details may Organization Admin see for account management?
+
+**A.** Show name, employee code if present, unit, account and activation status, roles, scopes and masked login identifiers. No automatic access to detailed HR, home address, full citizen ID, bank or salary data.
+
+> **V1**
+
+### A3-Q05.2 — Who manages individual branch hours?
+
+**B.** Branch Manager edits hours and can pause service locally. Brand Admin can view hours and operating status within scope. Managing location records is separate under BR-487.
+
+> **V1** · Local hours · **Enhance** · bulk schedules
+
+### A3-Q05.3 — What staff details does Branch Manager see?
+
+**B.** Show the local roster, employee codes, job titles and work contacts. Never substitute private contacts for missing work contacts. No HR record edits or payroll changes by default.
+
+> **V1**
+
+### A3-Q05.4 — Which contacts may HR see?
+
+**B.** Show full work contacts and mask private contacts. No default full citizen ID, bank or salary access. Entering invitation details grants no right to read them back in full.
+
+> **V1** · Masked private contacts · **Enhance** · purpose-specific full access
+
+### A3-Q05.5 — Who handles an unavailable item at one branch?
+
+**B.** Branch Manager may pause and resume local availability without changing the shared menu or overriding a higher-level discontinuation. Product Manager manages the menu within scope.
+
+> **V1**
+
+### A3-Q05.6 — What may Product Manager do with discontinued items?
+
+**B.** Create, edit and archive products within scope. No permanent deletion, cost visibility or automatic price approval. Resolve pricing and recipes in the relevant modules.
+
+> **V1** · Archive · **Enhance** · draft deletion and versioning
+
+### A3-Q05.7 — May Warehouse Manager record movements directly?
+
+**B.** Allow receipts, issues and counts at assigned warehouses without also assigning Inventory Staff. Discrepancy approval remains a separate action.
+
+> **V1**
+
+### A3-Q05.8 — What can Inventory Staff look up?
+
+**B.** Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access.
+
+> **V1**
+
+### A3-Q05.9 — What may Accountant export?
+
+**B.** Allow scoped reconciliation files for receipts, expenses, balances and reconciliation using permitted fields. Check export separately from viewing. Exclude employee profiles, citizen IDs, logins and full customer lists. Payroll is pending.
+
+> **V1**
+
+### A3-Q05.10 — What may Report Viewer do?
+
+**A.** Filter and view permitted aggregates on screen only. No default file export or access to source documents. Other role permissions retain their own scopes.
+
+> **V1** · On-screen totals · **Enhance** · approved export templates
+
+### V1 · Default access by role
+
+| Role | Default | Additional condition or exclusion |
+|---|---|---|
+| Organization Admin | Structure, legal entities, accounts, roles, security | Separate business roles for operations |
+| Brand Admin | Manage assigned brands, view branch hours and products | Branch creation and location management need BR-487 delegation |
+| Branch Manager | Local hours, roster, item availability, supply requests | No role assignment or warehouse access by inference |
+| HR | Staff records and assignments | Invitations require delegation |
+| Product Manager | Products, variants and menus | No permanent deletion or automatic price approval |
+| Warehouse Manager | Supply requests and stock operations | Approval is separate |
+| Inventory Staff | Quantities, movements and counts | No costs or self-approval of discrepancies |
+| Accountant | Financial entries, reconciliation and scoped exports | No blanket personal data export |
+| Report Viewer | Filtered aggregates | No export or source documents |
+
+Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every request. **Enhance** · Custom role and field templates, permission comparison, previews and bulk assignment.
+
+## A3-Q06 — Sensitive data access and step-up authentication · Open
+
+Which actions require fresh verification? Define masking, context changes and expiry without widening access.

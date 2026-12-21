@@ -1,6 +1,6 @@
 # A.1 review · Business structure and ownership
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q05 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Decision record](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Reading map](README.md)
 
@@ -37,7 +37,7 @@ Resolved in BR-464–BR-468. Ordinary handover requires an active successor. Eme
 
 ### R03 · A.3/A.4 · Emergency suspension (BR-234–BR-237, BR-239, BR-242)
 
-F01 and S01 both permit the same report. Revoking F01 alone leaves S01 intact. Does an emergency suspension target F01 or every route to the report? Proposal: make the target explicit. Test both cases with a scheduled export and an active session.
+BR-494–BR-495 distinguish revoking F01 from blocking all sources in a suspended scope. Test scheduled exports and active sessions when partner sharing is implemented.
 
 ## 2. Resolve before the relevant workflow is implemented
 

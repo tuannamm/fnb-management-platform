@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -148,3 +148,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A3-Q03 — Cấu trúc quyền và phạm vi dữ liệu
 
 **Tài nguyên** là đối tượng của **hành động**. **Phạm vi** giới hạn bản ghi. **Quyền xem trường** giới hạn giá trị trong từng bản ghi. **Self** chỉ bao gồm dữ liệu của chính mình đủ điều kiện. **Ủy quyền** bổ sung thẩm quyền có sẵn cho đúng lần gán và phạm vi đó.
+
+## A3-Q04 · A3-Q05
+
+**Thu hồi** kết thúc một nguồn quyền. **Đình chỉ** tạm chặn mọi nguồn đúng đối tượng bị đình chỉ. **Quyền thực tế** là phần còn lại sau khi xét nguồn và giới hạn. **Tự gán** là nhận vai trò cho chính mình. **Tự ủy quyền** là tự thêm thẩm quyền được ủy quyền và bị cấm. **Duyệt độc lập** cần người khác đủ điều kiện. **Ma trận mặc định** mô tả từng vai trò trước khi kết hợp phân công. **Trạng thái phục vụ tại chi nhánh** điều khiển bán tại quán độc lập với định nghĩa sản phẩm chung.

@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại A3-Q04 — Cấp quyền, thu hồi và xử lý xung đột quyền.** [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A3-Q06 — Truy cập dữ liệu nhạy cảm và xác thực tăng cường.** [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -63,7 +63,9 @@ mindmap
   - A3-Q01 Mô hình vai trò và phân quyền · đã chốt (BR-464–BR-472) · **V1 + Enhance**
   - A3-Q02 Danh sách vai trò mặc định · đã chốt (BR-473–BR-480) · **V1 + Enhance**
   - A3-Q03 Cấu trúc quyền và phạm vi dữ liệu · đã chốt (BR-481–BR-489) · **V1 + Enhance**
-  - A3-Q04 Cấp quyền, thu hồi và xử lý xung đột quyền · đang thảo luận
+  - A3-Q04 Cấp quyền, thu hồi và xử lý xung đột quyền · đã chốt (BR-490–BR-497) · **V1 + Enhance**
+  - A3-Q05 Ma trận phân quyền mặc định · đã chốt (BR-498–BR-507) · **V1 + Enhance**
+  - A3-Q06 Truy cập dữ liệu nhạy cảm và xác thực tăng cường · đang thảo luận
 - A.4 Quyền sở hữu và chia sẻ dữ liệu
 - A.5 Cấu hình và kế thừa
 - A.6 Mô hình vận hành chi nhánh

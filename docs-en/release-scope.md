@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A3-Q03. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A3-Q05. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -40,7 +40,9 @@ Read the priority under each decision in [A.1](modules/A-organization-management
 | A3-Q01 · Role and permission model | 5 | 0 | 4 | 0 |
 | A3-Q02 · Default role catalog | 3 | 0 | 5 | 0 |
 | A3-Q03 · Permissions and data scope | 5 | 0 | 4 | 0 |
-| Total | 156 | 237 | 85 | 11 |
+| A3-Q04 · Role assignment, revocation and conflicts | 5 | 0 | 3 | 0 |
+| A3-Q05 · Default permission matrix | 6 | 0 | 4 | 0 |
+| Total | 167 | 237 | 92 | 11 |
 
 ## Removed decisions
 
@@ -76,3 +78,5 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | A3-Q01 | — | BR-466, BR-469–BR-471 |
 | A3-Q02 | — | BR-474–BR-478 |
 | A3-Q03 | — | BR-483–BR-484, BR-486–BR-487 |
+| A3-Q04 | — | BR-490, BR-494, BR-497 |
+| A3-Q05 | — | BR-499, BR-501, BR-503, BR-507 |

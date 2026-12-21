@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2956,8 +2956,106 @@ Kiểm tra quyền chuyển tại nơi đi và quyền nhận tại nơi đến 
 
 Nghiệm thu đề xuất — Nhận 9 trong 10 kg thì ghi thiếu 1 kg, không tự sửa phiếu xuất nguồn hoặc duyệt chênh lệch.
 
+### BR-490 · A3-Q04.1
+Chỉ Organization Admin gán và thu hồi vai trò nghiệp vụ trong doanh nghiệp. Việc mời nhân viên theo BR-487 không cấp quyền quản lý vai trò.
+
+> **V1** · Chỉ Admin · **Enhance** · phân cấp gán vai trò
+
+### BR-491 · A3-Q04.2
+Vai trò thông thường cần xác thực lại và ghi nhật ký. Vai trò nhạy cảm cần quản trị viên khác đủ điều kiện duyệt. Chỉ quản trị viên duy nhất được dùng ngoại lệ với MFA, lý do, nhật ký và thông báo bảo mật. Cấm gỡ hoặc đình chỉ quản trị viên khác để lách duyệt. Không tự ủy quyền hoặc bỏ qua duyệt giao dịch.
+
+> **V1**
+
+Nghiệm thu đề xuất — Admin duy nhất tự gán Accountant vẫn không thể bỏ qua quy tắc duyệt độc lập.
+
+### BR-492 · A3-Q04.3
+Giữ lần gán và ủy quyền hiện tại, báo trùng và không tạo mới. Cho phép phạm vi khác có giao nhau kèm cảnh báo. Cấp lại vai trò đã thu hồi tạo lần gán mới và giữ lịch sử.
+
+> **V1**
+
+### BR-493 · A3-Q04.4
+Kết thúc phân công cũ và kích hoạt phân công mới cùng thời điểm. Giữ lịch sử và thu hồi ủy quyền phụ thuộc lần gán cũ. Xét riêng ủy quyền mới. Kiêm nhiệm cần bổ sung phân công.
+
+> **V1**
+
+### BR-494 · A3-Q04.5
+Thông báo lần gán đã kết thúc và quyền còn lại, chỉ nêu nguồn độc lập trong phạm vi người thao tác được xem. Không tự gỡ nguồn khác.
+
+> **V1** · Nguồn còn lại · **Enhance** · mô phỏng hàng loạt
+
+### BR-495 · A3-Q04.6
+Đình chỉ chặn mọi nguồn trong đúng phạm vi bị nhắm tới. Kiểm tra khóa tài khoản Platform, đình chỉ tư cách thành viên, đình chỉ phạm vi và đình chỉ lần gán trước khi xét quyền còn lại. Đình chỉ một lần gán chỉ chặn nguồn đó. Giữ phạm vi và doanh nghiệp không bị ảnh hưởng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan bị đình chỉ tại CN01 thì cả quyền trực tiếp và quyền qua Brand A đều bị chặn ở CN01. CN02 vẫn dùng được.
+
+### BR-496 · A3-Q04.7
+Chỉ bỏ giới hạn tương ứng. Kiểm tra lại tư cách thành viên, quan hệ lao động, phân công, ủy quyền, thời hạn và các đình chỉ còn lại. Không khôi phục quyền đã thu hồi hoặc kết thúc. Ghi nhật ký cấp, sửa, thu hồi, đình chỉ và khôi phục.
+
+> **V1**
+
+### BR-497 · A3-Q04.8
+Áp dụng quy tắc cố định từng nghiệp vụ. Khi cần duyệt độc lập, chặn tự duyệt dù kiêm nhiệm và cần người khác đủ quyền duyệt trước khi hoàn tất. Từng module chốt giao dịch áp dụng.
+
+> **V1** · Quy tắc cố định · **Enhance** · tùy chỉnh cấp duyệt
+
+### BR-498 · A3-Q05.1
+Hiển thị tên, mã nhân viên nếu có, đơn vị, trạng thái tài khoản và kích hoạt, vai trò, phạm vi và định danh đăng nhập đã che. Không tự mở hồ sơ HR chi tiết, địa chỉ cá nhân, CCCD đầy đủ, ngân hàng hoặc lương.
+
+> **V1**
+
+### BR-499 · A3-Q05.2
+Branch Manager sửa giờ và tạm ngừng phục vụ tại chi nhánh. Brand Admin xem giờ và trạng thái vận hành trong phạm vi. Quản lý hồ sơ địa điểm là nghiệp vụ riêng theo BR-487.
+
+> **V1** · Giờ từng quán · **Enhance** · lịch hàng loạt
+
+### BR-500 · A3-Q05.3
+Hiển thị danh sách tại chi nhánh, mã nhân viên, chức danh và liên hệ công việc. Không dùng liên hệ cá nhân thay cho liên hệ công việc bị thiếu. Không mặc định sửa hồ sơ HR hoặc thay đổi lương.
+
+> **V1**
+
+### BR-501 · A3-Q05.4
+Hiển thị đầy đủ liên hệ công việc, che liên hệ cá nhân. Không mặc định xem CCCD đầy đủ, ngân hàng hoặc lương. Nhập thông tin để gửi lời mời không cấp quyền đọc lại đầy đủ.
+
+> **V1** · Che liên hệ cá nhân · **Enhance** · xem đầy đủ theo mục đích
+
+### BR-502 · A3-Q05.5
+Branch Manager được tạm dừng và mở bán lại tại quán, không sửa menu chung hoặc vượt trạng thái ngừng kinh doanh ở cấp cao hơn. Product Manager quản lý menu trong phạm vi.
+
+> **V1**
+
+Nghiệm thu đề xuất — Dừng bán cà phê sữa ở CN01 không ảnh hưởng CN02.
+
+### BR-503 · A3-Q05.6
+Được tạo, sửa và lưu trữ sản phẩm trong phạm vi. Không xóa vĩnh viễn, xem giá vốn hoặc tự có quyền duyệt giá. Giá và công thức chốt tại module liên quan.
+
+> **V1** · Lưu trữ · **Enhance** · xóa nháp và quản lý phiên bản
+
+### BR-504 · A3-Q05.7
+Được nhập, xuất và kiểm đếm tại kho được giao mà không phải gán thêm Inventory Staff. Duyệt chênh lệch vẫn là thao tác riêng.
+
+> **V1**
+
+### BR-505 · A3-Q05.8
+Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho.
+
+> **V1**
+
+### BR-506 · A3-Q05.9
+Được xuất file đối soát thu, chi, công nợ và dữ liệu đối soát đúng phạm vi và trường được phép. Kiểm tra quyền xuất riêng với quyền xem. Loại hồ sơ nhân viên, CCCD, tài khoản đăng nhập và toàn bộ danh sách khách hàng. Bảng lương chưa chốt.
+
+> **V1**
+
+### BR-507 · A3-Q05.10
+Chỉ lọc và xem tổng hợp được phép trên màn hình. Không mặc định xuất file hay xem chứng từ gốc. Quyền từ vai trò khác giữ phạm vi riêng.
+
+> **V1** · Tổng hợp trên màn hình · **Enhance** · mẫu xuất được duyệt
+
+Nghiệm thu đề xuất — Hà được xuất đối soát CN01 với vai trò Accountant. Report Viewer tại Brand A không mở rộng quyền xuất sang CN02.
+
 ## 4. Vấn đề còn mở và rủi ro
-- [Rà soát A.2](A2-review.md) · Còn mở thứ tự ưu tiên khi đình chỉ khẩn cấp và quy tắc quyền nhạy cảm. Đặc tả quy trình xác minh BR-468 tại quản trị nền tảng.
+- [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
@@ -2965,5 +3063,5 @@ Nghiệm thu đề xuất — Nhận 9 trong 10 kg thì ghi thiếu 1 kg, không
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Còn mở cấp vai trò, tự cấp quyền nhạy cảm, xử lý xung đột tại A3-Q04 và ghi nhận sở hữu.
+- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Chưa chốt điều kiện xác thực tăng cường A3-Q06, phân loại vai trò nhạy cảm, ghi nhận sở hữu và quy tắc duyệt từng module.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

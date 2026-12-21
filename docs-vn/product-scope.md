@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -89,6 +89,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A3-Q01](modules/A-organization-management/03-roles-and-permissions.md) (BR-464–BR-472) · **V1** · Vai trò hệ thống theo phạm vi, tách sở hữu, bàn giao quản trị và kiểm tra quyền ứng dụng. **Enhance** · Vai trò tự tạo, duyệt hai người, gợi ý và xem trước quyền.
 - [A3-Q02](modules/A-organization-management/03-roles-and-permissions.md) (BR-473–BR-480) · **V1** · Chín vai trò doanh nghiệp có sẵn, ủy quyền theo phạm vi và tự phục vụ cá nhân giới hạn. Chỉ gán vai trò dùng được. **Enhance** · Vai trò chuyên biệt.
 - [A3-Q03](modules/A-organization-management/03-roles-and-permissions.md) (BR-481–BR-489) · **V1** · Tài nguyên, hành động, phạm vi, trường bảo vệ, ủy quyền, tổng hợp đúng phạm vi và điều chuyển. **Enhance** · Quy tắc tùy chỉnh và ủy quyền tạm thời.
+- [A3-Q04](modules/A-organization-management/03-roles-and-permissions.md) · [A3-Q05](modules/A-organization-management/03-roles-and-permissions.md) (BR-490–BR-507) · **V1** · Kiểm soát cấp quyền, đình chỉ theo phạm vi và ma trận chín vai trò. **Enhance** · Xem trước hàng loạt, tùy chỉnh duyệt và mẫu xuất.
 
 ### M05. Nhật ký và kiểm soát
 
