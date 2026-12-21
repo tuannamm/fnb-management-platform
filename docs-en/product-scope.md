@@ -1,14 +1,16 @@
 # F&B PRO product scope
 
-Version 0.1 is a discussion draft. PRO covers all proposed capabilities. Package assignment follows feature completion. No package limits apply here to features, branches, staff or orders.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
 
-## 8 user interfaces
+This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
+
+## 7 candidate interfaces
 
 These interfaces reflect user journeys and may be combined during implementation.
 
 - APP-01 Platform Admin serves platform operators.
 - APP-02 Management Portal serves owners, managers and accountants.
-- APP-03 POS serves cashiers and sales staff.
+- APP-03 · Removed (POS).
 - APP-04 Staff App serves floor staff.
 - APP-05 Kitchen Display System serves kitchens and drink stations.
 - APP-06 Customer Web/App serves guests.
@@ -44,7 +46,7 @@ A café can combine counter service, table service, online orders and sales of f
 
 - [A1-Q04](modules/A-organization-management/01-business-structure.md) An organization may own any number of independent brands. Each branch requires a brand. A draft brand may have no branches. Exactly one organization owns each brand. Other organizations may use it only within the scope and term of a franchise grant.
 - Only Organization Admin can create brands after setup. Initial provisioning by Platform Admin follows A1-Q02.3. Support creation from scratch, copying, templates and data import. Brand Admin manages one or more assigned brands within the organization. Within one organization, brand data is separate by default. Sharing is configurable by data type.
-- Each brand can configure POS, management, staff, website and customer interfaces separately. Support version history, preview, scheduled activation and restoration of previous names and identities. Only a draft with no business data may be permanently deleted. All other brands may only be archived.
+- Brand identity, separate interface settings, history, preview and restoration. Only empty drafts can be deleted. Archive other brands.
 
 - Name, logo, slogan, colors, visual identity, contacts and social links.
 - Brand policies, shared menus, operating defaults and shared membership rules.
@@ -64,7 +66,7 @@ A café can combine counter service, table service, online orders and sales of f
 
 - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Password policy, organization PINs, MFA, step-up, recovery and audit. (BR-428–BR-455)
 
-- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Central sign-in, controlled SSO, scoped app access, POS operator switches, restricted modes, offline authorization and audit. (BR-378–BR-426)
+- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Central login, app access and audit. See individual notes for enhancements and removals (BR-378–BR-426).
 
 - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Membership, approved join requests, assignments, grant sources, suspension, exit and return. (BR-342–BR-377)
 
@@ -112,10 +114,7 @@ Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 
 
 ## C. Sales and service
 
-### M11. Point of sale
-
-- Search and select items, scan codes, create orders, customize items, add item or order notes and adjust quantities.
-- Save drafts, open concurrent orders, apply promotions, attach customers, send to kitchen, take payments, print receipts and support defined offline sales.
+### M11. Removed (POS)
 
 ### M12. Areas and tables
 
@@ -293,7 +292,7 @@ Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
 ### M40. White-label management
 
 - Logo, favicon, colors, typography, themes, template library, layouts, banners, domains and branded email.
-- Notification, receipt and QR templates, POS and admin interfaces and mobile branding. Preview, publish and restore configuration versions.
+- Notification, receipt and QR templates, admin interfaces and mobile branding. Preview, publish and restore versions.
 
 ## I. Workforce and chain management
 
@@ -348,11 +347,11 @@ The candidates below require verification of APIs, partner terms and access perm
 - Food delivery via GrabFood, ShopeeFood and beFood and courier services via Ahamove and GrabExpress.
 - E-invoices via MISA, Viettel and VNPT and accounting via MISA and FAST.
 - Marketing via Zalo OA, SMS and email and maps via Google Maps and Goong.
-- Printers, scales, scanners, POS devices, public APIs and webhooks.
+- Printers, scales, scanners, public APIs and webhooks.
 
 ### M49. Devices and synchronization
 
-- Register and monitor devices. Manage POS terminals, printers, kitchen and customer displays and local networking.
+- Register and monitor devices, printers, kitchen and customer displays and local networking.
 - Local storage, synchronization on reconnection, conflict resolution, order and transaction deduplication, queues and sync error alerts.
 
 ### M50. Platform administration
@@ -365,7 +364,7 @@ The candidates below require verification of APIs, partner terms and access perm
 
 - Isolate tenant data and support multiple brands per organization and multiple branches per brand.
 - Concurrent devices, multiple languages, white-label branding and configurable workflows by operating model.
-- Live synchronization, essential offline operations, responsive desktop, tablet and mobile interfaces and accessibility.
+- Online operation, live updates, responsive desktop, tablet and mobile interfaces and accessibility.
 - Audit changes and transactions, import and export data, protect accounts, data and transactions and support backup and recovery.
 
 ### Configuration inheritance

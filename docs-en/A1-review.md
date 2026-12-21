@@ -1,5 +1,7 @@
 # A.1 review · Business structure and ownership
 
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+
 [Decision record](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Reading map](README.md)
 
 All 12 topics have decisions. The 243 identifiers reconcile. No confirmed rule needs to be reversed on the evidence reviewed. The open cases below are proposals for discussion, not additional requirements.

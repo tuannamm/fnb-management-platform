@@ -1,5 +1,7 @@
 # Business analysis
 
+> [Current scope](../../release-scope.md) · Historical reference. POS and offline operations have been removed. A2-Q07 remains open.
+
 [BRD](../../BRD.md) · [Decisions](../A1-Q01-Q05.md)
 
 Vietnamese source material for human reference. The BRD records the current requirements.

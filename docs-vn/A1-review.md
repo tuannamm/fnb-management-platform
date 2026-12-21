@@ -1,5 +1,7 @@
 # Rà soát A.1 · Cấu trúc doanh nghiệp và quyền sở hữu
 
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+
 [Quyết định nghiệp vụ](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Lộ trình đọc](README.md)
 
 Cả 12 chủ đề đã có quyết định. Đã đối chiếu 243 mã yêu cầu. Chưa thấy căn cứ phải đảo ngược quyết định đã chốt. Các tình huống mở dưới đây là đề xuất thảo luận, chưa phải yêu cầu bổ sung.

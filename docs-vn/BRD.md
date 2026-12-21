@@ -1,11 +1,14 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
+
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
 ## 1. Nhu cầu kinh doanh
 Quán độc lập, chuỗi và đơn vị nhượng quyền cần quản lý nhiều thương hiệu trên cùng nền tảng. Một người có thể quản lý quán này và làm việc cho quán khác. Quyền truy cập phải phù hợp với doanh nghiệp đang thao tác. Doanh nghiệp cần tự tạo tài khoản nhân viên mà không phải nhờ đội vận hành nền tảng.
 
 ## 2. Phạm vi và các bên liên quan
-[Phạm vi PRO](product-scope.md) đề xuất 8 giao diện và [50 module](modules/README.md). Chỉ các quyết định ở mục 3 đã được xác nhận trong BRD này. Giá và phân gói sẽ được xem xét sau.
+[Danh mục](product-scope.md) gồm bảy giao diện dự kiến và [49 module](modules/README.md). Chưa phân chia gói hoặc định giá.
 - A–B. Quản trị viên nền tảng và doanh nghiệp thiết lập tổ chức, quyền truy cập, sản phẩm và thực đơn.
 - C–E. Khách, phục vụ, thu ngân, bếp và kế toán theo dõi đơn từ lúc gọi món đến chế biến, thanh toán và đối soát.
 - F. Bộ phận mua hàng, kho và sản xuất theo dõi nguồn cung, công thức, tồn kho và hao hụt.
@@ -18,1805 +21,2697 @@ Các tình huống minh họa kết quả mong đợi. Chưa có kiểm thử tr
 ### BR-01 · A1-Q01.1
 Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp độc lập. Kiểm tra Nam dùng cùng tài khoản cho Mây Coffee và Bếp Nhà mà không cần tài khoản thứ hai.
 
+> **V1**
+
 ### BR-02 · A1-Q01.2
 Người dùng nghiệp vụ không được tự đăng ký. Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp quản lý việc bổ sung quản trị viên. Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi cho phép. (A2-Q03.1–2)
+
+> **V1**
 Kiểm tra Platform Admin tạo được quản trị viên Mây Coffee nhưng không thể trực tiếp tạo thu ngân. Quản trị viên này tạo được thu ngân tại Mây Coffee và không thể tạo tại Bếp Nhà nếu chưa được cấp quyền riêng.
 
 ### BR-03 · A1-Q01.3
 Vai trò độc lập theo doanh nghiệp. Kiểm tra Nam là chủ Mây Coffee và thu ngân tại Lá Tea chỉ có quyền thu ngân khi làm việc tại Lá Tea.
 
+> **V1**
+
 ### BR-04 · A1-Q02.1
 Tenant và Organization tương ứng một-một. Kiểm tra doanh nghiệp độc lập thứ hai có Tenant riêng dù cùng quản trị viên.
+
+> **V1**
 
 ### BR-05 · A1-Q02.2
 Hỗ trợ cá nhân, hộ kinh doanh, công ty và các tổ chức kinh doanh khác. Kiểm tra khi tạo Organization cho hộ kinh doanh, hệ thống không bắt buộc chọn loại hình công ty.
 
+> **V1**
+
 ### BR-06 · A1-Q02.3
 Platform Admin chọn tạo Organization trống hoặc thiết lập sẵn thương hiệu và chi nhánh đầu tiên. Kiểm tra cách thứ nhất không tạo thương hiệu hay chi nhánh, cách thứ hai tạo một thương hiệu có một chi nhánh.
+
+> **V1**
 
 ### BR-07 · A1-Q02.4
 Chia sẻ giữa các doanh nghiệp cần cấp quyền rõ ràng. Kiểm tra nhân viên Mây Coffee không thể xem doanh thu Bếp Nhà chỉ vì hai quán có chung chủ.
 
+> **V1**
+
 ### BR-08 · A1-Q03.1
 Một doanh nghiệp có thể quản lý nhiều chủ thể kinh doanh. Mỗi chi nhánh có tối đa một chủ thể chính tại một thời điểm.
+
+> **V1** · Một chủ thể khi cần · **Enhance** · nhiều chủ thể
 
 Nghiệm thu đề xuất — Hai chi nhánh có thể dùng hai chủ thể khác nhau. Từ chối hai liên kết chính có thời gian hiệu lực chồng lấn tại cùng một chi nhánh.
 
 ### BR-09 · A1-Q03.2
 Có thể bỏ qua khi khởi tạo. Chỉ yêu cầu bổ sung thông tin còn thiếu khi thực hiện nghiệp vụ cần thông tin đó.
 
+> **V1**
+
 Nghiệm thu đề xuất — Tạo doanh nghiệp trống. Kiểm tra nghiệp vụ cần chủ thể yêu cầu bổ sung thông tin trước khi hoàn tất.
 
 ### BR-10 · A1-Q03.3
 Chỉ Organization Admin của doanh nghiệp tương ứng được tạo và quản lý hồ sơ chủ thể. Riêng vai trò Platform Admin, Owner hoặc quyền xem báo cáo không cấp quyền này.
+
+> **V1**
 
 Nghiệm thu đề xuất — Kiểm tra quản trị viên doanh nghiệp sửa được hồ sơ và người chỉ có quyền xem báo cáo không sửa được.
 
 ### BR-11 · A1-Q03.4
 Doanh nghiệp đặt mặc định. Thương hiệu có thể đặt ngoại lệ. Cấu hình riêng của chi nhánh được ghi đè theo quyền và có ưu tiên cao nhất. Chọn chủ thể đã có khác với sửa hồ sơ chủ thể.
 
+> **V1** · Dùng mặc định doanh nghiệp · **Enhance** · ghi đè theo thương hiệu và chi nhánh
+
 Nghiệm thu đề xuất — Nếu doanh nghiệp chọn A, thương hiệu chọn B và chi nhánh chọn C, kết quả là C. Bỏ cấu hình C thì dùng B. Bỏ cả hai ngoại lệ thì dùng A.
 
 ### BR-12 · A1-Q03.5
 Được thay đổi khi có phê duyệt, hỗ trợ hẹn thời điểm hiệu lực và giữ nguyên chủ thể trên giao dịch, hóa đơn lịch sử.
+
+> **V1** · Giữ lịch sử và chặn đổi chưa duyệt · **Enhance** · hẹn lịch thay đổi
 
 Nghiệm thu đề xuất — Với thay đổi đã duyệt có hiệu lực ngày 01/07, giao dịch ngày 30/06 vẫn thuộc chủ thể cũ và giao dịch mới từ 01/07 thuộc chủ thể mới. Thay đổi chưa duyệt không được có hiệu lực.
 
 ### BR-13 · A1-Q03.6
 Hỗ trợ cả phân quyền và báo cáo theo chủ thể. Báo cáo chỉ hiển thị dữ liệu trong phạm vi người xem được cấp quyền.
 
+> **V1** · Giới hạn quyền và báo cáo · **Enhance** · báo cáo nhiều chủ thể
+
 Nghiệm thu đề xuất — Người chỉ được xem A thấy doanh thu A và không xem được doanh thu B qua số tổng hợp hoặc chi tiết.
 
 ### BR-14 · A1-Q03.7
 Quản lý tài liệu, thời hạn hiệu lực, lịch sử phiên bản và cảnh báo hết hạn theo từng chủ thể.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Thay giấy phép, kiểm tra vẫn tra cứu được phiên bản cũ và có cảnh báo hết hạn cho phiên bản hiện hành.
 
 ### BR-15 · A1-Q04.1
 Một doanh nghiệp có thể sở hữu nhiều thương hiệu, không giới hạn số lượng ở cấp nghiệp vụ.
 
+> **V1**
+
 Nghiệm thu đề xuất — Tạo thương hiệu thứ hai trong cùng doanh nghiệp.
 
 ### BR-16 · A1-Q04.2
 Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền. (A1-Q09.1)
+
+> **V1** · Một doanh nghiệp sở hữu · **Enhance** · nhượng quyền
 
 Nghiệm thu đề xuất — Cho B dùng M01 theo F01 tại CN03. Từ chối sử dụng ngoài F01 dù hai bên có chung chủ sở hữu.
 
 ### BR-17 · A1-Q04.3
 Các thương hiệu độc lập, ngang cấp. Không tổ chức theo thương hiệu mẹ, thương hiệu con hay nhóm thương hiệu.
 
+> **V1**
+
 Nghiệm thu đề xuất — Tạo thương hiệu không yêu cầu chọn thương hiệu mẹ hoặc nhóm.
 
 ### BR-18 · A1-Q04.4
 Mọi chi nhánh đều phải thuộc một thương hiệu, kể cả khi doanh nghiệp chỉ có một quán.
+
+> **V1**
 
 Nghiệm thu đề xuất — Từ chối tạo chi nhánh chỉ gắn với doanh nghiệp.
 
 ### BR-19 · A1-Q04.5
 Sau khởi tạo, chỉ Organization Admin được tạo thương hiệu. Platform Admin có thể thiết lập thương hiệu đầu tiên khi khởi tạo theo A1-Q02.3.
 
+> **V1**
+
 Nghiệm thu đề xuất — Sau khởi tạo, cho phép Organization Admin thêm thương hiệu và từ chối người chỉ có vai trò Brand Admin.
 
 ### BR-20 · A1-Q04.6
 Có. Brand Admin quản lý một hoặc nhiều thương hiệu được phân công trong doanh nghiệp.
+
+> **V1**
 
 Nghiệm thu đề xuất — Phân công A và B. Kiểm tra việc phân công này không cấp quyền quản lý C.
 
 ### BR-21 · A1-Q04.7
 Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
 
+> **V1** · Tách dữ liệu thương hiệu · **Enhance** · cấu hình chia sẻ
+
 Nghiệm thu đề xuất — Chia sẻ thực đơn không tự động chia sẻ hồ sơ khách hàng.
 
 ### BR-22 · A1-Q04.8
 Hỗ trợ tạo mới, sao chép, dùng mẫu và nhập dữ liệu.
 
+> **V1** · Tạo thủ công · **Enhance** · sao chép, mẫu và nhập dữ liệu
+
 Nghiệm thu đề xuất — Kiểm tra quản trị viên có quyền có thể bắt đầu cả bốn quy trình.
 
 ### BR-23 · A1-Q04.9
-Mỗi thương hiệu được tùy biến riêng từng giao diện POS, quản trị, nhân viên, website và ứng dụng khách hàng.
+Mỗi thương hiệu có thể cấu hình riêng giao diện quản trị, nhân viên, website và khách hàng.
 
-Nghiệm thu đề xuất — Thay đổi giao diện website độc lập với giao diện POS.
+> **V1** · Tên và logo thương hiệu · **Enhance** · giao diện riêng cho từng ứng dụng
 
 ### BR-24 · A1-Q04.10
 Cho phép đổi tên và nhận diện, lưu phiên bản, xem trước, hẹn lịch áp dụng và khôi phục phiên bản cũ.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Xem trước nhận diện mới, hẹn giờ áp dụng rồi khôi phục phiên bản cũ sau khi xuất bản.
 
 ### BR-25 · A1-Q04.11
 Có. Thương hiệu có thể tồn tại ở trạng thái nháp khi chưa có chi nhánh. Lý do là thương hiệu có thể kinh doanh online trước khi mở cửa hàng vật lý.
 
+> **V1**
+
 Nghiệm thu đề xuất — Lưu bản nháp chưa có chi nhánh. Xem BR-29 và BR-30 khi kích hoạt bán online.
 
 ### BR-26 · A1-Q04.12
 Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.
+
+> **V1**
 
 Nghiệm thu đề xuất — Cho phép xóa bản nháp trống. Chặn xóa bản nháp đã có dữ liệu nghiệp vụ và thương hiệu đang hoạt động kể cả khi chưa có doanh số.
 
 ### BR-27 · A1-Q05.1
 Một thương hiệu có thể có nhiều chi nhánh, không giới hạn ở cấp nghiệp vụ.
 
+> **V1**
+
 Nghiệm thu đề xuất — Thêm chi nhánh thứ hai.
 
 ### BR-28 · A1-Q05.2
 Mỗi chi nhánh thuộc đúng một thương hiệu tại một thời điểm.
+
+> **V1**
 
 Nghiệm thu đề xuất — Chặn liên kết đồng thời.
 
 ### BR-29 · A1-Q05.3
 Hỗ trợ chi nhánh vật lý và trực tuyến, mỗi giao dịch bán thuộc một chi nhánh.
 
+> **V1** · Gắn giao dịch với chi nhánh thực · **Enhance** · chi nhánh ảo
+
 Nghiệm thu đề xuất — Nhận đơn qua chi nhánh trực tuyến khi chưa có cửa hàng.
 
 ### BR-30 · A1-Q05.4
 Cho chọn tự tạo hoặc thiết lập thủ công chi nhánh trực tuyến khi kích hoạt.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Thử cả hai cách từ thương hiệu chưa có chi nhánh.
 
 ### BR-31 · A1-Q05.5
 Cho phép bật tắt độc lập nhiều hình thức phục vụ.
 
+> **V1** · Tại chỗ và mang đi · **Enhance** · hình thức khác
+
 Nghiệm thu đề xuất — Tắt giao hàng và giữ phục vụ tại bàn.
 
 ### BR-32 · A1-Q05.6
 Hỗ trợ nhiều kênh với cấu hình và trạng thái riêng.
 
-Nghiệm thu đề xuất — Tạm ngưng website trong khi POS vẫn nhận đơn.
+> **Enhance**
 
 ### BR-33 · A1-Q05.7
 Cho phép một chi nhánh thuộc nhiều nhóm tùy chọn.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Gỡ nhóm Kiosk nhưng giữ nhóm Miền Nam.
 
 ### BR-34 · A1-Q05.8
 Organization Admin và Brand Admin được cấp quyền.
 
+> **V1**
+
 Nghiệm thu đề xuất — Chặn Brand Admin chưa có quyền.
 
 ### BR-35 · A1-Q05.9
 Quản lý nhiều chi nhánh được giao thuộc nhiều thương hiệu trong cùng doanh nghiệp.
+
+> **V1**
 
 Nghiệm thu đề xuất — Chặn truy cập chi nhánh chưa được giao.
 
 ### BR-36 · A1-Q05.10
 Cấu hình theo ngày, khung giờ, kênh, hình thức phục vụ, ngày lễ, xuyên đêm và đặt trước.
 
+> **V1** · Lịch mở cửa theo tuần · **Enhance** · lịch theo kênh, ngày đặc biệt và đặt trước
+
 Nghiệm thu đề xuất — Kiểm tra giờ ngừng giao ngày lễ khi vẫn cho đến lấy.
 
 ### BR-37 · A1-Q05.11
 Cho phép cấu hình mốc kết thúc ngày kinh doanh riêng mỗi chi nhánh.
+
+> **V1**
 
 Nghiệm thu đề xuất — Với mốc 02:00, đơn lúc 00:30 thuộc ngày kinh doanh trước và vẫn giữ giờ giao dịch thực.
 
 ### BR-38 · A1-Q05.12
 Cho phép cấu hình khách chọn, hệ thống tự động và nhân viên điều phối.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Thử cả ba cách.
 
 ### BR-39 · A1-Q05.13
 Mặc định cùng chi nhánh, cho phép tách chi nhánh bán và thực hiện theo quy trình cấu hình.
+
+> **V1** · Cùng chi nhánh xử lý · **Enhance** · chi nhánh khác thực hiện
 
 Nghiệm thu đề xuất — Kiểm tra báo cáo hợp nhất chỉ ghi nhận một lần khi chi nhánh khác làm món.
 
 ### BR-40 · A1-Q05.14
 Cho chuyển hai chiều vật lý và trực tuyến sau kiểm tra điều kiện, phê duyệt và giữ lịch sử.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Chặn chuyển đổi chưa duyệt.
 
 ### BR-41 · A1-Q05.15
 Cho chuyển trong cùng doanh nghiệp với phê duyệt, hẹn lịch, kiểm tra dữ liệu liên quan và giữ lịch sử.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Giữ doanh số cũ theo thương hiệu ban đầu.
 
 ### BR-42 · A1-Q05.16
 Tách trạng thái quản trị, vận hành và từng kênh bán.
 
+> **V1** · Trạng thái chi nhánh · **Enhance** · trạng thái riêng theo kênh
+
 Nghiệm thu đề xuất — Chi nhánh đang hoạt động vẫn mở khi một kênh tạm dừng.
 
 ### BR-43 · A1-Q05.17
 Tạo mới, sao chép, dùng mẫu hoặc nhập dữ liệu.
+
+> **V1** · Tạo thủ công · **Enhance** · sao chép, mẫu và nhập dữ liệu
 
 Nghiệm thu đề xuất — Kiểm tra cả bốn cách.
 
 ### BR-44 · A1-Q05.18
 Chỉ xóa vĩnh viễn bản nháp chưa có dữ liệu nghiệp vụ, các trường hợp khác chỉ lưu trữ.
 
+> **V1**
+
 Nghiệm thu đề xuất — Chặn xóa khi đã có đơn.
 
 ### BR-45 · A1-Q06.1
 Location là đối tượng độc lập có thể tái sử dụng.
+
+> **V1**
 
 Nghiệm thu đề xuất — Liên kết chi nhánh thứ hai mà không tạo bản sao địa điểm.
 
 ### BR-46 · A1-Q06.2
 Organization quản lý danh mục địa điểm.
 
+> **V1**
+
 Nghiệm thu đề xuất — Kiểm tra danh mục theo phạm vi doanh nghiệp hiện tại.
 
 ### BR-47 · A1-Q06.3
 Nhiều chi nhánh thuộc nhiều thương hiệu trong cùng doanh nghiệp được dùng chung địa điểm.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Liên kết M01 và T01 với L01, từ chối liên kết từ doanh nghiệp khác.
 
 ### BR-48 · A1-Q06.4
 Chi nhánh vật lý được liên kết nhiều địa điểm ngang cấp, không phân biệt chính phụ.
 
+> **V1** · Một địa điểm cho chi nhánh thực · **Enhance** · nhiều địa điểm
+
 Nghiệm thu đề xuất — Liên kết L01 và L02 với M01 mà không yêu cầu chọn địa điểm chính.
 
 ### BR-49 · A1-Q06.5
 Chi nhánh trực tuyến không bắt buộc có địa điểm khi khởi tạo. Chỉ yêu cầu địa điểm thực tế khi nghiệp vụ cần.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Tạo chi nhánh trực tuyến chưa có địa điểm và yêu cầu nơi nhận hợp lệ trước khi xác nhận khách đến lấy.
 
 ### BR-50 · A1-Q06.6
 Cho phép nhiều chức năng đồng thời, cấu hình theo từng liên kết giữa chi nhánh và địa điểm.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Bật nhận hàng tại L01 cho M01 mà không tự bật cho T01.
 
 ### BR-51 · A1-Q06.7
 Chỉ dùng địa chỉ chung của địa điểm. Không quản lý riêng các điểm bàn giao bên trong.
+
+> **V1**
 
 Nghiệm thu đề xuất — Kiểm tra việc nhận hàng dùng địa chỉ chung mà không yêu cầu tạo hồ sơ quầy hoặc cửa.
 
 ### BR-52 · A1-Q06.8
 Cho phép trùng địa chỉ. Cảnh báo và gợi ý dùng lại địa điểm hiện có trước khi tạo mới.
 
+> **V1** · Cho phép trùng địa chỉ · **Enhance** · gợi ý dùng lại
+
 Nghiệm thu đề xuất — Với hai gian cùng số nhà, hiển thị gợi ý và vẫn cho phép tạo hai hồ sơ riêng.
 
 ### BR-53 · A1-Q06.9
 Cấu hình hiển thị theo đối tượng và kênh cho khách hàng, nhân viên, tài xế, nhà cung cấp và hệ thống nội bộ.
+
+> **V1** · Giới hạn người xem địa chỉ · **Enhance** · cấu hình chi tiết theo kênh
 
 Nghiệm thu đề xuất — Cho tài xế được phân công xem địa chỉ bếp đã ẩn khỏi bản đồ cửa hàng công khai.
 
 ### BR-54 · A1-Q06.10
 Organization Admin và Brand Admin được cấp quyền có thể tạo và quản lý địa điểm.
 
+> **V1**
+
 Nghiệm thu đề xuất — Chặn Brand Admin chưa có quyền quản lý địa điểm sửa hồ sơ.
 
 ### BR-55 · A1-Q06.11
 Cho phép chuyển địa điểm có phê duyệt, hẹn lịch hiệu lực, kiểm tra đơn liên quan và bảo toàn lịch sử.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Khi chuyển ngày 01/07, nhận diện đơn hẹn lấy ngày 02/07 đặt từ tháng 6 và giữ địa điểm cũ trên đơn đã hoàn thành tháng 6.
 
 ### BR-56 · A1-Q06.12
 Chỉ chia sẻ thông tin địa điểm. Tài nguyên được quản lý và cấp quyền riêng.
 
+> **V1**
+
 Nghiệm thu đề xuất — Kiểm tra T01 không thể xem kho hoặc đơn M01 chỉ vì dùng chung L01.
 
 ### BR-57 · A1-Q06.13
 Mỗi địa điểm có lịch và trạng thái riêng. Chỉ dừng nghiệp vụ phụ thuộc địa điểm đó. Các kênh có thể phục vụ từ nơi khác vẫn hoạt động.
+
+> **V1** · Dừng nghiệp vụ bị ảnh hưởng · **Enhance** · phục vụ từ nơi khác
 
 Nghiệm thu đề xuất — Đóng L01 để bảo trì. Dừng nhận hàng tại đó nhưng vẫn giao từ L02 nếu đủ điều kiện.
 
 ### BR-58 · A1-Q06.14
 Chỉ xóa vĩnh viễn địa điểm chưa từng sử dụng và chưa có dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ sau khi xử lý liên kết đang hoạt động.
 
+> **V1**
+
 Nghiệm thu đề xuất — Cho xóa địa điểm trống chưa dùng. Chặn xóa địa điểm từng sử dụng dù đã gỡ liên kết.
 
 ### BR-59 · A1-Q07.1
 Organization quản lý kho và cấp quyền sử dụng cho từng đơn vị.
+
+> **V1**
 
 Nghiệm thu đề xuất — Tạo kho tổng mà không cần tạo chi nhánh bán hàng.
 
 ### BR-60 · A1-Q07.2
 Cho phép nhiều kho tổng theo khu vực hoặc nhu cầu vận hành.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Thiết lập hai kho tổng miền Bắc và miền Nam.
 
 ### BR-61 · A1-Q07.3
 Chi nhánh có thể dùng nhiều kho ngang cấp. Nguồn trừ tồn do cấu hình nghiệp vụ xác định.
+
+> **V1** · Một kho xuất cho mỗi chi nhánh · **Enhance** · nhiều kho xuất
 
 Nghiệm thu đề xuất — Thiết lập kho bếp và kho quầy riêng mà không bắt buộc chọn kho mặc định.
 
 ### BR-62 · A1-Q07.4
 Các chi nhánh thuộc nhiều thương hiệu trong cùng doanh nghiệp có thể dùng chung kho theo quyền.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Báo cáo hợp nhất chỉ tính một lần số dư 20 lít dùng chung.
 
 ### BR-63 · A1-Q07.5
 Mỗi kho vật lý thuộc một Location. Một Location có thể có nhiều kho.
+
+> **V1**
 
 Nghiệm thu đề xuất — Tách riêng số tồn của hai kho tại cùng địa điểm.
 
 ### BR-64 · A1-Q07.6
 Cho phép thiết lập khu vực lưu trữ tùy chọn trong kho.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Vận hành kho nhỏ mà không cần khai báo kệ.
 
 ### BR-65 · A1-Q07.7
 Không. Chi nhánh có thể hoạt động mà không bật quản lý tồn kho. Khi bật, có thể dùng kho riêng hoặc kho chung theo quyền.
+
+> **V1** · Tùy chọn quản lý tồn kho tại chi nhánh · **Enhance** · kho dùng chung
 
 Nghiệm thu đề xuất — Tạo chi nhánh chưa có kho và vận hành khi tắt quản lý tồn.
 
 ### BR-66 · A1-Q07.8
 Chi nhánh trực tuyến có thể dùng kho riêng, kho chung hoặc kho của đơn vị thực hiện.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Kiểm tra đơn online có thể dùng kho của quán thực hiện.
 
 ### BR-67 · A1-Q07.9
 Mỗi kho chỉ quản lý hàng thuộc một chủ thể kinh doanh tại một thời điểm.
+
+> **V1**
 
 Nghiệm thu đề xuất — Dùng hai kho riêng cho hai chủ thể tại cùng địa điểm.
 
 ### BR-68 · A1-Q07.10
 Organization Admin và người được cấp quyền quản lý kho tương ứng.
 
+> **V1**
+
 Nghiệm thu đề xuất — Chặn người chỉ có quyền xem tạo kho.
 
 ### BR-69 · A1-Q07.11
 Warehouse Manager có thể quản lý nhiều kho được phân công.
+
+> **V1**
 
 Nghiệm thu đề xuất — Giao hai kho và chặn quản lý kho thứ ba chưa được giao.
 
 ### BR-70 · A1-Q07.12
 Phân quyền riêng cho từng thao tác kho.
 
+> **V1**
+
 Nghiệm thu đề xuất — Cho chi nhánh yêu cầu cấp hàng mà không cấp quyền xuất kho tổng.
 
 ### BR-71 · A1-Q07.13
 Không. Toàn bộ nguyên liệu của một món phải được trừ từ cùng một kho.
+
+> **V1**
 
 Nghiệm thu đề xuất — Không trừ cà phê ở W01 và sữa ở W03 cho cùng một ly. Nếu cần, điều chuyển sữa về W01 trước.
 
 ### BR-72 · A1-Q07.14
 Mặc định theo chi nhánh thực hiện. Cho phép cấu hình nguồn khác theo nguyên liệu và nghiệp vụ thực tế, tuân thủ nguyên tắc một món trừ từ một kho.
 
+> **V1** · Trừ kho chi nhánh · **Enhance** · quy tắc chọn kho
+
 Nghiệm thu đề xuất — Với đơn M02 bán và M01 thực hiện, chỉ ghi nhận tiêu hao một lần ở nguồn đã chọn.
 
 ### BR-73 · A1-Q07.15
 Cấu hình chặn, cảnh báo hoặc cho phép tồn âm theo quyền, theo từng kho và nguyên liệu.
+
+> **V1** · Chặn khi thiếu tồn · **Enhance** · cấu hình tồn âm
 
 Nghiệm thu đề xuất — Chặn xuất âm khi không có quyền và không tự trừ kho khác.
 
 ### BR-74 · A1-Q07.16
 Cho giữ trước nguyên vật liệu và thành phẩm theo nghiệp vụ.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Giữ hàng cho đơn bánh hẹn trước và kiểm tra số khả dụng đã tính lượng giữ.
 
 ### BR-75 · A1-Q07.17
 Cho phép điều chuyển giữa các kho được cấp quyền cùng doanh nghiệp, kể cả kho ngang cấp. Áp dụng kiểm soát riêng khi khác chủ thể.
+
+> **V1** · Chuyển từ kho tổng về chi nhánh · **Enhance** · tuyến khác
 
 Nghiệm thu đề xuất — Kiểm tra trả hàng về kho tổng và chuyển ngang giữa hai kho chi nhánh.
 
 ### BR-76 · A1-Q07.18
 Hỗ trợ yêu cầu cấp hàng, phê duyệt theo cấu hình, xuất, vận chuyển, nhận từng phần, xử lý chênh lệch và hoàn tất.
 
+> **V1** · Yêu cầu, xuất, nhận và đối chiếu chênh lệch · **Enhance** · duyệt tùy chỉnh và nhận từng phần
+
 Nghiệm thu đề xuất — Yêu cầu 10 kg chưa làm tăng tồn kho đích. Sau khi xuất và nhận 8 kg, chỉ cộng 8 kg, theo dõi 2 kg còn lại.
 
 ### BR-77 · A1-Q07.19
 Theo dõi tồn thực tế, khả dụng, giữ trước, đang chuyển, chờ kiểm tra, hư hỏng và hết hạn.
+
+> **V1** · Tồn thực tế, khả dụng và đang chuyển · **Enhance** · trạng thái khác
 
 Nghiệm thu đề xuất — Không tính hàng đang chuyển vào số khả dụng ở kho đích trước khi nhận.
 
 ### BR-78 · A1-Q07.20
 Chỉ xóa vĩnh viễn kho chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác phải xử lý tồn, chứng từ và liên kết trước khi lưu trữ.
 
+> **V1**
+
 Nghiệm thu đề xuất — Chặn xóa vĩnh viễn kho từng có giao dịch dù tồn đã về 0.
 
 ### BR-79 · A1-Q07.21
 Cho phép chọn tự động tạo kho mới hoặc liên kết kho hiện có theo quyền.
+
+> **V1** · Gắn kho có sẵn · **Enhance** · tự tạo kho
 
 Nghiệm thu đề xuất — Kiểm tra liên kết kho hiện có không nhân đôi số tồn.
 
 ### BR-80 · A1-Q07.22
 Cấu hình nhiều kho tổng cung ứng cho từng chi nhánh, có thứ tự ưu tiên và phạm vi nguyên liệu.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Bỏ qua kho ưu tiên cao hơn nếu kho đó không cung ứng nguyên liệu được yêu cầu.
 
 ### BR-81 · A1-Q07.23
 Cấu hình quyền mua trực tiếp từ nhà cung cấp theo từng chi nhánh và nguyên liệu.
+
+> **V1** · Ghi nhận nhập mua · **Enhance** · quy tắc nguồn mua theo nguyên liệu
 
 Nghiệm thu đề xuất — Cho một chi nhánh mua trái cây tại địa phương nhưng bắt buộc lấy cà phê từ kho tổng.
 
 ### BR-82 · A1-Q07.24
 Hỗ trợ tạo thủ công, gợi ý số lượng, tự tạo phiếu nháp và tự gửi yêu cầu.
 
+> **V1** · Yêu cầu cấp hàng thủ công · **Enhance** · gợi ý và tự động hóa
+
 Nghiệm thu đề xuất — Phiếu nháp tự động chưa được gửi. Yêu cầu tự gửi vẫn theo quy tắc duyệt và chưa làm thay đổi tồn.
 
 ### BR-83 · A1-Q07.25
 Hỗ trợ đặt hàng theo ngày, tuần, tháng hoặc các ngày cụ thể trong tuần.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Với lịch thứ Hai và thứ Năm, kiểm tra thứ Ba không phát sinh yêu cầu theo lịch.
 
 ### BR-84 · A1-Q07.26
 Cho cấp một phần, giữ phần thiếu để cấp bổ sung hoặc điều phối từ kho tổng khác đủ điều kiện.
 
+> **V1** · Ghi nhận phần thiếu · **Enhance** · cấp nhiều đợt hoặc chuyển nguồn
+
 Nghiệm thu đề xuất — Yêu cầu 25 lít, cấp 15 lít thì chỉ còn 10 lít cần cấp. Phân biệt với thiếu hàng trong lúc giao nhận.
 
 ### BR-85 · A1-Q07.27
 Cấu hình hạn mức theo chi nhánh, nguyên liệu và thời gian. Vượt hạn mức phải được phê duyệt.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Yêu cầu tự gửi vượt hạn mức phải chờ duyệt.
 
 ### BR-86 · A1-Q07.28
 Cho phép trả hàng về kho tổng, ghi nhận lý do, tình trạng nguyên liệu, kiểm tra chất lượng và xác nhận nhận lại.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Kiểm tra phiếu trả có tình trạng lúc gửi và kết quả kiểm tra khi nhận.
 
 ### BR-87 · A1-Q07.29
 Tất cả Warehouse ngang cấp, kho tổng được xác định thông qua chức năng và quan hệ cung ứng.
+
+> **V1**
 
 Nghiệm thu đề xuất — Một quán chỉ có kho chi nhánh có thể nhập hàng trực tiếp khi được phép mà không cần tạo kho cấp trên.
 
 ### BR-88 · A1-Q07.30
 Cho phép một kho có nhiều chức năng, cấu hình độc lập theo nhu cầu vận hành.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Tắt chức năng cấp hàng cho kho khác ở W01. W01 vẫn có thể xuất nguyên liệu phục vụ bán hàng tại chỗ nếu chức năng này đang bật.
 
 ### BR-89 · A1-Q08.1
 Hoàn toàn tùy chọn theo nhu cầu quản lý sản xuất.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Quán cà phê quản lý tồn kho mà không cần tạo đơn vị sản xuất.
 
 ### BR-90 · A1-Q08.2
 Thuộc Organization và liên kết với các Brand, Branch được phép phục vụ.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Liên kết hai chi nhánh với một đơn vị do doanh nghiệp quản lý.
 
 ### BR-91 · A1-Q08.3
 Sử dụng chung Production Unit, phân biệt bằng chức năng và phạm vi phục vụ.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Dùng một hồ sơ đơn vị sản xuất để quản lý bếp trung tâm.
 
 ### BR-92 · A1-Q08.4
 Nhiều đơn vị, tùy nhu cầu vận hành.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Tạo xưởng bánh và bếp nấu sốt trong cùng doanh nghiệp.
 
 ### BR-93 · A1-Q08.5
 Hỗ trợ cả bếp trung tâm độc lập và đơn vị sản xuất tại chi nhánh.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Cửa hàng làm bánh tại chỗ để bán.
 
 ### BR-94 · A1-Q08.6
 Nhiều thương hiệu thuộc cùng doanh nghiệp, theo phạm vi được cấp quyền.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Đơn vị phục vụ thương hiệu A và B không tự động có quyền với thương hiệu C.
 
 ### BR-95 · A1-Q08.7
 Một địa điểm tại một thời điểm.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Dùng hai đơn vị riêng cho hai địa điểm hoạt động đồng thời.
 
 ### BR-96 · A1-Q08.8
 Có, mỗi đơn vị được quản lý độc lập.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Quản lý riêng xưởng bánh và bếp sơ chế tại L01.
 
 ### BR-97 · A1-Q08.9
 Có một chủ thể pháp lý chịu trách nhiệm tại một thời điểm, hỗ trợ thay đổi và lưu lịch sử.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Sau khi đổi từ LE01 sang LE02, vẫn tra cứu được giai đoạn LE01 phụ trách.
 
 ### BR-98 · A1-Q08.10
 Hoạt động bán hàng được thực hiện thông qua Branch liên kết, kể cả khi cùng địa điểm.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Ghi nhận giao dịch tại quầy bánh cho chi nhánh liên kết.
 
 ### BR-99 · A1-Q08.11
 Có thể tạo kho riêng hoặc sử dụng kho hiện có được cấp quyền.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Bếp dùng kho hiện có mà không phải tạo kho trùng.
 
 ### BR-100 · A1-Q08.12
 Nhiều kho, cấu hình theo mục đích sử dụng.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Liên kết kho lạnh, kho khô và kho bao bì với cùng xưởng bánh.
 
 ### BR-101 · A1-Q08.13
 Được lấy từ nhiều kho đã cấp quyền, ghi nhận nguồn xuất theo từng nguyên liệu.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Trên cùng lệnh, truy được bột từ kho khô và bơ từ kho lạnh.
 
 ### BR-102 · A1-Q08.14
 Cho phép cấu hình kho nhận theo sản phẩm và lệnh sản xuất, có thể trùng kho nguyên liệu.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Ghi nhận cả xuất nguyên liệu và nhập sản phẩm tại W01.
 
 ### BR-103 · A1-Q08.15
 Phải điều chuyển và xác nhận nhận hàng trước khi đưa vào sản xuất.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Nơi nhận chưa thể dùng hàng đang vận chuyển để sản xuất.
 
 ### BR-104 · A1-Q08.16
 Nguyên liệu đã sơ chế, bán thành phẩm, thành phẩm và sản phẩm đóng gói.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Ghi nhận thịt đã sơ chế, sốt, bánh thành phẩm và bánh quy đóng gói.
 
 ### BR-105 · A1-Q08.17
 Được phép cung ứng cho cả chi nhánh và đơn vị sản xuất khác thông qua kho.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Xưởng sơ chế cấp hàng qua kho cho xưởng làm nhân bánh.
 
 ### BR-106 · A1-Q08.18
 Nhiều đơn vị, cấu hình theo sản phẩm, phạm vi cung ứng và độ ưu tiên.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Chi nhánh có hai bếp cấp sốt đủ điều kiện theo thứ tự ưu tiên.
 
 ### BR-107 · A1-Q08.19
 Thủ công, yêu cầu cấp hàng, kế hoạch định kỳ, mức tồn và dự báo nhu cầu.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ghi nhận dự báo là nguồn nhu cầu mà chưa giả định quy tắc phê duyệt.
 
 ### BR-108 · A1-Q08.20
 Cho phép nhiều đơn vị, phân quyền riêng theo từng đơn vị và nghiệp vụ.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Nhân viên được xuất nguyên liệu tại PU01 nhưng chỉ được xem PU02.
 
 ### BR-109 · A1-Q08.21
 Dừng phát hành lệnh sản xuất mới tại đơn vị đó, xử lý riêng các lệnh đang thực hiện và cho phép điều phối sang đơn vị khác đủ điều kiện.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Tạm dừng PU01 mà không chặn chi nhánh liên kết bán hàng còn khả dụng.
 
 ### BR-110 · A1-Q08.22
 Chỉ xóa bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp còn lại sử dụng ngừng hoạt động hoặc lưu trữ và giữ lịch sử.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Đơn vị đã có mẻ sản xuất vẫn giữ lịch sử sau khi lưu trữ.
 
 ### BR-111 · A1-Q09.1
 Một thương hiệu gốc, cho phép cấp quyền sử dụng cho Organization khác.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — B sử dụng M01 của A qua F01 mà không sao chép M01.
 
 ### BR-112 · A1-Q09.2
 Nhượng quyền hoàn toàn tùy chọn.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Chuỗi có thể chỉ vận hành các chi nhánh của mình.
 
 ### BR-113 · A1-Q09.3
 Một doanh nghiệp có thể vừa nhượng quyền vừa nhận quyền tùy theo thương hiệu và thỏa thuận.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — B nhận quyền M01 từ A và cấp quyền B01.
 
 ### BR-114 · A1-Q09.4
 Nhiều thương hiệu từ nhiều doanh nghiệp khác nhau.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — B có thể nhận quyền riêng từ A và C.
 
 ### BR-115 · A1-Q09.5
 Một thương hiệu có thể có cả chi nhánh tự vận hành và nhượng quyền. Ghi nhận hình thức vận hành từng chi nhánh.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — M01 có CN01 tự vận hành và CN03 nhượng quyền.
 
 ### BR-116 · A1-Q09.6
 Chỉ cho nhượng quyền thứ cấp khi được cấp quyền rõ ràng, giới hạn phạm vi, thời gian và số cấp trong quyền gốc.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Từ chối thời hạn cấp lại vượt quá quyền gốc.
 
 ### BR-117 · A1-Q09.7
 Có, phải tồn tại thỏa thuận hợp lệ trước khi kích hoạt quyền nhượng quyền.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Bản nháp chưa cấp quyền.
 
 ### BR-118 · A1-Q09.8
 Một thỏa thuận khung có thể chứa nhiều nhóm điều khoản, mỗi nhóm quản lý một thương hiệu độc lập.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Đổi điều khoản M01 không ảnh hưởng M02.
 
 ### BR-119 · A1-Q09.9
 Một hoặc nhiều chi nhánh, cho phép bổ sung trong thời gian hiệu lực theo điều kiện đã cấu hình.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Cho thêm chi nhánh thứ hai khi hạn mức là hai.
 
 ### BR-120 · A1-Q09.10
 Lưu doanh nghiệp, chủ thể pháp lý ký kết của từng bên, người đại diện, hồ sơ đính kèm, phiên bản và lịch sử thay đổi.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Phân biệt chủ thể ký với chủ thể phụ trách chi nhánh.
 
 ### BR-121 · A1-Q09.11
 Cấu hình theo thương hiệu, địa lý, số lượng chi nhánh, loại hình kinh doanh, kênh bán và thời gian.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Quyền chỉ mở cửa hàng vật lý không bao gồm chi nhánh ảo.
 
 ### BR-122 · A1-Q09.12
 Cấu hình cảnh báo, chặn hoặc duyệt ngoại lệ khi phạm vi độc quyền chồng lấn theo điều khoản.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Phạm vi chồng lấn cần duyệt không được bỏ qua bước xét duyệt.
 
 ### BR-123 · A1-Q09.13
 Cấu hình theo thỏa thuận, cho phép tự kích hoạt trong phạm vi hoặc yêu cầu phê duyệt. Luôn kiểm tra giới hạn.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Chặn chi nhánh thứ ba khi hạn mức là hai dù được tự kích hoạt.
 
 ### BR-124 · A1-Q09.14
 Bên nhận quyền quản lý chính, bên nhượng quyền có các quyền giám sát hoặc can thiệp được cấp cụ thể.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Quyền xem báo cáo không cho phép sửa đơn.
 
 ### BR-125 · A1-Q09.15
 Bên nhận quyền tạo và quản lý, bên nhượng quyền có thể được cấp quyền kiểm tra đào tạo, chứng nhận và tuân thủ.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Quyền kiểm tra chứng nhận không cho phép tạo tài khoản nhân viên.
 
 ### BR-126 · A1-Q09.16
 Cấu hình quyền kiểm soát độc lập cho từng nhóm nghiệp vụ.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Bắt buộc tuân thủ công thức nhưng để đơn vị vận hành xếp ca.
 
 ### BR-127 · A1-Q09.17
 Mỗi tiêu chuẩn có chính sách riêng gồm bắt buộc, điều chỉnh trong giới hạn, yêu cầu phê duyệt, khuyến nghị hoặc tự quản lý.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Giá ngoài khoảng cho phép đi qua quy trình ngoại lệ đã cấu hình.
 
 ### BR-128 · A1-Q09.18
 Hỗ trợ phiên bản, ngày hiệu lực, phạm vi áp dụng, xác nhận triển khai và ngoại lệ được duyệt.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Ngoại lệ của CN03 không áp dụng cho CN04.
 
 ### BR-129 · A1-Q09.19
 Thỏa thuận có thể cấm, cho phép hoặc yêu cầu duyệt sản phẩm riêng.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Món cần duyệt chưa được bán trước khi phê duyệt.
 
 ### BR-130 · A1-Q09.20
 Mặc định không chia sẻ. Cấp quyền chi tiết theo thương hiệu, chi nhánh, loại dữ liệu, hành động và thời gian.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Quyền trên CN03 và CN04 không bao gồm CN05.
 
 ### BR-131 · A1-Q09.21
 Mặc định chỉ xem dữ liệu tổng hợp khi được cấp quyền báo cáo. Truy cập thông tin định danh cần phạm vi cho phép riêng và đáp ứng điều kiện xử lý dữ liệu áp dụng.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Báo cáo tổng hợp không hiển thị số điện thoại khách.
 
 ### BR-132 · A1-Q09.22
 Hỗ trợ chương trình riêng, chương trình toàn thương hiệu và kết hợp cả hai.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Vận hành chương trình riêng song song với chương trình toàn thương hiệu.
 
 ### BR-133 · A1-Q09.23
 Cho phép xem riêng và tổng hợp các chi nhánh tự vận hành, nhượng quyền và toàn mạng lưới theo quyền truy cập, tránh tính trùng.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — CN03 và CN04 đóng góp 12 và 8 triệu đồng, tổng 20 triệu đồng, mỗi khoản chỉ tính một lần.
 
 ### BR-134 · A1-Q09.24
 Cấu hình nghĩa vụ nhập hàng theo nguyên liệu, nhóm nguyên liệu, sản phẩm và thỏa thuận.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Bắt buộc dùng hạt cà phê chỉ định và cho mua đá tại địa phương.
 
 ### BR-135 · A1-Q09.25
 Hỗ trợ nhiều hình thức cung ứng theo quan hệ được thiết lập, gồm mua bán, ký gửi hoặc hình thức được cấu hình phù hợp. Theo dõi riêng chứng từ và tồn kho của từng bên.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Đặt 20 kg cà phê không cấp quyền tự xuất kho của bên cung ứng.
 
 ### BR-136 · A1-Q09.26
 Bên nhận quyền có thể tổ chức kho tổng và bếp trung tâm riêng trong phạm vi tiêu chuẩn thương hiệu và thỏa thuận.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Bên nhận quyền chỉ được chế biến các sản phẩm được phép cho thương hiệu.
 
 ### BR-137 · A1-Q09.27
 Hỗ trợ nhiều loại phí, công thức và chu kỳ tính phí.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Cấu hình phí ban đầu cùng phí định kỳ theo doanh thu.
 
 ### BR-138 · A1-Q09.28
 Hỗ trợ kỳ đối soát, xác nhận hai bên, điều chỉnh, khiếu nại, công nợ và lịch sử thanh toán.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Truy vết khoản khiếu nại qua điều chỉnh và thanh toán.
 
 ### BR-139 · A1-Q09.29
 Hỗ trợ bản nháp, chờ phê duyệt, đã phê duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt trước hạn, bị từ chối và đã hủy trước hiệu lực.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Hủy thỏa thuận đã lên lịch trước ngày hiệu lực.
 
 ### BR-140 · A1-Q09.30
 Hỗ trợ phụ lục, phiên bản, gia hạn, ngày hiệu lực và lưu lịch sử đầy đủ.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Tra cứu điều khoản có hiệu lực trước khi gia hạn.
 
 ### BR-141 · A1-Q09.31
 Cho phép đình chỉ theo chi nhánh, chức năng, thương hiệu hoặc thỏa thuận tùy phạm vi được phép.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Chỉ đình chỉ CN03 thì CN04 vẫn hoạt động.
 
 ### BR-142 · A1-Q09.32
 Thu hồi quyền sử dụng thương hiệu, xử lý các nghiệp vụ còn tồn đọng, bảo toàn lịch sử và cho phép chuyển sang thương hiệu hợp lệ khác.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Dừng đơn mới dưới M01 và xử lý đơn trả trước theo điều khoản chuyển tiếp.
 
 ### BR-143 · A1-Q09.33
 Giữ lịch sử theo chính sách lưu trữ, thu hồi quyền truy cập vận hành và giới hạn quyền tra cứu phục vụ đối soát, kiểm tra hoặc nghĩa vụ còn tồn tại.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Giữ lịch sử bán hàng không khôi phục quyền vận hành của đối tác.
 
 ### BR-144 · A1-Q10.1
 Quản lý góp vốn là tùy chọn, có thể kích hoạt khi cần.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Quán có thể hoạt động khi chưa khai báo vốn góp.
 
 ### BR-145 · A1-Q10.2
 Mỗi doanh nghiệp có thể có nhiều chủ sở hữu.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ghi nhận hai chủ sở hữu An Phú.
 
 ### BR-146 · A1-Q10.3
 Tách hồ sơ sở hữu và thỏa thuận góp vốn, cho phép xác định phạm vi riêng.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Góp vốn vào CN03 không mặc nhiên tạo quyền sở hữu An Phú.
 
 ### BR-147 · A1-Q10.4
 Cá nhân, hộ kinh doanh, doanh nghiệp và các bên tham gia khác, kể cả khi chưa có tài khoản trên hệ thống.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ghi nhận hộ kinh doanh bên ngoài tham gia góp vốn.
 
 ### BR-148 · A1-Q10.5
 Người góp vốn không bắt buộc có tài khoản. Cho phép liên kết tài khoản sau khi có nhu cầu truy cập.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Liên kết tài khoản mà không tạo trùng hồ sơ bên góp vốn.
 
 ### BR-149 · A1-Q10.6
 Hỗ trợ phạm vi độc lập theo doanh nghiệp, chủ thể pháp lý, thương hiệu, chi nhánh, nhóm chi nhánh, kho, đơn vị sản xuất và dự án.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Góp vốn kinh doanh thương hiệu không thay đổi chủ sở hữu theo BR-16.
 
 ### BR-150 · A1-Q10.7
 Một thỏa thuận có thể bao gồm nhiều đối tượng với phạm vi và nguyên tắc phân bổ riêng.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Một thỏa thuận bao gồm hai cửa hàng và kho dùng chung.
 
 ### BR-151 · A1-Q10.8
 Một chi nhánh có thể có nhiều thỏa thuận đồng thời nhưng phải kiểm soát phạm vi, thứ tự phân bổ và quyền lợi chồng lấn.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Sau khi chia 35 trong 100 triệu đồng cho Lan, chỉ chuyển 65 triệu còn lại sang phần phân bổ của đơn vị vận hành.
 
 ### BR-152 · A1-Q10.9
 Có thể tạo Organization mới hoặc quản lý bằng thỏa thuận hợp tác với một đơn vị vận hành được xác định.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Dự án chung không đòi hỏi hợp nhất dữ liệu của các bên.
 
 ### BR-153 · A1-Q10.10
 Phân loại tiền, thiết bị, hàng hóa, quyền sử dụng tài sản, tài sản trí tuệ, công sức và đóng góp khác theo bản chất và thỏa thuận.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ghi nhận công quản lý không tự động tạo phần sở hữu.
 
 ### BR-154 · A1-Q10.11
 Ghi nhận giá trị đề xuất, giá trị được phê duyệt, phương pháp định giá, hồ sơ chứng minh và lịch sử điều chỉnh.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Giữ đề xuất gốc sau khi duyệt giá trị điều chỉnh.
 
 ### BR-155 · A1-Q10.12
 Hỗ trợ nhiều đợt, lịch góp vốn, thời hạn, số tiền còn thiếu, nhắc hạn và trạng thái quá hạn.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Cam kết 400 triệu đồng, đã góp 200 triệu thì còn thiếu 200 triệu.
 
 ### BR-156 · A1-Q10.13
 Cấu hình quyền lợi khi chưa góp đủ theo thỏa thuận, bao gồm điều kiện kích hoạt.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Quyền lợi yêu cầu góp đủ chưa có hiệu lực khi mới góp một phần.
 
 ### BR-157 · A1-Q10.14
 Hỗ trợ quy trình xác nhận một hoặc nhiều bên, chứng từ đính kèm, đối chiếu và lịch sử phê duyệt.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Giao dịch cần hai bên xác nhận vẫn chờ sau xác nhận đầu tiên.
 
 ### BR-158 · A1-Q10.15
 Tính tỷ lệ sở hữu theo vốn thực góp, vốn cam kết hoặc tỷ lệ độc lập theo hồ sơ sở hữu.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Phân biệt 40% vốn cam kết và 25% vốn thực góp.
 
 ### BR-159 · A1-Q10.16
 Cấu hình tỷ lệ chia lợi nhuận độc lập với tỷ lệ sở hữu.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Người vận hành không sở hữu vốn có thể hưởng 15% lợi nhuận theo thỏa thuận.
 
 ### BR-160 · A1-Q10.17
 Kiểm soát riêng theo từng loại quyền, phạm vi và thời gian hiệu lực. Cho phép phần chưa phân bổ hoặc giữ lại khi phù hợp.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Ghi nhận chia 80% và giữ lại 20% tái đầu tư.
 
 ### BR-161 · A1-Q10.18
 Hỗ trợ nhiều phương pháp và thứ tự phân bổ lợi nhuận.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ưu tiên hoàn vốn theo thỏa thuận trước khi chia phần còn lại.
 
 ### BR-162 · A1-Q10.19
 Cấu hình riêng nguyên tắc phân bổ lỗ, hạn mức, điều kiện và xử lý lỗ lũy kế theo thỏa thuận.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Phân bổ lỗ không tự động tạo nghĩa vụ góp thêm.
 
 ### BR-163 · A1-Q10.20
 Khi thay đổi giữa kỳ, cho phép cấu hình theo ngày, kết quả thực tế từng giai đoạn, tỷ lệ cuối kỳ hoặc quy tắc đã phê duyệt.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Hai giai đoạn có 20 và 80 triệu đồng với tỷ lệ 35% và 40% cho kết quả 39 triệu theo thực tế.
 
 ### BR-164 · A1-Q10.21
 Góp vốn không tự động cấp quyền quản trị. Quyền truy cập và quyền quản trị được cấp riêng.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Ghi nhận nhà đầu tư không tự cấp quyền Organization Admin.
 
 ### BR-165 · A1-Q10.22
 Có không gian dành riêng cho nhà đầu tư trong hệ thống, có thể tích hợp vào Owner App hoặc Management Portal.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Nhà đầu tư có quyền xem vốn cam kết và khoản được phân bổ của mình.
 
 ### BR-166 · A1-Q10.23
 Cấu hình quyền xem theo phạm vi đầu tư, loại dữ liệu, mức độ chi tiết, hành động và thời gian.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Quyền chỉ xem báo cáo đã duyệt của CN03 không gồm CN04 và bảng lương cá nhân.
 
 ### BR-167 · A1-Q10.24
 Hỗ trợ nhiều cơ chế biểu quyết tùy thỏa thuận.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Trọng số biểu quyết có thể khác tỷ lệ sở hữu.
 
 ### BR-168 · A1-Q10.25
 Cấu hình phê duyệt của các bên góp vốn theo nghiệp vụ, phạm vi, giá trị giao dịch và điều kiện.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Mua thiết bị vượt ngưỡng đã thỏa thuận cần phê duyệt.
 
 ### BR-169 · A1-Q10.26
 Có, cần hồ sơ thỏa thuận hoặc hồ sơ sở hữu làm căn cứ ghi nhận quyền lợi.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Truy quyền lợi về thỏa thuận hoặc hồ sơ sở hữu liên quan.
 
 ### BR-170 · A1-Q10.27
 Hỗ trợ bản nháp, chờ phê duyệt, đã phê duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt trước hạn, hoàn thành, từ chối và hủy trước hiệu lực.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Phân biệt chấm dứt trước hạn với hoàn thành.
 
 ### BR-171 · A1-Q10.28
 Hỗ trợ tăng vốn, giảm vốn, điều chỉnh tỷ lệ, bổ sung thành viên, phiên bản, phê duyệt và ngày hiệu lực. Bảo toàn dữ liệu kỳ đã chốt.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Tỷ lệ mới không ghi đè kỳ đã chốt.
 
 ### BR-172 · A1-Q10.29
 Hỗ trợ yêu cầu rút vốn, phê duyệt, xác định giá trị, nghĩa vụ còn lại, lịch thanh toán và hoàn tất.
 
+> **Enhance**
+
 Nghiệm thu đề xuất — Phân biệt duyệt yêu cầu với hoàn tất thanh toán.
 
 ### BR-173 · A1-Q10.30
 Kết thúc quyền lợi theo ngày hiệu lực, thu hồi quyền truy cập liên quan, giữ lịch sử và cho phép tra cứu giới hạn phục vụ đối soát.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Thu hồi quyền nhà đầu tư vẫn giữ phân công nhân viên độc lập.
 
 ### BR-174 · A1-Q11.1
 Tùy chọn quản lý toàn bộ quy trình từ đề nghị, phê duyệt, xác nhận, bàn giao đến hoàn tất.
 
+> **Enhance**
+
 ### BR-175 · A1-Q11.2
 Hỗ trợ chuyển phần sở hữu doanh nghiệp và chủ thể pháp lý, thương hiệu, chi nhánh, quyền vận hành và tài sản kho, đơn vị sản xuất, vốn góp, quyền hưởng lợi, biểu quyết, nhượng quyền và phần tham gia dự án theo điều kiện từng loại.
+
+> **Enhance**
 
 ### BR-176 · A1-Q11.3
 Hỗ trợ toàn bộ hoặc một phần đối với các quyền có thể phân chia.
 
+> **Enhance**
+
 ### BR-177 · A1-Q11.4
 Hỗ trợ mua bán, tặng cho, thừa kế, tái cơ cấu, chuyển giao nội bộ và các hình thức được phép khác.
 
+> **Enhance**
+
 ### BR-178 · A1-Q11.5
 Hỗ trợ nhiều bên chuyển và nhiều bên nhận, xác định phần chuyển của từng bên.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ba bên bán phân bổ phần sở hữu cho hai bên mua.
 
 ### BR-179 · A1-Q11.6
 Xác định riêng từng quyền được chuyển, quyền được giữ lại và nghĩa vụ đi kèm.
 
+> **Enhance**
+
 ### BR-180 · A1-Q11.7
 Theo giá trị vốn, số đơn vị sở hữu, điểm phần trăm trên tổng quyền hoặc tỷ lệ trên phần đang nắm giữ. Hiển thị trước và sau chuyển để xác nhận.
+
+> **Enhance**
 
 ### BR-181 · A1-Q11.8
 Theo điều kiện thỏa thuận, yêu cầu xác định bên tiếp tục chịu nghĩa vụ và phê duyệt khi cần.
 
+> **Enhance**
+
 ### BR-182 · A1-Q11.9
 Quản lý độc lập giá trị vốn gốc, giá trị được định giá, giá chuyển nhượng và số tiền thực thanh toán.
+
+> **Enhance**
 
 ### BR-183 · A1-Q11.10
 Cấu hình theo thỏa thuận, danh sách người có quyền ưu tiên, thời hạn phản hồi và điều kiện thực hiện.
 
+> **Enhance**
+
 ### BR-184 · A1-Q11.11
 Giữ phần quyền khi gửi phê duyệt và kiểm tra lại trước khi thực hiện. Bản nháp chưa giữ quyền. Giải phóng khi hủy, từ chối hoặc hết hạn.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Giữ 25 trong 35 điểm phần trăm của Lan. Chặn yêu cầu thêm 15 điểm. Hủy yêu cầu đầu thì giải phóng 25 điểm.
 
 ### BR-185 · A1-Q11.12
 Giữ Organization nếu đơn vị kinh doanh tiếp tục tồn tại và chỉ thay đổi chủ sở hữu. Tạo Organization mới hoặc sử dụng Organization nhận hiện có khi chuyển hoạt động sang doanh nghiệp khác.
 
+> **Enhance**
+
 ### BR-186 · A1-Q11.13
 Đóng hồ sơ hoạt động cũ, tạo hồ sơ Branch kế nhiệm tại Organization nhận và liên kết bằng hồ sơ bàn giao.
+
+> **Enhance**
 
 ### BR-187 · A1-Q11.14
 Chỉ cho phép khi người nhận sở hữu thương hiệu hoặc có quyền sử dụng hợp lệ.
 
+> **Enhance**
+
 ### BR-188 · A1-Q11.15
 Lập danh sách phụ thuộc và xác định phương án xử lý riêng cho từng chi nhánh, thỏa thuận, quyền sử dụng và dữ liệu liên quan trước khi chuyển. Mỗi thương hiệu chỉ có một chủ sở hữu tại một thời điểm.
 
+> **Enhance**
+
 ### BR-189 · A1-Q11.16
 Kiểm tra điều khoản chuyển giao, phê duyệt của bên có thẩm quyền và xác lập quyền sử dụng hợp lệ cho bên nhận trước khi tiếp tục hoạt động dưới thương hiệu đó.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Chặn bán dưới M01 đến khi bên nhận có quyền hợp lệ.
 
 ### BR-190 · A1-Q11.17
 Hỗ trợ mẫu bàn giao theo loại giao dịch, bổ sung hạng mục, người phụ trách, chứng từ, trạng thái và xác nhận hai bên.
 
+> **Enhance**
+
 ### BR-191 · A1-Q11.18
 Chốt tồn sổ, kiểm kê thực tế, ghi nhận chênh lệch và xác nhận số lượng, giá trị, lô, hạn sử dụng được bàn giao.
+
+> **Enhance**
 
 ### BR-192 · A1-Q11.19
 Chỉ bàn giao các mặt hàng và số lượng được xác định thuộc phạm vi chuyển nhượng.
 
+> **Enhance**
+
 ### BR-193 · A1-Q11.20
 Cho phép cấu hình theo từng nhóm đơn, xác định bên thực hiện, bên chịu trách nhiệm tài chính và phương án đối soát.
+
+> **Enhance**
 
 ### BR-194 · A1-Q11.21
 Phân loại từng khoản, xác nhận bên chịu trách nhiệm, điều kiện chuyển giao, số dư và hồ sơ liên quan.
 
+> **Enhance**
+
 ### BR-195 · A1-Q11.22
 Giữ hồ sơ lịch sử tại doanh nghiệp cũ, kết thúc phân công liên quan và thiết lập quan hệ làm việc, quyền truy cập mới khi được xác nhận. Giữ các phân công độc lập.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ghi nhận nhận 18 kg so với 20 kg trên sổ và giữ phân công tại CN04.
 
 ### BR-196 · A1-Q11.23
 Mặc định tách biệt, chỉ bàn giao phạm vi dữ liệu được phép, có thể là báo cáo tổng hợp hoặc dữ liệu chi tiết đã được phê duyệt.
 
+> **Enhance**
+
 ### BR-197 · A1-Q11.24
 Xử lý theo chủ thể quản lý chương trình, phạm vi quyền sử dụng dữ liệu, điều kiện áp dụng và trách nhiệm đối với quyền lợi khách hàng.
+
+> **Enhance**
 
 ### BR-198 · A1-Q11.25
 Bên nhận sử dụng tài khoản của mình, được cấp quyền mới. Thu hồi các quyền cũ thuộc phạm vi bàn giao và thiết lập lại các quyền truy cập tích hợp cần thiết. Không bàn giao mật khẩu cá nhân.
 
+> **Enhance**
+
 ### BR-199 · A1-Q11.26
 Giữ nguyên dữ liệu theo chủ thể và thời điểm phát sinh, hỗ trợ báo cáo liên tục theo cửa hàng khi người xem có đủ quyền.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Bàn giao CN03 không cấp quyền xem CN04 hay chuyển mật khẩu cá nhân.
 
 ### BR-200 · A1-Q11.27
 Chủ thể có quyền chuyển nhượng hoặc người được ủy quyền theo phạm vi, kết hợp kiểm tra quyền sở hữu và điều kiện giao dịch.
 
+> **Enhance**
+
 ### BR-201 · A1-Q11.28
 Cấu hình theo loại giao dịch, bên chuyển, bên nhận, đồng sở hữu, bên nhượng quyền và các bên có thẩm quyền liên quan.
+
+> **Enhance**
 
 ### BR-202 · A1-Q11.29
 Hỗ trợ chuyển ngay, lên lịch hoặc hiệu lực khi hoàn thành các điều kiện tiên quyết, đồng thời kiểm tra lại trước khi thực hiện.
 
+> **Enhance**
+
 ### BR-203 · A1-Q11.30
 Hỗ trợ đặt cọc, nhiều đợt thanh toán, công nợ, điều kiện thanh toán, chứng từ và xác nhận hoàn tất.
+
+> **Enhance**
 
 ### BR-204 · A1-Q11.31
 Hỗ trợ bản nháp, chờ xác nhận, chờ duyệt, đã duyệt, chờ đủ điều kiện, chờ thời điểm hiệu lực, đang thực hiện, đã chuyển quyền, hoàn tất, từ chối, hủy, hết hạn, tạm dừng và thất bại. Bỏ qua bước không áp dụng.
 
+> **Enhance**
+
 ### BR-205 · A1-Q11.32
 Bảo đảm phần thay đổi quyền sở hữu cốt lõi được thực hiện nhất quán, cho phép khôi phục hoặc xử lý bù các bước liên quan, ghi nhận lỗi và hỗ trợ tiếp tục có kiểm soát.
+
+> **Enhance**
 
 ### BR-206 · A1-Q11.33
 Cho phép hủy trước hiệu lực theo điều kiện. Sau hiệu lực phải thực hiện giao dịch điều chỉnh hoặc chuyển ngược có phê duyệt và giữ lịch sử.
 
+> **Enhance**
+
 ### BR-207 · A1-Q11.34
 Chỉ cho phép xóa bản nháp chưa phát sinh phê duyệt, chứng từ, thanh toán hoặc dữ liệu nghiệp vụ. Các giao dịch còn lại phải giữ lịch sử.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Sau hiệu lực, điều chỉnh bằng giao dịch chuyển ngược đã duyệt và giữ giao dịch gốc.
 
 ### BR-208 · A1-Q12.1
 Hỗ trợ giữa các Organization có quan hệ hợp tác hợp lệ và được cấp quyền cụ thể.
 
+> **Enhance**
+
 ### BR-209 · A1-Q12.2
 Có, tạo hồ sơ quan hệ hợp tác trước khi chia sẻ tài nguyên.
+
+> **Enhance**
 
 ### BR-210 · A1-Q12.3
 Hỗ trợ độc lập các quan hệ nhượng quyền, nhà cung cấp, khách hàng, phân phối, sản xuất, lưu kho, vận chuyển, đầu tư, quản lý, hợp tác kinh doanh và loại khác được cấu hình.
 
+> **Enhance**
+
 ### BR-211 · A1-Q12.4
 Có thể có nhiều quan hệ, quản lý độc lập.
+
+> **Enhance**
 
 ### BR-212 · A1-Q12.5
 Organization Admin hoặc người được ủy quyền theo phạm vi, hỗ trợ quy trình phê duyệt của hai bên.
 
+> **Enhance**
+
 ### BR-213 · A1-Q12.6
 Hai bên phải xác nhận trước khi quan hệ hợp tác có hiệu lực. Cho phép dùng lại xác nhận phù hợp từ thỏa thuận đã duyệt.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Lời mời đơn phương chưa cấp quyền.
 
 ### BR-214 · A1-Q12.7
 Áp dụng chính sách riêng cho quyền dùng thương hiệu, menu, sản phẩm, công thức, nguyên liệu, giá, dịch vụ kho và sản xuất, thông tin địa điểm, thiết bị, nhà cung cấp, dữ liệu khách hàng, thành viên, khuyến mãi, quy trình, đào tạo, báo cáo, chứng từ và đơn hàng. Mặc định không chia sẻ.
 
+> **Enhance**
+
 ### BR-215 · A1-Q12.8
 Hỗ trợ xem, tham chiếu, sao chép, đồng bộ, yêu cầu dịch vụ, thực hiện theo ủy quyền và xuất dữ liệu tùy tài nguyên.
+
+> **Enhance**
 
 ### BR-216 · A1-Q12.9
 Theo Organization, Brand, Branch, nhóm chi nhánh, tài nguyên cụ thể, trường dữ liệu, hành động và thời gian.
 
+> **Enhance**
+
 ### BR-217 · A1-Q12.10
 Mặc định không cho phép, chỉ được chia sẻ tiếp khi có quyền rõ ràng và giới hạn theo phạm vi quyền gốc.
 
+> **Enhance**
+
 ### BR-218 · A1-Q12.11
 Cấu hình theo từng tài nguyên, hỗ trợ đồng bộ tự động, theo lịch, chờ xác nhận hoặc giữ phiên bản hiện tại. Lưu phiên bản và thời điểm áp dụng.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Quyền xem định lượng không làm lộ giá vốn và nhà cung cấp.
 
 ### BR-219 · A1-Q12.12
 Cho phép sử dụng chung dịch vụ và cơ sở vật lý, quản lý riêng quyền sở hữu hàng hóa, số dư tồn và chứng từ của từng doanh nghiệp.
 
+> **Enhance**
+
 ### BR-220 · A1-Q12.13
 Bên bán cấu hình thông tin được công bố cho từng đối tác. Có thể ẩn tồn, hiện tình trạng còn hàng, giới hạn đặt, lượng có thể cam kết hoặc chi tiết được phép.
+
+> **Enhance**
 
 ### BR-221 · A1-Q12.14
 Tạo giao dịch liên doanh nghiệp, liên kết các chứng từ riêng của từng bên.
 
+> **Enhance**
+
 ### BR-222 · A1-Q12.15
 Hỗ trợ nhiều bảng giá theo đối tác, sản phẩm, sản lượng, khu vực, thời gian và điều kiện hợp tác.
+
+> **Enhance**
 
 ### BR-223 · A1-Q12.16
 Hỗ trợ đặt sản xuất, gia công hoặc mua bán thành phẩm thông qua quan hệ cung ứng được thiết lập. Bên cung ứng quản lý bếp.
 
+> **Enhance**
+
 ### BR-224 · A1-Q12.17
 Hỗ trợ nguyên liệu do bên sản xuất cung cấp, bên đặt hàng cung cấp hoặc kết hợp cả hai. Theo dõi riêng quyền sở hữu, sử dụng, hao hụt, thành phẩm và nguyên liệu dư.
 
+> **Enhance**
+
 ### BR-225 · A1-Q12.18
 Liên kết lô hàng và chứng từ liên doanh nghiệp, chia sẻ thông tin cần thiết phục vụ truy xuất, kiểm tra chất lượng và thu hồi sản phẩm.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Đặt 20 kg, xác nhận và xuất 15 kg, nhận 14 kg. Phân biệt 5 kg chưa xác nhận với 1 kg giao thiếu.
 
 ### BR-226 · A1-Q12.19
 Một tài khoản có thể được liên kết với nhiều doanh nghiệp, mỗi doanh nghiệp quản lý hồ sơ làm việc, vai trò và quyền hạn độc lập.
 
+> **Enhance**
+
 ### BR-227 · A1-Q12.20
 Có, cấp quyền quản lý theo hợp đồng, phạm vi nghiệp vụ, chi nhánh và thời gian.
 
+> **Enhance**
+
 ### BR-228 · A1-Q12.21
 Quản lý chủ sở hữu, bên sử dụng, thời gian, tình trạng, trách nhiệm bảo trì và bàn giao thiết bị.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Quản lý tại B không được dùng quyền kế toán của A.
 
 ### BR-229 · A1-Q12.22
 Cho phép tổng hợp khi người xem có quyền phù hợp tại từng doanh nghiệp và được phép sử dụng dữ liệu cho báo cáo đó.
 
+> **Enhance**
+
 ### BR-230 · A1-Q12.23
 Cấu hình theo từng chỉ số, nguồn dữ liệu, phạm vi, kỳ báo cáo và mức chi tiết. Phân biệt bán cho khách cuối và giao dịch giữa các bên trong phạm vi báo cáo để tránh tính trùng.
+
+> **Enhance**
 
 ### BR-231 · A1-Q12.24
 Mặc định không chia sẻ, chỉ cho phép theo mục đích, phạm vi, trường dữ liệu, thời gian và điều kiện xử lý dữ liệu phù hợp.
 
+> **Enhance**
+
 ### BR-232 · A1-Q12.25
 Quản lý độc lập quyền xem, tải xuống, sao chép, in, đồng bộ và xuất dữ liệu.
 
+> **Enhance**
+
 ### BR-233 · A1-Q12.26
 Cho phép giới hạn theo trường dữ liệu, che một phần thông tin, ẩn danh hoặc chỉ cung cấp số liệu tổng hợp.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Người chỉ được xem báo cáo không được tải dữ liệu chi tiết.
 
 ### BR-234 · A1-Q12.27
 Kết hợp quyền cá nhân, quyền của doanh nghiệp đối tác, phạm vi tài nguyên và điều kiện hiệu lực.
 
+> **Enhance**
+
 ### BR-235 · A1-Q12.28
 Áp dụng quyền theo Organization và vai trò đang sử dụng, không cộng dồn quyền giữa các doanh nghiệp.
+
+> **Enhance**
 
 ### BR-236 · A1-Q12.29
 Hỗ trợ quyền có thời hạn, không xác định thời hạn, theo lịch hoặc theo thời gian hiệu lực của thỏa thuận gốc. Quyền phụ thuộc không vượt thời hạn của thỏa thuận gốc.
 
+> **Enhance**
+
 ### BR-237 · A1-Q12.30
 Đánh giá từng nguồn quyền độc lập, kiểm tra giới hạn bắt buộc và nguồn quyền còn hiệu lực cho từng hành động.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Kết thúc một thỏa thuận vẫn giữ quyền độc lập còn hiệu lực.
 
 ### BR-238 · A1-Q12.31
 Hỗ trợ nháp, chờ đối tác xác nhận, chờ duyệt, chờ hiệu lực, đang hiệu lực, tạm đình chỉ có thể kích hoạt lại, hết hạn, chấm dứt, từ chối và hủy trước hiệu lực. Theo dõi trạng thái từng quyền riêng.
 
+> **Enhance**
+
 ### BR-239 · A1-Q12.32
 Có thể thu hồi từng tài nguyên, nhóm tài nguyên, hành động, chi nhánh hoặc người được cấp quyền.
+
+> **Enhance**
 
 ### BR-240 · A1-Q12.33
 Dừng nghiệp vụ mới, giữ quyền xử lý giới hạn cho các giao dịch tồn đọng, đối soát, hoàn trả và nghĩa vụ liên quan.
 
+> **Enhance**
+
 ### BR-241 · A1-Q12.34
 Xử lý theo chính sách của từng tài nguyên, có thể ngừng đồng bộ, ngừng sử dụng, yêu cầu xóa, lưu trữ giới hạn hoặc tiếp tục sử dụng phiên bản được phép. Phân biệt bản sao trên nền tảng và bản đã xuất ra ngoài.
+
+> **Enhance**
 
 ### BR-242 · A1-Q12.35
 Có, cho phép người có thẩm quyền đình chỉ ngay theo phạm vi, ghi nhận lý do và thực hiện rà soát sau đó.
 
+> **Enhance**
+
 ### BR-243 · A1-Q12.36
 Lưu lịch sử đầy đủ đối với việc cấp, sửa, sử dụng, từ chối, xuất dữ liệu, chia sẻ tiếp, đình chỉ và thu hồi quyền. Ghi người thực hiện, doanh nghiệp đang sử dụng và sở hữu tài nguyên, tài nguyên, nguồn quyền, hành động, thời điểm, kết quả và lý do khi cần.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Sau khi quyền đặt hàng hết hạn, cho nhận chuyến đã xuất theo quyền đối soát còn hiệu lực và chặn đơn mới.
 
 ### BR-244 · A2-Q01.1
 Tài khoản được quản lý tập trung tại Platform và liên kết đến các Organization.
 
+> **V1**
+
 ### BR-245 · A2-Q01.2
 Mỗi người sử dụng một tài khoản nghiệp vụ cá nhân xuyên suốt nền tảng, có cơ chế xử lý trường hợp phát sinh tài khoản trùng.
+
+> **V1**
 
 ### BR-246 · A2-Q01.3
 Có, quản lý hai đối tượng độc lập và cho phép liên kết.
 
+> **V1**
+
 ### BR-247 · A2-Q01.4
 Có, mỗi quan hệ giữa tài khoản và doanh nghiệp được quản lý độc lập.
+
+> **V1**
 
 ### BR-248 · A2-Q01.5
 Một Membership hiện hành cho mỗi cặp Account và Organization, bên trong có thể chứa nhiều vai trò, phạm vi và lịch sử tham gia.
 
+> **V1**
+
 ### BR-249 · A2-Q01.6
 Không bắt buộc, tùy bản chất quan hệ với doanh nghiệp.
+
+> **V1**
 
 Nghiệm thu đề xuất — Nhà đầu tư có thể có liên kết doanh nghiệp mà không có hồ sơ nhân viên.
 
 ### BR-250 · A2-Q01.7
 Mã định danh duy nhất do hệ thống sinh ra, không thay đổi trong suốt vòng đời tài khoản.
 
+> **V1**
+
 ### BR-251 · A2-Q01.8
 Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài.
+
+> **V1** · Điện thoại, username và email xác minh · **Enhance** · nhà cung cấp ngoài
 
 ### BR-252 · A2-Q01.9
 Mọi người dùng nghiệp vụ phải có số điện thoại cá nhân.
 
+> **V1**
+
 ### BR-253 · A2-Q01.10
 Mỗi tài khoản được có nhiều email và số điện thoại, phân biệt chính, phụ, trạng thái xác minh và mục đích sử dụng.
+
+> **Enhance**
 
 ### BR-254 · A2-Q01.11
 Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm.
 
+> **V1**
+
 ### BR-255 · A2-Q01.12
 Username phải duy nhất trên toàn nền tảng. Mã nhân viên vẫn theo phạm vi doanh nghiệp tại BR-256.
 
+> **V1**
+
 ### BR-256 · A2-Q01.13
 Cho phép sử dụng trong phạm vi doanh nghiệp khi được cấu hình, kết hợp phương thức xác thực phù hợp.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Hai doanh nghiệp dùng NV001. Chỉ tra mã trong doanh nghiệp đã chọn.
 
 ### BR-257 · A2-Q01.14
 Tạo hồ sơ nhân viên tại doanh nghiệp và thực hiện quy trình mời liên kết có xác nhận.
 
+> **V1**
+
 ### BR-258 · A2-Q01.15
 Hiển thị kết quả gửi lời mời và trạng thái xử lý trong doanh nghiệp hiện tại, không tiết lộ sự tồn tại của tài khoản toàn cục.
+
+> **V1**
 
 ### BR-259 · A2-Q01.16
 Xem tên doanh nghiệp, thương hiệu, chi nhánh, vị trí công việc, phạm vi dự kiến và người gửi lời mời.
 
+> **V1**
+
 ### BR-260 · A2-Q01.17
 Chấp nhận, từ chối, báo cáo lời mời sai người hoặc yêu cầu xác minh thêm.
+
+> **V1**
 
 ### BR-261 · A2-Q01.18
 Giữ hồ sơ nhân viên tại doanh nghiệp, không kích hoạt liên kết và quyền truy cập.
 
+> **V1**
+
 ### BR-262 · A2-Q01.19
 Dừng tự động liên kết, đưa vào quy trình xác minh xung đột định danh.
+
+> **V1**
 
 ### BR-263 · A2-Q01.20
 Có quy trình xác minh và giải phóng định danh, bảo vệ tài khoản cũ và cho phép tái sử dụng số khi đủ điều kiện.
 
+> **V1**
+
 ### BR-264 · A2-Q01.21
 Có quy trình hợp nhất được kiểm soát, xác minh quyền sở hữu các tài khoản, xử lý xung đột và giữ lịch sử.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Nếu email và số điện thoại trỏ đến hai tài khoản, không tự liên kết với bên nào hay tiết lộ nơi làm việc khác.
 
 ### BR-265 · A2-Q01.22
 Có, cho phép quản lý hồ sơ nhân sự, phân công và các nghiệp vụ nội bộ phù hợp trước khi cấp tài khoản.
 
+> **V1**
+
 ### BR-266 · A2-Q01.23
 Một hồ sơ nhân sự chính trong doanh nghiệp, hỗ trợ nhiều phân công, vị trí, hợp đồng và đợt làm việc độc lập.
+
+> **V1** · Một hồ sơ và phân công · **Enhance** · nhiều hợp đồng
 
 ### BR-267 · A2-Q01.24
 Kết thúc quan hệ làm việc và thu hồi quyền liên quan tại doanh nghiệp đó, giữ tài khoản và các quan hệ độc lập còn hợp lệ.
 
+> **V1**
+
 ### BR-268 · A2-Q01.25
 Xác minh hồ sơ cũ, ghi nhận đợt làm việc mới, tái liên kết nếu cần và cấp lại quyền theo công việc hiện tại.
 
+> **V1**
+
 ### BR-269 · A2-Q01.26
 Quản lý độc lập, cho phép đề nghị cập nhật từng thông tin và yêu cầu xác nhận phù hợp.
+
+> **V1** · Tách thay đổi cục bộ · **Enhance** · yêu cầu cập nhật từng trường
 
 Nghiệm thu đề xuất — Sửa số liên hệ LT-042 không đổi cách đăng nhập U01.
 
 ### BR-270 · A2-Q01.27
 Tách tài khoản nghiệp vụ và tài khoản khách hàng về mục đích, quyền và dữ liệu. Cho phép liên kết danh tính có xác minh khi phát sinh nhu cầu.
 
+> **V1** · Tách danh tính khách và nhân viên · **Enhance** · liên kết đã xác minh
+
 ### BR-271 · A2-Q01.28
 Hỗ trợ danh tính đăng nhập dùng chung khi được phép, nhưng tách hồ sơ khách hàng, dữ liệu và quyền lợi theo phạm vi thương hiệu hoặc chương trình thành viên.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Dùng chung đăng nhập không làm lộ lịch sử mua của thương hiệu khác.
 
 ### BR-272 · A2-Q01.29
 Tách tài khoản quản trị Platform đặc quyền khỏi tài khoản nghiệp vụ cá nhân.
 
+> **V1**
+
 ### BR-273 · A2-Q01.30
 Không cho phép sử dụng chung tài khoản cá nhân. Hỗ trợ thiết bị dùng chung với định danh nhân viên riêng.
+
+> **V1** · Đăng nhập riêng · **Enhance** · bàn giao nhanh trên máy dùng chung
 
 ### BR-274 · A2-Q01.31
 Thiết bị không có tài khoản đăng nhập riêng. Nhân viên xác thực để vận hành máy hoặc mở chế độ giới hạn. Màn hình có thể liên kết với phiên đã xác thực. Thiết bị ngoại vi không có giao diện đăng nhập nhận lệnh được phép. (A2-Q05.32–37)
 
+> **V1** · Không cấp tài khoản cho thiết bị · **Enhance** · màn hình giới hạn và ngoại vi
+
 ### BR-275 · A2-Q01.32
 Có, hỗ trợ Service Account dành cho hệ thống, ứng dụng và đối tác tích hợp, quản lý quyền và vòng đời riêng.
 
-Nghiệm thu đề xuất — Hai thu ngân dùng chung máy POS. Truy từng lần hoàn tiền về đúng người thao tác.
+> **Enhance**
 
 ### BR-276 · A2-Q02.1
 Hồ sơ cá nhân toàn nền tảng kết hợp hồ sơ theo từng doanh nghiệp, hồ sơ nhân sự và hồ sơ khách hàng độc lập.
 
+> **V1** · Hồ sơ cá nhân, thành viên và nhân viên · **Enhance** · hồ sơ khách hàng
+
 ### BR-277 · A2-Q02.2
 Mỗi liên kết doanh nghiệp có một hồ sơ hiển thị riêng (Membership Profile), kể cả với người không phải nhân viên.
+
+> **V1**
 
 ### BR-278 · A2-Q02.3
 Hỗ trợ thông tin cơ bản, cá nhân, liên hệ, địa chỉ, bản địa hóa, tùy chọn, quyền riêng tư và trạng thái xác minh. Phân biệt trường bắt buộc, tùy chọn và nhạy cảm.
 
+> **V1** · Định danh và liên hệ tối thiểu · **Enhance** · hồ sơ mở rộng
+
 ### BR-279 · A2-Q02.4
 Yêu cầu tên hiển thị, số điện thoại cá nhân bắt buộc theo BR-252 và chỉ những thông tin khác cần thiết để đăng nhập, xác thực và khôi phục tài khoản.
+
+> **V1**
 
 ### BR-280 · A2-Q02.5
 Có, phân biệt mức độ hoàn thiện theo từng mục đích sử dụng và yêu cầu nghiệp vụ.
 
-Nghiệm thu đề xuất — Thiếu số điện thoại cá nhân thì chưa kích hoạt. Thiếu thông tin nhận lương không tự chặn bán hàng.
+> **Enhance**
 
 ### BR-281 · A2-Q02.6
 Phân biệt họ tên, tên thường dùng, tên nội bộ, tên trên hồ sơ lao động, tên phục vụ khách và tên khách hàng theo phạm vi. Username dùng để đăng nhập.
 
+> **V1** · Họ tên và tên hiển thị · **Enhance** · tên theo ngữ cảnh khác
+
 ### BR-282 · A2-Q02.7
 Hỗ trợ họ tên đầy đủ và các thành phần tên tùy chọn, cho phép hiển thị theo ngôn ngữ và nhu cầu sử dụng.
+
+> **V1** · Họ tên · **Enhance** · định dạng theo vùng
 
 ### BR-283 · A2-Q02.8
 Cho phép trùng tên, cảnh báo khi cần và sử dụng thêm mã nhân viên hoặc thông tin phân biệt phù hợp.
 
+> **V1**
+
 ### BR-284 · A2-Q02.9
 Có, phân biệt ảnh cá nhân, ảnh làm việc và ảnh hiển thị công khai.
+
+> **Enhance**
 
 ### BR-285 · A2-Q02.10
 Doanh nghiệp cấu hình chính sách đối với tên và ảnh sử dụng trong phạm vi của mình, cho phép tự chỉnh sửa, yêu cầu duyệt hoặc chỉ quản trị viên được sửa.
 
+> **V1** · Admin sửa đúng phạm vi · **Enhance** · luồng tùy chỉnh
+
 ### BR-286 · A2-Q02.11
 Hỗ trợ ảnh mặc định, chữ viết tắt, biểu tượng vai trò hoặc cấu hình nhận diện của doanh nghiệp. Không lấy ảnh ngoài phạm vi được phép.
+
+> **V1** · Chữ cái đầu · **Enhance** · biểu tượng thương hiệu
 
 Nghiệm thu đề xuất — Phân biệt hai nhân viên tên Nam bằng NV001 và NV028.
 
 ### BR-287 · A2-Q02.12
 Quản lý độc lập theo mục đích, phạm vi, trạng thái xác minh và quyền sử dụng.
 
+> **V1**
+
 ### BR-288 · A2-Q02.13
 Hỗ trợ nhiều địa chỉ theo loại và mục đích sử dụng.
+
+> **Enhance**
 
 ### BR-289 · A2-Q02.14
 Chỉ thu thập khi nghiệp vụ cần, quản lý trong phạm vi hồ sơ bảo mật riêng với quyền truy cập và thời gian lưu trữ phù hợp.
 
+> **Enhance**
+
 ### BR-290 · A2-Q02.15
 Quản lý theo hồ sơ thanh toán riêng, phân biệt mục đích nhận lương, nhận lợi nhuận, hoàn ứng và các khoản thanh toán khác.
 
+> **Enhance**
+
 ### BR-291 · A2-Q02.16
 Quản lý liên hệ khẩn cấp trong hồ sơ nhân sự từng doanh nghiệp.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Đổi số công việc không làm đổi số đăng nhập.
 
 ### BR-292 · A2-Q02.17
 Người dùng sở hữu tài khoản, các trường đặc biệt phải qua xác minh hoặc quy trình hỗ trợ được kiểm soát.
 
+> **V1**
+
 ### BR-293 · A2-Q02.18
 Không, chỉ quản lý hồ sơ thuộc doanh nghiệp của mình và gửi yêu cầu cập nhật khi cần.
+
+> **V1**
 
 ### BR-294 · A2-Q02.19
 Cho phép lựa chọn từng trường thông tin được phép chia sẻ, xem trước và xác nhận trước khi tạo bản sao tại doanh nghiệp.
 
+> **Enhance**
+
 ### BR-295 · A2-Q02.20
 Cho phép đề nghị cập nhật đến các doanh nghiệp được lựa chọn, theo từng trường và chính sách phê duyệt.
+
+> **Enhance**
 
 ### BR-296 · A2-Q02.21
 Cấu hình theo trường dữ liệu, mức độ nhạy cảm, vai trò người sửa và chính sách doanh nghiệp.
 
+> **Enhance**
+
 ### BR-297 · A2-Q02.22
 Phát hiện xung đột phiên bản, hiển thị thay đổi và yêu cầu xác nhận lại khi cần.
 
+> **V1**
+
 ### BR-298 · A2-Q02.23
 Có, áp dụng cho những trường nghiệp vụ phù hợp, hỗ trợ ngày hiệu lực và lịch sử thay đổi.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Đề nghị đổi A thành B phát hiện giá trị hiện tại đã đổi sang C trước khi duyệt.
 
 ### BR-299 · A2-Q02.24
 Cấu hình theo từng trường dữ liệu, đối tượng xem, mục đích và phạm vi được phân quyền.
 
+> **V1** · Giới hạn trường theo quyền · **Enhance** · tùy chỉnh đối tượng xem
+
 ### BR-300 · A2-Q02.25
 Danh bạ nội bộ có phạm vi theo doanh nghiệp, thương hiệu, chi nhánh, phòng ban và quyền được phép.
+
+> **Enhance**
 
 ### BR-301 · A2-Q02.26
 Cấu hình theo từng thương hiệu, chi nhánh, kênh bán và giao diện sử dụng.
 
+> **Enhance**
+
 ### BR-302 · A2-Q02.27
 Sử dụng giá trị thay thế đã cấu hình an toàn hoặc ẩn trường thông tin đó.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ẩn tên công khai bị thiếu để tránh lộ email đăng nhập.
 
 ### BR-303 · A2-Q02.28
 Hỗ trợ tùy chọn cá nhân toàn nền tảng và tùy chọn riêng theo doanh nghiệp, ứng dụng hoặc thiết bị khi phù hợp.
 
+> **Enhance**
+
 ### BR-304 · A2-Q02.29
 Phân biệt cấu hình bắt buộc của doanh nghiệp, tùy chọn được phép cá nhân hóa và giá trị mặc định.
+
+> **Enhance**
 
 ### BR-305 · A2-Q02.30
 Đồng bộ theo từng loại tùy chọn, phân biệt cấu hình theo tài khoản, ứng dụng và thiết bị.
 
-Nghiệm thu đề xuất — POS dùng chung không áp dụng tùy chọn cá nhân của thu ngân trước cho phiên tiếp theo.
+> **Enhance**
 
 ### BR-306 · A2-Q02.31
 Lưu lịch sử theo trường dữ liệu và mức độ nhạy cảm, gồm người thực hiện, thời gian, nguồn thay đổi, phê duyệt và thông tin trước sau phù hợp.
 
+> **V1**
+
 ### BR-307 · A2-Q02.32
 Bảo toàn thông tin tại thời điểm phát sinh đối với chứng từ và dữ liệu cần truy vết, cho phép hiển thị tên hiện tại trên các giao diện phù hợp.
+
+> **V1**
 
 ### BR-308 · A2-Q02.33
 Ngừng chia sẻ và cập nhật thông tin cá nhân theo quan hệ đã kết thúc, giữ hồ sơ nghiệp vụ cần thiết theo chính sách lưu trữ và quyền truy cập còn hiệu lực.
 
+> **V1**
+
 ### BR-309 · A2-Q02.34
 Xác minh yêu cầu chỉnh sửa, tải xuống hoặc xóa, phân loại dữ liệu, xử lý theo phạm vi trách nhiệm và chính sách lưu trữ áp dụng, thông báo kết quả.
+
+> **V1**
 
 Nghiệm thu đề xuất — Sau khi đổi tên, phiếu cũ vẫn giữ tên đã ghi nhận.
 
 ### BR-310 · A2-Q03.1
 Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp tự quản lý việc bổ sung quản trị viên.
 
+> **V1**
+
 ### BR-311 · A2-Q03.2
 Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi được giao.
+
+> **V1**
 
 ### BR-312 · A2-Q03.3
 Có thể tạo đề nghị nhưng phải được người có thẩm quyền phê duyệt trước khi cấp quyền.
 
+> **V1**
+
 ### BR-313 · A2-Q03.4
 Bắt buộc với nhân viên, các đối tượng khác như Owner, Investor hoặc người được ủy quyền có thể sử dụng hồ sơ quan hệ tương ứng.
 
+> **V1** · Nhân viên cần hồ sơ · **Enhance** · loại tham gia mở rộng
+
 ### BR-314 · A2-Q03.5
 Có thể chuẩn bị tài khoản trước, hoàn thành xác minh và lên lịch hiệu lực quyền truy cập.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Người chỉ được ủy quyền tại CN01 không thể cấp tài khoản thu ngân CN02.
 
 ### BR-315 · A2-Q03.6
 Hỗ trợ thủ công, hàng loạt, nhập Excel/CSV, cấp từ hồ sơ nhân viên, tích hợp HR và API được phép. Mọi cách đều tuân thủ thẩm quyền và xác minh.
 
+> **V1** · Tạo thủ công và dùng hồ sơ có sẵn · **Enhance** · nhập hàng loạt, HR và API
+
 ### BR-316 · A2-Q03.7
 Chỉ yêu cầu thông tin tối thiểu theo mục đích gồm tên, doanh nghiệp, hồ sơ quan hệ phù hợp và số điện thoại hoặc email khi gửi lời mời từ xa.
+
+> **V1**
 
 ### BR-317 · A2-Q03.8
 Phải có số điện thoại cá nhân trước khi hoàn tất kích hoạt tài khoản nghiệp vụ.
 
+> **V1**
+
 ### BR-318 · A2-Q03.9
 Hỗ trợ hệ thống gợi ý, quản trị viên đặt hoặc người dùng lựa chọn trong quá trình kích hoạt. Username phải duy nhất toàn nền tảng.
 
+> **V1** · Cấp username duy nhất · **Enhance** · gợi ý và tự chọn
+
 ### BR-319 · A2-Q03.10
 Kiểm tra trước, hiển thị kết quả từng dòng, cho phép sửa lỗi và lựa chọn xử lý toàn bộ hoặc các dòng hợp lệ. Không tiết lộ doanh nghiệp khác.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Cho mời qua email trước khi nhập số, chặn hoàn tất kích hoạt đến khi xác minh số cá nhân.
 
 ### BR-320 · A2-Q03.11
 Cấu hình SMS, email, Zalo khi có tích hợp, thông báo trong ứng dụng cho người đã có tài khoản, QR cá nhân và liên kết dùng một lần.
 
+> **V1** · Liên kết mời riêng dùng một lần · **Enhance** · thêm kênh gửi
+
 ### BR-321 · A2-Q03.12
 Có, hỗ trợ quy trình kích hoạt tại cửa hàng với xác minh người nhận.
+
+> **Enhance**
 
 ### BR-322 · A2-Q03.13
 Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách nền tảng.
 
+> **V1** · Bắt buộc hạn lời mời · **Enhance** · tùy chỉnh thời hạn
+
 ### BR-323 · A2-Q03.14
 Có, áp dụng giới hạn gửi lại, vô hiệu hóa thông tin kích hoạt cũ và lưu lịch sử.
+
+> **V1**
 
 ### BR-324 · A2-Q03.15
 Có, người có thẩm quyền được phép thu hồi và lời mời mất hiệu lực ngay.
 
+> **V1**
+
 ### BR-325 · A2-Q03.16
 Vô hiệu hóa lời mời cũ, kiểm tra lại thông tin và phát hành lời mời mới. Nếu đã chấp nhận, xử lý theo quy trình liên kết sai người.
 
+> **V1**
+
 ### BR-326 · A2-Q03.17
 Không, mỗi lời mời cấp tài khoản phải gắn với một người nhận hoặc hồ sơ cụ thể.
+
+> **V1**
 
 Nghiệm thu đề xuất — Sau khi sửa người nhận, lời mời cũ không dùng được.
 
 ### BR-327 · A2-Q03.18
 Người dùng tự thiết lập phương thức xác thực trong quá trình kích hoạt sau khi xác minh.
 
+> **V1**
+
 ### BR-328 · A2-Q03.19
 Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất kích hoạt.
+
+> **V1**
 
 ### BR-329 · A2-Q03.20
 Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh.
 
+> **V1**
+
 ### BR-330 · A2-Q03.21
 Thực hiện các bước phù hợp với loại tài khoản gồm kiểm tra lời mời, xem phạm vi, xác minh, xác nhận tham gia, hoàn thành hồ sơ tối thiểu, thiết lập xác thực, xác nhận điều khoản áp dụng, kích hoạt và kiểm tra quyền.
+
+> **V1**
 
 ### BR-331 · A2-Q03.22
 Không, đăng nhập tài khoản hiện hữu, xác nhận liên kết và hoàn thành các điều kiện bổ sung của doanh nghiệp nếu có.
 
+> **V1**
+
 ### BR-332 · A2-Q03.23
 Có, lưu tiến độ các bước phù hợp và yêu cầu xác minh lại những bước đã hết hiệu lực.
+
+> **Enhance**
 
 ### BR-333 · A2-Q03.24
 Chỉ được truy cập khi Membership, vai trò, phạm vi và điều kiện hiệu lực cho phép.
 
-Nghiệm thu đề xuất — Kích hoạt thứ Sáu chưa cho bán hàng trước khi phân công có hiệu lực thứ Hai.
+> **V1**
 
 ### BR-334 · A2-Q03.25
 Cấu hình theo người khởi tạo, loại tài khoản, vai trò dự kiến, phạm vi và mức độ đặc quyền.
 
+> **V1** · Duyệt bắt buộc khi cần · **Enhance** · tùy chỉnh luồng duyệt
+
 ### BR-335 · A2-Q03.26
 Quản lý trạng thái lời mời độc lập với trạng thái tài khoản.
+
+> **V1**
 
 ### BR-336 · A2-Q03.27
 Hỗ trợ nháp, chờ duyệt, sẵn sàng gửi, đã gửi, chờ xác minh, đã chấp nhận, từ chối, hết hạn, thu hồi, gửi thất bại và cần xác minh bổ sung.
 
+> **V1** · Theo dõi gửi, chấp nhận, từ chối, hết hạn và thu hồi · **Enhance** · trạng thái quy trình nâng cao
+
 ### BR-337 · A2-Q03.28
 Giữ hồ sơ nghiệp vụ và lịch sử cần thiết, vô hiệu hóa lời mời, cho phép phát hành lại và xử lý hồ sơ chưa kích hoạt theo chính sách lưu trữ.
+
+> **V1**
 
 Nghiệm thu đề xuất — Lời mời hết hạn tại B không làm gián đoạn tài khoản đang dùng tại A.
 
 ### BR-338 · A2-Q03.29
 Đình chỉ ngay quyền truy cập liên quan, xác minh sự cố, thu hồi liên kết sai, rà soát hoạt động đã phát sinh và thực hiện liên kết lại có kiểm soát. Giữ các quan hệ hợp lệ không liên quan.
 
+> **V1**
+
 ### BR-339 · A2-Q03.30
 Hủy lời mời hoặc thu hồi quyền tại doanh nghiệp, cập nhật trạng thái tuyển dụng và bảo toàn lịch sử cần thiết.
+
+> **V1**
 
 ### BR-340 · A2-Q03.31
 Kiểm tra lại căn cứ cấp quyền, thẩm quyền phê duyệt và cho phép chuyển trách nhiệm quản lý lời mời cho người phù hợp.
 
+> **V1**
+
 ### BR-341 · A2-Q03.32
 Lưu lịch sử khởi tạo, phê duyệt, gửi lời mời, gửi lại, xác minh, từ chối, thu hồi, kích hoạt và xử lý ngoại lệ. Không lưu mật khẩu, OTP và bí mật kích hoạt trong nhật ký nghiệp vụ.
+
+> **V1**
 
 Nghiệm thu đề xuất — Ghi nhận sự kiện xác minh mà không lưu mã OTP.
 
 ### BR-342 · A2-Q04.1
 Cho phép nhiều loại quan hệ cùng tồn tại trong một Membership, quản lý độc lập từng quan hệ.
 
+> **V1**
+
 ### BR-343 · A2-Q04.2
 Phân biệt sở hữu, đầu tư, lao động, quản trị, đại diện, hợp tác độc lập, cố vấn và quan hệ khác được cấu hình với vai trò phân quyền.
+
+> **V1** · Nhân viên và quản trị viên · **Enhance** · đối tác và cố vấn
 
 ### BR-344 · A2-Q04.3
 Có mã định danh độc lập, duy nhất và ổn định trong suốt vòng đời liên kết.
 
+> **V1**
+
 ### BR-345 · A2-Q04.4
 Có, cho phép tồn tại Membership đang chờ phân công hoặc chỉ được sử dụng các chức năng cá nhân được phép.
 
+> **V1**
+
 ### BR-346 · A2-Q04.5
 Không đặt giới hạn nghiệp vụ cố định, hỗ trợ kiểm soát nếu phát sinh dấu hiệu bất thường.
+
+> **V1**
 
 Nghiệm thu đề xuất — Một liên kết có cả quan hệ lao động và đầu tư độc lập.
 
 ### BR-347 · A2-Q04.6
 Khi tài khoản đã được xác định và người nhận xác nhận tham gia hoặc hoàn tất quy trình xác lập quan hệ hợp lệ.
 
+> **V1**
+
 ### BR-348 · A2-Q04.7
 Sử dụng lại Membership hiện tại, đối chiếu nội dung lời mời và xử lý riêng các quan hệ, phân công hoặc quyền bổ sung.
+
+> **V1**
 
 ### BR-349 · A2-Q04.8
 Phát hiện nội dung trùng lặp, sử dụng lại yêu cầu đang tồn tại hoặc cho phép cập nhật có kiểm soát.
 
+> **V1**
+
 ### BR-350 · A2-Q04.9
 Khi doanh nghiệp bật tính năng, người đã có tài khoản nghiệp vụ được gửi yêu cầu qua mã hoặc liên kết do doanh nghiệp cấp. Phải phê duyệt và xác nhận cá nhân. QR không tự cấp quyền.
+
+> **Enhance**
 
 ### BR-351 · A2-Q04.10
 Có, xác minh và liên kết với hồ sơ hiện có, giữ lịch sử nhân sự trước khi cấp tài khoản.
 
+> **V1**
+
 ### BR-352 · A2-Q04.11
 Cảnh báo trùng lặp, cho người có thẩm quyền xác minh, lựa chọn hồ sơ chính hoặc thực hiện hợp nhất có kiểm soát.
+
+> **V1** · Phát hiện và rà soát trùng · **Enhance** · gộp hồ sơ
 
 Nghiệm thu đề xuất — Nhận CN03 và từ chối CN04 mà không tạo trùng liên kết hay tiết lộ doanh nghiệp khác.
 
 ### BR-353 · A2-Q04.12
 Nhiều đơn vị thuộc doanh nghiệp, theo từng phân công và phạm vi được phép.
 
+> **V1**
+
 ### BR-354 · A2-Q04.13
 Cho phép xác định đơn vị làm việc chính theo nhu cầu nghiệp vụ, không bắt buộc cho mọi người và không tự động cấp thêm quyền.
+
+> **Enhance**
 
 ### BR-355 · A2-Q04.14
 Có ngày giờ bắt đầu, kết thúc, lịch hiệu lực và hỗ trợ phân công không xác định thời hạn.
 
+> **V1** · Ngày hiệu lực · **Enhance** · lịch tùy chỉnh
+
 ### BR-356 · A2-Q04.15
 Hỗ trợ yêu cầu điều động, thời gian, phạm vi công việc, phê duyệt và tự động kết thúc phân công khi hết hạn.
+
+> **Enhance**
 
 ### BR-357 · A2-Q04.16
 Kết thúc phân công cũ theo ngày hiệu lực, tạo phân công mới, xử lý quyền liên quan và bảo toàn lịch sử.
 
+> **V1**
+
 ### BR-358 · A2-Q04.17
 Nhiều chức vụ theo phạm vi và thời gian, hỗ trợ kiểm tra xung đột trách nhiệm.
+
+> **V1**
 
 Nghiệm thu đề xuất — Điều động ba ngày hết hạn mà không kết thúc phân công dài hạn.
 
 ### BR-359 · A2-Q04.18
 Hỗ trợ nhiều nguồn cấp quyền, mỗi nguồn có căn cứ, phạm vi và thời gian hiệu lực riêng.
 
+> **V1**
+
 ### BR-360 · A2-Q04.19
 Thu hồi quyền phát sinh từ quan hệ đã kết thúc, đánh giá lại những nguồn quyền còn hiệu lực.
+
+> **V1**
 
 ### BR-361 · A2-Q04.20
 Chỉ tạo hoặc kích hoạt liên kết truy cập khi có nhu cầu, được cấp quyền và hoàn thành xác nhận phù hợp.
 
+> **V1**
+
 ### BR-362 · A2-Q04.21
 Phân biệt quyền truy cập qua quan hệ hợp tác A1-Q12 và Membership trực tiếp. Chỉ tạo Membership trực tiếp khi có căn cứ độc lập hoặc nhu cầu phù hợp được phê duyệt.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Kết thúc nhiệm vụ quản lý vẫn giữ báo cáo nhà đầu tư được cấp độc lập.
 
 ### BR-363 · A2-Q04.22
 Quản lý chờ duyệt, chờ hiệu lực, đang hoạt động, tạm đình chỉ có thể kích hoạt lại, hết hạn, đã kết thúc, từ chối và hủy trước hiệu lực. Tách trạng thái liên kết khỏi tài khoản, lời mời, quan hệ lao động và phân công.
 
+> **V1** · Chờ, hoạt động, đình chỉ và kết thúc kể cả hết hạn · **Enhance** · chuyển trạng thái theo lịch
+
 ### BR-364 · A2-Q04.23
 Hỗ trợ có thời hạn, không xác định thời hạn và phụ thuộc vào hiệu lực của quan hệ làm căn cứ.
+
+> **V1**
 
 ### BR-365 · A2-Q04.24
 Phát hiện xung đột trước khi hết hạn, yêu cầu xử lý phạm vi và thời hạn còn hợp lệ, không tự mở rộng quyền vượt quá căn cứ hiện có.
 
+> **V1**
+
 ### BR-366 · A2-Q04.25
 Có, đình chỉ theo quan hệ, phân công, vai trò, đơn vị hoặc phạm vi nghiệp vụ được phép.
+
+> **V1**
 
 ### BR-367 · A2-Q04.26
 Chỉ đình chỉ trong Organization liên quan, giữ các quan hệ hợp lệ tại doanh nghiệp khác.
 
+> **V1**
+
 ### BR-368 · A2-Q04.27
 Cấu hình theo lý do đình chỉ và điều kiện khôi phục, kiểm tra lại các nguồn quyền trước khi kích hoạt. Không khôi phục quyền đã hết hạn.
+
+> **V1** · Kiểm tra quyền trước khi mở lại · **Enhance** · tự động khôi phục
 
 Nghiệm thu đề xuất — Chỉ khôi phục quyền tại CN01 sau đình chỉ nếu phân công còn hiệu lực.
 
 ### BR-369 · A2-Q04.28
 Được gửi yêu cầu rời khỏi doanh nghiệp, hỗ trợ quy trình xác nhận, xử lý trách nhiệm và bàn giao theo loại quan hệ.
 
+> **Enhance**
+
 ### BR-370 · A2-Q04.29
 Kiểm tra toàn bộ các phụ thuộc có liên quan theo loại vai trò và phạm vi trách nhiệm. Chuyển công việc tồn đọng mà không buộc giữ quyền của người đã nghỉ.
+
+> **V1**
 
 ### BR-371 · A2-Q04.30
 Thu hồi quyền và vô hiệu hóa các phiên hoặc ngữ cảnh truy cập liên quan đến doanh nghiệp đó, giữ những phiên độc lập còn hợp lệ.
 
+> **V1**
+
 ### BR-372 · A2-Q04.31
 Chỉ cho phép xóa bản ghi tạo nhầm chưa phát sinh hiệu lực, quyền truy cập hoặc dữ liệu nghiệp vụ, các trường hợp khác kết thúc và lưu lịch sử theo chính sách.
+
+> **V1**
 
 ### BR-373 · A2-Q04.32
 Sử dụng lại định danh Membership phù hợp, ghi nhận đợt tham gia mới, thực hiện xác nhận và cấp lại quyền theo điều kiện hiện tại.
 
+> **V1**
+
 ### BR-374 · A2-Q04.33
 Sử dụng Membership đang tồn tại, bổ sung quan hệ lao động và phân công mới sau khi được xác nhận.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Thu ngân quay lại làm việc không tự nhận lại quyền quản lý cũ.
 
 ### BR-375 · A2-Q04.34
 Người dùng được xem danh sách của mình. Doanh nghiệp chỉ được xem quan hệ thuộc phạm vi của mình. Trường hợp hỗ trợ hoặc kiểm tra đặc biệt cần quyền hợp lệ và lưu lịch sử.
 
+> **V1**
+
 ### BR-376 · A2-Q04.35
 Hỗ trợ xem tổng hợp quan hệ tham gia, phân công, quyền hiệu lực, nguồn cấp quyền, thời hạn và lý do có quyền theo phạm vi người xem được phép.
 
+> **Enhance**
+
 ### BR-377 · A2-Q04.36
 Lưu lịch sử thiết lập, xác nhận, phân công, thay đổi phạm vi, cấp quyền, đình chỉ, khôi phục, bàn giao, kết thúc và tái tham gia.
+
+> **V1**
 
 Nghiệm thu đề xuất — Người có quyền kiểm tra truy được quyền xem báo cáo về G01.
 
 ### BR-378 · A2-Q05.1
 Xác thực tập trung tại Platform, hỗ trợ Single Sign-On (SSO) giữa các ứng dụng được phép. Kiểm tra riêng quyền từng ứng dụng.
 
+> **V1** · Đăng nhập tập trung và kiểm tra quyền ứng dụng · **Enhance** · SSO xuyên ứng dụng
+
 ### BR-379 · A2-Q05.2
 Hỗ trợ cổng đăng nhập chung, trang đăng nhập riêng từng App và trang đăng nhập White-label.
+
+> **V1** · Cổng chung · **Enhance** · trang đăng nhập riêng theo thương hiệu
 
 ### BR-380 · A2-Q05.3
 Tùy điểm truy cập và phương thức đăng nhập. Có thể xác định Organization trước hoặc sau xác thực.
 
+> **V1**
+
 ### BR-381 · A2-Q05.4
 Sử dụng định danh nghiệp vụ tập trung, hỗ trợ SSO có kiểm soát và xác thực lại khi chính sách yêu cầu. Tách định danh khách hàng.
 
+> **Enhance**
+
 ### BR-382 · A2-Q05.5
 Có cổng quản trị riêng, tài khoản đặc quyền riêng, chính sách xác thực và phiên độc lập.
+
+> **V1**
 
 Nghiệm thu đề xuất — Phiên nghiệp vụ không tự mở cổng quản trị đặc quyền.
 
 ### BR-383 · A2-Q05.6
 Hỗ trợ nhiều phương thức xác thực tùy loại tài khoản, ứng dụng và chính sách được phép. Hỗ trợ mật khẩu, OTP, liên kết email, mã nhân viên kèm PIN cá nhân, passkey, xác nhận QR, nhà cung cấp đã liên kết và SSO doanh nghiệp.
 
+> **V1** · Mật khẩu và MFA bắt buộc theo chính sách · **Enhance** · phương thức đăng nhập khác
+
 ### BR-384 · A2-Q05.7
 Chỉ những định danh đã xác minh và được bật mục đích Login mới được sử dụng.
+
+> **V1**
 
 ### BR-385 · A2-Q05.8
 Dùng một ô chung cho username, email hoặc số điện thoại, xử lý định dạng theo quy tắc rõ ràng.
 
+> **V1**
+
 ### BR-386 · A2-Q05.9
 Không cho phép username có định dạng dễ nhầm với email hoặc số điện thoại đăng nhập.
+
+> **V1**
 
 ### BR-387 · A2-Q05.10
 Hỗ trợ OTP, Passkey, Magic Link hoặc phương thức không mật khẩu khác theo chính sách cho phép.
 
+> **Enhance**
+
 ### BR-388 · A2-Q05.11
 Không bắt buộc nếu tài khoản có phương thức xác thực thay thế và khôi phục phù hợp với chính sách. Vẫn bắt buộc số điện thoại cá nhân.
 
+> **Enhance**
+
 ### BR-389 · A2-Q05.12
 Hỗ trợ thông qua cơ chế xác thực của thiết bị và hệ điều hành, kết hợp phương thức xác thực phù hợp.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Email liên hệ đã xác minh nhưng chưa bật đăng nhập không được dùng đăng nhập.
 
 ### BR-390 · A2-Q05.13
 Hỗ trợ các nhà cung cấp được nền tảng cho phép và đã liên kết hợp lệ với tài khoản.
 
+> **Enhance**
+
 ### BR-391 · A2-Q05.14
 Cho phép tiếp tục quy trình kích hoạt nếu có lời mời hợp lệ. Nếu không có lời mời thì không tạo tài khoản.
+
+> **Enhance**
 
 ### BR-392 · A2-Q05.15
 Yêu cầu đăng nhập hoặc xác minh quyền sở hữu tài khoản hiện tại trước khi liên kết.
 
+> **Enhance**
+
 ### BR-393 · A2-Q05.16
 Hỗ trợ Enterprise SSO cho doanh nghiệp, cấu hình nhà cung cấp định danh, phạm vi và chính sách truy cập.
 
+> **Enhance**
+
 ### BR-394 · A2-Q05.17
 Ngừng phương thức xác thực và quyền phụ thuộc vào doanh nghiệp đó, giữ những quan hệ và phương thức độc lập còn hợp lệ.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Ngừng SSO tại A vẫn giữ quyền độc lập tại B.
 
 ### BR-395 · A2-Q05.18
 Tự động vào Organization đó nếu đủ điều kiện, kiểm tra quyền trước khi mở ứng dụng.
 
+> **V1**
+
 ### BR-396 · A2-Q05.19
 Hỗ trợ lựa chọn Organization, ghi nhớ lựa chọn gần nhất hoặc mặc định theo cấu hình và ngữ cảnh đăng nhập.
+
+> **V1**
 
 ### BR-397 · A2-Q05.20
 Cho phép truy cập khu vực cá nhân giới hạn, quản lý hồ sơ, bảo mật và các yêu cầu tham gia được phép.
 
+> **V1**
+
 ### BR-398 · A2-Q05.21
 Ghi nhớ đích truy cập hợp lệ, xác thực người dùng và kiểm tra Organization, quyền, trạng thái tài nguyên trước khi mở.
+
+> **V1**
 
 ### BR-399 · A2-Q05.22
 Từ chối truy cập, thông báo phù hợp và cho phép chọn ứng dụng hoặc doanh nghiệp khác mà người dùng có quyền.
 
+> **V1**
+
 ### BR-400 · A2-Q05.23
 Tùy ứng dụng, nhiệm vụ, thiết bị, phạm vi quyền và số lượng chi nhánh hợp lệ.
+
+> **V1**
 
 Nghiệm thu đề xuất — Từ chối liên kết duyệt ca đã mất quyền và không mở nhầm doanh nghiệp khác.
 
 ### BR-401 · A2-Q05.24
-Hỗ trợ nhiều phương thức theo chính sách thiết bị và doanh nghiệp.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-402 · A2-Q05.25
 Cho phép khi đã xác định Organization và hoàn thành phương thức xác thực phù hợp.
 
+> **Enhance**
+
 ### BR-403 · A2-Q05.26
-Hỗ trợ chuyển nhanh bằng xác thực cá nhân, kiểm tra phân công, quyền và trạng thái làm việc trước khi chuyển.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-404 · A2-Q05.27
 Cấu hình theo loại đơn, quyền tiếp quản, ca làm việc và quy trình bàn giao, giữ lịch sử người tạo và người tiếp tục xử lý.
 
+> **Enhance**
+
 ### BR-405 · A2-Q05.28
 Hai nghiệp vụ độc lập nhưng có thể cấu hình hướng dẫn hoặc đề nghị mở ca sau khi đăng nhập.
 
+> **Enhance**
+
 ### BR-406 · A2-Q05.29
-Hỗ trợ khóa nhanh, tự khóa theo chính sách, mở khóa bằng xác thực của người hiện tại hoặc chuyển sang người khác có quyền.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-407 · A2-Q05.30
-Quản lý tự xác thực và phê duyệt riêng cho nghiệp vụ được yêu cầu, không làm thay đổi người đang vận hành POS.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-408 · A2-Q05.31
 Hủy hiệu lực phê duyệt nếu nội dung quan trọng đã thay đổi, yêu cầu xác nhận lại.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Lan duyệt 150.000 đồng cho DH-1024. Đổi thành 250.000 đồng phải duyệt lại. Nam vẫn là người thao tác.
 
 ### BR-409 · A2-Q05.32
 Nhân viên có quyền đăng nhập, chọn chế độ Kiosk. Hệ thống chuyển sang môi trường phục vụ khách có phạm vi giới hạn. Nhân viên xác thực lại khi trở về quản trị.
 
+> **Enhance**
+
 ### BR-410 · A2-Q05.33
 Không, phân biệt người mở chế độ Kiosk, thiết bị tiếp nhận, khách đặt hàng và người xử lý đơn nếu có.
+
+> **Enhance**
 
 ### BR-411 · A2-Q05.34
 Nhân viên có quyền mở chế độ màn hình bếp giới hạn, yêu cầu nhận diện cá nhân đối với các hành động cần truy vết.
 
+> **Enhance**
+
 ### BR-412 · A2-Q05.35
 Được mở hoặc liên kết từ phiên nhân viên đã xác thực, chỉ hiển thị dữ liệu được phép và không cung cấp quyền quản trị.
+
+> **Enhance**
 
 ### BR-413 · A2-Q05.36
 Thiết bị nhận lệnh từ ứng dụng hoặc thành phần kết nối được phép, hoạt động trong phạm vi nghiệp vụ đã xác thực và không có tài khoản người dùng riêng.
 
+> **Enhance**
+
 ### BR-414 · A2-Q05.37
 Hỗ trợ bàn giao cho nhân viên có quyền, giới hạn thời gian chuyển tiếp và dừng chế độ hoạt động khi không còn căn cứ hợp lệ.
+
+> **Enhance**
 
 Nghiệm thu đề xuất — Khách tại kiosk không thể mở chức năng nhân viên. Máy in không cần đăng nhập riêng.
 
 ### BR-415 · A2-Q05.38
-Hỗ trợ chế độ Offline có kiểm soát đối với các ứng dụng và nghiệp vụ được phép.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-416 · A2-Q05.39
-Cho phép duy trì hoạt động trong thời gian và phạm vi được chính sách Offline cho phép, áp dụng trên thiết bị đủ điều kiện.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-417 · A2-Q05.40
-Chỉ hỗ trợ người dùng đã xác thực trực tuyến trước đó, trên thiết bị được phép và trong thời hạn ủy quyền Offline còn hiệu lực.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-418 · A2-Q05.41
-Chỉ những nhân viên đã được cho phép và có căn cứ xác thực Offline còn hiệu lực trên thiết bị đó.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-419 · A2-Q05.42
-Xác định danh sách nghiệp vụ Offline theo ứng dụng, vai trò, thiết bị và mức độ rủi ro.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-420 · A2-Q05.43
-Giới hạn thời hạn quyền Offline, kiểm tra lại ngay khi kết nối được khôi phục, chấm dứt quyền không còn hợp lệ và rà soát giao dịch phát sinh trong thời gian mất kết nối.
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
 
-Nghiệm thu đề xuất — Chặn đăng nhập lại ngoại tuyến khi quyền hết hạn. Kiểm tra lại phân công bị đình chỉ khi có mạng.
+> **Đã loại**
 
 ### BR-421 · A2-Q05.44
 Hiển thị thông báo chung phù hợp trước khi xác minh được danh tính, tránh tiết lộ sự tồn tại của tài khoản.
 
+> **V1**
+
 ### BR-422 · A2-Q05.45
 Áp dụng giới hạn thử lại, thời gian chờ, xác minh bổ sung hoặc đình chỉ tạm thời theo mức độ rủi ro.
+
+> **V1**
 
 ### BR-423 · A2-Q05.46
 Đánh giá tình huống và áp dụng biện pháp phù hợp như thông báo, xác thực bổ sung, hạn chế truy cập hoặc đình chỉ tạm thời.
 
+> **V1** · Cảnh báo và xác minh truy cập đáng ngờ · **Enhance** · đánh giá rủi ro thích ứng
+
 ### BR-424 · A2-Q05.47
 Cấu hình xác thực bổ sung theo nghiệp vụ, giá trị giao dịch, vai trò và mức độ rủi ro.
+
+> **V1** · Xác minh thao tác nhạy cảm · **Enhance** · tùy chỉnh ngưỡng
 
 ### BR-425 · A2-Q05.48
 Hỗ trợ thông báo theo chính sách bảo mật, loại tài khoản và mức độ rủi ro. Các trường hợp bắt buộc không được tự ý tắt.
 
+> **V1** · Cảnh báo bảo mật bắt buộc · **Enhance** · tùy chỉnh thông báo
+
 ### BR-426 · A2-Q05.49
-Lưu đầy đủ các sự kiện xác thực cần thiết phục vụ kiểm tra và xử lý sự cố. Ghi nhận kết quả, đăng nhập ngoại tuyến và đổi người thao tác POS. Không lưu mật khẩu, PIN, OTP hay bí mật xác thực trong nhật ký nghiệp vụ.
+Ghi kết quả xác thực để kiểm tra và xử lý sự cố. Loại mật khẩu, PIN, OTP và bí mật xác thực khỏi nhật ký.
+
+> **V1**
 
 Nghiệm thu đề xuất — Ghi lần xác thực thất bại mà không lưu PIN.
 
 ### BR-427 · A2-Q02.35
 Mã hóa toàn bộ thông tin người dùng khi lưu trong cơ sở dữ liệu của mọi ứng dụng, bao gồm quản trị viên, nhân viên và khách hàng. Đặc biệt bảo vệ số điện thoại, email, số căn cước công dân (CCCD) và bản chụp giấy tờ nếu có lưu. Áp dụng cùng yêu cầu với dữ liệu lịch sử và bản sao.
 
+> **V1**
+
 Tình huống nghiệm thu đề xuất — Kiểm tra bản xuất cơ sở dữ liệu và bản sao lưu không chứa giá trị hồ sơ thử nghiệm ở dạng rõ, kể cả điện thoại, email và CCCD. Tra cứu đúng quyền, đăng nhập và phát hiện trùng vẫn hoạt động. Người thiếu quyền không thể lấy giá trị gốc.
 
 ### BR-428 · A2-Q06.1
 Platform quy định mức bảo mật tối thiểu, Organization được phép thiết lập điều kiện nghiêm ngặt hơn.
 
+> **V1** · Áp dụng chính sách Platform · **Enhance** · tùy chỉnh theo doanh nghiệp
+
 ### BR-429 · A2-Q06.2
 Một mật khẩu chung cho tài khoản Platform nếu có sử dụng mật khẩu. Tài khoản đặc quyền Platform Admin vẫn độc lập.
+
+> **V1**
 
 ### BR-430 · A2-Q06.3
 15 ký tự khi mật khẩu là yếu tố xác thực duy nhất, cho phép tối thiểu 8 ký tự nếu luôn đi kèm MFA. Hỗ trợ độ dài ít nhất 64 ký tự, khoảng trắng và Unicode.
 
+> **V1**
+
 ### BR-431 · A2-Q06.4
 Không bắt buộc. Ưu tiên độ dài, kiểm tra mật khẩu yếu, phổ biến hoặc đã bị lộ.
+
+> **V1**
 
 ### BR-432 · A2-Q06.5
 Khi có dấu hiệu lộ mật khẩu, sự cố bảo mật hoặc yêu cầu khắc phục hợp lệ. Không ép đổi định kỳ.
 
+> **V1**
+
 ### BR-433 · A2-Q06.6
 Cho phép, kết hợp chính sách bảo vệ thông tin trên thiết bị dùng chung.
+
+> **V1**
 
 ### BR-434 · A2-Q06.7
 Chỉ được khởi tạo quy trình đặt lại mật khẩu trong phạm vi được phép. Người dùng tự thiết lập mật khẩu.
 
+> **V1**
+
 ### BR-435 · A2-Q06.8
-Đổi chủ động cho phép thu hồi phiên khác. Đặt lại do quên sẽ thu hồi phiên cũ. Nghi bị chiếm tài khoản thì thu hồi mọi phiên và xác thực lại. POS ngoại tuyến bị giới hạn và kiểm tra lại khi có mạng.
+Khi chủ động đổi mật khẩu, cho phép thu hồi phiên khác. Khi đặt lại do quên, thu hồi phiên cũ. Khi nghi bị chiếm tài khoản, thu hồi mọi phiên và yêu cầu xác thực lại.
+
+> **V1**
 
 ### BR-436 · A2-Q06.9
-Hỗ trợ trên các ứng dụng và thiết bị nghiệp vụ đủ điều kiện như POS, KDS, thiết bị kiểm kho hoặc phục vụ tại bàn.
+Hỗ trợ PIN cá nhân trên ứng dụng trực tuyến đủ điều kiện cho kiểm kho, bếp và phục vụ tại bàn.
+
+> **Enhance**
 
 ### BR-437 · A2-Q06.10
 Một PIN cá nhân cho từng Organization, dùng tại các chi nhánh được phân công hợp lệ.
 
+> **Enhance**
+
 ### BR-438 · A2-Q06.11
 Tối thiểu 6 chữ số, cho phép cấu hình dài hơn và loại bỏ PIN quá dễ đoán.
+
+> **Enhance**
 
 ### BR-439 · A2-Q06.12
 Cho phép trùng khi hệ thống đã xác định riêng danh tính nhân viên trước khi kiểm tra PIN.
 
+> **Enhance**
+
 ### BR-440 · A2-Q06.13
 Đăng nhập nghiệp vụ đủ điều kiện, mở khóa, chuyển nhân viên và xác nhận thao tác theo chính sách. Có thể yêu cầu xác thực mạnh hơn với thao tác nhạy cảm.
+
+> **Enhance**
 
 ### BR-441 · A2-Q06.14
 Chỉ được yêu cầu đặt lại hoặc thu hồi PIN. Nhân viên tự thiết lập PIN mới.
 
+> **Enhance**
+
 ### BR-442 · A2-Q06.15
 Giới hạn số lần thử, tăng thời gian chờ, tạm khóa phương thức PIN và yêu cầu xác thực mạnh hơn khi cần. Đánh giá phạm vi trước khi ảnh hưởng doanh nghiệp khác.
 
-### BR-443 · A2-Q06.16
-Chỉ trên thiết bị đã được cấp quyền ngoại tuyến, với nhân viên đã xác thực trước đó và quyền còn hiệu lực. Duy trì giới hạn thử sai khi mất mạng và khởi động lại.
+> **Enhance**
 
-Nghiệm thu đề xuất — Khởi động lại POS ngoại tuyến vẫn giữ số lần nhập sai PIN.
+### BR-443 · A2-Q06.16
+Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
+
+> **Đã loại**
 
 ### BR-444 · A2-Q06.17
 Bắt buộc với Platform Admin, Organization Admin, người quản trị phân quyền và quyền tài chính nhạy cảm. Áp dụng theo quyền truy cập dữ liệu HR, nhiệm vụ quản lý, thiết bị và rủi ro thu ngân, chính sách phục vụ và pha chế. Khách hàng tùy chọn hoặc theo rủi ro.
 
+> **V1** · Bắt buộc MFA cho quyền đặc biệt và nhạy cảm · **Enhance** · thêm cấu hình theo vai trò
+
 ### BR-445 · A2-Q06.18
 Phân loại theo mức bảo mật và điều kiện dùng. Hỗ trợ TOTP, passkey có xác minh người dùng, khóa bảo mật, xác nhận giao dịch qua thông báo và SMS OTP giới hạn theo rủi ro. Chỉ công nhận MFA khi các yếu tố độc lập. Mã khôi phục dùng để lấy lại quyền truy cập.
+
+> **V1** · Passkey xác minh người dùng hoặc khóa bảo mật cho Platform Admin, TOTP kèm mật khẩu cho người đủ điều kiện · **Enhance** · thêm push và SMS
 
 ### BR-446 · A2-Q06.19
 Bắt buộc phương thức chống lừa đảo đăng nhập, chẳng hạn passkey có xác minh người dùng hoặc khóa bảo mật phù hợp.
 
+> **V1**
+
 ### BR-447 · A2-Q06.20
 Hỗ trợ nhiều phương thức, có phương thức chính, dự phòng và giới hạn theo chính sách.
+
+> **Enhance**
 
 ### BR-448 · A2-Q06.21
 Được tăng mức bảo mật trong phạm vi doanh nghiệp, phải đảm bảo mức tối thiểu của Platform.
 
+> **Enhance**
+
 ### BR-449 · A2-Q06.22
 Đánh giá mức xác thực hiện tại và yêu cầu xác thực bổ sung nếu chưa đáp ứng chính sách đích.
 
-Nghiệm thu đề xuất — Hà phải đáp ứng MFA quản trị của Lá Tea sau khi dùng POS Mây Coffee.
+> **V1**
 
 ### BR-450 · A2-Q06.23
 Cấu hình theo nghiệp vụ, quyền, giá trị giao dịch và rủi ro. Bao gồm đổi định danh đăng nhập, MFA, quyền quản trị, xem CCCD đầy đủ, xuất dữ liệu cá nhân, đổi tài khoản nhận tiền, hoàn tiền lớn, điều chỉnh doanh thu, tồn kho, công nợ, bảo mật hoặc quản trị có ảnh hưởng lớn.
 
+> **V1** · Xác thực tăng cường cho thao tác nhạy cảm · **Enhance** · tùy chỉnh ngưỡng
+
 ### BR-451 · A2-Q06.24
 Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát.
 
+> **V1** · Mã khôi phục dùng một lần và khôi phục có kiểm soát · **Enhance** · thêm phương thức dự phòng
+
 ### BR-452 · A2-Q06.25
 Nhiều mã dùng một lần, hiển thị khi cấp và vô hiệu hóa mã cũ khi tạo lại.
+
+> **V1**
 
 Nghiệm thu đề xuất — Từ chối mã đã dùng và mã chưa dùng thuộc bộ đã thay thế.
 
 ### BR-453 · A2-Q06.26
 Chỉ được hỗ trợ quy trình khôi phục trong phạm vi thẩm quyền, không trực tiếp vô hiệu hóa yếu tố xác thực cá nhân toàn Platform.
 
+> **V1**
+
 ### BR-454 · A2-Q06.27
 Xác thực lại bằng phương thức đủ mạnh hoặc hoàn thành quy trình khôi phục, gửi thông báo và ghi nhận lịch sử.
+
+> **V1**
 
 ### BR-455 · A2-Q06.28
 Ghi nhận thành công, thất bại, khôi phục, thu hồi và thay đổi chính sách. Loại bỏ mật khẩu, PIN, OTP, mã khôi phục và bí mật xác thực. Mã hóa thông tin cá nhân theo BR-427.
 
+> **V1**
+
 ## 4. Vấn đề còn mở và rủi ro
-- A2-Q07 · Chốt điều kiện thiết bị, giới hạn phiên, thời hạn bàn giao và hiệu lực ngoại tuyến. Chốt thao tác ngoại tuyến theo từng module.
+- A2-Q07 · Phiên trực tuyến, hết hạn, đăng xuất, thu hồi và kết nối lại chưa chốt.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.

@@ -1,5 +1,7 @@
 # Phân tích nghiệp vụ
 
+> [Phạm vi hiện tại](../../release-scope.md) · Tài liệu lịch sử. Đã loại bỏ POS và xử lý ngoại tuyến. A2-Q07 vẫn đang mở.
+
 [BRD](../../BRD.md) · [Quyết định đã chốt](../A1-Q01-Q05.md)
 
 Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện hành.

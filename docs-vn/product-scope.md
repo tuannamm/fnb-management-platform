@@ -1,14 +1,16 @@
 # Phạm vi sản phẩm F&B PRO
 
-Bản 0.1 là đề xuất để thảo luận. PRO bao gồm toàn bộ năng lực dự kiến. Chúng ta sẽ phân loại gói sau khi hoàn thành chức năng. Hiện chưa đặt giới hạn theo gói cho tính năng, chi nhánh, nhân viên hay đơn hàng.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-## 8 giao diện sử dụng
+Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
+
+## 7 giao diện dự kiến
 
 Các giao diện phân theo trải nghiệm và có thể được gộp khi triển khai.
 
 - APP-01 Platform Admin dành cho đội ngũ vận hành nền tảng.
 - APP-02 Management Portal dành cho chủ doanh nghiệp, quản lý và kế toán.
-- APP-03 POS dành cho thu ngân và nhân viên bán hàng.
+- APP-03 · Đã loại (POS).
 - APP-04 Staff App dành cho nhân viên phục vụ.
 - APP-05 Kitchen Display System dành cho bếp và quầy pha chế.
 - APP-06 Customer Web/App dành cho khách của quán.
@@ -44,7 +46,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 - [A1-Q04](modules/A-organization-management/01-business-structure.md) Doanh nghiệp có thể sở hữu nhiều thương hiệu độc lập, không giới hạn số lượng. Mỗi chi nhánh phải có thương hiệu. Thương hiệu nháp có thể chưa có chi nhánh. Mỗi thương hiệu thuộc duy nhất một doanh nghiệp. Doanh nghiệp khác chỉ được sử dụng thương hiệu trong phạm vi và thời hạn được cấp quyền nhượng quyền.
 - Sau khởi tạo, chỉ Organization Admin được tạo thương hiệu. Platform Admin có thể thiết lập thương hiệu đầu tiên khi khởi tạo theo A1-Q02.3. Hỗ trợ tạo mới, sao chép, dùng mẫu và nhập dữ liệu. Brand Admin quản lý một hoặc nhiều thương hiệu được phân công trong doanh nghiệp. Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
-- Mỗi thương hiệu được tùy biến riêng từng giao diện POS, quản trị, nhân viên, website và ứng dụng khách hàng. Cho phép đổi tên và nhận diện, lưu phiên bản, xem trước, hẹn lịch áp dụng và khôi phục phiên bản cũ. Chỉ được xóa vĩnh viễn bản nháp chưa phát sinh dữ liệu nghiệp vụ. Các trường hợp khác chỉ được lưu trữ.
+- Nhận diện thương hiệu, cấu hình từng giao diện, lịch sử, xem trước và khôi phục. Chỉ xóa nháp chưa có dữ liệu, lưu trữ thương hiệu còn lại.
 
 - Tên, logo, slogan, màu sắc, nhận diện, liên hệ và mạng xã hội.
 - Chính sách thương hiệu, menu chung, cấu hình vận hành mặc định và chính sách thành viên chung.
@@ -64,7 +66,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 
 - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Chính sách mật khẩu, PIN từng doanh nghiệp, MFA, xác thực tăng cường, khôi phục và truy vết. (BR-428–BR-455)
 
-- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập tập trung, SSO có kiểm soát, quyền theo ứng dụng, đổi người tại POS, chế độ giới hạn, quyền ngoại tuyến và truy vết. (BR-378–BR-426)
+- [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập tập trung, quyền ứng dụng và truy vết. Xem ghi chú từng mục về nâng cấp và loại bỏ (BR-378–BR-426).
 
 - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết, yêu cầu tham gia có phê duyệt, phân công, nguồn quyền, đình chỉ, rời và quay lại doanh nghiệp. (BR-342–BR-377)
 
@@ -112,10 +114,7 @@ Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đư
 
 ## C. Bán hàng và phục vụ
 
-### M11. POS bán hàng
-
-- Tìm và chọn món, quét mã, tạo đơn, tùy chỉnh món, ghi chú từng món hoặc cả đơn và đổi số lượng.
-- Lưu đơn tạm, mở nhiều đơn, áp dụng khuyến mãi, gắn khách hàng, gửi bếp, thanh toán, in hóa đơn và bán hàng ngoại tuyến trong phạm vi hỗ trợ.
+### M11. Đã loại (POS)
 
 ### M12. Khu vực và bàn
 
@@ -293,7 +292,7 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 ### M40. Quản lý White-label
 
 - Logo, favicon, màu sắc, kiểu chữ, chủ đề, kho giao diện, bố cục, banner, tên miền và email thương hiệu.
-- Mẫu thông báo, hóa đơn và QR, giao diện POS, quản trị và nhận diện mobile. Xem trước, xuất bản và khôi phục phiên bản cấu hình.
+- Mẫu thông báo, biên nhận và QR, giao diện quản trị và nhận diện di động. Xem trước, công bố và khôi phục phiên bản.
 
 ## I. Nhân sự và quản lý chuỗi
 
@@ -348,11 +347,11 @@ Các ứng viên dưới đây cần xác minh API, điều kiện đối tác v
 - Giao đồ ăn qua GrabFood, ShopeeFood, beFood và vận chuyển qua Ahamove, GrabExpress.
 - Hóa đơn điện tử qua MISA, Viettel, VNPT và kế toán qua MISA, FAST.
 - Marketing qua Zalo OA, SMS, email và bản đồ qua Google Maps, Goong.
-- Máy in, cân, máy quét, POS, API công khai và webhook.
+- Máy in, cân, máy quét, API công khai và webhook.
 
 ### M49. Thiết bị và đồng bộ
 
-- Đăng ký và theo dõi thiết bị, quản lý POS, máy in, màn hình bếp, màn hình khách hàng và mạng nội bộ.
+- Đăng ký và giám sát thiết bị, máy in, màn hình bếp, màn hình khách hàng và mạng nội bộ.
 - Lưu cục bộ, đồng bộ khi có mạng, xử lý xung đột, ngăn trùng đơn và giao dịch, quản lý hàng đợi và cảnh báo lỗi đồng bộ.
 
 ### M50. Quản trị nền tảng
@@ -365,7 +364,7 @@ Các ứng viên dưới đây cần xác minh API, điều kiện đối tác v
 
 - Cô lập dữ liệu từng tenant, hỗ trợ nhiều thương hiệu trong một doanh nghiệp và nhiều chi nhánh mỗi thương hiệu.
 - Nhiều thiết bị đồng thời, nhiều ngôn ngữ, nhận diện riêng và quy trình cấu hình theo mô hình F&B.
-- Đồng bộ thời gian thực, duy trì nghiệp vụ thiết yếu khi mất mạng, giao diện thích ứng trên máy tính, tablet, điện thoại và đảm bảo khả năng tiếp cận.
+- Vận hành trực tuyến, cập nhật tức thời, giao diện thích ứng máy tính, máy tính bảng, điện thoại và hỗ trợ tiếp cận.
 - Truy vết thay đổi và giao dịch, nhập xuất dữ liệu, bảo mật tài khoản, dữ liệu và giao dịch, sao lưu và phục hồi.
 
 ### Kế thừa cấu hình

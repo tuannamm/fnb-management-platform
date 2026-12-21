@@ -11,3 +11,9 @@
 - Immediately after the user confirms a brainstorming decision, record the question and agreed answer in both language versions of the relevant module document before moving to the next question. Keep unconfirmed proposals clearly marked as open.
 - Update the BRD and reading progress with confirmed decisions. Maintain both glossaries when terms appear or change, explaining distinctions and marking unresolved relationships.
 - After each confirmed brainstorming milestone, the coordinating agent must start a fresh `gpt-6-luna` worker at medium reasoning effort to commit and push only the milestone changes. The worker verifies the remote commit and reports the branch, SHA and any blockers. Workers must not delegate this step again.
+
+## Release scope during brainstorming
+
+- Use docs-en/release-scope.md to distinguish production V1 from optional Enhance work in every new topic. State the minimum usable workflow and identify what can wait. Split mixed decisions explicitly. Keep proposed priorities separate from confirmed business decisions.
+- POS and offline processing are removed across all releases unless the user explicitly reopens them. Keep their identifiers for history. Assess online orders, payments and shifts separately.
+- Mirror release notes in the BRD and module answers and update both release summaries after confirmation.

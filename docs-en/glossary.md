@@ -1,5 +1,7 @@
 # F&B PRO glossary
 
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
 ## Business structure
@@ -117,10 +119,14 @@ An **app** is a user-facing entry point. A **module** groups business capabiliti
 
 - **Authentication** verifies the actor. **Authorization** determines permitted actions. **Single sign-on (SSO)** reuses authentication across permitted apps while each checks authorization.
 - **Operator switch** changes who acts. **Transaction approval** authorizes a specific request without transferring the approver’s role.
-- **Restricted mode** exposes only designated functions after staff authentication. **Offline authorization** has limited scope and duration and requires revalidation on reconnect.
+- **Restricted mode** exposes only designated functions after staff authentication.
 
 ## A2-Q06 — Passwords, PINs and MFA
 
 - **Password** belongs to the platform account. A **personal PIN** is scoped to one organization. An employee code identifies the user.
 - **MFA** combines independent factor types. A password and PIN both prove knowledge. **Step-up** raises assurance when current authentication falls short.
 - **TOTP** is a time-based one-time password. A **passkey** uses a cryptographic credential. User verification matters when assessing MFA. A **recovery code** restores access once.
+
+## Release priorities
+
+**V1** is necessary for production. **Enhance** is optional and subject to review. **Removed** is excluded from the product. A mixed item names the V1 subset first.

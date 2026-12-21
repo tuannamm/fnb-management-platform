@@ -1,6 +1,8 @@
 # Mục lục module F&B PRO
 
-[Phạm vi sản phẩm](../product-scope.md) gồm 50 module thuộc 10 nhóm.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+
+[Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
 ## A. Tổ chức và quản trị hệ thống
 
@@ -20,7 +22,7 @@
 
 ## C. Bán hàng và phục vụ
 
-- M11. POS bán hàng
+- M11. Đã loại (POS)
 - M12. Khu vực và bàn
 - M13. Đơn hàng
 - M14. Đặt bàn và danh sách chờ

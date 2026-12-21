@@ -1,4 +1,7 @@
 # F&B PRO — Start here
+
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. V1 and Enhance are proposed priorities. Removed items are historical only.
+
 **Resume at A2-Q07 — Sessions and devices.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
@@ -8,7 +11,7 @@ Human reference only. Read the [business analysis](brainstorm/full/README.md) or
 ## First reading
 0. Start with the [BRD](BRD.md) for objectives, confirmed requirements and proposed acceptance criteria.
 1. Read [Product scope](product-scope.md) for the overall product, users and operating flows.
-2. Use the [module index](modules/README.md) to find the 10 groups and 50 modules.
+2. Use the [module index](modules/README.md) for 10 groups and 49 remaining modules.
 3. Read [A.1 — Business structure and ownership](modules/A-organization-management/01-business-structure.md) for confirmed questions and answers. Follow the proposed discussion order below.
 
 ## Brainstorming map
@@ -19,7 +22,7 @@ mindmap
       A M01–M05 Organization and administration
       B M06–M10 Products, menus and prices
     02 Order lifecycle
-      C M11–M16 Sales and service
+      C M12–M16 Sales and service
       D M17–M19 Kitchen, drinks and printing
       E M20–M24 Payments and finance
     03 Supply
@@ -55,7 +58,7 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Organization membership — confirmed (BR-342–BR-377)
   - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Login and authentication — confirmed (BR-274, BR-378–BR-426)
   - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Passwords, PINs and MFA — confirmed (BR-428–BR-455)
-  - A2-Q07 Sessions and devices — next
+  - A2-Q07 Online sessions — open, revisit V1 first
 - A.3 Roles and permissions, including Organization Admin and Owner
 - A.4 Data ownership and sharing
 - A.5 Configuration and inheritance

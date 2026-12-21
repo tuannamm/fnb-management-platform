@@ -1,4 +1,7 @@
 # F&B PRO — Bắt đầu từ đây
+
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. V1 và Enhance là phân loại đề xuất. Mục đã loại chỉ giữ để tra cứu lịch sử.
+
 **Tiếp tục tại A2-Q07 — Quản lý phiên đăng nhập và thiết bị.** [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
@@ -8,7 +11,7 @@ Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainsto
 ## Thứ tự đọc lần đầu
 0. Bắt đầu với [BRD](BRD.md) để hiểu mục tiêu, yêu cầu đã chốt và tiêu chí nghiệm thu đề xuất.
 1. Đọc [Phạm vi sản phẩm](product-scope.md) để hiểu tổng thể sản phẩm, người dùng và luồng vận hành.
-2. Tra [mục lục module](modules/README.md) để tìm 10 nhóm và 50 module.
+2. Đọc [danh mục module](modules/README.md) gồm 10 nhóm và 49 module còn lại.
 3. Đọc [A.1 — Cấu trúc tổ chức và quyền sở hữu](modules/A-organization-management/01-business-structure.md) để xem các câu hỏi và câu trả lời đã chốt. Sau đó đi theo thứ tự thảo luận đề xuất bên dưới.
 
 ## Sơ đồ tư duy về thứ tự thảo luận
@@ -19,7 +22,7 @@ mindmap
       A M01–M05 Tổ chức và quản trị
       B M06–M10 Sản phẩm, thực đơn và giá
     02 Vòng đời đơn hàng
-      C M11–M16 Bán hàng và phục vụ
+      C M12–M16 Bán hàng và phục vụ
       D M17–M19 Bếp, pha chế và in ấn
       E M20–M24 Thanh toán và tài chính
     03 Cung ứng
@@ -55,7 +58,7 @@ mindmap
   - [A2-Q04](modules/A-organization-management/02-users-and-identity.md) Liên kết và tham gia doanh nghiệp — đã chốt (BR-342–BR-377)
   - [A2-Q05](modules/A-organization-management/02-users-and-identity.md) Đăng nhập và xác thực — đã chốt (BR-274, BR-378–BR-426)
   - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Mật khẩu, PIN và MFA — đã chốt (BR-428–BR-455)
-  - A2-Q07 Quản lý phiên đăng nhập và thiết bị — tiếp theo
+  - A2-Q07 Phiên trực tuyến — đang mở, rà lại V1 trước
 - A.3 Vai trò và phân quyền, gồm quan hệ giữa Organization Admin và Owner
 - A.4 Quyền sở hữu và chia sẻ dữ liệu
 - A.5 Cấu hình và kế thừa
