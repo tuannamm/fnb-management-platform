@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -1618,7 +1618,7 @@ An employee link is optional depending on the relationship.
 
 > **V1**
 
-Proposed acceptance scenario — An investor may have a membership without an employee record.
+Proposed acceptance scenario — An authorized administrator can hold membership without an employment record.
 
 ### BR-250 · A2-Q01.7
 Generate a unique account ID that stays fixed throughout the account’s lifetime.
@@ -1687,6 +1687,8 @@ Stop automatic linking and verify the identity conflict.
 
 > **V1**
 
+Proposed acceptance scenario — If email and phone point to different accounts, do not link either automatically or reveal the other employer.
+
 ### BR-263 · A2-Q01.20
 Verify and release identifiers through a controlled process that protects the old account and enables eligible reuse.
 
@@ -1696,8 +1698,6 @@ Verify and release identifiers through a controlled process that protects the ol
 Verify ownership, resolve conflicts and preserve history through a controlled merge.
 
 > **Enhance**
-
-Proposed acceptance scenario — If email and phone point to different accounts, do not link either automatically or reveal the other employer.
 
 ### BR-265 · A2-Q01.22
 Allow HR records, assignments and applicable internal processes before account provisioning.
@@ -1723,6 +1723,8 @@ Verify the prior record, record a new employment period, relink if needed and gr
 Keep records independent. Support field-specific update requests with appropriate confirmation.
 
 > **V1** · Keep local edits separate · **Enhance** · field update requests
+
+Proposed acceptance scenario — Changing a work contact does not change the login phone.
 
 Proposed acceptance scenario — Editing the phone in LT-042 leaves U01 sign-in unchanged.
 
@@ -1798,6 +1800,8 @@ Allow duplicates, warn when needed and disambiguate using employee codes or suit
 
 > **V1**
 
+Proposed acceptance scenario — Distinguish two employees named Nam using NV001 and NV028.
+
 ### BR-284 · A2-Q02.9
 Separate personal, work and public photos.
 
@@ -1812,8 +1816,6 @@ Organizations may allow self-editing, require approval or restrict editing to ad
 Use defaults, initials, role icons or organization branding without borrowing unauthorized photos.
 
 > **V1** · Default initials · **Enhance** · branded icons
-
-Proposed acceptance scenario — Distinguish two employees named Nam using NV001 and NV028.
 
 ### BR-287 · A2-Q02.12
 Track purpose, scope, verification status and permissions independently per contact.
@@ -1839,8 +1841,6 @@ Use separate payment profiles by purpose including payroll, profit distributions
 Manage emergency contacts within each organization’s employee record.
 
 > **Enhance**
-
-Proposed acceptance scenario — Changing a work contact does not change the login phone.
 
 ### BR-292 · A2-Q02.17
 The account holder edits it. Special fields require verification or controlled support.
@@ -1872,12 +1872,12 @@ Detect version conflicts, show changes and require reconfirmation where needed.
 
 > **V1**
 
+Proposed acceptance scenario — A pending change from A to B detects an intervening change to C before approval.
+
 ### BR-298 · A2-Q02.23
 Support effective dates and history for eligible business fields.
 
 > **Enhance**
-
-Proposed acceptance scenario — A pending change from A to B detects an intervening change to C before approval.
 
 ### BR-299 · A2-Q02.24
 Configure visibility by field, audience, purpose and authorized scope.
@@ -1926,6 +1926,8 @@ Preserve original details on documents and traceable transactions. Show current 
 
 > **V1**
 
+Proposed acceptance scenario — After a rename, the original receipt retains the recorded name.
+
 ### BR-308 · A2-Q02.33
 Stop sharing and updates based on that relationship. Retain necessary business records under applicable retention policies and remaining permissions.
 
@@ -1936,8 +1938,6 @@ Verify requests, classify data, process within responsibility and retention rule
 
 > **V1**
 
-Proposed acceptance scenario — After a rename, the original receipt retains the recorded name.
-
 ### BR-310 · A2-Q03.1
 Platform Admin provisions the first Organization Admin. The organization manages additional administrators.
 
@@ -1947,6 +1947,8 @@ Platform Admin provisions the first Organization Admin. The organization manages
 Organization Admins and people they explicitly authorize may create staff accounts within the delegated scope.
 
 > **V1**
+
+Proposed acceptance scenario — A delegate limited to CN01 cannot provision a CN02 cashier.
 
 ### BR-312 · A2-Q03.3
 Allow requests, but require approval by an authorized party before granting those privileges.
@@ -1962,8 +1964,6 @@ Require one for staff. Owners, investors and other authorized participants can u
 Allow early preparation and verification with scheduled access.
 
 > **Enhance**
-
-Proposed acceptance scenario — A delegate limited to CN01 cannot provision a CN02 cashier.
 
 ### BR-315 · A2-Q03.6
 Support manual and bulk creation, Excel/CSV import, existing employee records, HR integrations and authorized APIs under the same authorization and verification rules.
@@ -1989,8 +1989,6 @@ Allow system suggestions, administrator assignment or user choice at activation.
 Preview row-level validation, allow correction and let the operator process the complete valid batch or just valid rows without revealing other organizations.
 
 > **Enhance**
-
-Proposed acceptance scenario — Allow an email invitation before phone entry, but block activation until personal phone verification.
 
 ### BR-320 · A2-Q03.11
 Support configurable SMS, email, Zalo where integrated, in-app invitations for existing users, personal QR codes and single-use links.
@@ -2022,12 +2020,12 @@ Invalidate the old invitation, recheck details and reissue. If accepted, follow 
 
 > **V1**
 
+Proposed acceptance scenario — A replaced invitation cannot be used after correcting the recipient.
+
 ### BR-326 · A2-Q03.17
 Bind each invitation to a specific recipient or record.
 
 > **V1**
-
-Proposed acceptance scenario — A replaced invitation cannot be used after correcting the recipient.
 
 ### BR-327 · A2-Q03.18
 Users set their own authentication methods after verification during activation.
@@ -2038,6 +2036,8 @@ Users set their own authentication methods after verification during activation.
 Verify the personal phone before completing activation.
 
 > **V1**
+
+Proposed acceptance scenario — Allow an email invitation before phone entry, but block activation until personal phone verification.
 
 ### BR-329 · A2-Q03.20
 Verify email for login, recovery and operations requiring verified email.
@@ -2113,6 +2113,8 @@ Manage concurrent relationships independently within one membership.
 
 > **V1**
 
+Proposed acceptance scenario — One membership holds employee and administrative relationships independently.
+
 ### BR-343 · A2-Q04.2
 Separate ownership, investment, employment, administration, representation, independent contracting, advisory and other configured relationships from authorization roles.
 
@@ -2133,8 +2135,6 @@ Set no fixed business cap. Support controls for unusual activity.
 
 > **V1**
 
-Proposed acceptance scenario — One membership holds employment and investment independently.
-
 ### BR-347 · A2-Q04.6
 Identify the account first. Establish membership upon confirmed participation or completion of a valid relationship process.
 
@@ -2144,6 +2144,8 @@ Identify the account first. Establish membership upon confirmed participation or
 Reuse current membership and review additional relationships, assignments or rights separately.
 
 > **V1**
+
+Proposed acceptance scenario — Accept CN03 and decline CN04 without duplicating membership or disclosing another employer.
 
 ### BR-349 · A2-Q04.8
 Detect duplicate requests and reuse or update the existing request under control.
@@ -2165,8 +2167,6 @@ Warn and allow authorized review, primary record selection or controlled merging
 
 > **V1** · Detect and review duplicates · **Enhance** · record merging
 
-Proposed acceptance scenario — Accept CN03 and decline CN04 without duplicating membership or disclosing another employer.
-
 ### BR-353 · A2-Q04.12
 Allow multiple units within the organization according to each assignment and scope.
 
@@ -2187,6 +2187,8 @@ Support requests, duration, work scope, approval and automatic expiry.
 
 > **Enhance**
 
+Proposed acceptance scenario — A three-day posting expires without ending the permanent assignment.
+
 ### BR-357 · A2-Q04.16
 End the old assignment on the effective date, create the new one, adjust rights and preserve history.
 
@@ -2196,8 +2198,6 @@ End the old assignment on the effective date, create the new one, adjust rights 
 Allow concurrent positions by scope and time with checks for conflicting responsibilities.
 
 > **V1**
-
-Proposed acceptance scenario — A three-day posting expires without ending the permanent assignment.
 
 ### BR-359 · A2-Q04.18
 Track multiple grant sources with individual basis, scope and effective period.
@@ -2209,6 +2209,8 @@ Revoke rights derived from it and reevaluate independent sources still in force.
 
 > **V1**
 
+Proposed acceptance scenario — Ending a management assignment leaves independently granted warehouse access intact.
+
 ### BR-361 · A2-Q04.20
 Create or activate access only when needed, authorized and appropriately confirmed.
 
@@ -2218,8 +2220,6 @@ Create or activate access only when needed, authorized and appropriately confirm
 Distinguish A1-Q12 partner access from direct membership. Create direct membership only on independent grounds or for an approved need.
 
 > **Enhance**
-
-Proposed acceptance scenario — Ending management duties leaves independently granted investor reports available.
 
 ### BR-363 · A2-Q04.22
 Track Pending Approval, Scheduled, Active, Suspended with reactivation, Expired, Terminated, Rejected and Cancelled before effectiveness separately from account, invitation, employment and assignment states.
@@ -2278,12 +2278,12 @@ Reuse the applicable membership ID, record a new participation period, reconfirm
 
 > **V1**
 
+Proposed acceptance scenario — A returning cashier does not regain former management rights.
+
 ### BR-374 · A2-Q04.33
 Reuse the current membership and add confirmed employment and new assignments.
 
 > **Enhance**
-
-Proposed acceptance scenario — A returning cashier does not regain former management rights.
 
 ### BR-375 · A2-Q04.34
 Users see their own list. Organizations see only their own scope. Exceptional support or review requires authorization and logging.
@@ -2295,12 +2295,12 @@ Show relationships, assignments, effective permissions, sources, terms and reaso
 
 > **Enhance**
 
+Proposed acceptance scenario — An authorized reviewer can trace a report grant to G01.
+
 ### BR-377 · A2-Q04.36
 Record establishment, confirmation, assignments, scope changes, grants, suspension, restoration, handover, exit and rejoining.
 
 > **V1**
-
-Proposed acceptance scenario — An authorized reviewer can trace a report grant to G01.
 
 ### BR-378 · A2-Q05.1
 Centralize authentication on the platform and support single sign-on (SSO) across authorized applications. Check access separately for each app.
@@ -2339,6 +2339,8 @@ Only verified identifiers enabled for login qualify.
 
 > **V1**
 
+Proposed acceptance scenario — A verified contact email without login permission cannot sign in.
+
 ### BR-385 · A2-Q05.8
 Use one field for username, email or phone with deterministic format handling.
 
@@ -2363,8 +2365,6 @@ Allow alternatives when both authentication and recovery satisfy policy. The per
 Support device and operating system biometrics with an appropriate authenticator.
 
 > **Enhance**
-
-Proposed acceptance scenario — A verified contact email without login permission cannot sign in.
 
 ### BR-390 · A2-Q05.13
 Support approved providers with verified account links.
@@ -2413,6 +2413,8 @@ Retain the valid destination and check authentication, organization, permissions
 
 > **V1**
 
+Proposed acceptance scenario — Deny a stale shift approval link without redirecting to another employer.
+
 ### BR-399 · A2-Q05.22
 Deny entry with an appropriate notice and offer other authorized apps or organizations.
 
@@ -2422,8 +2424,6 @@ Deny entry with an appropriate notice and offer other authorized apps or organiz
 Determine selection by app, task, device, permissions and eligible branch count.
 
 > **V1**
-
-Proposed acceptance scenario — Deny a stale shift approval link without redirecting to another employer.
 
 ### BR-401 · A2-Q05.24
 Removed from scope. The former decision is retained in the historical archive.
@@ -2559,7 +2559,7 @@ Record authentication outcomes for review and incident handling. Exclude passwor
 
 > **V1**
 
-Proposed acceptance scenario — Log a failed PIN attempt without the PIN.
+Proposed acceptance scenario — Record a failed password attempt without the submitted password.
 
 ### BR-427 · A2-Q02.35
 Encrypt all user information stored in databases across all apps and user types, including administrators, employees and customers. This includes phone numbers, email addresses, citizen ID (CCCD) numbers and any stored copies of ID documents. Apply the same protection to historical and replicated data.
@@ -2710,8 +2710,72 @@ Record successes, failures, recovery, revocation and policy changes. Exclude pas
 
 > **V1**
 
+### BR-456 · A2-Q07.1
+Allow multiple concurrent sessions without an organization-configured cap.
+
+> **V1** · Multiple sessions · **Enhance** · Configurable session limits
+
+Proposed acceptance scenario — Signing in on a phone preserves the laptop session.
+
+### BR-457 · A2-Q07.2
+Switch all tabs sharing the browser session. Warn about unfinished edits. Require stale tabs to reload and recheck permissions before acting. The server checks organization scope on every request and blocks cross-organization submissions.
+
+> **V1** · One organization across tabs in a session · **Enhance** · Independent organizations by tab
+
+Proposed acceptance scenario — Hà edits a Mây Coffee employee. Switching to Lá Tea in another tab cannot redirect that edit to Lá Tea.
+
+### BR-458 · A2-Q07.3
+Apply idle and absolute limits based on active privileges. Background refresh does not count as user activity. Require additional authentication when entering a more sensitive scope if needed.
+
+> **V1** · Platform defaults by effective privilege · **Enhance** · Organization-specific timeouts
+
+| Active privilege | Idle | Absolute |
+|---|---:|---:|
+| Platform Admin | 5 min | 4 h |
+| Organization Admin | 15 min | 8 h |
+| Sensitive HR or finance | 15 min | 8 h |
+| Branch manager | 30 min | 12 h |
+| Regular staff | 30 min | 12 h |
+
+Proposed acceptance scenario — A background refresh cannot extend an idle session. Continuous use cannot bypass the absolute limit.
+
+### BR-459 · A2-Q07.4
+Warn before expiry. Activity can extend only the idle deadline. At expiry require reauthentication and check access before returning to the previous screen. Preserve unsaved fields in screen memory only when safe. Restore them only for the same user, organization and valid permissions.
+
+> **V1** · Warning and safe return after reauthentication · **Enhance** · Automatic draft recovery across devices
+
+Proposed acceptance scenario — A second user signing in after expiry cannot see the prior user's form.
+
+### BR-460 · A2-Q07.5
+End the current session or revoke all sessions of the account including the current one. Keep the password-change and recovery rules in BR-435.
+
+> **V1** · Current session or all sessions · **Enhance** · Device list and remote revocation of one session
+
+Proposed acceptance scenario — Signing out on the laptop preserves the phone session. Signing out everywhere ends both.
+
+### BR-461 · A2-Q07.6
+Immediately revoke affected rights across sessions. Reject the next unauthorized request on the server. Preserve independent grants. Recheck branch scope and conditions before using new privileges. A platform-wide account lock revokes all sessions of that account.
+
+> **V1** · Server enforcement from the next request · **Enhance** · Live screen updates and revocation notifications
+
+Proposed acceptance scenario — Leaving Mây Coffee removes employment-based access there. Independently granted access at Lá Tea remains.
+
+### BR-462 · A2-Q07.7
+Show connection loss and block server-dependent actions. On reconnect check the session, permissions and server outcome before retrying an uncertain submission. Display the existing record if created. Allow safe retry only after confirming it was not created. Do not queue offline work.
+
+> **V1**
+
+Proposed acceptance scenario — After a lost response to a 10 kg coffee request, retrieve the existing request without creating a duplicate.
+
+### BR-463 · A2-Q07.8
+Log successful and failed sign-ins, session creation, reauthentication, local and global sign-out, expiry, revocation of sessions or rights, organization changes and security anomalies. Encrypt user information under BR-427. Exclude passwords, PINs, OTPs and reusable session secrets.
+
+> **V1** · Security event history · **Enhance** · Behavioral analysis, location alerts and advanced device risk scoring
+
+Proposed acceptance scenario — An auditor can trace global sign-out without obtaining a reusable session credential.
+
 ## 4. Open decisions and risks
-- A2-Q07 · Online sessions, expiry, sign-out, revocation and reconnection remain open.
+- [A.2 review](A2-review.md) · Resolve last-admin recovery, grant conflicts and effective privilege rules in A.3.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.

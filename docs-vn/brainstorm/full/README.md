@@ -1,6 +1,6 @@
 # Phân tích nghiệp vụ
 
-> [Phạm vi hiện tại](../../release-scope.md) · Tài liệu lịch sử. Đã loại bỏ POS và xử lý ngoại tuyến. A2-Q07 vẫn đang mở.
+> [Phạm vi hiện tại](../../release-scope.md) · Tài liệu lịch sử. Đã loại bỏ POS và xử lý ngoại tuyến. A2-Q07 phiên trực tuyến đã chốt.
 
 [BRD](../../BRD.md) · [Quyết định đã chốt](../A1-Q01-Q05.md)
 
@@ -51,4 +51,4 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [A2-Q05](A2-Q05.md)
 - [A2-Q06](A2-Q06.md)
 - [A2-Q07](A2-Q07.md)
-  - Thảo luận mới: A2-Q07 quản lý phiên trực tuyến — đang mở
+  - Thảo luận mới: A2-Q07 quản lý phiên trực tuyến — đã chốt

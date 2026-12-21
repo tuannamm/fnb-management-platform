@@ -1,6 +1,6 @@
 # A.2 — Người dùng và định danh
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A2-Q01 — Mô hình tài khoản và định danh người dùng · **V1 + Enhance**
 
@@ -1341,8 +1341,67 @@ Nam · Tài khoản Platform
 └── Lá Tea · PIN cá nhân riêng · CN03
 ```
 
-## A2-Q07 — Phiên trực tuyến (đang mở)
+## A2-Q07 — Phiên trực tuyến · **V1 + Enhance**
 
-**Thảo luận V1** · Phạm vi phiên, đổi doanh nghiệp giữa các tab, hạn không hoạt động và hạn tối đa, đăng xuất tại chỗ hoặc toàn bộ, thu hồi đúng phạm vi, hết hạn khi nhập liệu và kiểm tra kết quả chưa rõ sau khi có mạng.
+### A2-Q07.1 — Một tài khoản có được đăng nhập trên nhiều thiết bị cùng lúc không?
 
-**Cân nhắc Enhance** · Thu hồi từ xa từng phiên, giới hạn riêng theo doanh nghiệp và quản lý thiết bị tập trung. Chưa chốt thời hạn hoặc chính sách thu hồi mới.
+**B.** Cho phép nhiều phiên đồng thời, chưa cấu hình giới hạn số phiên theo doanh nghiệp.
+
+> **V1** · Nhiều phiên đồng thời · **Enhance** · Tùy chỉnh số phiên tối đa
+
+### A2-Q07.2 — Khi chuyển doanh nghiệp ở một tab, các tab khác xử lý thế nào?
+
+**A.** Chuyển tất cả tab dùng chung phiên trình duyệt. Cảnh báo nếu đang nhập liệu. Tab cũ phải tải lại và kiểm tra quyền trước khi thao tác. Máy chủ kiểm tra phạm vi doanh nghiệp với từng yêu cầu và chặn gửi nhầm dữ liệu giữa các doanh nghiệp.
+
+> **V1** · Một doanh nghiệp cho các tab cùng phiên · **Enhance** · Mỗi tab chọn doanh nghiệp độc lập
+
+### A2-Q07.3 — Áp dụng thời hạn phiên nào?
+
+**B.** Áp dụng hạn không hoạt động và hạn tối đa theo quyền đang sử dụng. Tải lại dữ liệu tự động không tính là thao tác. Yêu cầu xác thực bổ sung khi cần nếu chuyển sang phạm vi nhạy cảm hơn.
+
+> **V1** · Mặc định của Platform theo quyền thực tế · **Enhance** · Thời hạn riêng theo doanh nghiệp
+
+| Quyền đang sử dụng | Không hoạt động | Tối đa |
+|---|---:|---:|
+| Platform Admin | 5 phút | 4 giờ |
+| Organization Admin | 15 phút | 8 giờ |
+| HR hoặc tài chính có quyền nhạy cảm | 15 phút | 8 giờ |
+| Quản lý chi nhánh | 30 phút | 12 giờ |
+| Nhân viên thông thường | 30 phút | 12 giờ |
+
+### A2-Q07.4 — Khi hết phiên, hệ thống xử lý thế nào?
+
+**B.** Cảnh báo trước khi hết hạn. Hoạt động chỉ gia hạn thời gian không thao tác. Khi hết hạn phải xác thực lại và kiểm tra quyền trước khi quay lại màn hình cũ. Chỉ giữ nội dung chưa lưu trong bộ nhớ tạm của màn hình khi an toàn. Chỉ khôi phục cho đúng người dùng, đúng doanh nghiệp và còn đủ quyền.
+
+> **V1** · Cảnh báo và quay lại an toàn sau xác thực · **Enhance** · Tự khôi phục bản nháp xuyên thiết bị
+
+### A2-Q07.5 — Người dùng có thể đăng xuất ở phạm vi nào?
+
+**B.** Kết thúc phiên hiện tại hoặc thu hồi tất cả phiên của tài khoản kể cả phiên hiện tại. Giữ quy tắc đổi và đặt lại mật khẩu tại BR-435.
+
+> **V1** · Phiên hiện tại hoặc mọi phiên · **Enhance** · Danh sách thiết bị và thu hồi riêng từng phiên từ xa
+
+### A2-Q07.6 — Thay đổi quyền có hiệu lực khi nào?
+
+**C.** Thu hồi ngay quyền bị ảnh hưởng trên mọi phiên. Máy chủ từ chối ngay yêu cầu tiếp theo thiếu quyền. Giữ các nguồn quyền độc lập. Kiểm tra lại phạm vi chi nhánh và điều kiện trước khi dùng quyền mới. Khóa tài khoản toàn Platform sẽ thu hồi mọi phiên của tài khoản đó.
+
+> **V1** · Máy chủ chặn ngay từ yêu cầu tiếp theo · **Enhance** · Cập nhật màn hình và thông báo thu hồi theo thời gian thực
+
+### A2-Q07.7 — Khi mất kết nối Internet thì sao?
+
+**B.** Thông báo mất kết nối và chặn thao tác cần máy chủ. Khi có mạng, kiểm tra phiên, quyền và kết quả trên máy chủ trước khi thử lại yêu cầu chưa rõ trạng thái. Hiển thị bản ghi đã tạo. Chỉ cho gửi lại an toàn sau khi xác nhận chưa tạo. Không xếp hàng giao dịch ngoại tuyến.
+
+> **V1**
+
+### A2-Q07.8 — Cần lưu sự kiện phiên nào?
+
+**B.** Ghi đăng nhập thành công và thất bại, tạo phiên, xác thực lại, đăng xuất hiện tại và toàn bộ, hết hạn, thu hồi phiên hoặc quyền, chuyển doanh nghiệp và sự kiện bảo mật bất thường. Mã hóa thông tin người dùng theo BR-427. Loại mật khẩu, PIN, OTP và bí mật phiên có thể dùng lại.
+
+> **V1** · Lịch sử sự kiện bảo mật · **Enhance** · Phân tích hành vi, cảnh báo vị trí và đánh giá rủi ro thiết bị nâng cao
+
+```text
+Hà · Phiên laptop
+├── Tab 1 · Đổi từ Mây Coffee sang Lá Tea
+└── Tab 2 · Chặn ghi từ màn hình cũ, tải lại và kiểm tra quyền tại Lá Tea
+Hà · Phiên điện thoại · Độc lập đến khi bị đăng xuất hoặc thu hồi quyền liên quan
+```

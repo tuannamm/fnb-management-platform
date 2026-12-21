@@ -1,6 +1,6 @@
 # A.2 — Users and identity
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A2-Q01 — Account and identity model · **V1 + Enhance**
 
@@ -1341,8 +1341,67 @@ Nam · Platform account
 └── Lá Tea · Separate personal PIN · CN03
 ```
 
-## A2-Q07 — Online sessions (open)
+## A2-Q07 — Online sessions · **V1 + Enhance**
 
-**V1 discussion** · Session scope, organization changes across tabs, inactivity and absolute limits, current or global sign-out, targeted revocation, expiry during edits and checking uncertain requests after reconnect.
+### A2-Q07.1 — Can one account have simultaneous sessions?
 
-**Enhance candidates** · Remote control of individual sessions, per-organization limits and managed device fleets. No new timeout or revocation policy has been confirmed.
+**B.** Allow multiple concurrent sessions without an organization-configured cap.
+
+> **V1** · Multiple sessions · **Enhance** · Configurable session limits
+
+### A2-Q07.2 — What happens when the organization changes in one tab?
+
+**A.** Switch all tabs sharing the browser session. Warn about unfinished edits. Require stale tabs to reload and recheck permissions before acting. The server checks organization scope on every request and blocks cross-organization submissions.
+
+> **V1** · One organization across tabs in a session · **Enhance** · Independent organizations by tab
+
+### A2-Q07.3 — What session limits apply?
+
+**B.** Apply idle and absolute limits based on active privileges. Background refresh does not count as user activity. Require additional authentication when entering a more sensitive scope if needed.
+
+> **V1** · Platform defaults by effective privilege · **Enhance** · Organization-specific timeouts
+
+| Active privilege | Idle | Absolute |
+|---|---:|---:|
+| Platform Admin | 5 min | 4 h |
+| Organization Admin | 15 min | 8 h |
+| Sensitive HR or finance | 15 min | 8 h |
+| Branch manager | 30 min | 12 h |
+| Regular staff | 30 min | 12 h |
+
+### A2-Q07.4 — What happens at expiry?
+
+**B.** Warn before expiry. Activity can extend only the idle deadline. At expiry require reauthentication and check access before returning to the previous screen. Preserve unsaved fields in screen memory only when safe. Restore them only for the same user, organization and valid permissions.
+
+> **V1** · Warning and safe return after reauthentication · **Enhance** · Automatic draft recovery across devices
+
+### A2-Q07.5 — Which sign-out choices are available?
+
+**B.** End the current session or revoke all sessions of the account including the current one. Keep the password-change and recovery rules in BR-435.
+
+> **V1** · Current session or all sessions · **Enhance** · Device list and remote revocation of one session
+
+### A2-Q07.6 — When do access changes take effect?
+
+**C.** Immediately revoke affected rights across sessions. Reject the next unauthorized request on the server. Preserve independent grants. Recheck branch scope and conditions before using new privileges. A platform-wide account lock revokes all sessions of that account.
+
+> **V1** · Server enforcement from the next request · **Enhance** · Live screen updates and revocation notifications
+
+### A2-Q07.7 — What if the connection drops?
+
+**B.** Show connection loss and block server-dependent actions. On reconnect check the session, permissions and server outcome before retrying an uncertain submission. Display the existing record if created. Allow safe retry only after confirming it was not created. Do not queue offline work.
+
+> **V1**
+
+### A2-Q07.8 — Which session events must be recorded?
+
+**B.** Log successful and failed sign-ins, session creation, reauthentication, local and global sign-out, expiry, revocation of sessions or rights, organization changes and security anomalies. Encrypt user information under BR-427. Exclude passwords, PINs, OTPs and reusable session secrets.
+
+> **V1** · Security event history · **Enhance** · Behavioral analysis, location alerts and advanced device risk scoring
+
+```text
+Hà · Laptop session
+├── Tab 1 · Switch from Mây Coffee to Lá Tea
+└── Tab 2 · Block stale writes, reload and verify Lá Tea permissions
+Hà · Phone session · Independent until affected by sign-out or revocation
+```

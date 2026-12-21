@@ -1,6 +1,6 @@
 # Business analysis
 
-> [Current scope](../../release-scope.md) · Historical reference. POS and offline operations have been removed. A2-Q07 remains open.
+> [Current scope](../../release-scope.md) · Historical reference. POS and offline operations have been removed. A2-Q07 online sessions confirmed.
 
 [BRD](../../BRD.md) · [Decisions](../A1-Q01-Q05.md)
 
@@ -51,4 +51,4 @@ Vietnamese source material for human reference. The BRD records the current requ
 - [A2-Q05](A2-Q05.md)
 - [A2-Q06](A2-Q06.md)
 - [A2-Q07](A2-Q07.md)
-  - New discussion: A2-Q07 online session management — open
+  - New discussion: A2-Q07 online session management — confirmed

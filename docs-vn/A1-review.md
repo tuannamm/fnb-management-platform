@@ -1,6 +1,6 @@
 # Rà soát A.1 · Cấu trúc doanh nghiệp và quyền sở hữu
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Quyết định nghiệp vụ](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Lộ trình đọc](README.md)
 
@@ -27,7 +27,7 @@ Cả 12 chủ đề đã có quyết định. Đã đối chiếu 243 mã yêu c
 
 ### R01 · A.2 · Tài khoản đã tồn tại (BR-01, BR-02, BR-226)
 
-**Đã chốt liên kết, lời mời và tư cách tham gia.** [A2-Q01.14–21, A2-Q03–04](modules/A-organization-management/02-users-and-identity.md) (BR-257–BR-264, BR-310–BR-377). Chi tiết khôi phục còn mở tại A2-Q09. Tình huống ban đầu bên dưới.
+**Đã chốt liên kết, lời mời và tư cách tham gia.** [A2-Q01.14–21, A2-Q03–04](modules/A-organization-management/02-users-and-identity.md) (BR-257–BR-264, BR-310–BR-377). Xem phần khôi phục trong [rà soát A.2](A2-review.md) và tình huống gốc bên dưới.
 
 B thêm Hà khi Hà đã làm ở A. Quy tắc tạo tài khoản qua quản trị viên và dùng chung một đăng nhập chưa xác định cách đối chiếu danh tính. Đề xuất B tạo hồ sơ làm việc, Hà xác nhận liên kết bằng tài khoản hiện có và B không thấy thông tin về A. Thử trường hợp nhập nhầm số, số đã đổi chủ và lời mời bị từ chối.
 

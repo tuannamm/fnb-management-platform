@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A2-Q07. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -1618,7 +1618,7 @@ Không bắt buộc, tùy bản chất quan hệ với doanh nghiệp.
 
 > **V1**
 
-Nghiệm thu đề xuất — Nhà đầu tư có thể có liên kết doanh nghiệp mà không có hồ sơ nhân viên.
+Nghiệm thu đề xuất — Quản trị viên được cấp quyền có thể là thành viên khi chưa có hồ sơ lao động.
 
 ### BR-250 · A2-Q01.7
 Mã định danh duy nhất do hệ thống sinh ra, không thay đổi trong suốt vòng đời tài khoản.
@@ -1687,6 +1687,8 @@ Dừng tự động liên kết, đưa vào quy trình xác minh xung đột đ�
 
 > **V1**
 
+Nghiệm thu đề xuất — Nếu email và số điện thoại trỏ đến hai tài khoản, không tự liên kết với bên nào hay tiết lộ nơi làm việc khác.
+
 ### BR-263 · A2-Q01.20
 Có quy trình xác minh và giải phóng định danh, bảo vệ tài khoản cũ và cho phép tái sử dụng số khi đủ điều kiện.
 
@@ -1696,8 +1698,6 @@ Có quy trình xác minh và giải phóng định danh, bảo vệ tài khoản
 Có quy trình hợp nhất được kiểm soát, xác minh quyền sở hữu các tài khoản, xử lý xung đột và giữ lịch sử.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Nếu email và số điện thoại trỏ đến hai tài khoản, không tự liên kết với bên nào hay tiết lộ nơi làm việc khác.
 
 ### BR-265 · A2-Q01.22
 Có, cho phép quản lý hồ sơ nhân sự, phân công và các nghiệp vụ nội bộ phù hợp trước khi cấp tài khoản.
@@ -1723,6 +1723,8 @@ Xác minh hồ sơ cũ, ghi nhận đợt làm việc mới, tái liên kết n�
 Quản lý độc lập, cho phép đề nghị cập nhật từng thông tin và yêu cầu xác nhận phù hợp.
 
 > **V1** · Tách thay đổi cục bộ · **Enhance** · yêu cầu cập nhật từng trường
+
+Nghiệm thu đề xuất — Đổi số công việc không làm đổi số đăng nhập.
 
 Nghiệm thu đề xuất — Sửa số liên hệ LT-042 không đổi cách đăng nhập U01.
 
@@ -1798,6 +1800,8 @@ Cho phép trùng tên, cảnh báo khi cần và sử dụng thêm mã nhân vi�
 
 > **V1**
 
+Nghiệm thu đề xuất — Phân biệt hai nhân viên tên Nam bằng NV001 và NV028.
+
 ### BR-284 · A2-Q02.9
 Có, phân biệt ảnh cá nhân, ảnh làm việc và ảnh hiển thị công khai.
 
@@ -1812,8 +1816,6 @@ Doanh nghiệp cấu hình chính sách đối với tên và ảnh sử dụng 
 Hỗ trợ ảnh mặc định, chữ viết tắt, biểu tượng vai trò hoặc cấu hình nhận diện của doanh nghiệp. Không lấy ảnh ngoài phạm vi được phép.
 
 > **V1** · Chữ cái đầu · **Enhance** · biểu tượng thương hiệu
-
-Nghiệm thu đề xuất — Phân biệt hai nhân viên tên Nam bằng NV001 và NV028.
 
 ### BR-287 · A2-Q02.12
 Quản lý độc lập theo mục đích, phạm vi, trạng thái xác minh và quyền sử dụng.
@@ -1839,8 +1841,6 @@ Quản lý theo hồ sơ thanh toán riêng, phân biệt mục đích nhận l�
 Quản lý liên hệ khẩn cấp trong hồ sơ nhân sự từng doanh nghiệp.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Đổi số công việc không làm đổi số đăng nhập.
 
 ### BR-292 · A2-Q02.17
 Người dùng sở hữu tài khoản, các trường đặc biệt phải qua xác minh hoặc quy trình hỗ trợ được kiểm soát.
@@ -1872,12 +1872,12 @@ Phát hiện xung đột phiên bản, hiển thị thay đổi và yêu cầu x
 
 > **V1**
 
+Nghiệm thu đề xuất — Đề nghị đổi A thành B phát hiện giá trị hiện tại đã đổi sang C trước khi duyệt.
+
 ### BR-298 · A2-Q02.23
 Có, áp dụng cho những trường nghiệp vụ phù hợp, hỗ trợ ngày hiệu lực và lịch sử thay đổi.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Đề nghị đổi A thành B phát hiện giá trị hiện tại đã đổi sang C trước khi duyệt.
 
 ### BR-299 · A2-Q02.24
 Cấu hình theo từng trường dữ liệu, đối tượng xem, mục đích và phạm vi được phân quyền.
@@ -1926,6 +1926,8 @@ Bảo toàn thông tin tại thời điểm phát sinh đối với chứng từ
 
 > **V1**
 
+Nghiệm thu đề xuất — Sau khi đổi tên, phiếu cũ vẫn giữ tên đã ghi nhận.
+
 ### BR-308 · A2-Q02.33
 Ngừng chia sẻ và cập nhật thông tin cá nhân theo quan hệ đã kết thúc, giữ hồ sơ nghiệp vụ cần thiết theo chính sách lưu trữ và quyền truy cập còn hiệu lực.
 
@@ -1936,8 +1938,6 @@ Xác minh yêu cầu chỉnh sửa, tải xuống hoặc xóa, phân loại dữ
 
 > **V1**
 
-Nghiệm thu đề xuất — Sau khi đổi tên, phiếu cũ vẫn giữ tên đã ghi nhận.
-
 ### BR-310 · A2-Q03.1
 Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp tự quản lý việc bổ sung quản trị viên.
 
@@ -1947,6 +1947,8 @@ Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệ
 Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi được giao.
 
 > **V1**
+
+Nghiệm thu đề xuất — Người chỉ được ủy quyền tại CN01 không thể cấp tài khoản thu ngân CN02.
 
 ### BR-312 · A2-Q03.3
 Có thể tạo đề nghị nhưng phải được người có thẩm quyền phê duyệt trước khi cấp quyền.
@@ -1962,8 +1964,6 @@ Bắt buộc với nhân viên, các đối tượng khác như Owner, Investor 
 Có thể chuẩn bị tài khoản trước, hoàn thành xác minh và lên lịch hiệu lực quyền truy cập.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Người chỉ được ủy quyền tại CN01 không thể cấp tài khoản thu ngân CN02.
 
 ### BR-315 · A2-Q03.6
 Hỗ trợ thủ công, hàng loạt, nhập Excel/CSV, cấp từ hồ sơ nhân viên, tích hợp HR và API được phép. Mọi cách đều tuân thủ thẩm quyền và xác minh.
@@ -1989,8 +1989,6 @@ Hỗ trợ hệ thống gợi ý, quản trị viên đặt hoặc người dùn
 Kiểm tra trước, hiển thị kết quả từng dòng, cho phép sửa lỗi và lựa chọn xử lý toàn bộ hoặc các dòng hợp lệ. Không tiết lộ doanh nghiệp khác.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Cho mời qua email trước khi nhập số, chặn hoàn tất kích hoạt đến khi xác minh số cá nhân.
 
 ### BR-320 · A2-Q03.11
 Cấu hình SMS, email, Zalo khi có tích hợp, thông báo trong ứng dụng cho người đã có tài khoản, QR cá nhân và liên kết dùng một lần.
@@ -2022,12 +2020,12 @@ Vô hiệu hóa lời mời cũ, kiểm tra lại thông tin và phát hành l�
 
 > **V1**
 
+Nghiệm thu đề xuất — Sau khi sửa người nhận, lời mời cũ không dùng được.
+
 ### BR-326 · A2-Q03.17
 Không, mỗi lời mời cấp tài khoản phải gắn với một người nhận hoặc hồ sơ cụ thể.
 
 > **V1**
-
-Nghiệm thu đề xuất — Sau khi sửa người nhận, lời mời cũ không dùng được.
 
 ### BR-327 · A2-Q03.18
 Người dùng tự thiết lập phương thức xác thực trong quá trình kích hoạt sau khi xác minh.
@@ -2038,6 +2036,8 @@ Người dùng tự thiết lập phương thức xác thực trong quá trình 
 Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất kích hoạt.
 
 > **V1**
+
+Nghiệm thu đề xuất — Cho mời qua email trước khi nhập số, chặn hoàn tất kích hoạt đến khi xác minh số cá nhân.
 
 ### BR-329 · A2-Q03.20
 Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh.
@@ -2113,6 +2113,8 @@ Cho phép nhiều loại quan hệ cùng tồn tại trong một Membership, qu�
 
 > **V1**
 
+Nghiệm thu đề xuất — Một tư cách thành viên có thể gắn với quan hệ lao động và quản trị độc lập.
+
 ### BR-343 · A2-Q04.2
 Phân biệt sở hữu, đầu tư, lao động, quản trị, đại diện, hợp tác độc lập, cố vấn và quan hệ khác được cấu hình với vai trò phân quyền.
 
@@ -2133,8 +2135,6 @@ Không đặt giới hạn nghiệp vụ cố định, hỗ trợ kiểm soát n
 
 > **V1**
 
-Nghiệm thu đề xuất — Một liên kết có cả quan hệ lao động và đầu tư độc lập.
-
 ### BR-347 · A2-Q04.6
 Khi tài khoản đã được xác định và người nhận xác nhận tham gia hoặc hoàn tất quy trình xác lập quan hệ hợp lệ.
 
@@ -2144,6 +2144,8 @@ Khi tài khoản đã được xác định và người nhận xác nhận tham
 Sử dụng lại Membership hiện tại, đối chiếu nội dung lời mời và xử lý riêng các quan hệ, phân công hoặc quyền bổ sung.
 
 > **V1**
+
+Nghiệm thu đề xuất — Nhận CN03 và từ chối CN04 mà không tạo trùng liên kết hay tiết lộ doanh nghiệp khác.
 
 ### BR-349 · A2-Q04.8
 Phát hiện nội dung trùng lặp, sử dụng lại yêu cầu đang tồn tại hoặc cho phép cập nhật có kiểm soát.
@@ -2165,8 +2167,6 @@ Cảnh báo trùng lặp, cho người có thẩm quyền xác minh, lựa chọ
 
 > **V1** · Phát hiện và rà soát trùng · **Enhance** · gộp hồ sơ
 
-Nghiệm thu đề xuất — Nhận CN03 và từ chối CN04 mà không tạo trùng liên kết hay tiết lộ doanh nghiệp khác.
-
 ### BR-353 · A2-Q04.12
 Nhiều đơn vị thuộc doanh nghiệp, theo từng phân công và phạm vi được phép.
 
@@ -2187,6 +2187,8 @@ Hỗ trợ yêu cầu điều động, thời gian, phạm vi công việc, phê
 
 > **Enhance**
 
+Nghiệm thu đề xuất — Điều động ba ngày hết hạn mà không kết thúc phân công dài hạn.
+
 ### BR-357 · A2-Q04.16
 Kết thúc phân công cũ theo ngày hiệu lực, tạo phân công mới, xử lý quyền liên quan và bảo toàn lịch sử.
 
@@ -2196,8 +2198,6 @@ Kết thúc phân công cũ theo ngày hiệu lực, tạo phân công mới, x�
 Nhiều chức vụ theo phạm vi và thời gian, hỗ trợ kiểm tra xung đột trách nhiệm.
 
 > **V1**
-
-Nghiệm thu đề xuất — Điều động ba ngày hết hạn mà không kết thúc phân công dài hạn.
 
 ### BR-359 · A2-Q04.18
 Hỗ trợ nhiều nguồn cấp quyền, mỗi nguồn có căn cứ, phạm vi và thời gian hiệu lực riêng.
@@ -2209,6 +2209,8 @@ Thu hồi quyền phát sinh từ quan hệ đã kết thúc, đánh giá lại 
 
 > **V1**
 
+Nghiệm thu đề xuất — Kết thúc phân công quản lý vẫn giữ quyền kho được cấp từ nguồn độc lập.
+
 ### BR-361 · A2-Q04.20
 Chỉ tạo hoặc kích hoạt liên kết truy cập khi có nhu cầu, được cấp quyền và hoàn thành xác nhận phù hợp.
 
@@ -2218,8 +2220,6 @@ Chỉ tạo hoặc kích hoạt liên kết truy cập khi có nhu cầu, đư�
 Phân biệt quyền truy cập qua quan hệ hợp tác A1-Q12 và Membership trực tiếp. Chỉ tạo Membership trực tiếp khi có căn cứ độc lập hoặc nhu cầu phù hợp được phê duyệt.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Kết thúc nhiệm vụ quản lý vẫn giữ báo cáo nhà đầu tư được cấp độc lập.
 
 ### BR-363 · A2-Q04.22
 Quản lý chờ duyệt, chờ hiệu lực, đang hoạt động, tạm đình chỉ có thể kích hoạt lại, hết hạn, đã kết thúc, từ chối và hủy trước hiệu lực. Tách trạng thái liên kết khỏi tài khoản, lời mời, quan hệ lao động và phân công.
@@ -2278,12 +2278,12 @@ Sử dụng lại định danh Membership phù hợp, ghi nhận đợt tham gia
 
 > **V1**
 
+Nghiệm thu đề xuất — Thu ngân quay lại làm việc không tự nhận lại quyền quản lý cũ.
+
 ### BR-374 · A2-Q04.33
 Sử dụng Membership đang tồn tại, bổ sung quan hệ lao động và phân công mới sau khi được xác nhận.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Thu ngân quay lại làm việc không tự nhận lại quyền quản lý cũ.
 
 ### BR-375 · A2-Q04.34
 Người dùng được xem danh sách của mình. Doanh nghiệp chỉ được xem quan hệ thuộc phạm vi của mình. Trường hợp hỗ trợ hoặc kiểm tra đặc biệt cần quyền hợp lệ và lưu lịch sử.
@@ -2295,12 +2295,12 @@ Hỗ trợ xem tổng hợp quan hệ tham gia, phân công, quyền hiệu lự
 
 > **Enhance**
 
+Nghiệm thu đề xuất — Người có quyền kiểm tra truy được quyền xem báo cáo về G01.
+
 ### BR-377 · A2-Q04.36
 Lưu lịch sử thiết lập, xác nhận, phân công, thay đổi phạm vi, cấp quyền, đình chỉ, khôi phục, bàn giao, kết thúc và tái tham gia.
 
 > **V1**
-
-Nghiệm thu đề xuất — Người có quyền kiểm tra truy được quyền xem báo cáo về G01.
 
 ### BR-378 · A2-Q05.1
 Xác thực tập trung tại Platform, hỗ trợ Single Sign-On (SSO) giữa các ứng dụng được phép. Kiểm tra riêng quyền từng ứng dụng.
@@ -2339,6 +2339,8 @@ Chỉ những định danh đã xác minh và được bật mục đích Login 
 
 > **V1**
 
+Nghiệm thu đề xuất — Email liên hệ đã xác minh nhưng chưa bật đăng nhập không được dùng đăng nhập.
+
 ### BR-385 · A2-Q05.8
 Dùng một ô chung cho username, email hoặc số điện thoại, xử lý định dạng theo quy tắc rõ ràng.
 
@@ -2363,8 +2365,6 @@ Không bắt buộc nếu tài khoản có phương thức xác thực thay th�
 Hỗ trợ thông qua cơ chế xác thực của thiết bị và hệ điều hành, kết hợp phương thức xác thực phù hợp.
 
 > **Enhance**
-
-Nghiệm thu đề xuất — Email liên hệ đã xác minh nhưng chưa bật đăng nhập không được dùng đăng nhập.
 
 ### BR-390 · A2-Q05.13
 Hỗ trợ các nhà cung cấp được nền tảng cho phép và đã liên kết hợp lệ với tài khoản.
@@ -2413,6 +2413,8 @@ Ghi nhớ đích truy cập hợp lệ, xác thực người dùng và kiểm tr
 
 > **V1**
 
+Nghiệm thu đề xuất — Từ chối liên kết duyệt ca đã mất quyền và không mở nhầm doanh nghiệp khác.
+
 ### BR-399 · A2-Q05.22
 Từ chối truy cập, thông báo phù hợp và cho phép chọn ứng dụng hoặc doanh nghiệp khác mà người dùng có quyền.
 
@@ -2422,8 +2424,6 @@ Từ chối truy cập, thông báo phù hợp và cho phép chọn ứng dụng
 Tùy ứng dụng, nhiệm vụ, thiết bị, phạm vi quyền và số lượng chi nhánh hợp lệ.
 
 > **V1**
-
-Nghiệm thu đề xuất — Từ chối liên kết duyệt ca đã mất quyền và không mở nhầm doanh nghiệp khác.
 
 ### BR-401 · A2-Q05.24
 Đã loại khỏi phạm vi. Phương án cũ được giữ trong tài liệu lịch sử.
@@ -2559,7 +2559,7 @@ Ghi kết quả xác thực để kiểm tra và xử lý sự cố. Loại mậ
 
 > **V1**
 
-Nghiệm thu đề xuất — Ghi lần xác thực thất bại mà không lưu PIN.
+Nghiệm thu đề xuất — Ghi nhận lần đăng nhập thất bại mà không lưu mật khẩu đã nhập.
 
 ### BR-427 · A2-Q02.35
 Mã hóa toàn bộ thông tin người dùng khi lưu trong cơ sở dữ liệu của mọi ứng dụng, bao gồm quản trị viên, nhân viên và khách hàng. Đặc biệt bảo vệ số điện thoại, email, số căn cước công dân (CCCD) và bản chụp giấy tờ nếu có lưu. Áp dụng cùng yêu cầu với dữ liệu lịch sử và bản sao.
@@ -2710,8 +2710,72 @@ Ghi nhận thành công, thất bại, khôi phục, thu hồi và thay đổi c
 
 > **V1**
 
+### BR-456 · A2-Q07.1
+Cho phép nhiều phiên đồng thời, chưa cấu hình giới hạn số phiên theo doanh nghiệp.
+
+> **V1** · Nhiều phiên đồng thời · **Enhance** · Tùy chỉnh số phiên tối đa
+
+Nghiệm thu đề xuất — Đăng nhập trên điện thoại vẫn giữ phiên trên laptop.
+
+### BR-457 · A2-Q07.2
+Chuyển tất cả tab dùng chung phiên trình duyệt. Cảnh báo nếu đang nhập liệu. Tab cũ phải tải lại và kiểm tra quyền trước khi thao tác. Máy chủ kiểm tra phạm vi doanh nghiệp với từng yêu cầu và chặn gửi nhầm dữ liệu giữa các doanh nghiệp.
+
+> **V1** · Một doanh nghiệp cho các tab cùng phiên · **Enhance** · Mỗi tab chọn doanh nghiệp độc lập
+
+Nghiệm thu đề xuất — Hà sửa hồ sơ nhân viên Mây Coffee. Đổi sang Lá Tea ở tab khác không được chuyển nội dung đang sửa sang Lá Tea.
+
+### BR-458 · A2-Q07.3
+Áp dụng hạn không hoạt động và hạn tối đa theo quyền đang sử dụng. Tải lại dữ liệu tự động không tính là thao tác. Yêu cầu xác thực bổ sung khi cần nếu chuyển sang phạm vi nhạy cảm hơn.
+
+> **V1** · Mặc định của Platform theo quyền thực tế · **Enhance** · Thời hạn riêng theo doanh nghiệp
+
+| Quyền đang sử dụng | Không hoạt động | Tối đa |
+|---|---:|---:|
+| Platform Admin | 5 phút | 4 giờ |
+| Organization Admin | 15 phút | 8 giờ |
+| HR hoặc tài chính có quyền nhạy cảm | 15 phút | 8 giờ |
+| Quản lý chi nhánh | 30 phút | 12 giờ |
+| Nhân viên thông thường | 30 phút | 12 giờ |
+
+Nghiệm thu đề xuất — Tự tải dữ liệu không gia hạn phiên đang không hoạt động. Thao tác liên tục không vượt được hạn tối đa.
+
+### BR-459 · A2-Q07.4
+Cảnh báo trước khi hết hạn. Hoạt động chỉ gia hạn thời gian không thao tác. Khi hết hạn phải xác thực lại và kiểm tra quyền trước khi quay lại màn hình cũ. Chỉ giữ nội dung chưa lưu trong bộ nhớ tạm của màn hình khi an toàn. Chỉ khôi phục cho đúng người dùng, đúng doanh nghiệp và còn đủ quyền.
+
+> **V1** · Cảnh báo và quay lại an toàn sau xác thực · **Enhance** · Tự khôi phục bản nháp xuyên thiết bị
+
+Nghiệm thu đề xuất — Người khác đăng nhập sau khi hết phiên không thấy biểu mẫu của người trước.
+
+### BR-460 · A2-Q07.5
+Kết thúc phiên hiện tại hoặc thu hồi tất cả phiên của tài khoản kể cả phiên hiện tại. Giữ quy tắc đổi và đặt lại mật khẩu tại BR-435.
+
+> **V1** · Phiên hiện tại hoặc mọi phiên · **Enhance** · Danh sách thiết bị và thu hồi riêng từng phiên từ xa
+
+Nghiệm thu đề xuất — Đăng xuất trên laptop vẫn giữ phiên điện thoại. Đăng xuất mọi nơi kết thúc cả hai.
+
+### BR-461 · A2-Q07.6
+Thu hồi ngay quyền bị ảnh hưởng trên mọi phiên. Máy chủ từ chối ngay yêu cầu tiếp theo thiếu quyền. Giữ các nguồn quyền độc lập. Kiểm tra lại phạm vi chi nhánh và điều kiện trước khi dùng quyền mới. Khóa tài khoản toàn Platform sẽ thu hồi mọi phiên của tài khoản đó.
+
+> **V1** · Máy chủ chặn ngay từ yêu cầu tiếp theo · **Enhance** · Cập nhật màn hình và thông báo thu hồi theo thời gian thực
+
+Nghiệm thu đề xuất — Nghỉ việc tại Mây Coffee làm mất quyền phát sinh từ việc làm ở đó. Quyền độc lập tại Lá Tea vẫn còn.
+
+### BR-462 · A2-Q07.7
+Thông báo mất kết nối và chặn thao tác cần máy chủ. Khi có mạng, kiểm tra phiên, quyền và kết quả trên máy chủ trước khi thử lại yêu cầu chưa rõ trạng thái. Hiển thị bản ghi đã tạo. Chỉ cho gửi lại an toàn sau khi xác nhận chưa tạo. Không xếp hàng giao dịch ngoại tuyến.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nếu mất phản hồi khi yêu cầu cấp 10 kg cà phê, tìm lại phiếu đã tạo mà không phát sinh phiếu trùng.
+
+### BR-463 · A2-Q07.8
+Ghi đăng nhập thành công và thất bại, tạo phiên, xác thực lại, đăng xuất hiện tại và toàn bộ, hết hạn, thu hồi phiên hoặc quyền, chuyển doanh nghiệp và sự kiện bảo mật bất thường. Mã hóa thông tin người dùng theo BR-427. Loại mật khẩu, PIN, OTP và bí mật phiên có thể dùng lại.
+
+> **V1** · Lịch sử sự kiện bảo mật · **Enhance** · Phân tích hành vi, cảnh báo vị trí và đánh giá rủi ro thiết bị nâng cao
+
+Nghiệm thu đề xuất — Người kiểm tra truy vết được lần đăng xuất toàn bộ mà không lấy được thông tin để dùng lại phiên.
+
 ## 4. Vấn đề còn mở và rủi ro
-- A2-Q07 · Phiên trực tuyến, hết hạn, đăng xuất, thu hồi và kết nối lại chưa chốt.
+- [Rà soát A.2](A2-review.md) · Chốt cách khôi phục quản trị viên cuối cùng, xung đột nguồn quyền và quyền thực tế ở A.3.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.

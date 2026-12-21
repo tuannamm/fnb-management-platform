@@ -6,13 +6,13 @@
 
 ## Cách đọc bản rà soát
 
-Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời trong [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Tình huống nghiệm thu áp dụng cùng giới hạn. Bản rà soát bao phủ các quyết định đã chốt đến A2-Q06. Các module chưa thảo luận vẫn đang mở.
+Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời trong [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Tình huống nghiệm thu áp dụng cùng giới hạn. Bản rà soát bao phủ các quyết định đã chốt đến A2-Q07. Các module chưa thảo luận vẫn đang mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
 - Xem lại đơn vị sản xuất, nhượng quyền, góp vốn, chuyển nhượng và chia sẻ với đối tác khi có nghiệp vụ thực tế. Chưa cấp quyền liên doanh nghiệp qua các chức năng này.
 - Quản lý đơn hàng trực tuyến, ghi nhận thanh toán và ca làm việc sẽ được xét riêng. Không mặc định phải có máy bán hàng tại quầy. Khi mất mạng nên chặn gửi mới và kiểm tra kết quả trên máy chủ trước khi thử lại giao dịch chưa rõ trạng thái.
-- Với A2-Q07, ưu tiên bàn thời hạn phiên trực tuyến, đăng xuất, thu hồi và kết nối lại an toàn. Quản lý tập trung thiết bị và bàn giao kiosk có thể xét sau. Chưa chốt thông số thời hạn hay chính sách thiết bị nào trước đó.
+- A2-Q07 đã chốt phiên trực tuyến (BR-456–BR-463). Quản lý thiết bị tập trung và bàn giao kiosk thuộc Enhance.
 
 ## Thống kê quyết định
 
@@ -36,7 +36,8 @@ Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời
 | A2-Q04 · Tư cách thành viên | 24 | 7 | 5 | 0 |
 | A2-Q05 · Đăng nhập | 14 | 19 | 6 | 10 |
 | A2-Q06 · Mật khẩu, PIN và MFA | 13 | 9 | 5 | 1 |
-| Tổng | 142 | 237 | 65 | 11 |
+| A2-Q07 · Phiên trực tuyến | 1 | 0 | 7 | 0 |
+| Tổng | 143 | 237 | 72 | 11 |
 
 ## Quyết định đã loại
 
@@ -68,3 +69,4 @@ Chọn nhóm bên dưới, sau đó xem ghi chú dưới từng câu trả lời
 | A2-Q04 | BR-350, BR-354, BR-356, BR-362, BR-369, BR-374, BR-376 | BR-343, BR-352, BR-355, BR-363, BR-368 |
 | A2-Q05 | BR-381, BR-387–BR-394, BR-402, BR-404–BR-405, BR-408–BR-414 | BR-378–BR-379, BR-383, BR-423–BR-425 |
 | A2-Q06 | BR-436–BR-442, BR-447–BR-448 | BR-428, BR-444–BR-445, BR-450–BR-451 |
+| A2-Q07 | — | BR-456–BR-461, BR-463 |

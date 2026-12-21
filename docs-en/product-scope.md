@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q06 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A2-Q07 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -71,6 +71,8 @@ A café can combine counter service, table service, online orders and sales of f
 ### M04. Accounts and permissions
 
 > **V1** · Individual invitations, central login, scoped access, required MFA and encryption · **Enhance** · bulk import, enterprise SSO and personal PINs
+
+- [A2-Q07](modules/A-organization-management/02-users-and-identity.md) (BR-456–BR-463) · **V1** · Online sessions, aligned tabs, expiry, sign-out, revocation, safe retry and audit. **Enhance** · Device controls, custom limits and live notifications.
 
 - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Password policy, organization PINs, MFA, step-up, recovery and audit. (BR-428–BR-455) · **V1 + Enhance + Removed**
 
