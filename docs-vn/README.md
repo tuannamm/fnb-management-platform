@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-R05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại A4-Q01 — Sở hữu dữ liệu và cấp quản lý.** [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A4-Q02 — Chia sẻ giữa thương hiệu và chi nhánh.** [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -68,8 +68,8 @@ mindmap
   - A3-Q06 Truy cập dữ liệu nhạy cảm và xác thực tăng cường · đã chốt (BR-508–BR-515) · **V1 + Enhance**
   - [Rà soát A.3](A3-review.md) · đã chốt A3-R01–A3-R05 (BR-516–BR-520) · **V1**
 - [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) Quyền sở hữu và chia sẻ dữ liệu
-  - A4-Q01 Sở hữu dữ liệu và cấp quản lý · đang thảo luận
-  - A4-Q02 Chia sẻ giữa thương hiệu và chi nhánh · dự kiến
+  - A4-Q01 Sở hữu dữ liệu và cấp quản lý · đã chốt (BR-521–BR-526) · **V1 + Enhance**
+  - A4-Q02 Chia sẻ giữa thương hiệu và chi nhánh · đang thảo luận
   - A4-Q03 Nền tảng truy cập và xuất dữ liệu · dự kiến
 - A.5 Cấu hình và kế thừa
 - A.6 Mô hình vận hành chi nhánh

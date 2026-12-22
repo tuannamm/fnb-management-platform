@@ -30,7 +30,7 @@
 
 ### A3-Q01.5 — What if the only administrator is compromised or locked out?
 
-**C.** Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts.
+**C.** Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts. BR-526 records whom to verify.
 
 > **V1**
 
@@ -106,7 +106,7 @@ Platform Admin uses a separate privileged account. Owner describes ownership. Ne
 
 ### A3-Q02.5 — Who manages products and menus?
 
-**B.** Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. Price approval, costs and recipes require separate decisions in the relevant modules.
+**B.** Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. BR-524 adds shared ingredients and units at organization scope. Price approval, costs and recipes require separate decisions in the relevant modules.
 
 > **V1** · Product Manager · **Enhance** · separate pricing, menu and recipe roles
 

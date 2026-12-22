@@ -30,7 +30,7 @@
 
 ### A3-Q01.5 — Nếu quản trị viên duy nhất bị chiếm tài khoản hoặc mất truy cập thì sao?
 
-**C.** Cho phép khóa khẩn cấp ngay cả với quản trị viên cuối cùng. Hỗ trợ khôi phục ngoại lệ qua Platform sau khi xác minh thẩm quyền và ghi nhật ký. Quy trình này không cho phép Platform Admin tạo tài khoản nhân viên thường.
+**C.** Cho phép khóa khẩn cấp ngay cả với quản trị viên cuối cùng. Hỗ trợ khôi phục ngoại lệ qua Platform sau khi xác minh thẩm quyền và ghi nhật ký. Quy trình này không cho phép Platform Admin tạo tài khoản nhân viên thường. BR-526 ghi nhận người cần xác minh.
 
 > **V1**
 
@@ -106,7 +106,7 @@ Platform Admin dùng tài khoản đặc quyền riêng. Owner là tư cách s�
 
 ### A3-Q02.5 — Ai quản lý sản phẩm và menu?
 
-**B.** Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan.
+**B.** Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. BR-524 bổ sung nguyên liệu và đơn vị tính dùng chung ở phạm vi doanh nghiệp. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan.
 
 > **V1** · Product Manager · **Enhance** · vai trò riêng cho giá, menu và công thức
 

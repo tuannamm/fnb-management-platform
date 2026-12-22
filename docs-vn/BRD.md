@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-R05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -146,7 +146,7 @@ Có. Brand Admin quản lý một hoặc nhiều thương hiệu được phân 
 Nghiệm thu đề xuất — Phân công A và B. Kiểm tra việc phân công này không cấp quyền quản lý C.
 
 ### BR-21 · A1-Q04.7
-Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
+Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu. BR-523 giữ nguyên liệu, đơn vị tính và nhà cung cấp trong một danh mục của doanh nghiệp.
 
 > **V1** · Tách dữ liệu thương hiệu · **Enhance** · cấu hình chia sẻ
 
@@ -2803,7 +2803,7 @@ Chặn việc rời hoặc gỡ quyền thông thường cho đến khi người
 Nghiệm thu đề xuất — Lan chỉ hoàn tất bàn giao sau khi Nam kích hoạt và đáp ứng điều kiện bảo mật.
 
 ### BR-468 · A3-Q01.5
-Cho phép khóa khẩn cấp ngay cả với quản trị viên cuối cùng. Hỗ trợ khôi phục ngoại lệ qua Platform sau khi xác minh thẩm quyền và ghi nhật ký. Quy trình này không cho phép Platform Admin tạo tài khoản nhân viên thường.
+Cho phép khóa khẩn cấp ngay cả với quản trị viên cuối cùng. Hỗ trợ khôi phục ngoại lệ qua Platform sau khi xác minh thẩm quyền và ghi nhật ký. Quy trình này không cho phép Platform Admin tạo tài khoản nhân viên thường. BR-526 ghi nhận người cần xác minh.
 
 > **V1**
 
@@ -2866,7 +2866,7 @@ Tách Warehouse Manager và Inventory Staff. Quản lý kho xử lý yêu cầu 
 Nghiệm thu đề xuất — Xuất 10 kg nhưng nhận 9 kg thì người nhận ghi thực nhận 9 kg và báo thiếu 1 kg, không tự duyệt điều chỉnh.
 
 ### BR-477 · A3-Q02.5
-Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan.
+Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. BR-524 bổ sung nguyên liệu và đơn vị tính dùng chung ở phạm vi doanh nghiệp. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan.
 
 > **V1** · Product Manager · **Enhance** · vai trò riêng cho giá, menu và công thức
 
@@ -3159,6 +3159,55 @@ Dùng danh mục BR-508 cho MFA bắt buộc theo BR-444, hạn 15 phút không 
 
 Nghiệm thu đề xuất — HR tại CN01 được cấp tùy chọn mời nhân viên. Từ yêu cầu kế tiếp, MFA trở thành bắt buộc và áp dụng hạn phiên của quyền nhạy cảm.
 
+### BR-521 · A4-Q01.1
+Doanh nghiệp sở hữu dữ liệu kinh doanh của mình. Mỗi bản ghi có đúng một đơn vị quản lý là doanh nghiệp, thương hiệu, chi nhánh hoặc kho. Người tạo chỉ được lưu để truy vết, không có quyền sở hữu hoặc tiếp tục truy cập. Dữ liệu ở lại đơn vị quản lý khi người tạo chuyển hoặc nghỉ. Hồ sơ cá nhân trên nền tảng theo A2-Q02.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan ghi phiếu chi tại CN01 rồi nghỉ việc. Phiếu vẫn thuộc Mây Coffee và do CN01 quản lý.
+
+### BR-522 · A4-Q01.2
+Nền tảng cố định cấp quản lý cho từng loại bản ghi theo bảng dưới. Người tạo chỉ chọn đơn vị cụ thể trong phạm vi của mình. Hồ sơ nhân viên quản lý ở cấp doanh nghiệp, phân công quyết định HR và quản lý nào được xem. Chi phí văn phòng chỉ hiển thị với lần gán có phạm vi toàn doanh nghiệp. Các module khác phải nêu cấp quản lý của loại bản ghi mới.
+
+| Cấp | Bản ghi |
+|---|---|
+| Doanh nghiệp | Chủ thể pháp lý, thương hiệu, hồ sơ nhân viên, nguyên liệu, đơn vị tính, nhà cung cấp, chi phí văn phòng |
+| Thương hiệu | Sản phẩm, biến thể, menu |
+| Chi nhánh | Giờ hoạt động, trạng thái bán món, yêu cầu cấp hàng, thu chi tại quán |
+| Kho | Số dư tồn, phiếu nhập, phiếu xuất, kiểm đếm |
+
+> **V1**
+
+Nghiệm thu đề xuất — Accountant chỉ có phạm vi CN01 không thấy tiền thuê văn phòng. HR tại CN01 chỉ thấy nhân viên được phân công tại CN01.
+
+### BR-523 · A4-Q01.3
+Dùng một danh mục nguyên liệu, đơn vị tính và nhà cung cấp cho cả doanh nghiệp. Sản phẩm và menu vẫn riêng theo thương hiệu. Đây là ngoại lệ có chủ đích của BR-21 cho riêng ba danh mục này. Dùng mục chung không làm lộ sản phẩm, công thức, giá nhập hoặc tồn kho của thương hiệu khác.
+
+> **V1** · Một danh mục dùng chung · **Enhance** · danh mục khác nhau theo thương hiệu
+
+Nghiệm thu đề xuất — Brand A và Brand B cùng dùng một mã sữa tươi. Người dùng của Brand A không thấy món nào của Brand B đang dùng mã đó.
+
+### BR-524 · A4-Q01.4
+Product Manager có phạm vi toàn doanh nghiệp quản lý nguyên liệu và đơn vị tính. Quản lý nhà cung cấp là tùy chọn có sẵn do Organization Admin cấp trên đúng lần gán vai trò, theo cơ chế BR-516. Người khác được tìm và dùng mục có sẵn khi vai trò cần đến. Product Manager chỉ có phạm vi thương hiệu hoặc chi nhánh không được sửa mục dùng chung. Tài khoản ngân hàng của nhà cung cấp và giá nhập vẫn là trường được bảo vệ.
+
+> **V1** · Kiểm soát người sửa · **Enhance** · đề nghị thêm mục mới và gộp mã trùng
+
+Nghiệm thu đề xuất — Product Manager của Brand A dùng được mã sữa tươi nhưng không đổi tên được.
+
+### BR-525 · A4-Q01.5
+Dùng một chứng từ chung. Bên gửi là đơn vị quản lý, bên nhận được ghi là đơn vị tham gia. Mỗi bên chỉ cập nhật phần của mình và xem được phần của bên kia trên chứng từ đó. Chuyển chênh lệch cho người có tùy chọn duyệt tại BR-516. Dùng chung chứng từ không làm lộ số dư tồn của bên kia (BR-485).
+
+> **V1**
+
+Nghiệm thu đề xuất — K01 ghi xuất 10 kg và CN01 ghi nhận 9 kg trên cùng chứng từ. CN01 không sửa được số 10 kg và không thấy tồn của K01.
+
+### BR-526 · A4-Q01.6
+Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ và khôi phục ngoại lệ theo BR-468. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
+
+> **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
+
+Nghiệm thu đề xuất — Kẻ chiếm tài khoản Organization Admin duy nhất gửi chủ sở hữu mới. Người cũ được báo và thay đổi chưa có hiệu lực cho đến khi nền tảng xác nhận.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3169,5 +3218,5 @@ Nghiệm thu đề xuất — HR tại CN01 được cấp tùy chọn mời nh�
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
-- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q01 đang mở: sở hữu dữ liệu, cấp quản lý bản ghi, danh mục dùng chung, chứng từ hai đầu và hồ sơ chủ sở hữu.
+- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q02 đang mở: dữ liệu giữa các chi nhánh, tình trạng hàng tại kho, so sánh kết quả, nhân viên nhiều phân công, liên hệ khách hàng và thay đổi danh mục dùng chung.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

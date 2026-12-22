@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-R05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -161,6 +161,6 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Tùy chọn duyệt** là quyền duyệt hoặc xem giá vốn có sẵn, gắn với một lần gán vai trò. **Ủy quyền** theo BR-487 chỉ gồm mời nhân viên, tạo chi nhánh và quản lý địa điểm, không bao giờ được tự cấp. **Tự xác nhận** cho người duyệt duy nhất đủ điều kiện hoàn tất giao dịch của mình và luôn ghi rõ chưa được duyệt độc lập. Khác với **duyệt độc lập** cần một người khác.
 
-## A4-Q01 — Sở hữu dữ liệu (đang mở)
+## A4-Q01 — Sở hữu dữ liệu
 
-**Sở hữu dữ liệu** cho biết dữ liệu thuộc doanh nghiệp nào. **Đơn vị quản lý** là doanh nghiệp, thương hiệu, chi nhánh hoặc kho chịu trách nhiệm với bản ghi. **Quyền truy cập** cho biết ai được xem hoặc sửa. Sở hữu doanh nghiệp không tự cấp quyền truy cập (BR-464). Cách gán đơn vị quản lý đang được thảo luận.
+**Sở hữu dữ liệu** cho biết dữ liệu thuộc doanh nghiệp nào. **Đơn vị quản lý** là doanh nghiệp, thương hiệu, chi nhánh hoặc kho duy nhất chịu trách nhiệm với bản ghi. **Đơn vị tham gia** cùng dùng một chứng từ nhưng không quản lý chứng từ đó. **Quyền truy cập** cho biết ai được xem hoặc sửa. **Danh mục dùng chung** chứa nguyên liệu, đơn vị tính và nhà cung cấp cho cả doanh nghiệp. **Đầu mối chủ sở hữu đã xác minh** chỉ dùng để liên hệ và khôi phục, không cấp quyền truy cập (BR-464, BR-526).

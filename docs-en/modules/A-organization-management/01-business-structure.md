@@ -1,6 +1,6 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-R05 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 
@@ -187,7 +187,7 @@ Brand Admin (Minh)
 
 ### A1-Q04.7 — How do brands share data?
 
-**C.** Within one organization, brand data is separate by default. Sharing is configurable by data type.
+**C.** Within one organization, brand data is separate by default. Sharing is configurable by data type. BR-523 keeps ingredients, units and suppliers in one organization catalog.
 
 > **V1** · Isolate brands · **Enhance** · configurable sharing
 

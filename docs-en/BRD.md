@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-R05 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -146,7 +146,7 @@ Yes. Brand Admin manages one or more assigned brands within the organization.
 Proposed acceptance scenario — Assign A and B. Verify that this assignment grants no management rights over C.
 
 ### BR-21 · A1-Q04.7
-Within one organization, brand data is separate by default. Sharing is configurable by data type.
+Within one organization, brand data is separate by default. Sharing is configurable by data type. BR-523 keeps ingredients, units and suppliers in one organization catalog.
 
 > **V1** · Isolate brands · **Enhance** · configurable sharing
 
@@ -2803,7 +2803,7 @@ Block ordinary departure or removal until an eligible replacement is active. A p
 Proposed acceptance scenario — Lan can hand over only once Nam has activated and meets the security conditions.
 
 ### BR-468 · A3-Q01.5
-Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts.
+Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts. BR-526 records whom to verify.
 
 > **V1**
 
@@ -2866,7 +2866,7 @@ Separate Warehouse Manager and Inventory Staff. Managers handle supply requests 
 Proposed acceptance scenario — For 10 kg dispatched and 9 kg received, the receiver records 9 kg and reports a 1 kg shortage without approving the adjustment.
 
 ### BR-477 · A3-Q02.5
-Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. Price approval, costs and recipes require separate decisions in the relevant modules.
+Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. BR-524 adds shared ingredients and units at organization scope. Price approval, costs and recipes require separate decisions in the relevant modules.
 
 > **V1** · Product Manager · **Enhance** · separate pricing, menu and recipe roles
 
@@ -3159,6 +3159,55 @@ Use the BR-508 list for required MFA under BR-444, the 15-minute idle and 8-hour
 
 Proposed acceptance scenario — HR at CN01 receives the invitation option. MFA becomes required and the sensitive session limits apply from the next request.
 
+### BR-521 · A4-Q01.1
+The organization owns its business data. Each record has exactly one managing unit: the organization, a brand, a branch or a warehouse. The creator is kept only for traceability and gains no ownership or continuing access. Data stays with its managing unit when the creator moves or leaves. Personal profiles on the platform follow A2-Q02.
+
+> **V1**
+
+Proposed acceptance scenario — Lan records an expense at CN01 and later leaves. The expense still belongs to Mây Coffee and is managed by CN01.
+
+### BR-522 · A4-Q01.2
+The platform fixes the level for each record type as shown below. The creator selects only a specific unit within their scope. Employee records are managed at organization level, while assignments decide which HR users and managers see them. Head office expenses are visible only to assignments with organization scope. Other modules must state the level of each new record type.
+
+| Level | Records |
+|---|---|
+| Organization | Legal entities, brands, employee records, ingredients, units, suppliers, head office expenses |
+| Brand | Products, variants, menus |
+| Branch | Opening hours, item availability, supply requests, branch receipts and expenses |
+| Warehouse | Stock balances, receipts, issues, counts |
+
+> **V1**
+
+Proposed acceptance scenario — An Accountant limited to CN01 cannot see head office rent. HR at CN01 sees only employees assigned to CN01.
+
+### BR-523 · A4-Q01.3
+Keep one catalog of ingredients, units and suppliers for the whole organization. Products and menus remain separate by brand. This is a deliberate exception to BR-21 for these three catalogs only. Using a shared entry reveals no other brand's products, recipes, purchase prices or stock.
+
+> **V1** · One shared catalog · **Enhance** · catalogs that differ by brand
+
+Proposed acceptance scenario — Brands A and B both use the same fresh milk entry. A Brand A user cannot see which Brand B products use it.
+
+### BR-524 · A4-Q01.4
+Product Manager with organization scope manages ingredients and units. Managing suppliers is a predefined option granted by Organization Admin on a specific role assignment, using the BR-516 mechanism. Other users may find and use existing entries when their role needs them. Product Manager limited to a brand or branch cannot edit shared entries. Supplier bank details and purchase prices remain protected fields.
+
+> **V1** · Controlled editing · **Enhance** · requests for new entries and merging duplicates
+
+Proposed acceptance scenario — A Product Manager for Brand A can use fresh milk but cannot rename it.
+
+### BR-525 · A4-Q01.5
+Use one shared document. The sending unit is its managing unit and the receiving unit is recorded as a participant. Each side updates only its own part and can view the other part of that document. Send discrepancies to a holder of the approval option in BR-516. Sharing the document does not reveal the other unit's stock balance (BR-485).
+
+> **V1**
+
+Proposed acceptance scenario — K01 records 10 kg dispatched and CN01 records 9 kg received on the same document. CN01 cannot change the 10 kg or see K01's balance.
+
+### BR-526 · A4-Q01.6
+Record one owner or authorized representative verified by the platform. Use the record only for contact and exceptional recovery under BR-468. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
+
+> **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
+
+Proposed acceptance scenario — Someone takes over the only Organization Admin account and submits a new owner. The previous person is notified and the change stays inactive until the platform confirms it.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3169,5 +3218,5 @@ Proposed acceptance scenario — HR at CN01 receives the invitation option. MFA 
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
-- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q01 is open: data ownership, record level, shared catalogs, two-sided documents and the owner record.
+- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q02 is open: visibility between branches, warehouse availability, comparisons, employees with several assignments, customer contacts and shared catalog changes.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

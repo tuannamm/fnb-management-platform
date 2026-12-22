@@ -1,6 +1,6 @@
 # A.1 — Cấu trúc tổ chức và quyền sở hữu
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-R05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt) · **V1**
 
@@ -187,7 +187,7 @@ Brand Admin (Minh)
 
 ### A1-Q04.7 — Các thương hiệu chia sẻ dữ liệu thế nào?
 
-**C.** Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu.
+**C.** Trong cùng doanh nghiệp, dữ liệu thương hiệu mặc định độc lập. Có thể cấu hình chia sẻ theo từng loại dữ liệu. BR-523 giữ nguyên liệu, đơn vị tính và nhà cung cấp trong một danh mục của doanh nghiệp.
 
 > **V1** · Tách dữ liệu thương hiệu · **Enhance** · cấu hình chia sẻ
 
