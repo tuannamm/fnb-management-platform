@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -185,6 +185,8 @@ Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. 
 - Đổi hoặc hủy lịch, check-in, ghi nhận khách không đến, quản lý danh sách chờ, gọi khách khi có bàn và đặt món trước.
 
 ### M15. Phục vụ
+
+- [C2-Q01](modules/C-sales-and-service/02-tables-and-floor-service.md) (BR-678–BR-684) · **V1** · Bàn theo khu vực, thời gian chờ lấy từ đơn, bàn phụ, đổi tên an toàn và tạm tính trên màn hình. **Enhance** · Sơ đồ bàn, chuông báo, đánh dấu đã mang ra, phân công bàn và khách gọi nhân viên.
 
 - Phân công và bàn giao bàn, nhận yêu cầu gọi nhân viên, thêm dụng cụ hoặc thanh toán.
 - Theo dõi thời gian phục vụ và món chưa lên, xác nhận đã giao món và ghi nhận sự cố.

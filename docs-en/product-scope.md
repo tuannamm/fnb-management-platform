@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -185,6 +185,8 @@ Track physical availability, service progress and reservations separately. Propo
 - Reschedule, cancel, check guests in, track no-shows, manage waitlists, call guests when tables open and accept preorders.
 
 ### M15. Floor service
+
+- [C2-Q01](modules/C-sales-and-service/02-tables-and-floor-service.md) (BR-678–BR-684) · **V1** · Tables by area, waiting times from orders, side tables, safe renaming and provisional bills on screen. **Enhance** · Floor plans, alarms, served marks, table assignment and guest calls.
 
 - Assign and hand over tables. Receive requests for staff, utensils or payment.
 - Monitor service times and outstanding items, confirm delivery to guests and record incidents.

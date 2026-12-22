@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4478,6 +4478,55 @@ Cancel the unpaid order with the reason "guest left" and the approval in BR-570.
 
 Proposed acceptance scenario — Table 9 leaves a 65,000 VND bill. Lan approves the cancellation, the table becomes free and the summary shows one walkout.
 
+### BR-678 · C2-Q01.1
+A table has a name that is unique in the branch, an optional area, an optional number of seats and a display order. The number of seats is information only and never blocks an order. Branch Manager maintains the list (BR-569).
+
+> **V1** · Table list with areas · **Enhance** · drawn floor plan
+
+Proposed acceptance scenario — Lan adds table 7 in the garden with 4 seats. Staff may still open an order there for 5 guests.
+
+### BR-679 · C2-Q01.2
+For each table in use, show the time since its order opened, the number of items not done, the longest waiting time of those items and the unpaid amount. Staff may sort the list by waiting time. All figures come from orders, so nobody enters anything extra. Service Staff see the amount of an open order but no branch total (BR-566).
+
+> **V1** · Waiting times on the table list · **Enhance** · alarms and time targets
+
+Proposed acceptance scenario — Table 7 has two items not done, the oldest sent 25 minutes ago. It appears first when sorted by waiting time.
+
+### BR-680 · C2-Q01.3
+Not in V1. The done mark on the preparation list (BR-568) is the last step for an item. Reports show time until done and never call it time until served.
+
+> **V1** · Done mark only · **Enhance** · served mark
+
+Proposed acceptance scenario — A coffee is marked done at 19:08. The order needs no further mark before it can close.
+
+### BR-681 · C2-Q01.4
+Not in V1. Everyone with a sales role at the branch serves every table (BR-566), and each action records who did it.
+
+> **V1** · Shared tables · **Enhance** · areas for each person, handover and guest calls to staff
+
+Proposed acceptance scenario — Hà opens table 4 and another employee adds an item. The history names both.
+
+### BR-682 · C2-Q01.5
+Branch Manager may add side tables such as 4A and 4B, and each has its own order. A group using several tables has one order at one table with a note on the order naming the others. Those other tables still show as free in V1, so the table list shows the order note next to the table in use.
+
+> **V1**
+
+Proposed acceptance scenario — A group of 12 sits at tables 5 and 6. The list shows table 5 in use with the note "also table 6".
+
+### BR-683 · C2-Q01.6
+Branch Manager may rename a table at any time, and earlier orders keep the recorded name. A table can stop being used only when it has no open order. Delete only a table that was never used.
+
+> **V1**
+
+Proposed acceptance scenario — Table 4 becomes G4 today. Yesterday's order still says table 4.
+
+### BR-684 · C2-Q01.7
+Show a provisional bill for one order with its items, options, discounts and total, clearly marked "Provisional, not paid". The screen shows nothing from other orders. A provisional bill is neither proof of payment nor a tax invoice.
+
+> **V1**
+
+Proposed acceptance scenario — Hà shows table 3 its bill of 185,000 VND. The guest cannot see table 4 on that screen.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4493,7 +4542,7 @@ Proposed acceptance scenario — Table 9 leaves a 65,000 VND bill. Lan approves 
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
-- [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · C2-Q01 is open: table details, waiting time, delivery to guests, table assignment, shared tables, removing tables and provisional bills.
+- [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · C3-Q01 is open: whether V1 includes reservations, advance orders, a pickup display, buffet, hourly or weighed sales and stored bottles.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

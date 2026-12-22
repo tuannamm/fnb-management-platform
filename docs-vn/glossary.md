@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -245,6 +245,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Đơn đang soạn** chỉ có trên màn hình của người ghi. **Đơn đang mở** đã được gửi và chưa xong. **Đã đóng** nghĩa là đã trả tiền và hoàn tất. **Đã hủy** nghĩa là kết thúc mà không bán hàng. **Số đơn** ngắn, dùng để gọi khách. **Mã đơn** cố định và duy nhất. **Món tặng** được cho khách kèm lý do, có duyệt và vẫn ghi giá gốc. **Khách bỏ đi** là khách rời quán mà không trả tiền.
 
-## C2-Q01 — Bàn và phục vụ (đang mở)
+## C2-Q01 — Bàn và phục vụ
 
-**Khu vực** nhóm các bàn, ví dụ tầng một hoặc sân vườn. **Thời gian chờ** tính từ lúc gửi món. **Đã mang ra** nghĩa là món đã đến tay khách, khác với **đã xong** nghĩa là đã làm xong. **Tạm tính** hiện tổng tiền hiện tại trước khi thanh toán. Đây không phải **biên nhận** chứng minh đã trả tiền, cũng không phải **hóa đơn** thuế. Các quy tắc đang được thảo luận.
+**Khu vực** nhóm các bàn, ví dụ tầng một hoặc sân vườn. **Thời gian chờ** tính từ lúc gửi món. **Đã mang ra** nghĩa là món đã đến tay khách, khác với **đã xong** nghĩa là đã làm xong. **Tạm tính** hiện tổng tiền hiện tại trước khi thanh toán. Đây không phải **biên nhận** chứng minh đã trả tiền, cũng không phải **hóa đơn** thuế.
+
+## C3-Q01 — Đặt bàn và bán hàng đặc thù (đang mở)
+
+**Đặt bàn** giữ một bàn cho thời điểm sau này. **Danh sách chờ** xếp hàng cho khách đã có mặt. **Đặt món trước** yêu cầu làm món cho giờ sau. **Màn hình gọi số** hiện số đơn cho khách đang chờ. **Tab tại bar** là đơn đang mở được trả tiền khi ra về. **Rượu khách gửi** thuộc về khách và để lại quán. V1 có gồm các phần này hay không đang được thảo luận.

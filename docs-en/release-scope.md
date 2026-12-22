@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at C1-Q01. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at C2-Q01. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -81,7 +81,8 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 | B5-Q01 · Price rules | 3 | 0 | 3 | 0 |
 | B5-R01–R02 · Group B review decisions | 2 | 0 | 0 | 0 |
 | C1-Q01 · Order lifecycle | 4 | 0 | 3 | 0 |
-| Total | 269 | 237 | 160 | 11 |
+| C2-Q01 · Tables and floor service | 3 | 0 | 4 | 0 |
+| Total | 272 | 237 | 164 | 11 |
 
 ## Removed decisions
 
@@ -148,3 +149,4 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | B5-Q01 | — | BR-666–BR-668 |
 | B5-R01–R02 | — | — |
 | C1-Q01 | — | BR-671, BR-673, BR-675 |
+| C2-Q01 | — | BR-678–BR-681 |

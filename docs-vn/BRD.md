@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4478,6 +4478,55 @@ Hủy đơn chưa trả với lý do "khách bỏ đi" và người duyệt theo
 
 Nghiệm thu đề xuất — Bàn 9 bỏ đi khi hóa đơn 65.000đ. Lan duyệt hủy, bàn trống trở lại và tổng kết ngày ghi một lần khách bỏ đi.
 
+### BR-678 · C2-Q01.1
+Mỗi bàn có tên duy nhất trong chi nhánh, khu vực nếu cần, số chỗ nếu cần và thứ tự hiển thị. Số chỗ chỉ để tham khảo, không chặn việc tạo đơn. Branch Manager quản lý danh sách (BR-569).
+
+> **V1** · Danh sách bàn theo khu vực · **Enhance** · sơ đồ bàn
+
+Nghiệm thu đề xuất — Lan thêm bàn 7 ở sân với 4 chỗ. Nhân viên vẫn mở được đơn cho 5 khách tại bàn đó.
+
+### BR-679 · C2-Q01.2
+Với mỗi bàn đang dùng, hiện thời gian từ lúc mở đơn, số món chưa xong, thời gian chờ lâu nhất của các món đó và số tiền chưa trả. Nhân viên được sắp danh sách theo thời gian chờ. Mọi số liệu lấy từ đơn hàng nên không ai phải nhập thêm. Phục vụ thấy số tiền của từng đơn đang mở, không thấy tổng của quán (BR-566).
+
+> **V1** · Thời gian chờ trên danh sách bàn · **Enhance** · chuông báo và chỉ tiêu thời gian
+
+Nghiệm thu đề xuất — Bàn 7 có hai món chưa xong, món lâu nhất gửi cách đây 25 phút. Bàn này đứng đầu khi sắp theo thời gian chờ.
+
+### BR-680 · C2-Q01.3
+Chưa có trong V1. Dấu đã xong trong danh sách cần làm (BR-568) là bước cuối của một món. Báo cáo hiện thời gian đến khi làm xong, không gọi đó là thời gian phục vụ.
+
+> **V1** · Chỉ đánh dấu đã xong · **Enhance** · đánh dấu đã mang ra
+
+Nghiệm thu đề xuất — Ly cà phê được đánh dấu đã xong lúc 19:08. Đơn không cần thêm dấu nào trước khi đóng.
+
+### BR-681 · C2-Q01.4
+Chưa có trong V1. Mọi người có vai trò bán hàng tại chi nhánh phục vụ mọi bàn (BR-566), và từng thao tác ghi tên người làm.
+
+> **V1** · Dùng chung bàn · **Enhance** · chia khu vực, bàn giao và khách gọi nhân viên
+
+Nghiệm thu đề xuất — Hà mở bàn 4 và nhân viên khác gọi thêm món. Lịch sử ghi tên cả hai.
+
+### BR-682 · C2-Q01.5
+Branch Manager được thêm bàn phụ như 4A và 4B, mỗi bàn phụ có đơn riêng. Nhóm dùng nhiều bàn có một đơn tại một bàn, kèm ghi chú trên đơn nêu các bàn còn lại. Trong V1, các bàn còn lại vẫn hiện trống, nên danh sách bàn hiện ghi chú của đơn bên cạnh bàn đang dùng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nhóm 12 người ngồi bàn 5 và 6. Danh sách hiện bàn 5 đang dùng kèm ghi chú "gồm cả bàn 6".
+
+### BR-683 · C2-Q01.6
+Branch Manager được đổi tên bàn bất cứ lúc nào, đơn cũ giữ tên đã ghi. Chỉ ngừng dùng bàn khi không có đơn đang mở. Chỉ xóa bàn chưa từng được dùng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bàn 4 đổi tên thành G4 hôm nay. Đơn hôm qua vẫn ghi bàn 4.
+
+### BR-684 · C2-Q01.7
+Hiện tạm tính của một đơn gồm món, tùy chọn, giảm giá và tổng tiền, ghi rõ "Tạm tính, chưa thanh toán". Màn hình không hiện thông tin của đơn khác. Tạm tính không phải chứng từ đã trả tiền hoặc hóa đơn thuế.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà cho bàn 3 xem tạm tính 185.000đ. Khách không thấy bàn 4 trên màn hình đó.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4493,7 +4542,7 @@ Nghiệm thu đề xuất — Bàn 9 bỏ đi khi hóa đơn 65.000đ. Lan duy�
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
-- [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · C2-Q01 đang mở: thông tin bàn, thời gian chờ, xác nhận mang món, phân công bàn, ngồi chung bàn, bỏ bàn và tạm tính.
+- [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · C3-Q01 đang mở: V1 có gồm đặt bàn, đặt món trước, màn hình gọi số, buffet, bán theo giờ hoặc theo cân và rượu khách gửi không.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
