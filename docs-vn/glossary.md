@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -163,8 +163,16 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## A4-Q01 — Sở hữu dữ liệu
 
-**Sở hữu dữ liệu** cho biết dữ liệu thuộc doanh nghiệp nào. **Đơn vị quản lý** là doanh nghiệp, thương hiệu, chi nhánh hoặc kho duy nhất chịu trách nhiệm với bản ghi. **Đơn vị tham gia** cùng dùng một chứng từ nhưng không quản lý chứng từ đó. **Quyền truy cập** cho biết ai được xem hoặc sửa. **Danh mục dùng chung** chứa nguyên liệu, đơn vị tính và nhà cung cấp cho cả doanh nghiệp. **Đầu mối chủ sở hữu đã xác minh** chỉ dùng để liên hệ và khôi phục, không cấp quyền truy cập (BR-464, BR-526).
+**Sở hữu dữ liệu** cho biết dữ liệu thuộc doanh nghiệp nào. **Đơn vị quản lý** là doanh nghiệp, thương hiệu, chi nhánh hoặc kho duy nhất chịu trách nhiệm với bản ghi. **Đơn vị tham gia** cùng dùng một chứng từ nhưng không quản lý chứng từ đó. **Quyền truy cập** cho biết ai được xem hoặc sửa. **Danh mục dùng chung** chứa nguyên liệu, đơn vị tính và nhà cung cấp cho cả doanh nghiệp. **Đầu mối chủ sở hữu đã xác minh** chỉ dùng để liên hệ, khôi phục và xác nhận bản xuất toàn bộ. Đầu mối này không có quyền truy cập (BR-464, BR-526, BR-538).
 
 ## A4-Q02 — Chia sẻ trong doanh nghiệp
 
 **Danh bạ chi nhánh** liệt kê thông tin cơ bản của quán, không có nhân viên hoặc kết quả kinh doanh. **Dấu hiệu còn hàng** chỉ cho biết còn hoặc hết và không cam kết số lượng. Khác với **trạng thái phục vụ tại chi nhánh** dùng để bật hoặc dừng bán món. **Dấu hiệu phân công khác** cho biết nhân viên còn phân công khác trong cùng doanh nghiệp mà không nêu nơi nào. **Liên hệ trên đơn** là thông tin khách ghi cho một đơn, không phải **hồ sơ khách hàng**. **Đơn vị tính gốc** là đơn vị dùng để lưu tồn của nguyên liệu.
+
+## A4-Q03 — Nền tảng truy cập
+
+**Quyền hỗ trợ** là quyền chỉ xem do doanh nghiệp cấp cho một nhân viên hỗ trợ cụ thể trong thời gian giới hạn. **Truy cập khẩn cấp** mở khi chưa có đồng ý, cần hai người của nền tảng duyệt và luôn báo cho doanh nghiệp. **Bản xuất đối soát** gồm chứng từ tài chính được phép trong một phạm vi (BR-506). **Bản xuất toàn bộ** gồm dữ liệu cả doanh nghiệp và cần xác nhận theo BR-538.
+
+## A5-Q01 — Kế thừa (đang mở)
+
+**Giá trị chung** được đặt ở cấp trên và các cấp dưới dùng theo. **Giá trị riêng** thay thế giá trị chung tại một cấp. **Dùng theo** nghĩa là thay đổi sau này của giá trị chung tự áp dụng. **Sao chép** chỉ lấy giá trị một lần và không theo thay đổi sau này. Các quy tắc đang được thảo luận.

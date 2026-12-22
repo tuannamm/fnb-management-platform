@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3202,14 +3202,14 @@ Use one shared document. The sending unit is its managing unit and the receiving
 Proposed acceptance scenario — K01 records 10 kg dispatched and CN01 records 9 kg received on the same document. CN01 cannot change the 10 kg or see K01's balance.
 
 ### BR-526 · A4-Q01.6
-Record one owner or authorized representative verified by the platform. Use the record only for contact and exceptional recovery under BR-468. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
+Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468 and confirming a full export under BR-538. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
 
 > **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
 
 Proposed acceptance scenario — Someone takes over the only Organization Admin account and submits a new owner. The previous person is notified and the change stays inactive until the platform confirms it.
 
 ### BR-527 · A4-Q02.1
-Access to another unit's data comes only from a role assignment with a suitable scope. Managers cannot share data with each other directly. BR-528, BR-529, BR-531 and the shared document in BR-525 define the only built-in exceptions.
+Access to another unit's data comes only from a role assignment with a suitable scope. Managers cannot share data with each other directly. BR-528, BR-529, BR-531 and the shared document in BR-525 define the only built-in exceptions between units. BR-535 and BR-536 govern platform access.
 
 > **V1** · Role assignments only · **Enhance** · sharing settings by data type (BR-21)
 
@@ -3257,6 +3257,55 @@ Show how many places use the entry before saving. Block archiving while it is in
 
 Proposed acceptance scenario — Milk has 120 L in stock. Changing its base unit from liter to bottle is refused.
 
+### BR-534 · A4-Q03.1
+Platform Admin sees the organization name and status, administrator contacts and technical usage such as account and branch counts, storage and system errors. Revenue, stock, employee and customer data are not visible by default.
+
+> **V1**
+
+Proposed acceptance scenario — A Platform Admin opens Mây Coffee and sees four branches and an active status, but no revenue.
+
+### BR-535 · A4-Q03.2
+Organization Admin grants a named support person read-only access with a chosen scope for at most 24 hours. Access ends automatically and can be revoked at any time. L4 data always stays hidden. Log every view and let the organization see that history.
+
+> **V1** · Time-limited read-only access · **Enhance** · access linked to tickets and a session dashboard
+
+Proposed acceptance scenario — Lan grants S01 access to K01 for 4 hours. S01 cannot open CN01 revenue, and access ends after 4 hours.
+
+### BR-536 · A4-Q03.3
+Two different platform staff must approve, with a reason, a scope and a time limit. Notify the organization as soon as access opens and log every view. The limits in BR-535 also apply. There is no exception for one person. When the platform has only one eligible person, wait for the organization's consent.
+
+> **V1**
+
+Proposed acceptance scenario — A fault is corrupting stock at K01 and no administrator answers. Two platform staff approve 2 hours of access and Mây Coffee is notified at once.
+
+### BR-537 · A4-Q03.4
+No. Support gives guidance and an authorized user of the organization makes the change. Correct faults caused by the software through a separate technical procedure with approval, a log and notice to the organization. A.8 defines that procedure.
+
+> **V1**
+
+Proposed acceptance scenario — S01 finds a wrong amount on an expense while viewing it. S01 cannot edit it and guides the CN01 Accountant instead.
+
+### BR-538 · A4-Q03.5
+Organization Admin requests the export with separate verification and the verified owner contact in BR-526 confirms it. When both are the same person, that person verifies separately, all administrators are notified and the download opens after 24 hours. Encrypt the file and expire the download link. Exclude L4 data by default.
+
+> **V1**
+
+Proposed acceptance scenario — Lan requests a full export. Nothing can be downloaded until Nam, the verified owner contact, confirms.
+
+### BR-539 · A4-Q03.6
+Provide CSV files by record type with stable codes that link the files and a guide that explains each file and column. Do not deliver a raw database copy.
+
+> **V1** · CSV on request · **Enhance** · scheduled and API exports
+
+Proposed acceptance scenario — The expense file refers to branch code CN01, which appears in the branch file.
+
+### BR-540 · A4-Q03.7
+Use organization data only to operate the service and to produce anonymous totals that cannot identify an organization. Selling data, marketing and AI training require separate consent from the organization. Do not publish a total from a group too small to stay anonymous. Legal review of the service terms is required before launch.
+
+> **V1**
+
+Proposed acceptance scenario — A ward has one café on the platform. No average café revenue is shown for that ward.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3267,5 +3316,6 @@ Proposed acceptance scenario — Milk has 120 L in stock. Changing its base unit
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
-- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q03 is open: default platform visibility, support and emergency access, changes by support, full export and the platform's own use of data.
+- [A.4 review](A4-review.md) · A4-R01 owner contact confirmation and A4-R02 editing of shared employee records remain open.
+- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q01 is open: inheritance levels, overrides, price and items on sale by branch.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3202,14 +3202,14 @@ Dùng một chứng từ chung. Bên gửi là đơn vị quản lý, bên nhậ
 Nghiệm thu đề xuất — K01 ghi xuất 10 kg và CN01 ghi nhận 9 kg trên cùng chứng từ. CN01 không sửa được số 10 kg và không thấy tồn của K01.
 
 ### BR-526 · A4-Q01.6
-Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ và khôi phục ngoại lệ theo BR-468. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
+Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468 và xác nhận bản xuất toàn bộ theo BR-538. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
 Nghiệm thu đề xuất — Kẻ chiếm tài khoản Organization Admin duy nhất gửi chủ sở hữu mới. Người cũ được báo và thay đổi chưa có hiệu lực cho đến khi nền tảng xác nhận.
 
 ### BR-527 · A4-Q02.1
-Chỉ được xem dữ liệu của đơn vị khác qua lần gán vai trò có phạm vi phù hợp. Quản lý không được tự chia sẻ dữ liệu cho nhau. BR-528, BR-529, BR-531 và chứng từ chung tại BR-525 là những ngoại lệ có sẵn duy nhất.
+Chỉ được xem dữ liệu của đơn vị khác qua lần gán vai trò có phạm vi phù hợp. Quản lý không được tự chia sẻ dữ liệu cho nhau. BR-528, BR-529, BR-531 và chứng từ chung tại BR-525 là những ngoại lệ có sẵn duy nhất giữa các đơn vị. BR-535 và BR-536 quy định truy cập của nền tảng.
 
 > **V1** · Chỉ qua lần gán vai trò · **Enhance** · cấu hình chia sẻ theo loại dữ liệu (BR-21)
 
@@ -3257,6 +3257,55 @@ Hiện số nơi đang dùng trước khi lưu. Chặn lưu trữ mục đang đ
 
 Nghiệm thu đề xuất — Sữa đang tồn 120 lít. Hệ thống từ chối đổi đơn vị gốc từ lít sang chai.
 
+### BR-534 · A4-Q03.1
+Platform Admin thấy tên và trạng thái doanh nghiệp, liên hệ quản trị viên và mức sử dụng kỹ thuật như số tài khoản, số chi nhánh, dung lượng và lỗi hệ thống. Mặc định không thấy doanh thu, tồn, nhân viên hoặc khách hàng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Platform Admin mở Mây Coffee, thấy bốn chi nhánh và trạng thái hoạt động, không thấy doanh thu.
+
+### BR-535 · A4-Q03.2
+Organization Admin cấp quyền chỉ xem cho một nhân viên hỗ trợ cụ thể, chọn phạm vi và thời hạn tối đa 24 giờ. Quyền tự hết hạn và thu hồi được bất cứ lúc nào. Dữ liệu L4 luôn ẩn. Ghi nhật ký mọi lần xem và cho doanh nghiệp xem lịch sử đó.
+
+> **V1** · Quyền chỉ xem có thời hạn · **Enhance** · gắn với phiếu yêu cầu và bảng theo dõi phiên
+
+Nghiệm thu đề xuất — Lan cấp cho S01 quyền xem K01 trong 4 giờ. S01 không mở được doanh thu CN01 và quyền tự hết sau 4 giờ.
+
+### BR-536 · A4-Q03.3
+Cần hai người khác nhau của nền tảng duyệt, có lý do, phạm vi và thời hạn. Báo cho doanh nghiệp ngay khi mở quyền và ghi nhật ký mọi lần xem. Vẫn áp dụng các giới hạn tại BR-535. Không có ngoại lệ cho một người. Khi nền tảng chỉ có một người đủ điều kiện thì phải chờ doanh nghiệp đồng ý.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lỗi hệ thống làm sai tồn tại K01 và không liên hệ được quản trị viên. Hai người của nền tảng duyệt mở quyền 2 giờ, Mây Coffee được báo ngay.
+
+### BR-537 · A4-Q03.4
+Không. Bộ phận hỗ trợ hướng dẫn, người có quyền của doanh nghiệp tự sửa. Lỗi do phần mềm được sửa bằng quy trình kỹ thuật riêng, có duyệt, có nhật ký và báo cho doanh nghiệp. A.8 quy định quy trình này.
+
+> **V1**
+
+Nghiệm thu đề xuất — S01 phát hiện số tiền sai khi xem phiếu chi. S01 không sửa được và hướng dẫn Accountant CN01 xử lý.
+
+### BR-538 · A4-Q03.5
+Organization Admin yêu cầu với xác minh riêng, đầu mối chủ sở hữu đã xác minh tại BR-526 xác nhận. Khi hai vai là cùng một người, người đó xác minh riêng, hệ thống báo cho mọi quản trị viên và mở tải sau 24 giờ. Mã hóa file và đặt hạn cho liên kết tải. Mặc định loại dữ liệu L4.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan yêu cầu xuất toàn bộ. Chưa tải được gì cho đến khi Nam, đầu mối chủ sở hữu đã xác minh, xác nhận.
+
+### BR-539 · A4-Q03.6
+Cung cấp file CSV theo từng loại bản ghi, có mã ổn định để nối các file và hướng dẫn giải thích từng file, từng cột. Không cung cấp bản sao cơ sở dữ liệu thô.
+
+> **V1** · CSV theo yêu cầu · **Enhance** · xuất theo lịch và qua API
+
+Nghiệm thu đề xuất — File phiếu chi dẫn đến mã chi nhánh CN01 có trong file chi nhánh.
+
+### BR-540 · A4-Q03.7
+Chỉ dùng dữ liệu doanh nghiệp để vận hành dịch vụ và lập số tổng ẩn danh không suy ra được doanh nghiệp nào. Bán dữ liệu, tiếp thị và huấn luyện AI cần doanh nghiệp đồng ý riêng. Không công bố số tổng từ nhóm quá nhỏ để ẩn danh. Cần rà soát pháp lý điều khoản dịch vụ trước khi phát hành.
+
+> **V1**
+
+Nghiệm thu đề xuất — Một phường chỉ có một quán cà phê dùng nền tảng. Hệ thống không hiện doanh thu trung bình quán cà phê của phường đó.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3267,5 +3316,6 @@ Nghiệm thu đề xuất — Sữa đang tồn 120 lít. Hệ thống từ ch�
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
-- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q03 đang mở: dữ liệu nền tảng mặc định thấy, truy cập hỗ trợ và khẩn cấp, việc sửa dữ liệu khi hỗ trợ, xuất toàn bộ và việc nền tảng tự dùng dữ liệu.
+- [Rà soát A.4](A4-review.md) · Còn mở A4-R01 cách đầu mối chủ sở hữu xác nhận và A4-R02 quyền sửa hồ sơ nhân viên dùng chung.
+- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q01 đang mở: cấp kế thừa, giá trị riêng, giá và món bán theo chi nhánh.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

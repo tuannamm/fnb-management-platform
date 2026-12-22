@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A4-Q02. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A4-Q03. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -46,7 +46,8 @@ Read the priority under each decision in [A.1](modules/A-organization-management
 | A3-R01–R05 · A.3 review decisions | 5 | 0 | 0 | 0 |
 | A4-Q01 · Data ownership and management level | 3 | 0 | 3 | 0 |
 | A4-Q02 · Sharing between brands and branches | 3 | 0 | 4 | 0 |
-| Total | 181 | 237 | 104 | 11 |
+| A4-Q03 · Platform access and data export | 5 | 0 | 2 | 0 |
+| Total | 186 | 237 | 106 | 11 |
 
 ## Removed decisions
 
@@ -88,3 +89,4 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | A3-R01–R05 | — | — |
 | A4-Q01 | — | BR-523–BR-524, BR-526 |
 | A4-Q02 | — | BR-527, BR-529–BR-530, BR-532 |
+| A4-Q03 | — | BR-535, BR-539 |

@@ -64,4 +64,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [A3-R01–R05](A3-R01-R05.md) · Đã chốt
 - [A4-Q01](A4-Q01.md) · Đã chốt
 - [A4-Q02](A4-Q02.md) · Đã chốt
-- [A4-Q03](A4-Q03.md) · Đang thảo luận
+- [A4-Q03](A4-Q03.md) · Đã chốt
+- [A5-Q01](A5-Q01.md) · Đang thảo luận

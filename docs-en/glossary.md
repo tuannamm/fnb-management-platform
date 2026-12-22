@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -163,8 +163,16 @@ An **approval option** is a predefined right to approve or view costs, attached 
 
 ## A4-Q01 — Data ownership
 
-**Data ownership** states which organization the data belongs to. The **managing unit** is the one organization, brand, branch or warehouse responsible for a record. A **participating unit** takes part in a shared document without managing it. **Access** states who may see or change data. The **shared catalog** holds ingredients, units and suppliers for the whole organization. The **verified owner contact** is used for contact and recovery only and grants no access (BR-464, BR-526).
+**Data ownership** states which organization the data belongs to. The **managing unit** is the one organization, brand, branch or warehouse responsible for a record. A **participating unit** takes part in a shared document without managing it. **Access** states who may see or change data. The **shared catalog** holds ingredients, units and suppliers for the whole organization. The **verified owner contact** is used only for contact, recovery and confirming a full export. It grants no access (BR-464, BR-526, BR-538).
 
 ## A4-Q02 — Sharing inside an organization
 
 The **branch directory** lists basic branch details and contains no staff or business results. The **availability indicator** shows only available or unavailable and promises no quantity. It differs from **branch availability**, which controls whether an item is on sale. The **other-assignment indicator** states that an employee has another assignment in the same organization without naming it. An **order contact** is customer information recorded for one order and is not a **customer profile**. The **base unit** is the unit in which an ingredient's stock is kept.
+
+## A4-Q03 — Platform access
+
+**Support access** is read-only access that an organization grants to one named support person for a limited time. **Emergency access** opens without consent, needs two platform approvers and is always reported to the organization. A **reconciliation export** covers permitted financial records in one scope (BR-506). A **full export** covers the whole organization and needs confirmation under BR-538.
+
+## A5-Q01 — Inheritance (open)
+
+A **shared value** is set at a higher level and followed by lower levels. An **own value** replaces it at one level. **Following** means later changes to the shared value apply automatically. **Copying** takes the value once and does not follow later changes. The rules are under discussion.

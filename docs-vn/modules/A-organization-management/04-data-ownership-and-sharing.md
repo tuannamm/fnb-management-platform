@@ -8,7 +8,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 |---|---|---|
 | A4-Q01 | Dữ liệu thuộc về ai và đơn vị nào quản lý từng bản ghi? | Đã chốt · BR-521–BR-526 |
 | A4-Q02 | Thương hiệu và chi nhánh trong một doanh nghiệp được chia sẻ gì? | Đã chốt · BR-527–BR-533 |
-| A4-Q03 | Khi nào nền tảng được truy cập dữ liệu doanh nghiệp, doanh nghiệp xuất dữ liệu ra sao? | Đang thảo luận |
+| A4-Q03 | Khi nào nền tảng được truy cập dữ liệu doanh nghiệp, doanh nghiệp xuất dữ liệu ra sao? | Đã chốt · BR-534–BR-540 |
 
 ## A4-Q01 — Sở hữu dữ liệu và cấp quản lý · **V1 + Enhance**
 
@@ -51,7 +51,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 ### A4-Q01.6 — V1 có ghi nhận chủ sở hữu không?
 
-**B.** Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ và khôi phục ngoại lệ theo BR-468. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
+**B.** Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468 và xác nhận bản xuất toàn bộ theo BR-538. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
@@ -59,7 +59,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 ### A4-Q02.1 — Làm sao để được xem dữ liệu của đơn vị khác?
 
-**B.** Chỉ được xem dữ liệu của đơn vị khác qua lần gán vai trò có phạm vi phù hợp. Quản lý không được tự chia sẻ dữ liệu cho nhau. BR-528, BR-529, BR-531 và chứng từ chung tại BR-525 là những ngoại lệ có sẵn duy nhất.
+**B.** Chỉ được xem dữ liệu của đơn vị khác qua lần gán vai trò có phạm vi phù hợp. Quản lý không được tự chia sẻ dữ liệu cho nhau. BR-528, BR-529, BR-531 và chứng từ chung tại BR-525 là những ngoại lệ có sẵn duy nhất giữa các đơn vị. BR-535 và BR-536 quy định truy cập của nền tảng.
 
 > **V1** · Chỉ qua lần gán vai trò · **Enhance** · cấu hình chia sẻ theo loại dữ liệu (BR-21)
 
@@ -99,18 +99,50 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 > **V1**
 
-## A4-Q03 — Nền tảng truy cập và xuất dữ liệu · Đang thảo luận
+## A4-Q03 — Nền tảng truy cập và xuất dữ liệu · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đóng doanh nghiệp và hạn lưu dữ liệu thuộc A.7. Người đọc nhật ký thuộc A.8.
+### A4-Q03.1 — Platform Admin mặc định thấy gì?
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| A4-Q03.1 | Platform Admin mặc định thấy gì? | Mọi dữ liệu doanh nghiệp | Tên, trạng thái doanh nghiệp, liên hệ quản trị viên và mức sử dụng kỹ thuật | Không thấy gì |
-| A4-Q03.2 | Bộ phận hỗ trợ xem dữ liệu kinh doanh thế nào? | Tự do khi cần | Organization Admin cấp quyền chỉ xem, có phạm vi và thời hạn | Không bao giờ, chỉ dùng ảnh chụp màn hình |
-| A4-Q03.3 | Nền tảng có được truy cập khẩn cấp khi chưa có đồng ý không? | Không bao giờ | Hai người của nền tảng duyệt, có lý do, thời hạn và báo cho doanh nghiệp | Bất kỳ Platform Admin nào |
-| A4-Q03.4 | Bộ phận hỗ trợ có được sửa dữ liệu thay doanh nghiệp không? | Được khi đang mở quyền hỗ trợ | Không, doanh nghiệp tự sửa | Được sau khi xác nhận |
-| A4-Q03.5 | Ai được xuất toàn bộ dữ liệu doanh nghiệp? | Một mình Organization Admin | Organization Admin yêu cầu, đầu mối chủ sở hữu đã xác minh xác nhận | Nền tảng xuất theo email yêu cầu |
-| A4-Q03.6 | Bản xuất toàn bộ gồm gì? | Báo cáo PDF | File CSV theo loại bản ghi kèm mã và hướng dẫn | Bản sao cơ sở dữ liệu thô |
-| A4-Q03.7 | Nền tảng có được dùng dữ liệu doanh nghiệp cho mục đích riêng không? | Tự do | Chỉ để vận hành dịch vụ và số tổng ẩn danh, mục đích khác cần đồng ý | Kể cả vận hành cũng không |
+**B.** Platform Admin thấy tên và trạng thái doanh nghiệp, liên hệ quản trị viên và mức sử dụng kỹ thuật như số tài khoản, số chi nhánh, dung lượng và lỗi hệ thống. Mặc định không thấy doanh thu, tồn, nhân viên hoặc khách hàng.
 
-**Enhance** · Xuất theo lịch, xuất qua API, quyền hỗ trợ theo phiếu yêu cầu và bảng theo dõi phiên hỗ trợ.
+> **V1**
+
+### A4-Q03.2 — Bộ phận hỗ trợ xem dữ liệu kinh doanh thế nào?
+
+**B.** Organization Admin cấp quyền chỉ xem cho một nhân viên hỗ trợ cụ thể, chọn phạm vi và thời hạn tối đa 24 giờ. Quyền tự hết hạn và thu hồi được bất cứ lúc nào. Dữ liệu L4 luôn ẩn. Ghi nhật ký mọi lần xem và cho doanh nghiệp xem lịch sử đó.
+
+> **V1** · Quyền chỉ xem có thời hạn · **Enhance** · gắn với phiếu yêu cầu và bảng theo dõi phiên
+
+### A4-Q03.3 — Nền tảng có được truy cập khẩn cấp khi chưa có đồng ý không?
+
+**B.** Cần hai người khác nhau của nền tảng duyệt, có lý do, phạm vi và thời hạn. Báo cho doanh nghiệp ngay khi mở quyền và ghi nhật ký mọi lần xem. Vẫn áp dụng các giới hạn tại BR-535. Không có ngoại lệ cho một người. Khi nền tảng chỉ có một người đủ điều kiện thì phải chờ doanh nghiệp đồng ý.
+
+> **V1**
+
+### A4-Q03.4 — Bộ phận hỗ trợ có được sửa dữ liệu thay doanh nghiệp không?
+
+**B.** Không. Bộ phận hỗ trợ hướng dẫn, người có quyền của doanh nghiệp tự sửa. Lỗi do phần mềm được sửa bằng quy trình kỹ thuật riêng, có duyệt, có nhật ký và báo cho doanh nghiệp. A.8 quy định quy trình này.
+
+> **V1**
+
+### A4-Q03.5 — Ai được xuất toàn bộ dữ liệu doanh nghiệp?
+
+**B.** Organization Admin yêu cầu với xác minh riêng, đầu mối chủ sở hữu đã xác minh tại BR-526 xác nhận. Khi hai vai là cùng một người, người đó xác minh riêng, hệ thống báo cho mọi quản trị viên và mở tải sau 24 giờ. Mã hóa file và đặt hạn cho liên kết tải. Mặc định loại dữ liệu L4.
+
+> **V1**
+
+### A4-Q03.6 — Bản xuất toàn bộ gồm gì?
+
+**B.** Cung cấp file CSV theo từng loại bản ghi, có mã ổn định để nối các file và hướng dẫn giải thích từng file, từng cột. Không cung cấp bản sao cơ sở dữ liệu thô.
+
+> **V1** · CSV theo yêu cầu · **Enhance** · xuất theo lịch và qua API
+
+### A4-Q03.7 — Nền tảng có được dùng dữ liệu doanh nghiệp cho mục đích riêng không?
+
+**B.** Chỉ dùng dữ liệu doanh nghiệp để vận hành dịch vụ và lập số tổng ẩn danh không suy ra được doanh nghiệp nào. Bán dữ liệu, tiếp thị và huấn luyện AI cần doanh nghiệp đồng ý riêng. Không công bố số tổng từ nhóm quá nhỏ để ẩn danh. Cần rà soát pháp lý điều khoản dịch vụ trước khi phát hành.
+
+> **V1**
+
+## Rà soát A.4
+
+Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.4](../../A4-review.md) với hai tình huống còn mở, A4-R01–A4-R02.

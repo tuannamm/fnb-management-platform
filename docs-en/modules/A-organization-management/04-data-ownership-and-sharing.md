@@ -8,7 +8,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 |---|---|---|
 | A4-Q01 | Who owns data and which unit manages each record? | Confirmed · BR-521–BR-526 |
 | A4-Q02 | What can brands and branches share inside one organization? | Confirmed · BR-527–BR-533 |
-| A4-Q03 | When may the platform access organization data, and how does an organization export it? | Open |
+| A4-Q03 | When may the platform access organization data, and how does an organization export it? | Confirmed · BR-534–BR-540 |
 
 ## A4-Q01 — Data ownership and management level · **V1 + Enhance**
 
@@ -51,7 +51,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 ### A4-Q01.6 — Is the business owner recorded in V1?
 
-**B.** Record one owner or authorized representative verified by the platform. Use the record only for contact and exceptional recovery under BR-468. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
+**B.** Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468 and confirming a full export under BR-538. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
 
 > **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
 
@@ -59,7 +59,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 ### A4-Q02.1 — How does someone gain access to another unit's data?
 
-**B.** Access to another unit's data comes only from a role assignment with a suitable scope. Managers cannot share data with each other directly. BR-528, BR-529, BR-531 and the shared document in BR-525 define the only built-in exceptions.
+**B.** Access to another unit's data comes only from a role assignment with a suitable scope. Managers cannot share data with each other directly. BR-528, BR-529, BR-531 and the shared document in BR-525 define the only built-in exceptions between units. BR-535 and BR-536 govern platform access.
 
 > **V1** · Role assignments only · **Enhance** · sharing settings by data type (BR-21)
 
@@ -99,18 +99,50 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 > **V1**
 
-## A4-Q03 — Platform access and data export · Open
+## A4-Q03 — Platform access and data export · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. Closing an organization and retention belong to A.7. Log readers belong to A.8.
+### A4-Q03.1 — What does Platform Admin see by default?
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| A4-Q03.1 | What does Platform Admin see by default? | All organization data | Organization name, status, administrator contacts and technical usage | Nothing at all |
-| A4-Q03.2 | How does platform support view business data? | Freely when needed | Organization Admin grants read-only access with a scope and time limit | Never, screenshots only |
-| A4-Q03.3 | May the platform access data without consent in an emergency? | Never | Two platform staff approve, with a reason, a time limit and notice to the organization | Any Platform Admin |
-| A4-Q03.4 | May support change data for the organization? | Yes, when support access is open | No, the organization makes the change | Yes, after a confirmation |
-| A4-Q03.5 | Who may export all organization data? | Organization Admin alone | Organization Admin requests and the verified owner contact confirms | The platform on request by email |
-| A4-Q03.6 | What does the full export contain? | PDF reports | CSV files by record type with codes and a guide | A raw database copy |
-| A4-Q03.7 | May the platform use organization data for its own purposes? | Freely | Service operation and anonymous totals only, other uses need consent | Not even for operation |
+**B.** Platform Admin sees the organization name and status, administrator contacts and technical usage such as account and branch counts, storage and system errors. Revenue, stock, employee and customer data are not visible by default.
 
-**Enhance** · Scheduled exports, export through an API, support access by ticket and a dashboard of support sessions.
+> **V1**
+
+### A4-Q03.2 — How does platform support view business data?
+
+**B.** Organization Admin grants a named support person read-only access with a chosen scope for at most 24 hours. Access ends automatically and can be revoked at any time. L4 data always stays hidden. Log every view and let the organization see that history.
+
+> **V1** · Time-limited read-only access · **Enhance** · access linked to tickets and a session dashboard
+
+### A4-Q03.3 — May the platform access data without consent in an emergency?
+
+**B.** Two different platform staff must approve, with a reason, a scope and a time limit. Notify the organization as soon as access opens and log every view. The limits in BR-535 also apply. There is no exception for one person. When the platform has only one eligible person, wait for the organization's consent.
+
+> **V1**
+
+### A4-Q03.4 — May support change data for the organization?
+
+**B.** No. Support gives guidance and an authorized user of the organization makes the change. Correct faults caused by the software through a separate technical procedure with approval, a log and notice to the organization. A.8 defines that procedure.
+
+> **V1**
+
+### A4-Q03.5 — Who may export all organization data?
+
+**B.** Organization Admin requests the export with separate verification and the verified owner contact in BR-526 confirms it. When both are the same person, that person verifies separately, all administrators are notified and the download opens after 24 hours. Encrypt the file and expire the download link. Exclude L4 data by default.
+
+> **V1**
+
+### A4-Q03.6 — What does the full export contain?
+
+**B.** Provide CSV files by record type with stable codes that link the files and a guide that explains each file and column. Do not deliver a raw database copy.
+
+> **V1** · CSV on request · **Enhance** · scheduled and API exports
+
+### A4-Q03.7 — May the platform use organization data for its own purposes?
+
+**B.** Use organization data only to operate the service and to produce anonymous totals that cannot identify an organization. Selling data, marketing and AI training require separate consent from the organization. Do not publish a total from a group too small to stay anonymous. Legal review of the service terms is required before launch.
+
+> **V1**
+
+## A.4 review
+
+All three topics are recorded. See the [A.4 review](../../A4-review.md) for two open cases, A4-R01–A4-R02.
