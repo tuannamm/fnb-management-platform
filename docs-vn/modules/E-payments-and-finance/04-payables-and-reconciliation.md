@@ -74,6 +74,24 @@ Phần việc này thuộc đợt 2.
 
 > **V1** · File CSV cố định · **Enhance** · kết nối thẳng phần mềm kế toán
 
-## Rà soát nhóm D và E
+## Quyết định từ rà soát nhóm D và E · **V1**
 
-Đã ghi nhận đủ các phần. Xem [rà soát nhóm D và E](../../E-review.md) với hai tình huống còn mở, E4-R01–E4-R02.
+Các quyết định này khép những tình huống trong [rà soát nhóm D và E](../../E-review.md).
+
+### E4-R01 — Khách chuyển sai số tiền thì sao?
+
+**B.** Ghi đúng số tiền đã đến. Khi thiếu, thu phần còn lại bằng phương thức bất kỳ trong cùng lần xác nhận (BR-700). Khi thừa, ghi tổng đơn là doanh thu và phần thừa là tiền của khách cần trả lại. Việc trả lại cần duyệt theo BR-587, không làm giảm doanh thu và không đổi hóa đơn. Hiện tiền khách chưa trả lại trong tổng kết ngày. Phần việc này thuộc đợt 1.
+
+> **V1**
+
+### E4-R02 — Cấp nhiều tùy chọn duyệt mà không nhầm lẫn thế nào?
+
+**B.** Hiện các bộ gợi ý dưới đây khi Organization Admin cấp tùy chọn duyệt. Gợi ý "Duyệt tại quán" khi gán Branch Manager, mở rộng BR-588. Organization Admin bỏ được từng tùy chọn trước khi xác nhận. Bộ gợi ý chỉ giúp cấp quyền. Từng tùy chọn vẫn được lưu, kiểm tra, ghi nhật ký và thu hồi riêng, và việc đổi bộ gợi ý về sau không tự cấp thêm quyền. Phần việc này thuộc đợt 1.
+
+| Bộ gợi ý | Tùy chọn |
+|---|---|
+| Duyệt tại quán | Hủy món, giảm giá, hoàn tiền, chênh lệch ca, chênh lệch kho |
+| Duyệt tài chính | Phiếu chi, cấu hình thuế, sửa hóa đơn, mở lại sổ tháng |
+| Ngoài cả hai bộ | Duyệt giá, xem giá vốn |
+
+> **V1**

@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại F1-Q01 — Nguyên vật liệu.** [F.1](modules/F-inventory-and-supply/01-materials.md) · [Rà soát nhóm D và E](E-review.md) · [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · [E.1](modules/E-payments-and-finance/01-payments.md) · [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · [Rà soát nhóm C](C-review.md) · [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · [C.1](modules/C-sales-and-service/01-orders.md) · [Rà soát nhóm B](B-review.md) · [B.5](modules/B-products-and-menus/05-prices.md) · [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Tổng kết nhóm A](A-summary.md) · [Rà soát A.8](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [Rà soát A.7](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [Rà soát A.6](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại F2-Q01 — Công thức và trừ tồn.** [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) · [F.1](modules/F-inventory-and-supply/01-materials.md) · [Rà soát nhóm D và E](E-review.md) · [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · [E.1](modules/E-payments-and-finance/01-payments.md) · [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · [Rà soát nhóm C](C-review.md) · [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · [C.1](modules/C-sales-and-service/01-orders.md) · [Rà soát nhóm B](B-review.md) · [B.5](modules/B-products-and-menus/05-prices.md) · [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Tổng kết nhóm A](A-summary.md) · [Rà soát A.8](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [Rà soát A.7](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [Rà soát A.6](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -130,12 +130,13 @@ mindmap
 - [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) Công nợ và đối soát (M24)
   - E4-Q01 Công nợ và đối soát · đã chốt (BR-721–BR-727) · **V1 + Enhance**
 - M22 Ca bán hàng · đã chốt tại A6-Q02 (BR-572–BR-578)
-- [Rà soát nhóm D và E](E-review.md) · Còn mở E4-R01–E4-R02
+- [Rà soát nhóm D và E](E-review.md) · đã chốt E4-R01–E4-R02 (BR-728–BR-729) · **V1**
 
 ## Lộ trình thảo luận nhóm F
 - [F.1](modules/F-inventory-and-supply/01-materials.md) Nguyên vật liệu (M25)
-  - F1-Q01 Nguyên vật liệu · đang thảo luận
-- F.2 Công thức và trừ tồn (M26, M27) · dự kiến
+  - F1-Q01 Nguyên vật liệu · đã chốt (BR-730–BR-735) · **V1 + Enhance**
+- [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) Công thức và trừ tồn (M26, M27)
+  - F2-Q01 Công thức và trừ tồn · đang thảo luận
 - F.3 Nhập mua và cấp hàng (M27, M28) · dự kiến
 - F.4 Kiểm kê và hao hụt (M27) · dự kiến
 - M29 Sản xuất và bếp trung tâm · đã chốt tại A1-Q08 (BR-89–BR-110) · **Enhance**

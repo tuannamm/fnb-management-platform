@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](README.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md) · [Rà soát nhóm C](C-review.md)
 
-Đã ghi nhận đủ các phần của nhóm D và E. Cả 35 quyết định đều có phần cần thực hiện cho V1. Hai tình huống E4-R01 và E4-R02 cần quyết định. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ các phần của nhóm D và E. Bản rà soát phát hiện hai khoảng trống E4-R01 và E4-R02. Cả hai đã chốt theo phương án B tại BR-728–BR-729. Cả 37 quyết định đều có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Phần | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
@@ -11,7 +11,8 @@
 | [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · Thuế và hóa đơn | BR-707–BR-713 | 3 | 0 | 4 | 0 | 7 |
 | [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · Thu chi | BR-714–BR-720 | 2 | 0 | 5 | 0 | 7 |
 | [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · Công nợ và đối soát | BR-721–BR-727 | 2 | 0 | 5 | 0 | 7 |
-| Tổng | BR-693–BR-727 | 15 | 0 | 20 | 0 | 35 |
+| E4-R01–R02 · Quyết định từ rà soát | BR-728–BR-729 | 2 | 0 | 0 | 0 | 2 |
+| Tổng | BR-693–BR-729 | 17 | 0 | 20 | 0 | 37 |
 
 ## Đợt xây dựng
 
@@ -42,9 +43,9 @@ Khách trả tiền → ca → hóa đơn điện tử
 | BR-702, BR-714 | Nhất quán. Tài khoản nhận tiền cũng là quỹ ngân hàng nên chỉ cần một hồ sơ. |
 | BR-721–BR-722 | Nhất quán. Một lần mua chỉ tính chi phí một lần, dù trả ngay hay trả sau. |
 
-## Cần quyết định
+## Quyết định đã chốt từ rà soát
 
-Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầu đã chốt.
+Mỗi tình huống giữ lại các phương án đã cân nhắc. Quy tắc chính xác nằm trong BRD.
 
 ### E4-R01 · Khách chuyển sai số tiền thì sao? (BR-700, BR-703, BR-724)
 
@@ -54,7 +55,7 @@ Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầ
 - **B.** Ghi đúng số tiền đã đến. Khi thiếu, thu phần còn lại bằng phương thức bất kỳ trong cùng lần xác nhận. Khi thừa, ghi 65.000đ là doanh thu và 585.000đ là tiền của khách cần trả lại. Việc trả lại cần duyệt như hoàn tiền tại BR-587 và không làm giảm doanh thu.
 - **C.** Từ chối khoản chuyển và yêu cầu khách chuyển lại.
 
-Khuyến nghị: **B**. Mã QR tại BR-702 giúp tránh phần lớn trường hợp này.
+Đã chốt: **B** (BR-728). Mã QR tại BR-702 giúp tránh phần lớn trường hợp này.
 
 ### E4-R02 · Cấp nhiều tùy chọn duyệt mà không nhầm lẫn thế nào? (BR-516, BR-588)
 
@@ -64,7 +65,7 @@ Tùy chọn duyệt hiện gồm chênh lệch kho, phiếu chi, giá, xem giá 
 - **B.** Có hai bộ gợi ý. "Duyệt tại quán" gồm hủy món, giảm giá, hoàn tiền, chênh lệch ca và chênh lệch kho. "Duyệt tài chính" gồm phiếu chi, cấu hình thuế, sửa hóa đơn và mở lại sổ tháng. Organization Admin bỏ được từng tùy chọn trước khi xác nhận. Duyệt giá và xem giá vốn nằm ngoài cả hai bộ.
 - **C.** Gộp mọi quyền duyệt thành một.
 
-Khuyến nghị: **B**. Phương án này sẽ mở rộng BR-588. Bộ gợi ý chỉ giúp cấp quyền, từng quyền vẫn được lưu và kiểm tra riêng.
+Đã chốt: **B** (BR-729). Phương án này mở rộng BR-588. Bộ gợi ý chỉ giúp cấp quyền, từng quyền vẫn được lưu và kiểm tra riêng.
 
 ## Cần hỏi thêm về pháp lý trước khi phát hành
 

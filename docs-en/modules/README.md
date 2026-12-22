@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -41,12 +41,12 @@
 - M21. Invoices, taxes and surcharges · [E2-Q01](E-payments-and-finance/02-taxes-and-invoices.md)
 - M22. Register shifts
 - M23. Cash management · [E3-Q01](E-payments-and-finance/03-income-and-expenses.md)
-- M24. Receivables, payables and reconciliation · [E4-Q01](E-payments-and-finance/04-payables-and-reconciliation.md)
+- M24. Receivables, payables and reconciliation · [E4-Q01](E-payments-and-finance/04-payables-and-reconciliation.md) · [E4-R01–R02](E-payments-and-finance/04-payables-and-reconciliation.md)
 
 ## F. Inventory and supply chain
 
 - M25. Materials · [F1-Q01](F-inventory-and-supply/01-materials.md)
-- M26. Recipes and quantities
+- M26. Recipes and quantities · [F2-Q01](F-inventory-and-supply/02-recipes-and-stock-deduction.md)
 - M27. Stock control · **V1** · Manual requests, dispatch, receipt and discrepancy checks · **Enhance** · multiple sources, partial receipt, returns and automation
 - M28. Purchasing and suppliers · **V1** · Record purchases · **Enhance** · sourcing rules by ingredient (BR-81)
 - M29. Production and central kitchens · **Enhance** · Production units and central kitchens (A1-Q08)

@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -263,6 +263,7 @@ Cần xác minh quy định Việt Nam hiện hành khi đặc tả thuế và h
 ### M24. Công nợ và đối soát
 
 - [E4-Q01](modules/E-payments-and-finance/04-payables-and-reconciliation.md) (BR-721–BR-727) · **V1** · Nợ nhà cung cấp, trả nhiều hóa đơn, đối chiếu ngân hàng thủ công, kết toán có phí, khóa sổ tháng và file kế toán cố định. **Enhance** · Khách mua nợ, nhắc nợ, tự đối chiếu và kết nối kế toán.
+- [E4-R01–R02](modules/E-payments-and-finance/04-payables-and-reconciliation.md) (BR-728–BR-729) · **V1** · Khách chuyển sai số tiền và bộ gợi ý tùy chọn duyệt.
 
 - Công nợ khách hàng và nhà cung cấp, hạn mức ghi nợ, lịch sử thanh toán và nhắc nợ.
 - Đối soát ngân hàng, cổng thanh toán, nền tảng giao hàng và doanh thu chi nhánh.
@@ -270,6 +271,8 @@ Cần xác minh quy định Việt Nam hiện hành khi đặc tả thuế và h
 ## F. Kho và chuỗi cung ứng
 
 ### M25. Nguyên vật liệu
+
+- [F1-Q01](modules/F-inventory-and-supply/01-materials.md) (BR-730–BR-735) · **V1** · Ba loại hàng, quy đổi đơn vị, giá vốn bình quân theo kho, nhắc hạn dùng, tồn tối thiểu và mục tạm. **Enhance** · Bán thành phẩm, theo lô, thu hồi và tự động đặt hàng.
 
 - Nguyên liệu thô, bán thành phẩm, thành phẩm, bao bì và vật tư tiêu hao.
 - Đơn vị và quy đổi, giá nhập, giá vốn, mã lô, ngày sản xuất, hạn dùng, tồn tối thiểu và tối đa.

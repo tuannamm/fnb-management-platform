@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3125,7 +3125,7 @@ Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồ
 Nghiệm thu đề xuất — Nhật ký cho biết trường CCCD được yêu cầu và bị từ chối mà không chứa số CCCD.
 
 ### BR-516 · A3-R01
-Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món và BR-575 bổ sung chênh lệch ca. BR-587 bổ sung hoàn tiền và BR-588 gợi ý tùy chọn cho Branch Manager. BR-675 bổ sung giảm giá. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
+Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món và BR-575 bổ sung chênh lệch ca. BR-587 bổ sung hoàn tiền và BR-588 gợi ý tùy chọn cho Branch Manager. BR-675 bổ sung giảm giá. BR-729 có các bộ gợi ý. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
 
 > **V1**
 
@@ -3190,7 +3190,7 @@ Nghiệm thu đề xuất — Brand A và Brand B cùng dùng một mã sữa t�
 ### BR-524 · A4-Q01.4
 Product Manager có phạm vi toàn doanh nghiệp quản lý nguyên liệu và đơn vị tính. Quản lý nhà cung cấp là tùy chọn có sẵn do Organization Admin cấp trên đúng lần gán vai trò, theo cơ chế BR-516. Người khác được tìm và dùng mục có sẵn khi vai trò cần đến. Product Manager chỉ có phạm vi thương hiệu hoặc chi nhánh không được sửa mục dùng chung. Tài khoản ngân hàng của nhà cung cấp và giá nhập vẫn là trường được bảo vệ.
 
-> **V1** · Kiểm soát người sửa · **Enhance** · đề nghị thêm mục mới và gộp mã trùng
+> **V1** · Kiểm soát người sửa, mục tạm và gộp mã (BR-735) · **Enhance** · đề nghị từ vai trò khác
 
 Nghiệm thu đề xuất — Product Manager của Brand A dùng được mã sữa tươi nhưng không đổi tên được.
 
@@ -3698,7 +3698,7 @@ Thu ngân yêu cầu hoàn tiền kèm lý do. Người có tùy chọn duyệt 
 Nghiệm thu đề xuất — Khách mang đi nhận sai món. Nam yêu cầu hoàn 30.000đ và chỉ trả tiền sau khi Lan duyệt.
 
 ### BR-588 · A6-R03
-Khi Organization Admin gán Branch Manager, hệ thống gợi ý tùy chọn duyệt hủy món, chênh lệch ca và hoàn tiền. Organization Admin xác nhận hoặc bỏ từng mục, không cấp gì khi chưa xác nhận. Danh sách thiết lập tại BR-557 báo chi nhánh chưa có người duyệt nhưng không chặn kích hoạt.
+Khi Organization Admin gán Branch Manager, hệ thống gợi ý bộ "Duyệt tại quán" tại BR-729. Organization Admin xác nhận hoặc bỏ từng mục, không cấp gì khi chưa xác nhận. Danh sách thiết lập tại BR-557 báo chi nhánh chưa có người duyệt nhưng không chặn kích hoạt.
 
 > **V1**
 
@@ -4641,7 +4641,7 @@ Ghi nhận tiền mặt, chuyển khoản và các phương thức do doanh nghi
 Nghiệm thu đề xuất — Khách trả 185.000đ bằng máy cà thẻ của ngân hàng. Nam ghi "Máy cà thẻ" và số tiền trong ngăn kéo không đổi.
 
 ### BR-700 · E1-Q01.2
-Được, trong cùng một lần xác nhận. Các phần phải cộng đúng bằng tổng đơn, và đơn chỉ có thể đã trả đủ hoặc chưa trả.
+Được, trong cùng một lần xác nhận. Các phần phải cộng đúng bằng tổng đơn, và đơn chỉ có thể đã trả đủ hoặc chưa trả. BR-728 quy định trường hợp khách chuyển sai số tiền.
 
 > **V1** · Nhiều phương thức trong một lần xác nhận · **Enhance** · tách hóa đơn theo khách và đặt cọc
 
@@ -4879,6 +4879,80 @@ Cung cấp các file CSV cố định dưới đây theo khoảng thời gian, t
 
 Nghiệm thu đề xuất — Accountant của CN01 xuất thanh toán tháng 5. File không có khoản nào của CN02.
 
+### BR-728 · E4-R01
+Ghi đúng số tiền đã đến. Khi thiếu, thu phần còn lại bằng phương thức bất kỳ trong cùng lần xác nhận (BR-700). Khi thừa, ghi tổng đơn là doanh thu và phần thừa là tiền của khách cần trả lại. Việc trả lại cần duyệt theo BR-587, không làm giảm doanh thu và không đổi hóa đơn. Hiện tiền khách chưa trả lại trong tổng kết ngày. Phần việc này thuộc đợt 1.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khách chuyển 650.000đ cho đơn 65.000đ. Doanh thu là 65.000đ và 585.000đ chờ trả lại.
+
+### BR-729 · E4-R02
+Hiện các bộ gợi ý dưới đây khi Organization Admin cấp tùy chọn duyệt. Gợi ý "Duyệt tại quán" khi gán Branch Manager, mở rộng BR-588. Organization Admin bỏ được từng tùy chọn trước khi xác nhận. Bộ gợi ý chỉ giúp cấp quyền. Từng tùy chọn vẫn được lưu, kiểm tra, ghi nhật ký và thu hồi riêng, và việc đổi bộ gợi ý về sau không tự cấp thêm quyền. Phần việc này thuộc đợt 1.
+
+| Bộ gợi ý | Tùy chọn |
+|---|---|
+| Duyệt tại quán | Hủy món, giảm giá, hoàn tiền, chênh lệch ca, chênh lệch kho |
+| Duyệt tài chính | Phiếu chi, cấu hình thuế, sửa hóa đơn, mở lại sổ tháng |
+| Ngoài cả hai bộ | Duyệt giá, xem giá vốn |
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan được gán Branch Manager. Hệ thống gợi ý năm tùy chọn, quản trị viên bỏ hoàn tiền và bốn tùy chọn được cấp.
+
+### BR-730 · F1-Q01.1
+Theo dõi ba loại dưới đây. V1 chưa theo dõi hàng sơ chế trước. Công thức dùng nguyên liệu thô, phần sơ chế còn dư được ghi là hao hụt.
+
+| Loại | Ví dụ |
+|---|---|
+| Nguyên liệu | Cà phê hạt, sữa tươi, đường |
+| Bao bì và vật tư | Ly, nắp, ống hút, khăn giấy |
+| Hàng bán sẵn | Nước suối, bánh đóng gói |
+
+> **V1** · Ba loại · **Enhance** · bán thành phẩm và mẻ sơ chế
+
+Nghiệm thu đề xuất — Ly và nắp nằm trong nhóm bao bì và không cộng vào tổng nguyên liệu.
+
+### BR-731 · F1-Q01.2
+Mỗi loại hàng có một đơn vị gốc và các quy đổi nếu cần, ví dụ 1 thùng = 12 hộp = 12 lít. Nhân viên nhập theo đơn vị mua và thấy số lượng gốc trước khi lưu. Đổi quy đổi chỉ áp dụng cho lần nhận sau, chứng từ cũ giữ quy đổi đã dùng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà nhập 2 thùng sữa và thấy 24 lít trước khi lưu.
+
+### BR-732 · F1-Q01.3
+Dùng giá vốn bình quân của từng loại hàng tại từng kho và tính lại mỗi lần nhận hàng, như ví dụ dưới. Hàng điều chuyển mang theo giá vốn của kho gửi. Số lượng đã xuất giữ giá vốn tại thời điểm đó. Khi kho không còn tồn dương, lần nhận kế tiếp quyết định giá vốn. Chỉ người có quyền xem giá vốn thấy các số này (BR-505, BR-516). Kế toán xác nhận phương pháp phù hợp với sổ sách của doanh nghiệp.
+
+| | Số lượng | Giá mỗi lít | Giá trị |
+|---|---:|---:|---:|
+| Còn trong kho | 6 lít | 30.000đ | 180.000đ |
+| Vừa nhận | 24 lít | 32.000đ | 768.000đ |
+| Sau khi nhận | 30 lít | 31.600đ | 948.000đ |
+
+> **V1** · Bình quân theo từng kho · **Enhance** · giá vốn theo lô
+
+Nghiệm thu đề xuất — Sau khi nhận hàng, mỗi lít sữa xuất tại K01 có giá vốn 31.600đ.
+
+### BR-733 · F1-Q01.4
+Nhân viên nhập được ngày hết hạn khi nhận hàng. Liệt kê hàng sắp hết hạn, mặc định trước 3 ngày và chỉnh được theo từng loại hàng, để nhân viên kiểm tra kệ và đánh dấu đã xử lý. Hệ thống không biết hộp nào đã dùng, nên đây là lời nhắc, không phải số tồn theo hạn.
+
+> **V1** · Nhắc hạn dùng · **Enhance** · theo dõi và thu hồi theo lô
+
+Nghiệm thu đề xuất — Sữa nhận ngày 1 hết hạn ngày 10. Hàng xuất hiện trong danh sách từ ngày 7.
+
+### BR-734 · F1-Q01.5
+Warehouse Manager được đặt mức tối thiểu cho từng loại hàng trong kho. Liệt kê hàng có số khả dụng dưới mức, và hiện danh sách này khi chi nhánh lập yêu cầu cấp hàng cho kho của mình (BR-529 vẫn ẩn số lượng của kho cấp).
+
+> **V1** · Mức tối thiểu và danh sách · **Enhance** · tồn tối đa và tự động đặt hàng
+
+Nghiệm thu đề xuất — Mức tối thiểu của sữa tại CN01 là 10 lít và còn 8 lít khả dụng. Sữa xuất hiện trong danh sách.
+
+### BR-735 · F1-Q01.6
+Warehouse Manager được tạo mục tạm gồm tên, loại và đơn vị gốc rồi nhận hàng ngay. Hệ thống hiện các tên gần giống trước khi tạo. Product Manager có phạm vi toàn doanh nghiệp xác nhận mục đó hoặc gộp vào mục có sẵn cùng đơn vị gốc, tồn và lịch sử chuyển theo. Công thức không dùng được mục tạm. Quyết định này sửa BR-524.
+
+> **V1**
+
+Nghiệm thu đề xuất — "Sua tuoi 1L" được tạo lúc nhận hàng. Product Manager gộp vào "Sữa tươi" và chỉ còn một số tồn.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4896,8 +4970,8 @@ Nghiệm thu đề xuất — Accountant của CN01 xuất thanh toán tháng 5.
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
 - Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
-- [Rà soát nhóm D và E](E-review.md) · Còn mở E4-R01 khách chuyển sai số tiền và E4-R02 bộ tùy chọn duyệt.
-- [F.1](modules/F-inventory-and-supply/01-materials.md) · F1-Q01 đang mở: loại hàng, đơn vị tính, cách tính giá vốn, hạn dùng, tồn tối thiểu và nguyên liệu còn thiếu.
+- [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
+- [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) · F2-Q01 đang mở: công thức theo size và tùy chọn, món chưa có công thức, thời điểm trừ tồn, món đã hủy, thiếu tồn khi bán, đổi công thức, giá vốn dự kiến và bao bì theo hình thức phục vụ.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

@@ -190,6 +190,6 @@ These decisions close the cases found in the [A.6 review](../../A6-review.md).
 
 ### A6-R03 — How does a new branch get its approvers?
 
-**B.** When Organization Admin assigns Branch Manager, suggest the options for item cancellation, shift differences and refunds. Organization Admin confirms or removes each one, and nothing is granted without that confirmation. The setup checklist in BR-557 shows a branch without an approver but does not block activation.
+**B.** When Organization Admin assigns Branch Manager, suggest the "Branch approval" set in BR-729. Organization Admin confirms or removes each one, and nothing is granted without that confirmation. The setup checklist in BR-557 shows a branch without an approver but does not block activation.
 
 > **V1**

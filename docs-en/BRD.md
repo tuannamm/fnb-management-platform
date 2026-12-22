@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3125,7 +3125,7 @@ Record allowed, denied and failed-verification attempts. Include actor, organiza
 Proposed acceptance scenario — A log entry shows that a citizen ID field was requested and refused without containing the number.
 
 ### BR-516 · A3-R01
-Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. BR-587 adds refunds and BR-588 suggests options for Branch Manager. BR-675 adds discounts. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. BR-587 adds refunds and BR-588 suggests options for Branch Manager. BR-675 adds discounts. BR-729 offers suggested sets. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
 
 > **V1**
 
@@ -3190,7 +3190,7 @@ Proposed acceptance scenario — Brands A and B both use the same fresh milk ent
 ### BR-524 · A4-Q01.4
 Product Manager with organization scope manages ingredients and units. Managing suppliers is a predefined option granted by Organization Admin on a specific role assignment, using the BR-516 mechanism. Other users may find and use existing entries when their role needs them. Product Manager limited to a brand or branch cannot edit shared entries. Supplier bank details and purchase prices remain protected fields.
 
-> **V1** · Controlled editing · **Enhance** · requests for new entries and merging duplicates
+> **V1** · Controlled editing, provisional entries and merging (BR-735) · **Enhance** · requests from other roles
 
 Proposed acceptance scenario — A Product Manager for Brand A can use fresh milk but cannot rename it.
 
@@ -3698,7 +3698,7 @@ The cashier requests a refund with a reason. A holder of the refund approval opt
 Proposed acceptance scenario — A takeaway guest receives the wrong drink. Nam requests a 30,000 VND refund and returns the cash only after Lan approves.
 
 ### BR-588 · A6-R03
-When Organization Admin assigns Branch Manager, suggest the options for item cancellation, shift differences and refunds. Organization Admin confirms or removes each one, and nothing is granted without that confirmation. The setup checklist in BR-557 shows a branch without an approver but does not block activation.
+When Organization Admin assigns Branch Manager, suggest the "Branch approval" set in BR-729. Organization Admin confirms or removes each one, and nothing is granted without that confirmation. The setup checklist in BR-557 shows a branch without an approver but does not block activation.
 
 > **V1**
 
@@ -4641,7 +4641,7 @@ Record cash, bank transfer and further methods that the organization names, such
 Proposed acceptance scenario — A guest pays 185,000 VND on the bank's card terminal. Nam records "Card terminal" and the drawer amount does not change.
 
 ### BR-700 · E1-Q01.2
-Yes, in one confirmation. The parts must add up exactly to the order total, and the order is either fully paid or unpaid.
+Yes, in one confirmation. The parts must add up exactly to the order total, and the order is either fully paid or unpaid. BR-728 covers a transfer of the wrong amount.
 
 > **V1** · Several methods in one confirmation · **Enhance** · splitting bills by guest and deposits
 
@@ -4879,6 +4879,80 @@ Provide the fixed CSV files below for a chosen period, within the scope of the p
 
 Proposed acceptance scenario — An Accountant for CN01 exports May payments. The file contains no CN02 payment.
 
+### BR-728 · E4-R01
+Record the amount that arrived. When it is too little, collect the rest with any method in the same confirmation (BR-700). When it is too much, record the order total as sales and the excess as guest money to return. Returning it needs the approval in BR-587, never lowers sales and changes no invoice. Show unreturned guest money in the daily summary. This work belongs to build stage 1.
+
+> **V1**
+
+Proposed acceptance scenario — A guest sends 650,000 VND for a 65,000 VND order. Sales are 65,000 VND and 585,000 VND waits to be returned.
+
+### BR-729 · E4-R02
+Offer the suggested sets below when Organization Admin grants approval options. Suggest "Branch approval" when assigning Branch Manager, which extends BR-588. Organization Admin may untick any option before confirming. A set only helps with granting. Each option is still stored, checked, logged and revoked separately, and a later change to a set grants nothing by itself. This work belongs to build stage 1.
+
+| Suggested set | Options |
+|---|---|
+| Branch approval | Item cancellation, discounts, refunds, shift differences, stock discrepancies |
+| Finance approval | Expenses, tax settings, invoice corrections, reopening a month |
+| Outside both sets | Price approval, cost visibility |
+
+> **V1**
+
+Proposed acceptance scenario — Lan becomes Branch Manager. Five options are suggested, the administrator unticks refunds and four are granted.
+
+### BR-730 · F1-Q01.1
+Track the three kinds below. V1 does not track goods prepared in advance. Recipes use raw ingredients, and leftovers of a prepared batch are recorded as a loss.
+
+| Kind | Examples |
+|---|---|
+| Ingredients | Coffee beans, fresh milk, sugar |
+| Packaging and consumables | Cups, lids, straws, napkins |
+| Ready-made goods | Bottled water, packaged cakes |
+
+> **V1** · Three kinds · **Enhance** · semi-finished goods and preparation batches
+
+Proposed acceptance scenario — Cups and lids appear under packaging and do not add to the ingredient total.
+
+### BR-731 · F1-Q01.2
+Each good has one base unit and may have conversions, such as 1 case = 12 cartons = 12 L. Staff enter the purchase unit and see the base quantity before saving. A changed conversion applies to later receipts only, and earlier documents keep the conversion they used.
+
+> **V1**
+
+Proposed acceptance scenario — Hà enters 2 cases of milk and sees 24 L before saving.
+
+### BR-732 · F1-Q01.3
+Use the average cost of each good in each warehouse and recalculate it on every receipt, as in the example. Goods transferred between warehouses carry the cost of the sending warehouse. An issued quantity keeps the cost in force at that moment. When a warehouse has no positive balance, the next receipt sets the cost. Only people with cost visibility see these figures (BR-505, BR-516). An accountant confirms that the method suits the organization's books.
+
+| | Quantity | Cost per liter | Value |
+|---|---:|---:|---:|
+| In the warehouse | 6 L | 30,000 VND | 180,000 VND |
+| Just received | 24 L | 32,000 VND | 768,000 VND |
+| Afterwards | 30 L | 31,600 VND | 948,000 VND |
+
+> **V1** · Average cost per warehouse · **Enhance** · cost by batch
+
+Proposed acceptance scenario — After the receipt, one liter of milk used at K01 costs 31,600 VND.
+
+### BR-733 · F1-Q01.4
+Staff may enter an expiry date on receipt. List goods close to expiry, by default 3 days ahead and adjustable for each good, so that staff check the shelf and mark the reminder as handled. The system does not know which carton was used, so this is a reminder and not a balance by date.
+
+> **V1** · Expiry reminders · **Enhance** · batch tracking and recalls
+
+Proposed acceptance scenario — Milk received on the 1st expires on the 10th. It appears on the list from the 7th.
+
+### BR-734 · F1-Q01.5
+Warehouse Manager may set a minimum for each good in a warehouse. List goods whose available quantity is below it, and show the same list when a branch prepares a supply request for its own warehouse (BR-529 still hides the supplier's quantities).
+
+> **V1** · Minimum and list · **Enhance** · maximum stock and automatic orders
+
+Proposed acceptance scenario — The minimum for milk at CN01 is 10 L and 8 L are available. Milk appears on the list.
+
+### BR-735 · F1-Q01.6
+Warehouse Manager may create a provisional entry with a name, kind and base unit and receive the goods at once. The system shows similar names first. Product Manager with organization scope confirms the entry or merges it into an existing one with the same base unit, and stock and history move with it. Recipes cannot use a provisional entry. This amends BR-524.
+
+> **V1**
+
+Proposed acceptance scenario — "Sua tuoi 1L" is created at the dock. Product Manager merges it into "Fresh milk", and the balance becomes one figure.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4896,8 +4970,8 @@ Proposed acceptance scenario — An Accountant for CN01 exports May payments. Th
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
-- [Groups D and E review](E-review.md) · E4-R01 transfers of the wrong amount and E4-R02 sets of approval options remain open.
-- [F.1](modules/F-inventory-and-supply/01-materials.md) · F1-Q01 is open: kinds of goods, units, cost method, expiry dates, minimum stock and missing ingredients.
+- [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
+- [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) · F2-Q01 is open: recipes by size and option, items without a recipe, time of deduction, cancelled items, insufficient stock during sales, recipe changes, estimated cost and packaging by service mode.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

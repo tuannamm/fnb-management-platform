@@ -6,19 +6,56 @@ F.1 covers M25. It does not reopen optional stock tracking for each branch (BR-6
 
 | Topic | Question | Status |
 |---|---|---|
-| F1-Q01 | What does the café keep in stock, and how is it measured and valued? | Open |
+| F1-Q01 | What does the café keep in stock, and how is it measured and valued? | Confirmed · BR-730–BR-735 |
 
-## F1-Q01 — Materials · Open
+## F1-Q01 — Materials · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. The proposal places this work in build stage 2.
+This work belongs to build stage 2.
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| F1-Q01.1 | Which kinds of goods does V1 track? | One kind | Ingredients, packaging and consumables, and ready-made goods | Also semi-finished goods made in advance |
-| F1-Q01.2 | How are purchase units converted? | Staff calculate by hand | Each good has a base unit and conversions such as 1 case = 12 cartons | Any unit is accepted |
-| F1-Q01.3 | How is cost calculated? | The latest purchase price | Average cost in each warehouse | By batch, first in first out |
-| F1-Q01.4 | Does V1 track expiry dates? | No | A date may be entered on receipt, and goods close to expiry are listed | Full batch tracking |
-| F1-Q01.5 | How does a warehouse know it is running low? | Staff check the shelves | A minimum for each good and warehouse, with a list of low goods | Automatic orders |
-| F1-Q01.6 | What if a delivered ingredient is not in the catalog? | Wait for Product Manager | Warehouse Manager creates a provisional entry that Product Manager later confirms or merges | Anyone creates entries freely |
+### F1-Q01.1 — Which kinds of goods does V1 track?
 
-**Enhance** · Semi-finished goods, batch tracking and recalls, cost by batch, maximum stock and automatic orders.
+**B.** Track the three kinds below. V1 does not track goods prepared in advance. Recipes use raw ingredients, and leftovers of a prepared batch are recorded as a loss.
+
+| Kind | Examples |
+|---|---|
+| Ingredients | Coffee beans, fresh milk, sugar |
+| Packaging and consumables | Cups, lids, straws, napkins |
+| Ready-made goods | Bottled water, packaged cakes |
+
+> **V1** · Three kinds · **Enhance** · semi-finished goods and preparation batches
+
+### F1-Q01.2 — How are purchase units converted?
+
+**B.** Each good has one base unit and may have conversions, such as 1 case = 12 cartons = 12 L. Staff enter the purchase unit and see the base quantity before saving. A changed conversion applies to later receipts only, and earlier documents keep the conversion they used.
+
+> **V1**
+
+### F1-Q01.3 — How is cost calculated?
+
+**B.** Use the average cost of each good in each warehouse and recalculate it on every receipt, as in the example. Goods transferred between warehouses carry the cost of the sending warehouse. An issued quantity keeps the cost in force at that moment. When a warehouse has no positive balance, the next receipt sets the cost. Only people with cost visibility see these figures (BR-505, BR-516). An accountant confirms that the method suits the organization's books.
+
+| | Quantity | Cost per liter | Value |
+|---|---:|---:|---:|
+| In the warehouse | 6 L | 30,000 VND | 180,000 VND |
+| Just received | 24 L | 32,000 VND | 768,000 VND |
+| Afterwards | 30 L | 31,600 VND | 948,000 VND |
+
+> **V1** · Average cost per warehouse · **Enhance** · cost by batch
+
+### F1-Q01.4 — Does V1 track expiry dates?
+
+**B.** Staff may enter an expiry date on receipt. List goods close to expiry, by default 3 days ahead and adjustable for each good, so that staff check the shelf and mark the reminder as handled. The system does not know which carton was used, so this is a reminder and not a balance by date.
+
+> **V1** · Expiry reminders · **Enhance** · batch tracking and recalls
+
+### F1-Q01.5 — How does a warehouse know it is running low?
+
+**B.** Warehouse Manager may set a minimum for each good in a warehouse. List goods whose available quantity is below it, and show the same list when a branch prepares a supply request for its own warehouse (BR-529 still hides the supplier's quantities).
+
+> **V1** · Minimum and list · **Enhance** · maximum stock and automatic orders
+
+### F1-Q01.6 — What if a delivered ingredient is not in the catalog?
+
+**B.** Warehouse Manager may create a provisional entry with a name, kind and base unit and receive the goods at once. The system shows similar names first. Product Manager with organization scope confirms the entry or merges it into an existing one with the same base unit, and stock and history move with it. Recipes cannot use a provisional entry. This amends BR-524.
+
+> **V1**

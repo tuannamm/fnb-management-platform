@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -263,6 +263,7 @@ Verify current Vietnamese requirements when specifying taxes and invoicing.
 ### M24. Receivables, payables and reconciliation
 
 - [E4-Q01](modules/E-payments-and-finance/04-payables-and-reconciliation.md) (BR-721–BR-727) · **V1** · Supplier debts, payments across bills, bank comparison by hand, settlements with fees, closing a month and fixed accounting files. **Enhance** · Guest credit, reminders, automatic matching and accounting links.
+- [E4-R01–R02](modules/E-payments-and-finance/04-payables-and-reconciliation.md) (BR-728–BR-729) · **V1** · Transfers of the wrong amount and suggested sets of approval options.
 
 - Customer receivables, supplier payables, credit limits, payment history and reminders.
 - Reconcile banks, payment gateways, delivery platforms and branch revenue.
@@ -270,6 +271,8 @@ Verify current Vietnamese requirements when specifying taxes and invoicing.
 ## F. Inventory and supply chain
 
 ### M25. Materials
+
+- [F1-Q01](modules/F-inventory-and-supply/01-materials.md) (BR-730–BR-735) · **V1** · Three kinds of goods, unit conversions, average cost per warehouse, expiry reminders, minimum stock and provisional entries. **Enhance** · Semi-finished goods, batches, recalls and automatic orders.
 
 - Raw materials, intermediate and finished goods, packaging and consumables.
 - Units and conversions, purchase prices, costs, lot codes, production and expiry dates and minimum and maximum stock.

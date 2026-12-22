@@ -74,6 +74,24 @@ This work belongs to build stage 2.
 
 > **V1** · Fixed CSV files · **Enhance** · direct accounting links
 
-## Groups D and E review
+## Groups D and E review decisions · **V1**
 
-All parts are recorded. See the [groups D and E review](../../E-review.md) for two open cases, E4-R01–E4-R02.
+These decisions close the cases found in the [groups D and E review](../../E-review.md).
+
+### E4-R01 — What if a guest transfers the wrong amount?
+
+**B.** Record the amount that arrived. When it is too little, collect the rest with any method in the same confirmation (BR-700). When it is too much, record the order total as sales and the excess as guest money to return. Returning it needs the approval in BR-587, never lowers sales and changes no invoice. Show unreturned guest money in the daily summary. This work belongs to build stage 1.
+
+> **V1**
+
+### E4-R02 — How are many approval options granted without mistakes?
+
+**B.** Offer the suggested sets below when Organization Admin grants approval options. Suggest "Branch approval" when assigning Branch Manager, which extends BR-588. Organization Admin may untick any option before confirming. A set only helps with granting. Each option is still stored, checked, logged and revoked separately, and a later change to a set grants nothing by itself. This work belongs to build stage 1.
+
+| Suggested set | Options |
+|---|---|
+| Branch approval | Item cancellation, discounts, refunds, shift differences, stock discrepancies |
+| Finance approval | Expenses, tax settings, invoice corrections, reopening a month |
+| Outside both sets | Price approval, cost visibility |
+
+> **V1**

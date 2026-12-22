@@ -41,7 +41,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 **B.** Product Manager có phạm vi toàn doanh nghiệp quản lý nguyên liệu và đơn vị tính. Quản lý nhà cung cấp là tùy chọn có sẵn do Organization Admin cấp trên đúng lần gán vai trò, theo cơ chế BR-516. Người khác được tìm và dùng mục có sẵn khi vai trò cần đến. Product Manager chỉ có phạm vi thương hiệu hoặc chi nhánh không được sửa mục dùng chung. Tài khoản ngân hàng của nhà cung cấp và giá nhập vẫn là trường được bảo vệ.
 
-> **V1** · Kiểm soát người sửa · **Enhance** · đề nghị thêm mục mới và gộp mã trùng
+> **V1** · Kiểm soát người sửa, mục tạm và gộp mã (BR-735) · **Enhance** · đề nghị từ vai trò khác
 
 ### A4-Q01.5 — Chứng từ giữa hai đơn vị do ai quản lý?
 

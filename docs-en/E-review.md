@@ -2,7 +2,7 @@
 
 [Reading map](README.md) · [BRD](BRD.md) · [Release scope](release-scope.md) · [Group C review](C-review.md)
 
-All parts of groups D and E are recorded. All 35 decisions include V1 work. Two cases, E4-R01 and E4-R02, need a decision. This is a specification review. No software tests have run.
+All parts of groups D and E are recorded. The review found two gaps, E4-R01 and E4-R02. Both are confirmed as option B in BR-728–BR-729. All 37 decisions include V1 work. This is a specification review. No software tests have run.
 
 | Part | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
@@ -11,7 +11,8 @@ All parts of groups D and E are recorded. All 35 decisions include V1 work. Two 
 | [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · Taxes and invoices | BR-707–BR-713 | 3 | 0 | 4 | 0 | 7 |
 | [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · Income and expenses | BR-714–BR-720 | 2 | 0 | 5 | 0 | 7 |
 | [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · Payables and reconciliation | BR-721–BR-727 | 2 | 0 | 5 | 0 | 7 |
-| Total | BR-693–BR-727 | 15 | 0 | 20 | 0 | 35 |
+| E4-R01–R02 · Review decisions | BR-728–BR-729 | 2 | 0 | 0 | 0 | 2 |
+| Total | BR-693–BR-729 | 17 | 0 | 20 | 0 | 37 |
 
 ## Build stages
 
@@ -42,9 +43,9 @@ Guest pays → shift → e-invoice
 | BR-702, BR-714 | Consistent. A receiving account is also a bank fund, so one record serves both. |
 | BR-721–BR-722 | Consistent. A purchase counts once, whether it is paid at once or later. |
 
-## Decisions needed
+## Confirmed review decisions
 
-Recommendations below are proposals. They do not change confirmed requirements.
+Each case keeps the options that were considered. The exact rules are in the BRD.
 
 ### E4-R01 · What if a guest transfers the wrong amount? (BR-700, BR-703, BR-724)
 
@@ -54,7 +55,7 @@ The order is 65,000 VND. One guest sends 56,000 and another sends 650,000 by typ
 - **B.** Record what arrived. When it is too little, collect the rest with any method in the same confirmation. When it is too much, record 65,000 VND as sales and 585,000 VND as guest money to return. Returning it needs the refund approval in BR-587 and never lowers sales.
 - **C.** Refuse the transfer and ask the guest to send it again.
 
-Recommendation: **B**. The QR code in BR-702 prevents most of these cases.
+Confirmed: **B** (BR-728). The QR code in BR-702 prevents most of these cases.
 
 ### E4-R02 · How are many approval options granted without mistakes? (BR-516, BR-588)
 
@@ -64,7 +65,7 @@ Approval options now cover stock discrepancies, expenses, prices, cost visibilit
 - **B.** Offer two sets. "Branch approval" suggests item cancellation, discounts, refunds, shift differences and stock discrepancies. "Finance approval" suggests expenses, tax settings, invoice corrections and reopening a month. Organization Admin may untick any option before confirming. Price approval and cost visibility stay outside both sets.
 - **C.** Combine all approvals into one right.
 
-Recommendation: **B**. It would extend BR-588. Sets only help with granting, and each right is still stored and checked separately.
+Confirmed: **B** (BR-729). It extends BR-588. Sets only help with granting, and each right is still stored and checked separately.
 
 ## Legal checks to add before launch
 

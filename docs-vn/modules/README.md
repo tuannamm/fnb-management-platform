@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -41,12 +41,12 @@
 - M21. Hóa đơn, thuế và phụ phí · [E2-Q01](E-payments-and-finance/02-taxes-and-invoices.md)
 - M22. Ca bán hàng
 - M23. Thu chi · [E3-Q01](E-payments-and-finance/03-income-and-expenses.md)
-- M24. Công nợ và đối soát · [E4-Q01](E-payments-and-finance/04-payables-and-reconciliation.md)
+- M24. Công nợ và đối soát · [E4-Q01](E-payments-and-finance/04-payables-and-reconciliation.md) · [E4-R01–R02](E-payments-and-finance/04-payables-and-reconciliation.md)
 
 ## F. Kho và chuỗi cung ứng
 
 - M25. Nguyên vật liệu · [F1-Q01](F-inventory-and-supply/01-materials.md)
-- M26. Công thức và định lượng
+- M26. Công thức và định lượng · [F2-Q01](F-inventory-and-supply/02-recipes-and-stock-deduction.md)
 - M27. Tồn kho · **V1** · Yêu cầu thủ công, xuất, nhận và đối chiếu chênh lệch · **Enhance** · nhiều nguồn, nhận từng phần, trả hàng và tự động hóa
 - M28. Mua hàng và nhà cung cấp · **V1** · Ghi nhận nhập mua · **Enhance** · quy tắc nguồn mua theo nguyên liệu (BR-81)
 - M29. Sản xuất và bếp trung tâm · **Enhance** · Đơn vị sản xuất và bếp trung tâm (A1-Q08)

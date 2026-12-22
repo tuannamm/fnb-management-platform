@@ -41,7 +41,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 **B.** Product Manager with organization scope manages ingredients and units. Managing suppliers is a predefined option granted by Organization Admin on a specific role assignment, using the BR-516 mechanism. Other users may find and use existing entries when their role needs them. Product Manager limited to a brand or branch cannot edit shared entries. Supplier bank details and purchase prices remain protected fields.
 
-> **V1** · Controlled editing · **Enhance** · requests for new entries and merging duplicates
+> **V1** · Controlled editing, provisional entries and merging (BR-735) · **Enhance** · requests from other roles
 
 ### A4-Q01.5 — Who manages a document between two units?
 

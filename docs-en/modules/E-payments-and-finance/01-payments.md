@@ -20,7 +20,7 @@ This work belongs to build stage 1.
 
 ### E1-Q01.2 — Can one order use several methods?
 
-**B.** Yes, in one confirmation. The parts must add up exactly to the order total, and the order is either fully paid or unpaid.
+**B.** Yes, in one confirmation. The parts must add up exactly to the order total, and the order is either fully paid or unpaid. BR-728 covers a transfer of the wrong amount.
 
 > **V1** · Several methods in one confirmation · **Enhance** · splitting bills by guest and deposits
 

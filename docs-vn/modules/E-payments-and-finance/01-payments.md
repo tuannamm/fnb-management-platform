@@ -20,7 +20,7 @@ Phần việc này thuộc đợt 1.
 
 ### E1-Q01.2 — Một đơn trả bằng nhiều phương thức được không?
 
-**B.** Được, trong cùng một lần xác nhận. Các phần phải cộng đúng bằng tổng đơn, và đơn chỉ có thể đã trả đủ hoặc chưa trả.
+**B.** Được, trong cùng một lần xác nhận. Các phần phải cộng đúng bằng tổng đơn, và đơn chỉ có thể đã trả đủ hoặc chưa trả. BR-728 quy định trường hợp khách chuyển sai số tiền.
 
 > **V1** · Nhiều phương thức trong một lần xác nhận · **Enhance** · tách hóa đơn theo khách và đặt cọc
 

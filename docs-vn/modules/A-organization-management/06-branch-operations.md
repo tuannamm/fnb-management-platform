@@ -190,6 +190,6 @@ Các quyết định này khép những tình huống trong [rà soát A.6](../.
 
 ### A6-R03 — Chi nhánh mới có người duyệt bằng cách nào?
 
-**B.** Khi Organization Admin gán Branch Manager, hệ thống gợi ý tùy chọn duyệt hủy món, chênh lệch ca và hoàn tiền. Organization Admin xác nhận hoặc bỏ từng mục, không cấp gì khi chưa xác nhận. Danh sách thiết lập tại BR-557 báo chi nhánh chưa có người duyệt nhưng không chặn kích hoạt.
+**B.** Khi Organization Admin gán Branch Manager, hệ thống gợi ý bộ "Duyệt tại quán" tại BR-729. Organization Admin xác nhận hoặc bỏ từng mục, không cấp gì khi chưa xác nhận. Danh sách thiết lập tại BR-557 báo chi nhánh chưa có người duyệt nhưng không chặn kích hoạt.
 
 > **V1**
