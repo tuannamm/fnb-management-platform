@@ -94,7 +94,7 @@ Platform Admin dùng tài khoản đặc quyền riêng. Owner là tư cách s�
 
 ### A3-Q02.3 — HR có mặc định được mời nhân viên không?
 
-**B.** HR quản lý hồ sơ và phân công nhân viên. Khởi tạo tài khoản, gửi và gửi lại lời mời cần ủy quyền rõ ràng trong phạm vi được giao. HR không được tự cấp quyền quản trị.
+**B.** HR quản lý hồ sơ và phân công nhân viên. BR-542 quy định ai sửa hồ sơ của người làm ở nhiều đơn vị. Khởi tạo tài khoản, gửi và gửi lại lời mời cần ủy quyền rõ ràng trong phạm vi được giao. HR không được tự cấp quyền quản trị.
 
 > **V1** · HR kèm ủy quyền đúng phạm vi · **Enhance** · HR Manager và Payroll Officer
 
@@ -286,7 +286,7 @@ Hà · Mây Coffee
 
 ### A3-Q05.5 — Ai xử lý món hết hàng tại một quán?
 
-**B.** Branch Manager được tạm dừng và mở bán lại tại quán, không sửa menu chung hoặc vượt trạng thái ngừng kinh doanh ở cấp cao hơn. Product Manager quản lý menu trong phạm vi.
+**B.** Branch Manager được tạm dừng và mở bán lại tại quán, không sửa menu chung hoặc vượt trạng thái ngừng kinh doanh ở cấp cao hơn. BR-549 quy định chi nhánh nào được bán món. Product Manager quản lý menu trong phạm vi.
 
 > **V1**
 

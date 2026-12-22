@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -95,6 +95,8 @@ A café can combine counter service, table service, online orders and sales of f
 - [A4-Q01](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-521–BR-526) · **V1** · Organization-owned data, fixed management levels, shared ingredient and supplier catalogs, two-sided documents and one verified owner contact. **Enhance** · Brand-specific catalogs, entry requests and multiple owners.
 - [A4-Q02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-527–BR-533) · **V1** · Access by role assignment only, a basic branch directory, warehouse availability, per-order customer contacts and safe shared catalog changes. **Enhance** · Sharing settings, stock lookup, anonymous comparisons and shared customer profiles.
 - [A4-Q03](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-534–BR-540) · **V1** · Minimal platform visibility, time-limited support access, two-person emergency access, confirmed full CSV export and limits on platform data use. **Enhance** · Ticket-linked access, scheduled and API exports.
+- [A4-R01–R02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-541–BR-542) · **V1** · One-time owner confirmation and one primary unit per employee.
+- [A5-Q01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-543–BR-549) · **V1** · Shared values at organization and brand level, own values where allowed, branch prices and items on sale by branch. **Enhance** · Device and group levels, organization locks, templates and time or channel price lists.
 
 ### M05. Audit and oversight
 

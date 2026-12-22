@@ -2,14 +2,15 @@
 
 [Thứ tự đọc](README.md) · [Quyết định](modules/A-organization-management/04-data-ownership-and-sharing.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md)
 
-Đã ghi nhận đủ ba chủ đề. Cả 20 quyết định đều có phần cần thực hiện cho V1. Hai tình huống A4-R01 và A4-R02 cần quyết định. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ ba chủ đề. Bản rà soát phát hiện hai khoảng trống A4-R01 và A4-R02. Cả hai đã chốt theo phương án B tại BR-541–BR-542. Cả 22 quyết định đều có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Chủ đề | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
 | A4-Q01 · Sở hữu dữ liệu và cấp quản lý | BR-521–BR-526 | 3 | 0 | 3 | 0 | 6 |
 | A4-Q02 · Chia sẻ giữa thương hiệu và chi nhánh | BR-527–BR-533 | 3 | 0 | 4 | 0 | 7 |
 | A4-Q03 · Nền tảng truy cập và xuất dữ liệu | BR-534–BR-540 | 5 | 0 | 2 | 0 | 7 |
-| Tổng | BR-521–BR-540 | 11 | 0 | 9 | 0 | 20 |
+| A4-R01–R02 · Quyết định từ rà soát | BR-541–BR-542 | 2 | 0 | 0 | 0 | 2 |
+| Tổng | BR-521–BR-542 | 13 | 0 | 9 | 0 | 22 |
 
 ## Đối chiếu nghiệp vụ
 
@@ -22,9 +23,9 @@
 | BR-473, BR-506, BR-538 | Nhất quán. Bản xuất toàn bộ có thể vượt quyền của người yêu cầu nên cần bên khác xác nhận. Bản xuất đối soát giữ quy tắc riêng. |
 | BR-517, BR-536 | Khác nhau có chủ đích. Doanh nghiệp một người được tự xác nhận việc của mình. Nền tảng không được tự duyệt truy cập dữ liệu của người khác. |
 
-## Cần quyết định
+## Quyết định đã chốt từ rà soát
 
-Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầu đã chốt.
+Mỗi tình huống giữ lại các phương án đã cân nhắc. Quy tắc chính xác nằm trong BRD.
 
 ### A4-R01 · Đầu mối chủ sở hữu xác nhận thế nào khi không có tài khoản? (BR-464, BR-526, BR-538)
 
@@ -34,7 +35,7 @@ Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầ
 - **B.** Gửi xác nhận dùng một lần đến điện thoại hoặc email đã xác minh. Đầu mối được đồng ý hoặc từ chối, không thấy dữ liệu kinh doanh, yêu cầu hết hạn sau 72 giờ. Trong 24 giờ chờ theo BR-538, mọi quản trị viên nhận được thông báo cũng dừng được bản xuất.
 - **C.** Nhân viên nền tảng gọi điện cho đầu mối.
 
-Khuyến nghị: **B**.
+Đã chốt: **B** (BR-541).
 
 ### A4-R02 · Ai sửa hồ sơ của nhân viên làm ở nhiều đơn vị? (BR-475, BR-522, BR-531)
 
@@ -44,7 +45,7 @@ Hà làm tại CN01 và CN03, mỗi nơi có một HR riêng. Hồ sơ nhân vi�
 - **B.** Mỗi nhân viên có một đơn vị chính. HR phụ trách đơn vị đó sửa thông tin chung. HR khác chỉ sửa phân công tại đơn vị mình.
 - **C.** Chỉ HR có phạm vi toàn doanh nghiệp được sửa.
 
-Khuyến nghị: **B**. HR có phạm vi toàn doanh nghiệp vẫn sửa được mọi hồ sơ.
+Đã chốt: **B** (BR-542). HR có phạm vi toàn doanh nghiệp vẫn sửa được mọi hồ sơ.
 
 ## Chuyển sang chủ đề sau
 

@@ -127,7 +127,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 ### A4-Q03.5 — Who may export all organization data?
 
-**B.** Organization Admin requests the export with separate verification and the verified owner contact in BR-526 confirms it. When both are the same person, that person verifies separately, all administrators are notified and the download opens after 24 hours. Encrypt the file and expire the download link. Exclude L4 data by default.
+**B.** Organization Admin requests the export with separate verification and the verified owner contact in BR-526 confirms it as described in BR-541. When both are the same person, that person verifies separately, all administrators are notified and the download opens after 24 hours. Encrypt the file and expire the download link. Exclude L4 data by default.
 
 > **V1**
 
@@ -143,6 +143,18 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 > **V1**
 
-## A.4 review
+## A.4 review decisions · **V1**
 
-All three topics are recorded. See the [A.4 review](../../A4-review.md) for two open cases, A4-R01–A4-R02.
+These decisions close the cases found in the [A.4 review](../../A4-review.md).
+
+### A4-R01 — How does the owner contact confirm without an account?
+
+**B.** Send a one-time confirmation to the contact's verified phone or email. The contact may confirm or refuse and sees no business data. The request expires after 72 hours. During the 24-hour wait in BR-538, any notified administrator can also stop the export. Record every answer.
+
+> **V1**
+
+### A4-R02 — Who edits the record of an employee working in several units?
+
+**B.** Each employee has exactly one primary unit. HR covering that unit edits the shared details. Other HR users edit only the assignment in their own unit. HR with organization scope may edit every record. The first assignment sets the primary unit. If the primary assignment ends while others remain, the oldest active assignment becomes primary until HR with organization scope changes it.
+
+> **V1**

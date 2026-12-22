@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2852,7 +2852,7 @@ Separate Brand Admin and Branch Manager. Brand Admin manages assigned brands and
 Proposed acceptance scenario — A manager assigned to CN01 and CN02 cannot manage CN05.
 
 ### BR-475 · A3-Q02.3
-HR manages employee records and assignments. Account provisioning, invitations and resends require explicit delegation within scope. HR cannot grant itself administrative privileges.
+HR manages employee records and assignments. BR-542 decides who edits an employee working in several units. Account provisioning, invitations and resends require explicit delegation within scope. HR cannot grant itself administrative privileges.
 
 > **V1** · HR with scoped delegation · **Enhance** · HR Manager and Payroll Officer
 
@@ -3021,7 +3021,7 @@ Show full work contacts and mask private contacts. No default full citizen ID, b
 > **V1** · Masked private contacts · **Enhance** · purpose-specific full access
 
 ### BR-502 · A3-Q05.5
-Branch Manager may pause and resume local availability without changing the shared menu or overriding a higher-level discontinuation. Product Manager manages the menu within scope.
+Branch Manager may pause and resume local availability without changing the shared menu or overriding a higher-level discontinuation. BR-549 decides which branches sell an item. Product Manager manages the menu within scope.
 
 > **V1**
 
@@ -3286,7 +3286,7 @@ No. Support gives guidance and an authorized user of the organization makes the 
 Proposed acceptance scenario — S01 finds a wrong amount on an expense while viewing it. S01 cannot edit it and guides the CN01 Accountant instead.
 
 ### BR-538 · A4-Q03.5
-Organization Admin requests the export with separate verification and the verified owner contact in BR-526 confirms it. When both are the same person, that person verifies separately, all administrators are notified and the download opens after 24 hours. Encrypt the file and expire the download link. Exclude L4 data by default.
+Organization Admin requests the export with separate verification and the verified owner contact in BR-526 confirms it as described in BR-541. When both are the same person, that person verifies separately, all administrators are notified and the download opens after 24 hours. Encrypt the file and expire the download link. Exclude L4 data by default.
 
 > **V1**
 
@@ -3306,6 +3306,79 @@ Use organization data only to operate the service and to produce anonymous total
 
 Proposed acceptance scenario — A ward has one café on the platform. No average café revenue is shown for that ward.
 
+### BR-541 · A4-R01
+Send a one-time confirmation to the contact's verified phone or email. The contact may confirm or refuse and sees no business data. The request expires after 72 hours. During the 24-hour wait in BR-538, any notified administrator can also stop the export. Record every answer.
+
+> **V1**
+
+Proposed acceptance scenario — Nam has no account and refuses the request by phone link. The export is cancelled and Lan is notified.
+
+### BR-542 · A4-R02
+Each employee has exactly one primary unit. HR covering that unit edits the shared details. Other HR users edit only the assignment in their own unit. HR with organization scope may edit every record. The first assignment sets the primary unit. If the primary assignment ends while others remain, the oldest active assignment becomes primary until HR with organization scope changes it.
+
+> **V1**
+
+Proposed acceptance scenario — Hà's primary unit is CN01. HR at CN03 can change Hà's CN03 assignment but not Hà's phone.
+
+### BR-543 · A5-Q01.1
+Support organization, brand and branch. A setting uses only the levels listed for it in BR-544. A business with one branch enters a shared value once.
+
+> **V1** · Three levels · **Enhance** · devices and branch groups
+
+Proposed acceptance scenario — A single café enters each price once at brand level and its branch uses it.
+
+### BR-544 · A5-Q01.2
+The platform fixes the list below. A setting that does not allow an own value cannot be replaced at a lower level, including through the API. Each module adds its settings to this list.
+
+| Setting | Shared value | Own value allowed |
+|---|---|---|
+| Currency, time zone | Organization | No |
+| Default legal entity | Organization | No in V1 (BR-11) |
+| Name, logo | Brand | No in V1 (BR-23) |
+| Item price | Brand | Branch |
+| Items on sale | Brand | Branch |
+| Opening hours, business-day cutoff, service modes | None | Set per branch (BR-31, BR-36–BR-37) |
+| MFA, session limits | Platform | No (BR-458, BR-508) |
+
+> **V1** · Fixed list · **Enhance** · locks chosen by the organization
+
+Proposed acceptance scenario — CN07 can have its own milk coffee price but cannot set another currency.
+
+### BR-545 · A5-Q01.3
+Keep own values. Places that follow the shared value change with it. Before saving, list which places will change and which keep an own value.
+
+> **V1**
+
+Proposed acceptance scenario — The brand price rises from 30,000 to 35,000 VND. Nine branches change and CN07 keeps 45,000.
+
+### BR-546 · A5-Q01.4
+Provide a "use shared value" action that removes the own value and follows later changes. An own value equal to the shared value is still an own value. Always show where the current value comes from.
+
+> **V1**
+
+Proposed acceptance scenario — CN07 chooses the shared price of 35,000. When the brand price later becomes 38,000, CN07 follows.
+
+### BR-547 · A5-Q01.5
+A new branch follows the shared values from the start and enters only settings that belong to the branch. Do not copy shared values into the branch.
+
+> **V1** · Follow shared values · **Enhance** · branch templates
+
+Proposed acceptance scenario — CN11 is created and shows brand prices at once. Its opening hours are empty and must be entered.
+
+### BR-548 · A5-Q01.6
+Set a brand price and allow an own branch price where needed. Creating, changing or removing either price requires the price approval option in BR-516 with a scope that covers the affected places. M10 defines detailed pricing.
+
+> **V1** · Brand and branch prices · **Enhance** · price lists by time, channel or holiday
+
+Proposed acceptance scenario — A user with price approval only for CN07 can approve its own price but not the brand price.
+
+### BR-549 · A5-Q01.7
+Use one menu per brand. Product Manager chooses which branches sell each item within their scope. Branch Manager may only pause and resume an item its branch sells (BR-502). Show "not sold here" separately from "paused".
+
+> **V1**
+
+Proposed acceptance scenario — CN02 has no oven, so Product Manager removes croissants there. The CN02 manager cannot switch them back on.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3316,6 +3389,6 @@ Proposed acceptance scenario — A ward has one café on the platform. No averag
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
-- [A.4 review](A4-review.md) · A4-R01 owner contact confirmation and A4-R02 editing of shared employee records remain open.
-- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q01 is open: inheritance levels, overrides, price and items on sale by branch.
+- [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
+- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q02 is open: who changes settings, effective time, open orders, approval, concurrent edits, history and locked settings.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

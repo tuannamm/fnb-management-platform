@@ -2,14 +2,15 @@
 
 [Reading map](README.md) · [Decisions](modules/A-organization-management/04-data-ownership-and-sharing.md) · [BRD](BRD.md) · [Release scope](release-scope.md)
 
-All three topics are recorded. All 20 decisions include V1 work. Two cases, A4-R01 and A4-R02, need a decision. This is a specification review. No software tests have run.
+All three topics are recorded. The review found two gaps, A4-R01 and A4-R02. Both are confirmed as option B in BR-541–BR-542. All 22 decisions include V1 work. This is a specification review. No software tests have run.
 
 | Topic | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
 | A4-Q01 · Data ownership and management level | BR-521–BR-526 | 3 | 0 | 3 | 0 | 6 |
 | A4-Q02 · Sharing between brands and branches | BR-527–BR-533 | 3 | 0 | 4 | 0 | 7 |
 | A4-Q03 · Platform access and data export | BR-534–BR-540 | 5 | 0 | 2 | 0 | 7 |
-| Total | BR-521–BR-540 | 11 | 0 | 9 | 0 | 20 |
+| A4-R01–R02 · Review decisions | BR-541–BR-542 | 2 | 0 | 0 | 0 | 2 |
+| Total | BR-521–BR-542 | 13 | 0 | 9 | 0 | 22 |
 
 ## Consistency checks
 
@@ -22,9 +23,9 @@ All three topics are recorded. All 20 decisions include V1 work. Two cases, A4-R
 | BR-473, BR-506, BR-538 | Consistent. A full export can exceed the requester's own rights, so another party confirms it. Reconciliation exports keep their own rules. |
 | BR-517, BR-536 | Different by design. A one-person organization may self-confirm its own work. The platform may not self-approve access to someone else's data. |
 
-## Decisions needed
+## Confirmed review decisions
 
-Recommendations below are proposals. They do not change confirmed requirements.
+Each case keeps the options that were considered. The exact rules are in the BRD.
 
 ### A4-R01 · How does the owner contact confirm without an account? (BR-464, BR-526, BR-538)
 
@@ -34,7 +35,7 @@ The contact has no access and may have no account, yet must confirm a full expor
 - **B.** Send a one-time confirmation to the verified phone or email. The contact can confirm or refuse, sees no business data, and the request expires after 72 hours. In the 24-hour wait under BR-538, any notified administrator can also stop the export.
 - **C.** Platform staff call the contact.
 
-Recommendation: **B**.
+Confirmed: **B** (BR-541).
 
 ### A4-R02 · Who edits the record of an employee working in several units? (BR-475, BR-522, BR-531)
 
@@ -44,7 +45,7 @@ Hà works at CN01 and CN03, each with its own HR user. The employee record is sh
 - **B.** Each employee has one primary unit. HR covering that unit edits the shared details. Other HR users edit only the assignment in their own unit.
 - **C.** Only HR with organization scope may edit.
 
-Recommendation: **B**. HR with organization scope may still edit every record.
+Confirmed: **B** (BR-542). HR with organization scope may still edit every record.
 
 ## Carry forward to later topics
 

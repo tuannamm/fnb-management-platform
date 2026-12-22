@@ -127,7 +127,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 ### A4-Q03.5 — Ai được xuất toàn bộ dữ liệu doanh nghiệp?
 
-**B.** Organization Admin yêu cầu với xác minh riêng, đầu mối chủ sở hữu đã xác minh tại BR-526 xác nhận. Khi hai vai là cùng một người, người đó xác minh riêng, hệ thống báo cho mọi quản trị viên và mở tải sau 24 giờ. Mã hóa file và đặt hạn cho liên kết tải. Mặc định loại dữ liệu L4.
+**B.** Organization Admin yêu cầu với xác minh riêng, đầu mối chủ sở hữu đã xác minh tại BR-526 xác nhận theo BR-541. Khi hai vai là cùng một người, người đó xác minh riêng, hệ thống báo cho mọi quản trị viên và mở tải sau 24 giờ. Mã hóa file và đặt hạn cho liên kết tải. Mặc định loại dữ liệu L4.
 
 > **V1**
 
@@ -143,6 +143,18 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 > **V1**
 
-## Rà soát A.4
+## Quyết định từ rà soát A.4 · **V1**
 
-Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.4](../../A4-review.md) với hai tình huống còn mở, A4-R01–A4-R02.
+Các quyết định này khép những tình huống trong [rà soát A.4](../../A4-review.md).
+
+### A4-R01 — Đầu mối chủ sở hữu xác nhận thế nào khi không có tài khoản?
+
+**B.** Gửi xác nhận dùng một lần đến điện thoại hoặc email đã xác minh của đầu mối. Đầu mối được đồng ý hoặc từ chối và không thấy dữ liệu kinh doanh. Yêu cầu hết hạn sau 72 giờ. Trong 24 giờ chờ tại BR-538, mọi quản trị viên nhận được thông báo cũng dừng được bản xuất. Ghi lại mọi phản hồi.
+
+> **V1**
+
+### A4-R02 — Ai sửa hồ sơ của nhân viên làm ở nhiều đơn vị?
+
+**B.** Mỗi nhân viên có đúng một đơn vị chính. HR phụ trách đơn vị đó sửa thông tin chung. HR khác chỉ sửa phân công tại đơn vị mình. HR có phạm vi toàn doanh nghiệp sửa được mọi hồ sơ. Phân công đầu tiên là đơn vị chính. Nếu phân công chính kết thúc mà vẫn còn phân công khác, phân công còn hiệu lực lâu nhất trở thành đơn vị chính cho đến khi HR phạm vi toàn doanh nghiệp thay đổi.
+
+> **V1**

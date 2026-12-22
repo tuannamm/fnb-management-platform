@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại A5-Q01 — Kế thừa và giá trị riêng.** [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A5-Q02 — Thay đổi cấu hình.** [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -71,10 +71,10 @@ mindmap
   - A4-Q01 Sở hữu dữ liệu và cấp quản lý · đã chốt (BR-521–BR-526) · **V1 + Enhance**
   - A4-Q02 Chia sẻ giữa thương hiệu và chi nhánh · đã chốt (BR-527–BR-533) · **V1 + Enhance**
   - A4-Q03 Nền tảng truy cập và xuất dữ liệu · đã chốt (BR-534–BR-540) · **V1 + Enhance**
-  - [Rà soát A.4](A4-review.md) · Còn mở A4-R01–A4-R02
+  - [Rà soát A.4](A4-review.md) · đã chốt A4-R01–A4-R02 (BR-541–BR-542) · **V1**
 - [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) Cấu hình và kế thừa
-  - A5-Q01 Kế thừa và giá trị riêng · đang thảo luận
-  - A5-Q02 Thay đổi cấu hình · dự kiến
+  - A5-Q01 Kế thừa và giá trị riêng · đã chốt (BR-543–BR-549) · **V1 + Enhance**
+  - A5-Q02 Thay đổi cấu hình · đang thảo luận
   - A5-Q03 Cấu hình V1 và danh sách thiết lập ban đầu · dự kiến
 - A.6 Mô hình vận hành chi nhánh
 - A.7 Quản lý vòng đời

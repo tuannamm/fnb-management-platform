@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2852,7 +2852,7 @@ Tách Brand Admin và Branch Manager. Brand Admin quản lý thương hiệu đ�
 Nghiệm thu đề xuất — Quản lý được giao CN01 và CN02 không được quản lý CN05.
 
 ### BR-475 · A3-Q02.3
-HR quản lý hồ sơ và phân công nhân viên. Khởi tạo tài khoản, gửi và gửi lại lời mời cần ủy quyền rõ ràng trong phạm vi được giao. HR không được tự cấp quyền quản trị.
+HR quản lý hồ sơ và phân công nhân viên. BR-542 quy định ai sửa hồ sơ của người làm ở nhiều đơn vị. Khởi tạo tài khoản, gửi và gửi lại lời mời cần ủy quyền rõ ràng trong phạm vi được giao. HR không được tự cấp quyền quản trị.
 
 > **V1** · HR kèm ủy quyền đúng phạm vi · **Enhance** · HR Manager và Payroll Officer
 
@@ -3021,7 +3021,7 @@ Hiển thị đầy đủ liên hệ công việc, che liên hệ cá nhân. Kh�
 > **V1** · Che liên hệ cá nhân · **Enhance** · xem đầy đủ theo mục đích
 
 ### BR-502 · A3-Q05.5
-Branch Manager được tạm dừng và mở bán lại tại quán, không sửa menu chung hoặc vượt trạng thái ngừng kinh doanh ở cấp cao hơn. Product Manager quản lý menu trong phạm vi.
+Branch Manager được tạm dừng và mở bán lại tại quán, không sửa menu chung hoặc vượt trạng thái ngừng kinh doanh ở cấp cao hơn. BR-549 quy định chi nhánh nào được bán món. Product Manager quản lý menu trong phạm vi.
 
 > **V1**
 
@@ -3286,7 +3286,7 @@ Không. Bộ phận hỗ trợ hướng dẫn, người có quyền của doanh 
 Nghiệm thu đề xuất — S01 phát hiện số tiền sai khi xem phiếu chi. S01 không sửa được và hướng dẫn Accountant CN01 xử lý.
 
 ### BR-538 · A4-Q03.5
-Organization Admin yêu cầu với xác minh riêng, đầu mối chủ sở hữu đã xác minh tại BR-526 xác nhận. Khi hai vai là cùng một người, người đó xác minh riêng, hệ thống báo cho mọi quản trị viên và mở tải sau 24 giờ. Mã hóa file và đặt hạn cho liên kết tải. Mặc định loại dữ liệu L4.
+Organization Admin yêu cầu với xác minh riêng, đầu mối chủ sở hữu đã xác minh tại BR-526 xác nhận theo BR-541. Khi hai vai là cùng một người, người đó xác minh riêng, hệ thống báo cho mọi quản trị viên và mở tải sau 24 giờ. Mã hóa file và đặt hạn cho liên kết tải. Mặc định loại dữ liệu L4.
 
 > **V1**
 
@@ -3306,6 +3306,79 @@ Chỉ dùng dữ liệu doanh nghiệp để vận hành dịch vụ và lập s
 
 Nghiệm thu đề xuất — Một phường chỉ có một quán cà phê dùng nền tảng. Hệ thống không hiện doanh thu trung bình quán cà phê của phường đó.
 
+### BR-541 · A4-R01
+Gửi xác nhận dùng một lần đến điện thoại hoặc email đã xác minh của đầu mối. Đầu mối được đồng ý hoặc từ chối và không thấy dữ liệu kinh doanh. Yêu cầu hết hạn sau 72 giờ. Trong 24 giờ chờ tại BR-538, mọi quản trị viên nhận được thông báo cũng dừng được bản xuất. Ghi lại mọi phản hồi.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam không có tài khoản và từ chối qua liên kết gửi đến điện thoại. Bản xuất bị hủy và Lan được báo.
+
+### BR-542 · A4-R02
+Mỗi nhân viên có đúng một đơn vị chính. HR phụ trách đơn vị đó sửa thông tin chung. HR khác chỉ sửa phân công tại đơn vị mình. HR có phạm vi toàn doanh nghiệp sửa được mọi hồ sơ. Phân công đầu tiên là đơn vị chính. Nếu phân công chính kết thúc mà vẫn còn phân công khác, phân công còn hiệu lực lâu nhất trở thành đơn vị chính cho đến khi HR phạm vi toàn doanh nghiệp thay đổi.
+
+> **V1**
+
+Nghiệm thu đề xuất — Đơn vị chính của Hà là CN01. HR tại CN03 sửa được phân công CN03 nhưng không sửa được điện thoại của Hà.
+
+### BR-543 · A5-Q01.1
+Hỗ trợ doanh nghiệp, thương hiệu và chi nhánh. Mỗi cấu hình chỉ dùng những cấp được liệt kê tại BR-544. Quán chỉ có một chi nhánh chỉ cần nhập giá trị chung một lần.
+
+> **V1** · Ba cấp · **Enhance** · thiết bị và nhóm chi nhánh
+
+Nghiệm thu đề xuất — Quán một chi nhánh nhập mỗi giá một lần ở cấp thương hiệu và chi nhánh dùng theo.
+
+### BR-544 · A5-Q01.2
+Nền tảng cố định danh sách dưới đây. Cấu hình không cho phép giá trị riêng thì không thay được ở cấp dưới, kể cả qua API. Từng module bổ sung cấu hình của mình vào danh sách này.
+
+| Cấu hình | Giá trị chung | Được có giá trị riêng |
+|---|---|---|
+| Tiền tệ, múi giờ | Doanh nghiệp | Không |
+| Chủ thể pháp lý mặc định | Doanh nghiệp | Không trong V1 (BR-11) |
+| Tên, logo | Thương hiệu | Không trong V1 (BR-23) |
+| Giá bán | Thương hiệu | Chi nhánh |
+| Món được bán | Thương hiệu | Chi nhánh |
+| Giờ hoạt động, giờ chốt ngày, hình thức phục vụ | Không có | Đặt tại từng chi nhánh (BR-31, BR-36–BR-37) |
+| MFA, hạn phiên | Nền tảng | Không (BR-458, BR-508) |
+
+> **V1** · Danh sách cố định · **Enhance** · khóa do doanh nghiệp chọn
+
+Nghiệm thu đề xuất — CN07 đặt được giá cà phê sữa riêng nhưng không đặt được loại tiền khác.
+
+### BR-545 · A5-Q01.3
+Giữ giá trị riêng. Nơi dùng theo giá trị chung sẽ đổi theo. Trước khi lưu, liệt kê nơi sẽ đổi và nơi giữ giá trị riêng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Giá thương hiệu tăng từ 30.000đ lên 35.000đ. Chín chi nhánh đổi theo và CN07 giữ 45.000đ.
+
+### BR-546 · A5-Q01.4
+Có thao tác "dùng giá trị chung" để xóa giá trị riêng và theo các thay đổi sau này. Giá trị riêng bằng giá trị chung vẫn là giá trị riêng. Luôn hiển thị giá trị hiện tại lấy từ đâu.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN07 chọn dùng giá chung 35.000đ. Khi giá thương hiệu tăng lên 38.000đ, CN07 đổi theo.
+
+### BR-547 · A5-Q01.5
+Chi nhánh mới dùng theo giá trị chung ngay từ đầu và chỉ nhập cấu hình riêng của quán. Không sao chép giá trị chung vào chi nhánh.
+
+> **V1** · Dùng theo giá trị chung · **Enhance** · mẫu chi nhánh
+
+Nghiệm thu đề xuất — Tạo CN11 thì thấy ngay giá của thương hiệu. Giờ hoạt động còn trống và phải nhập.
+
+### BR-548 · A5-Q01.6
+Đặt giá thương hiệu và cho phép giá riêng tại chi nhánh khi cần. Tạo, đổi hoặc bỏ một trong hai loại giá đều cần tùy chọn duyệt giá tại BR-516 với phạm vi bao gồm nơi bị ảnh hưởng. M10 quy định chi tiết về giá.
+
+> **V1** · Giá thương hiệu và chi nhánh · **Enhance** · bảng giá theo giờ, kênh hoặc ngày lễ
+
+Nghiệm thu đề xuất — Người chỉ có quyền duyệt giá tại CN07 duyệt được giá riêng của quán nhưng không duyệt được giá thương hiệu.
+
+### BR-549 · A5-Q01.7
+Mỗi thương hiệu dùng một menu. Product Manager chọn chi nhánh được bán từng món trong phạm vi của mình. Branch Manager chỉ tạm dừng và mở bán lại món mà quán có bán (BR-502). Phân biệt "không bán tại quán" với "tạm dừng".
+
+> **V1**
+
+Nghiệm thu đề xuất — CN02 không có lò nướng nên Product Manager bỏ bánh sừng bò tại đó. Quản lý CN02 không tự bật lại được.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3316,6 +3389,6 @@ Nghiệm thu đề xuất — Một phường chỉ có một quán cà phê dù
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
-- [Rà soát A.4](A4-review.md) · Còn mở A4-R01 cách đầu mối chủ sở hữu xác nhận và A4-R02 quyền sửa hồ sơ nhân viên dùng chung.
-- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q01 đang mở: cấp kế thừa, giá trị riêng, giá và món bán theo chi nhánh.
+- [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
+- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q02 đang mở: người đổi cấu hình, thời điểm áp dụng, đơn đang mở, phê duyệt, sửa đồng thời, lịch sử và cấu hình bị khóa.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

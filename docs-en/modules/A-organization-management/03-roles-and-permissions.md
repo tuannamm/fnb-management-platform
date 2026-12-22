@@ -94,7 +94,7 @@ Platform Admin uses a separate privileged account. Owner describes ownership. Ne
 
 ### A3-Q02.3 — Can HR invite employees by default?
 
-**B.** HR manages employee records and assignments. Account provisioning, invitations and resends require explicit delegation within scope. HR cannot grant itself administrative privileges.
+**B.** HR manages employee records and assignments. BR-542 decides who edits an employee working in several units. Account provisioning, invitations and resends require explicit delegation within scope. HR cannot grant itself administrative privileges.
 
 > **V1** · HR with scoped delegation · **Enhance** · HR Manager and Payroll Officer
 
@@ -286,7 +286,7 @@ Active → Revoked or Ended → New assignment required
 
 ### A3-Q05.5 — Who handles an unavailable item at one branch?
 
-**B.** Branch Manager may pause and resume local availability without changing the shared menu or overriding a higher-level discontinuation. Product Manager manages the menu within scope.
+**B.** Branch Manager may pause and resume local availability without changing the shared menu or overriding a higher-level discontinuation. BR-549 decides which branches sell an item. Product Manager manages the menu within scope.
 
 > **V1**
 

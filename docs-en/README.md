@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at A5-Q01 — Inheritance and overrides.** [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at A5-Q02 — Changing settings.** [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -71,10 +71,10 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - A4-Q01 Data ownership and management level · confirmed (BR-521–BR-526) · **V1 + Enhance**
   - A4-Q02 Sharing between brands and branches · confirmed (BR-527–BR-533) · **V1 + Enhance**
   - A4-Q03 Platform access and data export · confirmed (BR-534–BR-540) · **V1 + Enhance**
-  - [A.4 review](A4-review.md) · A4-R01–A4-R02 open
+  - [A.4 review](A4-review.md) · A4-R01–A4-R02 confirmed (BR-541–BR-542) · **V1**
 - [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) Configuration and inheritance
-  - A5-Q01 Inheritance and overrides · open
-  - A5-Q02 Changing settings · planned
+  - A5-Q01 Inheritance and overrides · confirmed (BR-543–BR-549) · **V1 + Enhance**
+  - A5-Q02 Changing settings · open
   - A5-Q03 V1 settings and setup checklist · planned
 - A.6 Branch operations
 - A.7 Lifecycle management
