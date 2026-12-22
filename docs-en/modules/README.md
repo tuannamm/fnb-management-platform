@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -24,7 +24,7 @@
 
 - M11. Removed (POS)
 - M12. Areas and tables
-- M13. Orders
+- M13. Orders · [C1-Q01](C-sales-and-service/01-orders.md)
 - M14. Reservations and waitlists
 - M15. Floor service
 - M16. Specialized sales

@@ -6,19 +6,54 @@ B.5 thuộc M10. B.5 không mở lại giá thương hiệu và chi nhánh (BR-5
 
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
-| B5-Q01 | Giá bán có ý nghĩa gì và phòng tránh nhầm lẫn thế nào? | Đang thảo luận |
+| B5-Q01 | Giá bán có ý nghĩa gì và phòng tránh nhầm lẫn thế nào? | Đã chốt · BR-663–BR-668 |
 
-## B5-Q01 — Quy tắc giá bán · Đang thảo luận
+## B5-Q01 — Quy tắc giá bán · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đề xuất xếp việc đổi giá hàng loạt tại B5-Q01.4 vào đợt 2, phần còn lại vào đợt 1.
+Phần việc này thuộc đợt 1, trừ đổi giá hàng loạt tại BR-666 thuộc đợt 2.
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| B5-Q01.1 | Giá hiển thị đã gồm thuế chưa? | Chưa, cộng thuế khi tính tiền | Rồi, đó là số khách trả, M21 tách phần thuế | Mỗi doanh nghiệp tự chọn |
-| B5-Q01.2 | Số tiền nào hợp lệ? | Bất kỳ số nào | Số nguyên đồng lớn hơn 0, cảnh báo khi không tròn 500đ | Chỉ nhận số tròn nghìn |
-| B5-Q01.3 | Phát hiện thay đổi bất thường thế nào? | Không phát hiện | Cảnh báo rõ cho người đề xuất và người duyệt khi giá đổi quá 50% | Chặn các thay đổi đó |
-| B5-Q01.4 | Đổi giá nhiều món cùng lúc thế nào? | Từng món một | Chọn các món, tăng hoặc giảm theo số tiền hay phần trăm, xem trước và duyệt một lần | Nhập từ bảng tính |
-| B5-Q01.5 | Giá tại chỗ và mang đi có khác nhau không? | Chưa có trong V1, dùng chung một giá | Mỗi hình thức phục vụ một giá | Nhân viên cộng phí bao bì |
-| B5-Q01.6 | V1 có hỗ trợ món thời giá không? | Không, đổi giá chi nhánh theo BR-548 khi cần | Thu ngân nhập giá cho từng đơn | Bảng giá theo ngày |
+### B5-Q01.1 — Giá hiển thị đã gồm thuế chưa?
 
-**Enhance** · Giá theo hình thức phục vụ, giờ, kênh hoặc ngày lễ, món thời giá, nhập từ bảng tính và lên lịch đổi giá.
+**B.** Rồi. Giá trên menu là số tiền khách trả. M21 tách phần thuế cho hóa đơn và báo cáo, và phải kiểm tra thuế suất, đối tượng chịu thuế, cách ghi hóa đơn theo quy định hiện hành trước khi phát hành.
+
+> **V1**
+
+### B5-Q01.2 — Số tiền nào hợp lệ?
+
+**B.** Giá món, size và combo là số nguyên đồng lớn hơn 0. Phụ thu tùy chọn và số tiền cộng thêm trong combo được phép bằng 0đ. Cảnh báo khi số tiền không tròn 500đ và vẫn cho lưu. Không dùng giá 0đ để tặng món. M13 quy định cách tặng món.
+
+> **V1**
+
+### B5-Q01.3 — Phát hiện thay đổi bất thường thế nào?
+
+**B.** Khi giá mới chênh quá 50% so với giá hiện tại, cảnh báo cho cả người đề xuất và người duyệt kèm giá cũ, giá mới và phần trăm. Người duyệt phải xác nhận riêng cảnh báo đó. Quy tắc áp dụng cho món, size, phụ thu, combo và giá riêng tại chi nhánh.
+
+> **V1**
+
+### B5-Q01.4 — Đổi giá nhiều món cùng lúc thế nào?
+
+**B.** Product Manager chọn các món, tăng hoặc giảm theo số tiền hay phần trăm và chọn cách làm tròn. Màn hình xem trước hiện từng kết quả như bảng dưới, kèm giá riêng của chi nhánh và combo không tự đổi. Gửi duyệt một lần, người duyệt được bỏ từng món khỏi danh sách. Phần việc này thuộc đợt 2.
+
+| Món | Giá cũ | Tăng 10% | Làm tròn 1.000đ |
+|---|---:|---:|---:|
+| Cà phê sữa | 30.000đ | 33.000đ | 33.000đ |
+| Bạc xỉu | 32.000đ | 35.200đ | 35.000đ |
+| Trà đào | 38.000đ | 41.800đ | 42.000đ |
+
+> **V1** · Đổi hàng loạt có xem trước · **Enhance** · nhập từ bảng tính và lên lịch đổi giá
+
+### B5-Q01.5 — Giá tại chỗ và mang đi có khác nhau không?
+
+**A.** V1 dùng chung một giá cho cả hai hình thức phục vụ. Quán thu phí bao bì có thể tạo một tùy chọn có phụ thu theo BR-647.
+
+> **V1** · Một giá · **Enhance** · giá theo hình thức phục vụ
+
+### B5-Q01.6 — V1 có hỗ trợ món thời giá không?
+
+**A.** Không. Khi giá nhập thay đổi, chi nhánh dùng giá riêng theo BR-548 và chờ duyệt. Không ai được nhập giá khi đang ghi đơn.
+
+> **V1** · Chỉ dùng giá đã duyệt · **Enhance** · thời giá đi cùng bán theo cân
+
+## Rà soát nhóm B
+
+Đã ghi nhận đủ năm phần. Xem [rà soát nhóm B](../../B-review.md) với hai tình huống còn mở, B5-R01–B5-R02.

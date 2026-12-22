@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -237,6 +237,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Thực đơn** là mọi thứ một thương hiệu bán, sắp theo danh mục. **Màn hình ghi đơn** dành cho nhân viên ghi món. **Trang menu cho khách** để khách đọc thực đơn, không nhận đơn. Khác với **khách tự đặt món** thuộc Enhance (BR-564). **Giờ bán món** giới hạn thời gian gọi được một món, khác với **giờ hoạt động** của chi nhánh. Phần này thuộc Enhance (BR-659).
 
-## B5-Q01 — Giá bán (đang mở)
+## B5-Q01 — Giá bán
 
-**Giá hiển thị** là giá khách thấy trên menu. **Giá đã ghi** được lưu trên đơn (BR-552). **Thời giá** thay đổi thường xuyên theo nguồn hàng, ví dụ hải sản. **Đổi giá hàng loạt** đề xuất giá mới cho nhiều món cùng lúc. **Giảm giá** làm giảm số tiền trên một đơn, không đổi giá món, và thuộc M13, M32. Các quy tắc đang được thảo luận.
+**Giá hiển thị** là giá khách thấy trên menu. **Giá đã ghi** được lưu trên đơn (BR-552). **Thời giá** thay đổi thường xuyên theo nguồn hàng, ví dụ hải sản. **Đổi giá hàng loạt** đề xuất giá mới cho nhiều món cùng lúc. **Giảm giá** làm giảm số tiền trên một đơn, không đổi giá món, và thuộc M13, M32.
+
+## C1-Q01 — Đơn hàng (đang mở)
+
+**Đơn đang soạn** chỉ có trên màn hình của người ghi. **Đơn đang mở** đã được gửi và chưa xong. **Đã đóng** nghĩa là đã trả tiền và hoàn tất. **Đã hủy** nghĩa là kết thúc mà không bán hàng. **Số đơn** ngắn, dùng để gọi khách. **Mã đơn** cố định và duy nhất. **Món tặng** được cho khách kèm lý do, có duyệt và vẫn ghi giá gốc. **Khách bỏ đi** là khách rời quán mà không trả tiền. Các quy tắc đang được thảo luận.

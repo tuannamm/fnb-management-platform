@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -149,6 +149,8 @@ Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 
 - Multiple languages, display order, scheduled publishing, duplication and versioning.
 
 ### M10. Pricing
+
+- [B5-Q01](modules/B-products-and-menus/05-prices.md) (BR-663–BR-668) · **V1** · Tax-inclusive prices, whole dong, warnings on changes above 50%, bulk changes with preview and one price for both service modes. **Enhance** · Prices by service mode, market prices, import and scheduling.
 
 - Default, branch, time, channel, customer segment and holiday price lists.
 - Open pricing for seafood and market-priced items, price history and scheduled activation.

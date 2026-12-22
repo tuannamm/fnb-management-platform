@@ -6,19 +6,54 @@ B.5 covers M10. It does not reopen brand and branch prices (BR-548), price appro
 
 | Topic | Question | Status |
 |---|---|---|
-| B5-Q01 | What does a price mean, and how are mistakes prevented? | Open |
+| B5-Q01 | What does a price mean, and how are mistakes prevented? | Confirmed · BR-663–BR-668 |
 
-## B5-Q01 — Price rules · Open
+## B5-Q01 — Price rules · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. The proposal places the bulk change in B5-Q01.4 in build stage 2 and the rest in stage 1.
+This work belongs to build stage 1, except the bulk change in BR-666, which belongs to stage 2.
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| B5-Q01.1 | Does the displayed price include tax? | No, tax is added to the bill | Yes, it is what the guest pays, and M21 separates the tax | Each organization chooses |
-| B5-Q01.2 | Which amounts are valid? | Any number | Whole dong above zero, with a warning for amounts not rounded to 500 | Only round thousands |
-| B5-Q01.3 | How are unusual changes caught? | They are not | A clear warning to the proposer and approver when a price changes by more than 50% | Such changes are blocked |
-| B5-Q01.4 | How are many prices changed together? | One at a time | Choose items, raise or lower them by an amount or percentage, preview and approve once | Spreadsheet import |
-| B5-Q01.5 | Can dine-in and takeaway have different prices? | Not in V1, one price for both | A separate price for each service mode | A packaging fee added by staff |
-| B5-Q01.6 | Does V1 support market prices? | No, change the branch price under BR-548 when needed | The cashier types the price for each order | A daily price list |
+### B5-Q01.1 — Does the displayed price include tax?
 
-**Enhance** · Prices by service mode, time, channel or holiday, market prices, spreadsheet import and scheduled price changes.
+**B.** Yes. The price on the menu is the amount the guest pays. M21 separates the tax for invoices and reports and must verify rates, taxable items and invoice wording against current rules before launch.
+
+> **V1**
+
+### B5-Q01.2 — Which amounts are valid?
+
+**B.** Prices of items, sizes and combos are whole dong above zero. Option surcharges and extra amounts in combos may be zero. Warn when an amount is not a multiple of 500 VND and still allow saving. Never use a zero price to give an item away. M13 defines free items.
+
+> **V1**
+
+### B5-Q01.3 — How are unusual changes caught?
+
+**B.** When a new price differs from the current one by more than 50%, warn both the proposer and the approver with the old price, new price and percentage. The approver must confirm that warning separately. The rule covers items, sizes, surcharges, combos and own prices at a branch.
+
+> **V1**
+
+### B5-Q01.4 — How are many prices changed together?
+
+**B.** Product Manager chooses the items, raises or lowers them by an amount or percentage and picks the rounding. The preview shows every result as in the table and lists own branch prices and combos that will not change. Send it for one approval, where the approver may remove single items. This work belongs to build stage 2.
+
+| Item | Old price | Raised 10% | Rounded to 1,000 VND |
+|---|---:|---:|---:|
+| Milk coffee | 30,000 | 33,000 | 33,000 |
+| Bạc xỉu | 32,000 | 35,200 | 35,000 |
+| Peach tea | 38,000 | 41,800 | 42,000 |
+
+> **V1** · Bulk change with preview · **Enhance** · spreadsheet import and scheduled changes
+
+### B5-Q01.5 — Can dine-in and takeaway have different prices?
+
+**A.** V1 uses one price for both service modes. A café that charges for packaging may create an option with a surcharge under BR-647.
+
+> **V1** · One price · **Enhance** · prices by service mode
+
+### B5-Q01.6 — Does V1 support market prices?
+
+**A.** No. When a cost changes, the branch uses its own price under BR-548 and waits for approval. Nobody types a price while taking an order.
+
+> **V1** · Approved prices only · **Enhance** · market prices with sale by weight
+
+## Group B review
+
+All five parts are recorded. See the [group B review](../../B-review.md) for two open cases, B5-R01–B5-R02.

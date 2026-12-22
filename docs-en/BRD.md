@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4348,6 +4348,54 @@ Offer a read-only page for each branch, opened by a link or QR code without sign
 
 Proposed acceptance scenario — A price is approved at CN07. The CN07 page shows the new price and other branch pages do not change.
 
+### BR-663 · B5-Q01.1
+Yes. The price on the menu is the amount the guest pays. M21 separates the tax for invoices and reports and must verify rates, taxable items and invoice wording against current rules before launch.
+
+> **V1**
+
+Proposed acceptance scenario — Milk coffee shows 30,000 VND. The guest pays 30,000 VND whatever tax applies.
+
+### BR-664 · B5-Q01.2
+Prices of items, sizes and combos are whole dong above zero. Option surcharges and extra amounts in combos may be zero. Warn when an amount is not a multiple of 500 VND and still allow saving. Never use a zero price to give an item away. M13 defines free items.
+
+> **V1**
+
+Proposed acceptance scenario — A price of 30,300 VND shows a warning and can be saved. A price of 0 VND is refused.
+
+### BR-665 · B5-Q01.3
+When a new price differs from the current one by more than 50%, warn both the proposer and the approver with the old price, new price and percentage. The approver must confirm that warning separately. The rule covers items, sizes, surcharges, combos and own prices at a branch.
+
+> **V1**
+
+Proposed acceptance scenario — Hà proposes 3,500 instead of 35,000 VND. Nam sees an 88% drop from 30,000 VND and must confirm it separately.
+
+### BR-666 · B5-Q01.4
+Product Manager chooses the items, raises or lowers them by an amount or percentage and picks the rounding. The preview shows every result as in the table and lists own branch prices and combos that will not change. Send it for one approval, where the approver may remove single items. This work belongs to build stage 2.
+
+| Item | Old price | Raised 10% | Rounded to 1,000 VND |
+|---|---:|---:|---:|
+| Milk coffee | 30,000 | 33,000 | 33,000 |
+| Bạc xỉu | 32,000 | 35,200 | 35,000 |
+| Peach tea | 38,000 | 41,800 | 42,000 |
+
+> **V1** · Bulk change with preview · **Enhance** · spreadsheet import and scheduled changes
+
+Proposed acceptance scenario — Twenty-five items rise by 10%. Nam removes one and approves the other 24 in one step.
+
+### BR-667 · B5-Q01.5
+V1 uses one price for both service modes. A café that charges for packaging may create an option with a surcharge under BR-647.
+
+> **V1** · One price · **Enhance** · prices by service mode
+
+Proposed acceptance scenario — Milk coffee costs 30,000 VND at a table and to take away.
+
+### BR-668 · B5-Q01.6
+No. When a cost changes, the branch uses its own price under BR-548 and waits for approval. Nobody types a price while taking an order.
+
+> **V1** · Approved prices only · **Enhance** · market prices with sale by weight
+
+Proposed acceptance scenario — Nam sends an order with a price of 20,000 VND through the API. The server ignores it and uses the approved price.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4362,7 +4410,8 @@ Proposed acceptance scenario — A price is approved at CN07. The CN07 page show
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [B.5](modules/B-products-and-menus/05-prices.md) · B5-Q01 is open: tax in displayed prices, valid amounts, unusual changes, bulk changes, dine-in and takeaway prices and market prices.
+- [Group B review](B-review.md) · B5-R01 checks on first prices and B5-R02 outdated combo prices remain open.
+- [C.1](modules/C-sales-and-service/01-orders.md) · C1-Q01 is open: order states, numbers, moving tables, changes after sending, discounts and free items, repeated submissions and guests who leave.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
