@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -309,6 +309,6 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Thông báo** cho một người biết có việc cần xử lý tại chi nhánh (BR-790), khác với **cảnh báo** bảo mật (BR-619). **Danh sách việc cần xử lý** (BR-779) gom việc đang mở của các chi nhánh, còn thông báo cho biết từng việc vừa xảy ra. **Tích hợp** là trao đổi dữ liệu với hệ thống của công ty khác. **API công khai** cho phần mềm khác đọc hoặc ghi dữ liệu, và **webhook** gửi dữ liệu đến phần mềm khác khi có sự kiện. V1 không có cả hai (BR-792).
 
-## J3-Q01 — Gói dịch vụ và phí (đang thảo luận)
+## J3-Q01 — Gói dịch vụ và phí
 
-**Gói dịch vụ** cho biết doanh nghiệp được dùng chức năng nào và với giá nào. **Phí dịch vụ** là tiền doanh nghiệp trả cho nền tảng quản lý. Khoản này khác với **phí nền tảng** mà nền tảng giao hàng giữ lại (BR-770). Các quy tắc đang được thảo luận.
+**Gói dịch vụ** cho biết doanh nghiệp được dùng chức năng nào. V1 có một gói (BR-795). **Phí dịch vụ** là tiền doanh nghiệp trả cho đơn vị vận hành nền tảng theo mỗi chi nhánh được tính (BR-794). Khoản này khác với **phí nền tảng** mà nền tảng giao hàng giữ lại (BR-770). **Dùng thử** là 30 ngày đầu không mất phí (BR-796). **Thỏa thuận dịch vụ** là hợp đồng làm căn cứ bắt đầu thu phí. **Chi nhánh được tính phí** là chi nhánh đang hoạt động vào ngày đầu tháng, kể cả khi tạm dừng (BR-798).

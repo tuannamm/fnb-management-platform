@@ -66,7 +66,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 ### A7-Q02.1 — Khi nào nền tảng được tạm ngưng doanh nghiệp?
 
-**B.** Chỉ khi doanh nghiệp yêu cầu, quá hạn phí dịch vụ, vi phạm điều khoản dịch vụ hoặc có sự cố bảo mật. Ghi lý do, người thực hiện và phạm vi. Thông báo cho các Organization Admin và đầu mối chủ sở hữu đã xác minh. Doanh nghiệp xem được lý do và cách khắc phục.
+**B.** Chỉ khi doanh nghiệp yêu cầu, quá hạn phí dịch vụ, vi phạm điều khoản dịch vụ hoặc có sự cố bảo mật. Ghi lý do, người thực hiện và phạm vi. Thông báo cho các Organization Admin và đầu mối chủ sở hữu đã xác minh. Doanh nghiệp xem được lý do và cách khắc phục. BR-796 bổ sung trường hợp hết dùng thử mà chưa ký dịch vụ.
 
 > **V1**
 

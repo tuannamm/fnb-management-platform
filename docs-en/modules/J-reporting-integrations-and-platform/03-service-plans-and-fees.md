@@ -4,16 +4,46 @@
 
 J.3 does not reopen who creates an organization (BR-620), read-only access for overdue fees (BR-597) or closing an organization that never pays (BR-612). The fee amount is a commercial decision outside this document.
 
-## J3-Q01 — Service plans and fees in V1 · Open
+| Topic | Question | Status |
+|---|---|---|
+| J3-Q01 | How does the platform charge its customers in V1? | Confirmed · BR-794–BR-798 |
 
-The options below are proposals. Nothing here is a confirmed requirement. The proposal belongs to build stage 3.
+## J3-Q01 — Service plans and fees in V1 · **V1 + Enhance**
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| J3-Q01.1 | What is the fee based on? | One fee for each organization | The number of active branches each month | A share of sales |
-| J3-Q01.2 | How many plans does V1 have? | Several plans with different functions | One plan with every V1 function | Terms for each customer |
-| J3-Q01.3 | Is there a trial? | No | 30 days with every function, then read-only under BR-597 without a service agreement | Free for one branch without a time limit |
-| J3-Q01.4 | How is the fee collected? | Outside the system, with no record | By bank transfer, with platform staff recording each period as paid or unpaid | Automatically by card or wallet |
-| J3-Q01.5 | Which branches count? | Every branch ever created | Branches that are active or paused on the first day of the month, without drafts and archived branches | By day of use |
+### J3-Q01.1 — What is the fee based on?
 
-**Enhance** · Several plans, automatic collection, fees by day and commitments by plan.
+**B.** Charge the service fee for each branch counted under BR-798, once a month. Never base the fee on sales, because platform staff do not see revenue by default (BR-534). The amount of the fee is a commercial decision outside this document. This work belongs to build stage 3.
+
+> **V1**
+
+### J3-Q01.2 — How many plans does V1 have?
+
+**B.** Offer one plan with every V1 function. No function is locked by plan. This work belongs to build stage 3.
+
+> **V1** · One plan · **Enhance** · several plans and commitments by plan
+
+### J3-Q01.3 — Is there a trial?
+
+**B.** Give a new organization a trial of 30 days from its creation, with every V1 function. Send the notice in BR-597 at least 7 days before the trial ends. Without a service agreement by then, the organization becomes read-only as described in BR-597. This adds a reason to BR-596. With an agreement, the first fee covers the first full month after the trial. This work belongs to build stage 3.
+
+> **V1**
+
+### J3-Q01.4 — How is the fee collected?
+
+**B.** The organization pays by bank transfer outside the system. A Platform Admin records each monthly fee as paid or unpaid, with the number of branches, the amount and the payment date. Organization Admin sees these records for the own organization. Log every change with its actor. An overdue fee follows BR-597, and nothing becomes read-only without that notice. This work belongs to build stage 3.
+
+> **V1** · Recorded by hand · **Enhance** · automatic collection
+
+### J3-Q01.5 — Which branches count?
+
+**B.** Count the branches whose lifecycle is active (BR-579) on the first day of the month, including paused branches. Leave out drafts and archived branches. A branch activated later in the month counts from the next month, and one archived during the month still counts for that month. This work belongs to build stage 3.
+
+| Mây Coffee on the 1st | Counted |
+|---|---:|
+| CN01 and CN02, open for business | 2 |
+| CN03, paused for renovation | 1 |
+| CN04, draft | 0 |
+| CN05, archived | 0 |
+| Total for the month | 3 |
+
+> **V1** · Count on the first day · **Enhance** · fees by day

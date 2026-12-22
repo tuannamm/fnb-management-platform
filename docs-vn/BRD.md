@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3762,7 +3762,7 @@ Organization Admin chỉ lưu trữ thương hiệu sau khi mọi chi nhánh đ�
 Nghiệm thu đề xuất — Brand B còn CN04 đang hoạt động. Hệ thống từ chối lưu trữ Brand B và chỉ ra CN04.
 
 ### BR-596 · A7-Q02.1
-Chỉ khi doanh nghiệp yêu cầu, quá hạn phí dịch vụ, vi phạm điều khoản dịch vụ hoặc có sự cố bảo mật. Ghi lý do, người thực hiện và phạm vi. Thông báo cho các Organization Admin và đầu mối chủ sở hữu đã xác minh. Doanh nghiệp xem được lý do và cách khắc phục.
+Chỉ khi doanh nghiệp yêu cầu, quá hạn phí dịch vụ, vi phạm điều khoản dịch vụ hoặc có sự cố bảo mật. Ghi lý do, người thực hiện và phạm vi. Thông báo cho các Organization Admin và đầu mối chủ sở hữu đã xác minh. Doanh nghiệp xem được lý do và cách khắc phục. BR-796 bổ sung trường hợp hết dùng thử mà chưa ký dịch vụ.
 
 > **V1**
 
@@ -5443,6 +5443,49 @@ Không. Mọi thiết bị có trình duyệt được hỗ trợ đều dùng �
 
 Nghiệm thu đề xuất — Máy tính bảng hỏng giữa ngày. Nam đăng nhập trên máy khác và làm tiếp mà không cần đăng ký máy.
 
+### BR-794 · J3-Q01.1
+Tính phí dịch vụ mỗi tháng một lần theo số chi nhánh được tính tại BR-798. Không tính phí theo doanh số, vì mặc định nhân viên nền tảng không thấy doanh thu (BR-534). Mức phí là quyết định kinh doanh, nằm ngoài tài liệu này. Phần này thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — Mây Coffee có 3 chi nhánh được tính trong tháng 5. Phí tháng 5 bằng 3 lần phí của một chi nhánh, dù các chi nhánh bán được bao nhiêu.
+
+### BR-795 · J3-Q01.2
+Cung cấp một gói có mọi chức năng V1. Không khóa chức năng nào theo gói. Phần này thuộc đợt 3.
+
+> **V1** · Một gói · **Enhance** · nhiều gói và cam kết theo gói
+
+Nghiệm thu đề xuất — Quán có một chi nhánh và chuỗi mười chi nhánh thấy cùng các chức năng, chỉ giới hạn theo quyền của từng người dùng.
+
+### BR-796 · J3-Q01.3
+Cho doanh nghiệp mới dùng thử 30 ngày kể từ ngày tạo, với mọi chức năng V1. Gửi thông báo theo BR-597 ít nhất 7 ngày trước khi hết hạn dùng thử. Nếu đến lúc đó chưa ký dịch vụ, doanh nghiệp chuyển sang chỉ xem như mô tả tại BR-597. Quy tắc này bổ sung một lý do cho BR-596. Nếu đã ký, kỳ phí đầu tiên là tháng trọn vẹn đầu tiên sau thời gian dùng thử. Phần này thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — Mây Coffee hết dùng thử ngày 12 tháng 5 và ký dịch vụ ngày 10 tháng 5. Không có gì bị gián đoạn, và kỳ phí đầu tiên là tháng 6.
+
+### BR-797 · J3-Q01.4
+Doanh nghiệp chuyển khoản bên ngoài hệ thống. Platform Admin ghi từng kỳ phí tháng là đã trả hay chưa trả, kèm số chi nhánh, số tiền và ngày trả. Organization Admin xem được các bản ghi này của doanh nghiệp mình. Ghi nhật ký mọi thay đổi kèm người thực hiện. Phí quá hạn theo BR-597, và không có gì chuyển sang chỉ xem khi chưa có thông báo đó. Phần này thuộc đợt 3.
+
+> **V1** · Ghi bằng tay · **Enhance** · thu phí tự động
+
+Nghiệm thu đề xuất — Một khoản đã trả bị ghi nhầm là chưa trả. Lan thấy điều đó trong 7 ngày báo trước, Platform Admin sửa lại và không chi nhánh nào chuyển sang chỉ xem.
+
+### BR-798 · J3-Q01.5
+Tính các chi nhánh có vòng đời đang hoạt động (BR-579) vào ngày đầu tháng, gồm cả chi nhánh tạm dừng. Không tính bản nháp và chi nhánh đã lưu trữ. Chi nhánh kích hoạt sau ngày đó được tính từ tháng sau, còn chi nhánh lưu trữ giữa tháng vẫn tính cho tháng đó. Phần này thuộc đợt 3.
+
+| Mây Coffee vào ngày 1 | Được tính |
+|---|---:|
+| CN01 và CN02, đang kinh doanh | 2 |
+| CN03, tạm dừng để sửa quán | 1 |
+| CN04, bản nháp | 0 |
+| CN05, đã lưu trữ | 0 |
+| Tổng trong tháng | 3 |
+
+> **V1** · Đếm vào ngày đầu tháng · **Enhance** · phí theo ngày
+
+Nghiệm thu đề xuất — CN04 được kích hoạt ngày 10. Tháng này không tính thêm và CN04 được tính từ tháng sau.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5463,8 +5506,8 @@ Nghiệm thu đề xuất — Máy tính bảng hỏng giữa ngày. Nam đăng 
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
 - Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [J.3](modules/J-reporting-integrations-and-platform/03-service-plans-and-fees.md) · J3-Q01 · Gói dịch vụ và phí (M50) · Đang thảo luận
+- [Rà soát nhóm G–J](J-review.md) · J3-R01–J3-R04 đang mở: đơn bị nền tảng giao hàng hủy, so sánh cho người quản lý nhiều chi nhánh, file bán hàng và báo cáo, và dùng thử xong mà không ký dịch vụ.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
-- M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
+- M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

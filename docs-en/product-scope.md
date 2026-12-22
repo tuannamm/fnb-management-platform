@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -464,6 +464,7 @@ The candidates below require verification of APIs, partner terms and access perm
 
 ### M50. Platform administration
 
+- [J3-Q01](modules/J-reporting-integrations-and-platform/03-service-plans-and-fees.md) (BR-794–BR-798) · **V1** · A monthly fee for each active branch, one plan with every function, a 30-day trial and fees recorded by hand. **Enhance** · Several plans, automatic collection and fees by day.
 - [A8-Q02](modules/A-organization-management/08-audit-security-and-platform.md) (BR-620–BR-626) · **V1** · Three platform roles, two-person appointment and recovery, short-lived document copies, dispute freezes, controlled data correction and assisted account recovery. **Enhance** · Regional teams, temporary rights and electronic identity checks.
 - [A8-Q03](modules/A-organization-management/08-audit-security-and-platform.md) (BR-627–BR-633) · **V1** · Three incident levels, 15-minute data loss and 4-hour recovery targets, separate tested backups, a status page, leak notices and planned maintenance. **Enhance** · Commitments by plan, a standby region and independent security tests.
 - [A8-R01–R03](modules/A-organization-management/08-audit-security-and-platform.md) (BR-634–BR-636) · **V1** · Invitation lifetime, limits on dispute freezes and three V1 build stages.

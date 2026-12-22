@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3762,7 +3762,7 @@ Organization Admin archives a brand only after all its branches are archived. Th
 Proposed acceptance scenario — Brand B still has CN04 active. Archiving Brand B is refused and CN04 is shown.
 
 ### BR-596 · A7-Q02.1
-Only at the organization's request, for overdue service fees, for a breach of the service terms or for a security incident. Record the reason, the person and the scope. Notify Organization Admins and the verified owner contact. The organization can see the reason and how to resolve it.
+Only at the organization's request, for overdue service fees, for a breach of the service terms or for a security incident. Record the reason, the person and the scope. Notify Organization Admins and the verified owner contact. The organization can see the reason and how to resolve it. BR-796 adds the end of a trial without a service agreement.
 
 > **V1**
 
@@ -5443,6 +5443,49 @@ No. Any device with a supported browser works after sign-in, with the session ru
 
 Proposed acceptance scenario — A tablet breaks during the day. Nam signs in on another one and continues without registering it.
 
+### BR-794 · J3-Q01.1
+Charge the service fee for each branch counted under BR-798, once a month. Never base the fee on sales, because platform staff do not see revenue by default (BR-534). The amount of the fee is a commercial decision outside this document. This work belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — Mây Coffee has 3 counted branches in May. The fee for May is 3 times the fee of one branch, whatever the branches sold.
+
+### BR-795 · J3-Q01.2
+Offer one plan with every V1 function. No function is locked by plan. This work belongs to build stage 3.
+
+> **V1** · One plan · **Enhance** · several plans and commitments by plan
+
+Proposed acceptance scenario — A café with one branch and a chain with ten branches see the same functions, limited only by the rights of each user.
+
+### BR-796 · J3-Q01.3
+Give a new organization a trial of 30 days from its creation, with every V1 function. Send the notice in BR-597 at least 7 days before the trial ends. Without a service agreement by then, the organization becomes read-only as described in BR-597. This adds a reason to BR-596. With an agreement, the first fee covers the first full month after the trial. This work belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — The trial of Mây Coffee ends on 12 May and an agreement is signed on 10 May. Nothing stops, and the first fee is for June.
+
+### BR-797 · J3-Q01.4
+The organization pays by bank transfer outside the system. A Platform Admin records each monthly fee as paid or unpaid, with the number of branches, the amount and the payment date. Organization Admin sees these records for the own organization. Log every change with its actor. An overdue fee follows BR-597, and nothing becomes read-only without that notice. This work belongs to build stage 3.
+
+> **V1** · Recorded by hand · **Enhance** · automatic collection
+
+Proposed acceptance scenario — A payment is recorded as unpaid by mistake. Lan sees it during the 7 days of notice, Platform Admin corrects it and no branch becomes read-only.
+
+### BR-798 · J3-Q01.5
+Count the branches whose lifecycle is active (BR-579) on the first day of the month, including paused branches. Leave out drafts and archived branches. A branch activated later in the month counts from the next month, and one archived during the month still counts for that month. This work belongs to build stage 3.
+
+| Mây Coffee on the 1st | Counted |
+|---|---:|
+| CN01 and CN02, open for business | 2 |
+| CN03, paused for renovation | 1 |
+| CN04, draft | 0 |
+| CN05, archived | 0 |
+| Total for the month | 3 |
+
+> **V1** · Count on the first day · **Enhance** · fees by day
+
+Proposed acceptance scenario — CN04 is activated on the 10th. It adds nothing this month and counts from the next month.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5463,8 +5506,8 @@ Proposed acceptance scenario — A tablet breaks during the day. Nam signs in on
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
 - Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [J.3](modules/J-reporting-integrations-and-platform/03-service-plans-and-fees.md) · J3-Q01 · Service plans and fees (M50) · Open
+- [Groups G–J review](J-review.md) · J3-R01–J3-R04 are open: orders cancelled by a delivery platform, comparison for a manager of several branches, sales file and report, and a trial that never becomes a service.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
-- M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
+- M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

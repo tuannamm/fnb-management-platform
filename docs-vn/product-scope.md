@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -464,6 +464,7 @@ Các ứng viên dưới đây cần xác minh API, điều kiện đối tác v
 
 ### M50. Quản trị nền tảng
 
+- [J3-Q01](modules/J-reporting-integrations-and-platform/03-service-plans-and-fees.md) (BR-794–BR-798) · **V1** · Phí tháng cho mỗi chi nhánh đang hoạt động, một gói có mọi chức năng, dùng thử 30 ngày và ghi phí bằng tay. **Enhance** · Nhiều gói, thu phí tự động và phí theo ngày.
 - [A8-Q02](modules/A-organization-management/08-audit-security-and-platform.md) (BR-620–BR-626) · **V1** · Ba vai trò nền tảng, bổ nhiệm và khôi phục cần hai người, bản chụp giấy tờ giữ ngắn hạn, khóa khi tranh chấp, sửa dữ liệu có kiểm soát và khôi phục tài khoản có hỗ trợ. **Enhance** · Nhóm theo khu vực, quyền tạm thời và xác minh danh tính điện tử.
 - [A8-Q03](modules/A-organization-management/08-audit-security-and-platform.md) (BR-627–BR-633) · **V1** · Ba mức sự cố, mục tiêu mất tối đa 15 phút dữ liệu và phục hồi trong 4 giờ, sao lưu tách riêng có khôi phục thử, trang trạng thái, báo lộ dữ liệu và bảo trì có kế hoạch. **Enhance** · Cam kết theo gói, khu vực dự phòng và kiểm thử bảo mật độc lập.
 - [A8-R01–R03](modules/A-organization-management/08-audit-security-and-platform.md) (BR-634–BR-636) · **V1** · Hạn của lời mời, giới hạn việc khóa khi tranh chấp và ba đợt xây dựng V1.

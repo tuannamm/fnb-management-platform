@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -309,6 +309,6 @@ A **work schedule** plans hours. **Attendance** records hours worked. A **sales 
 
 A **notification** tells a person about something to handle at the branch (BR-790), and differs from a security **alert** (BR-619). The **pending work list** (BR-779) collects open work across branches, while notifications announce single events. An **integration** exchanges data with another company's system. A **public API** lets other software read or write data, and a **webhook** sends data to other software when an event happens. V1 has neither (BR-792).
 
-## J3-Q01 — Service plans and fees (open)
+## J3-Q01 — Service plans and fees
 
-A **service plan** states which functions an organization may use and at what price. The **service fee** is what an organization pays the platform. It differs from a **platform fee**, which a delivery platform keeps (BR-770). The rules are under discussion.
+A **service plan** states which functions an organization may use. V1 has one plan (BR-795). The **service fee** is what an organization pays the platform operator for each counted branch (BR-794). It differs from a **platform fee**, which a delivery platform keeps (BR-770). A **trial** is the first 30 days without a fee (BR-796). A **service agreement** is the contract that starts the fee. A **counted branch** is active on the first day of the month, even when it is paused (BR-798).

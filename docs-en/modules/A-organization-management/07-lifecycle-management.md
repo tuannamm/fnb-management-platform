@@ -66,7 +66,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 ### A7-Q02.1 — When may the platform suspend an organization?
 
-**B.** Only at the organization's request, for overdue service fees, for a breach of the service terms or for a security incident. Record the reason, the person and the scope. Notify Organization Admins and the verified owner contact. The organization can see the reason and how to resolve it.
+**B.** Only at the organization's request, for overdue service fees, for a breach of the service terms or for a security incident. Record the reason, the person and the scope. Notify Organization Admins and the verified owner contact. The organization can see the reason and how to resolve it. BR-796 adds the end of a trial without a service agreement.
 
 > **V1**
 
