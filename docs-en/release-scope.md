@@ -57,6 +57,7 @@ Stage 1 adds the brand name and available logo to receipts (BR-774). Stage 2 add
 | A3-Q05 · Default permission matrix | 6 | 0 | 4 | 0 |
 | A3-Q06 · Sensitive data access and step-up authentication | 3 | 0 | 5 | 0 |
 | A3-R01–R05 · A.3 review decisions | 5 | 0 | 0 | 0 |
+| A3-R06–R08 · Decisions before design | 2 | 0 | 1 | 0 |
 | A4-Q01 · Data ownership and management level | 3 | 0 | 3 | 0 |
 | A4-Q02 · Sharing between brands and branches | 3 | 0 | 4 | 0 |
 | A4-Q03 · Platform access and data export | 5 | 0 | 2 | 0 |
@@ -106,7 +107,7 @@ Stage 1 adds the brand name and available logo to receipts (BR-774). Stage 2 add
 | J2-Q01 · Notifications, integrations and devices | 0 | 1 | 4 | 0 |
 | J3-Q01 · Service plans and fees | 2 | 0 | 3 | 0 |
 | J3-R01–R04 · Groups G–J review decisions | 4 | 0 | 0 | 0 |
-| Total | 328 | 252 | 220 | 11 |
+| Total | 330 | 252 | 221 | 11 |
 
 ## Removed decisions
 
@@ -147,6 +148,7 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | A3-Q05 | — | BR-499, BR-501, BR-503, BR-507 |
 | A3-Q06 | — | BR-508–BR-510, BR-512, BR-515 |
 | A3-R01–R05 | — | — |
+| A3-R06–R08 | — | BR-813 |
 | A4-Q01 | — | BR-523–BR-524, BR-526 |
 | A4-Q02 | — | BR-527, BR-529–BR-530, BR-532 |
 | A4-Q03 | — | BR-535, BR-539 |

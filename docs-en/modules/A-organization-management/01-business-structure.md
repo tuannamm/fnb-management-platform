@@ -1,6 +1,6 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09, A1-R12 and A3-R08 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 

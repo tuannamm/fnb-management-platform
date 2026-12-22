@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](README.md) · [Quyết định](modules/A-organization-management/03-roles-and-permissions.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md)
 
-Đã ghi nhận đủ sáu chủ đề. Bản rà soát phát hiện năm khoảng trống A3-R01–A3-R05. Cả năm đã chốt theo phương án B tại BR-516–BR-520. Cả 57 quyết định đều có phần cần thực hiện cho V1. BR-517 sửa BR-491 và BR-497. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ sáu chủ đề. Bản rà soát phát hiện năm khoảng trống A3-R01–A3-R05, đã chốt theo phương án B tại BR-516–BR-520. Lần rà trước khi thiết kế phát hiện thêm ba khoảng trống A3-R06–A3-R08, đã chốt theo phương án B tại BR-812–BR-814. Cả 60 quyết định đều có phần cần thực hiện cho V1. BR-517 sửa BR-491 và BR-497. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Chủ đề | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
@@ -13,7 +13,8 @@
 | A3-Q05 · Ma trận phân quyền mặc định | BR-498–BR-507 | 6 | 0 | 4 | 0 | 10 |
 | A3-Q06 · Truy cập dữ liệu nhạy cảm và xác thực tăng cường | BR-508–BR-515 | 3 | 0 | 5 | 0 | 8 |
 | A3-R01–R05 · Quyết định từ rà soát | BR-516–BR-520 | 5 | 0 | 0 | 0 | 5 |
-| Tổng | BR-464–BR-520 | 32 | 0 | 25 | 0 | 57 |
+| A3-R06–R08 · Quyết định trước khi thiết kế | BR-812–BR-814 | 2 | 0 | 1 | 0 | 3 |
+| Tổng | BR-464–BR-520, BR-812–BR-814 | 34 | 0 | 26 | 0 | 60 |
 
 ## Luồng kiểm tra quyền V1
 
@@ -115,9 +116,9 @@ BR-508 định nghĩa quyền nhạy cảm cho việc tự gán. BR-444 và BR-4
 | BR-512 | Nội dung bổ nhiệm bị đổi sau khi xác minh. Máy chủ từ chối và ghi lại. |
 | BR-513 | Phiên nhân viên đã 9 giờ mở Organization Admin. Xác thực lại tạo phiên mới. Xác minh một lần xuất file thì không. |
 
-## Tình huống còn mở trước khi thiết kế
+## Tình huống đã chốt trước khi thiết kế
 
-Việc rà các câu hỏi chuyển giữa các nhóm cho thấy ba câu chưa có quy tắc nào trả lời. Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+Việc rà các câu hỏi chuyển giữa các nhóm cho thấy ba câu chưa có quy tắc nào trả lời. Tất cả đã chốt theo phương án B. Quy tắc chính xác nằm tại BR-812–BR-814.
 
 | Mã | Câu hỏi | A | B | C |
 |---|---|---|---|---|

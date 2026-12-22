@@ -1,6 +1,6 @@
 # Product and application architecture
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09, A1-R12 and A3-R08 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## PA-Q01 — App boundaries
 
@@ -32,7 +32,7 @@ Business account
 |---|---|---|
 | Sales | Service Staff, Cashier | APP-04 |
 | Preparation | Staff who make items, with either of these two roles (BR-568) | APP-05 |
-| Management | Owner, Branch Manager and other management roles | APP-02, APP-07 |
+| Management | Owner, Organization Admin, Brand Admin, Branch Manager, Product Manager, HR (BR-814) | APP-02, APP-07 |
 | Stock | Inventory Staff, Warehouse Manager | APP-02 |
 | Finance | Accountant | APP-02 |
 
@@ -52,4 +52,4 @@ Nam holds the Cashier role at CN01 and opens the sales area directly. Lan manage
 
 ## Open design choices
 
-The seven interfaces in [product scope](product-scope.md) are candidates, and PA-Q02 maps them to the V1 applications. Deployments and the HR permission matrix remain open.
+The seven interfaces in [product scope](product-scope.md) are candidates, and PA-Q02 maps them to the V1 applications. BR-814 places HR in the management area. Deployments remain open.

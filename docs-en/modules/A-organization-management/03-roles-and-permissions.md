@@ -434,6 +434,24 @@ These five decisions close the gaps found in the [A.3 review](../../A3-review.md
 
 ### A3-R05 — Does one sensitive label drive every control?
 
-**B.** Use the BR-508 list for required MFA under BR-444, the 15-minute idle and 8-hour absolute limits in BR-458, and separate verification under BR-512 each time a sensitive role or option is granted to anyone. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits.
+**B.** Use the BR-508 list for required MFA under BR-444, the 15-minute idle and 8-hour absolute limits in BR-458, and separate verification under BR-512 each time a sensitive role or option is granted to anyone. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits. BR-813 sets the limits for approvals at a branch.
+
+> **V1**
+
+### A3-R06 — Who may change the recipient of an invitation with a role?
+
+**B.** A person allowed to invite may correct the recipient of an invitation that nobody has accepted. The old link ends at once. When a role is attached, the new invitation may be sent, but the role takes effect only after Organization Admin confirms the new recipient. Show Organization Admin the old and new contact in masked form and the person who changed it. An accepted invitation follows the incorrect-link procedure in BR-325. This extends BR-325 and BR-487 and belongs to build stage 1.
+
+> **V1**
+
+### A3-R07 — How often does an approver verify again during service?
+
+**B.** A session signed in with MFA is enough to approve item cancellations, discounts, refunds, shift differences and stock discrepancies at a branch. A person whose only sensitive permissions are these options keeps the limits of 30 minutes idle and 12 hours in total. A person who also holds other sensitive permissions keeps the stricter limits in BR-458. Require separate verification for approving one's own request (BR-517), exports (BR-511), receiving accounts (BR-702) and granting roles or options (BR-512). The other cases in BR-512 stay the same. This settles BR-450 and amends BR-520, and belongs to build stage 1.
+
+> **V1** · Fixed list · **Enhance** · thresholds by amount
+
+### A3-R08 — Where are staff records, menu, accounts and settings?
+
+**B.** Place staff records, accounts and roles, menu and prices, tables, branch settings and brand settings in the management area of the business application (PA-Q02). Show each person only the functions of their roles, and refuse the others on the server (BR-472). HR sees staff records and assignments in scope, and no sales. Product Manager sees menu and prices. Notifications, personal account settings and the switch between organizations are outside the areas and available to everyone. This work belongs to build stage 1.
 
 > **V1**

@@ -1,6 +1,6 @@
 # A.2 — Users and identity
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09, A1-R12 and A3-R08 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A2-Q01 — Account and identity model · **V1 + Enhance**
 
@@ -528,7 +528,7 @@ Changing the preferred name in U01 does not automatically rewrite employer recor
 
 ### A2-Q03.16 — What if the delivery address or number changes?
 
-**B.** Invalidate the old invitation, recheck details and reissue. If accepted, follow the incorrect-link procedure.
+**B.** Invalidate the old invitation, recheck details and reissue. If accepted, follow the incorrect-link procedure. BR-812 covers an invitation that carries a role.
 
 > **V1**
 
@@ -1301,7 +1301,7 @@ Removed from scope. The former decision is retained in the historical archive.
 
 ### A2-Q06.23 — When is step-up required?
 
-**C.** Configure by operation, permission, transaction value and risk. Cover login identifier, MFA and admin access changes, full CCCD display, personal data exports, payout account changes, large refunds, revenue, stock and debt adjustments, security settings and high-impact administration.
+**C.** Configure by operation, permission, transaction value and risk. Cover login identifier, MFA and admin access changes, full CCCD display, personal data exports, payout account changes, large refunds, revenue, stock and debt adjustments, security settings and high-impact administration. BR-813 lists the approvals that need no separate verification.
 
 > **V1** · Require step-up for sensitive actions · **Enhance** · custom thresholds
 

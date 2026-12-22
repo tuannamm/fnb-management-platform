@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09 và A1-R12. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09, A1-R12 và A3-R08. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2016,7 +2016,7 @@ Có, người có thẩm quyền được phép thu hồi và lời mời mất 
 > **V1**
 
 ### BR-325 · A2-Q03.16
-Vô hiệu hóa lời mời cũ, kiểm tra lại thông tin và phát hành lời mời mới. Nếu đã chấp nhận, xử lý theo quy trình liên kết sai người.
+Vô hiệu hóa lời mời cũ, kiểm tra lại thông tin và phát hành lời mời mới. Nếu đã chấp nhận, xử lý theo quy trình liên kết sai người. BR-812 quy định lời mời có kèm vai trò.
 
 > **V1**
 
@@ -2679,7 +2679,7 @@ Hỗ trợ nhiều phương thức, có phương thức chính, dự phòng và 
 > **V1**
 
 ### BR-450 · A2-Q06.23
-Cấu hình theo nghiệp vụ, quyền, giá trị giao dịch và rủi ro. Bao gồm đổi định danh đăng nhập, MFA, quyền quản trị, xem CCCD đầy đủ, xuất dữ liệu cá nhân, đổi tài khoản nhận tiền, hoàn tiền lớn, điều chỉnh doanh thu, tồn kho, công nợ, bảo mật hoặc quản trị có ảnh hưởng lớn.
+Cấu hình theo nghiệp vụ, quyền, giá trị giao dịch và rủi ro. Bao gồm đổi định danh đăng nhập, MFA, quyền quản trị, xem CCCD đầy đủ, xuất dữ liệu cá nhân, đổi tài khoản nhận tiền, hoàn tiền lớn, điều chỉnh doanh thu, tồn kho, công nợ, bảo mật hoặc quản trị có ảnh hưởng lớn. BR-813 liệt kê các việc duyệt không cần xác minh riêng.
 
 > **V1** · Xác thực tăng cường cho thao tác nhạy cảm · **Enhance** · tùy chỉnh ngưỡng
 
@@ -3153,7 +3153,7 @@ Quản trị viên được người yêu cầu bổ nhiệm trong 24 giờ gầ
 Nghiệm thu đề xuất — Lan bổ nhiệm Hà lúc 09:00. Hà không được duyệt vai trò Accountant cho Lan trước 09:00 hôm sau, còn Nam thì được.
 
 ### BR-520 · A3-R05
-Dùng danh mục BR-508 cho MFA bắt buộc theo BR-444, hạn 15 phút không hoạt động và tối đa 8 giờ tại BR-458, và xác minh riêng theo BR-512 mỗi lần cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai. HR không có quyền nhạy cảm giữ hạn phiên của nhân viên thông thường. HR được ủy quyền quản lý tài khoản dùng hạn của quyền nhạy cảm. Platform Admin giữ hạn nghiêm ngặt hơn.
+Dùng danh mục BR-508 cho MFA bắt buộc theo BR-444, hạn 15 phút không hoạt động và tối đa 8 giờ tại BR-458, và xác minh riêng theo BR-512 mỗi lần cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai. HR không có quyền nhạy cảm giữ hạn phiên của nhân viên thông thường. HR được ủy quyền quản lý tài khoản dùng hạn của quyền nhạy cảm. Platform Admin giữ hạn nghiêm ngặt hơn. BR-813 quy định giới hạn cho việc duyệt tại chi nhánh.
 
 > **V1**
 
@@ -5577,6 +5577,27 @@ Chỉ bắt buộc có chủ thể pháp lý khi dùng hóa đơn điện tử (
 
 Nghiệm thu đề xuất — Quán mới bán một tuần khi chưa có chủ thể pháp lý. Đơn và ca vẫn chạy, còn khóa sổ tháng bị từ chối kèm yêu cầu nhập chủ thể.
 
+### BR-812 · A3-R06
+Người có quyền mời được sửa người nhận của lời mời chưa ai chấp nhận. Liên kết cũ hết hiệu lực ngay. Khi lời mời có kèm vai trò, lời mời mới được gửi đi, nhưng vai trò chỉ có hiệu lực sau khi Organization Admin xác nhận người nhận mới. Cho Organization Admin thấy thông tin liên hệ cũ và mới ở dạng đã che, cùng người đã sửa. Lời mời đã được chấp nhận thì theo quy trình liên kết nhầm tại BR-325. Quy tắc này mở rộng BR-325 và BR-487 và thuộc đợt 1.
+
+> **V1**
+
+Nghiệm thu đề xuất — HR đổi số điện thoại trên lời mời làm Branch Manager của Lan sang số khác. Người nhận mới kích hoạt được tài khoản nhưng chưa có vai trò cho đến khi Organization Admin xác nhận.
+
+### BR-813 · A3-R07
+Phiên đăng nhập bằng MFA là đủ để duyệt hủy món, giảm giá, hoàn tiền, chênh lệch ca và chênh lệch kho tại chi nhánh. Người chỉ có các quyền duyệt này trong số quyền nhạy cảm giữ giới hạn 30 phút không thao tác và tổng cộng 12 giờ. Người có thêm quyền nhạy cảm khác giữ giới hạn chặt hơn tại BR-458. Yêu cầu xác minh riêng khi tự duyệt yêu cầu của mình (BR-517), xuất dữ liệu (BR-511), đổi tài khoản nhận tiền (BR-702) và cấp vai trò hoặc tùy chọn (BR-512). Các việc khác trong BR-512 giữ nguyên. Quy tắc này chốt BR-450, sửa BR-520 và thuộc đợt 1.
+
+> **V1** · Danh sách cố định · **Enhance** · ngưỡng theo số tiền
+
+Nghiệm thu đề xuất — Lan đăng nhập bằng MFA lúc 07:00 và duyệt 20 lần hủy món đến trưa mà không phải nhập thêm mã. Đổi tài khoản nhận tiền lúc trưa thì phải xác minh lại.
+
+### BR-814 · A3-R08
+Đặt hồ sơ nhân viên, tài khoản và vai trò, menu và giá, danh sách bàn, thiết lập chi nhánh và thiết lập thương hiệu trong khu vực quản lý của ứng dụng doanh nghiệp (PA-Q02). Mỗi người chỉ thấy chức năng thuộc vai trò của mình, và máy chủ từ chối các chức năng khác (BR-472). HR thấy hồ sơ và phân công nhân viên trong phạm vi, không thấy doanh số. Product Manager thấy menu và giá. Thông báo, thiết lập tài khoản cá nhân và việc chuyển doanh nghiệp nằm ngoài các khu vực và dành cho mọi người. Phần này thuộc đợt 1.
+
+> **V1**
+
+Nghiệm thu đề xuất — Người dùng HR của CN01 mở khu vực quản lý và thấy hồ sơ nhân viên của CN01. Báo cáo bán hàng ngày không hiện, và liên kết trực tiếp đến báo cáo bị từ chối.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29. **Enhance**
@@ -5586,7 +5607,7 @@ Nghiệm thu đề xuất — Quán mới bán một tuần khi chưa có chủ 
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp. **Enhance**
 - A1-Q03. [Rà soát A.1](A1-review.md) · BR-809–BR-811 đã chốt A1-R10–A1-R12. Nhiều chủ thể pháp lý trong một doanh nghiệp thuộc **Enhance**. Tư vấn thuế phải xác nhận cách xử lý các đơn bán trước khi nhập chủ thể.
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính. **Enhance**
-- [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. A3-R06–A3-R08 đang mở: người nhận lời mời, xác minh trong giờ bán và vị trí của hồ sơ nhân viên và thiết lập.
+- [Rà soát A.3](A3-review.md) · BR-516–BR-520 và BR-812–BR-814 đã chốt A3-R01–A3-R08.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.

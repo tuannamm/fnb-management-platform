@@ -1,6 +1,6 @@
 # Kiến trúc sản phẩm và ứng dụng
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09 và A1-R12. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09, A1-R12 và A3-R08. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## PA-Q01 — Phân chia ứng dụng
 
@@ -32,7 +32,7 @@ Tài khoản nghiệp vụ
 |---|---|---|
 | Bán hàng | Service Staff, Cashier | APP-04 |
 | Pha chế | Người làm món, giữ một trong hai vai trò trên (BR-568) | APP-05 |
-| Quản lý | Chủ quán, Branch Manager và các vai trò quản lý khác | APP-02, APP-07 |
+| Quản lý | Chủ quán, Organization Admin, Brand Admin, Branch Manager, Product Manager, HR (BR-814) | APP-02, APP-07 |
 | Kho | Inventory Staff, Warehouse Manager | APP-02 |
 | Tài chính | Accountant | APP-02 |
 
@@ -52,4 +52,4 @@ Nam giữ vai trò Cashier tại CN01 nên vào thẳng khu vực bán hàng. La
 
 ## Thiết kế còn mở
 
-Bảy giao diện trong [phạm vi sản phẩm](product-scope.md) là dự kiến, và PA-Q02 xếp chúng vào các ứng dụng của V1. Cách triển khai và ma trận quyền HR chưa chốt.
+Bảy giao diện trong [phạm vi sản phẩm](product-scope.md) là dự kiến, và PA-Q02 xếp chúng vào các ứng dụng của V1. BR-814 đặt HR trong khu vực quản lý. Cách triển khai chưa chốt.

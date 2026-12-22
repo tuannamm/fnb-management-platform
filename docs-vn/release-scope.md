@@ -57,6 +57,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A3-Q05 · Ma trận phân quyền mặc định | 6 | 0 | 4 | 0 |
 | A3-Q06 · Truy cập dữ liệu nhạy cảm và xác thực tăng cường | 3 | 0 | 5 | 0 |
 | A3-R01–R05 · Quyết định từ rà soát A.3 | 5 | 0 | 0 | 0 |
+| A3-R06–R08 · Quyết định trước khi thiết kế | 2 | 0 | 1 | 0 |
 | A4-Q01 · Sở hữu dữ liệu và cấp quản lý | 3 | 0 | 3 | 0 |
 | A4-Q02 · Chia sẻ giữa thương hiệu và chi nhánh | 3 | 0 | 4 | 0 |
 | A4-Q03 · Nền tảng truy cập và xuất dữ liệu | 5 | 0 | 2 | 0 |
@@ -106,7 +107,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | J2-Q01 · Thông báo, tích hợp và thiết bị | 0 | 1 | 4 | 0 |
 | J3-Q01 · Gói dịch vụ và phí | 2 | 0 | 3 | 0 |
 | J3-R01–R04 · Quyết định từ rà soát nhóm G–J | 4 | 0 | 0 | 0 |
-| Tổng | 328 | 252 | 220 | 11 |
+| Tổng | 330 | 252 | 221 | 11 |
 
 ## Quyết định đã loại
 
@@ -147,6 +148,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A3-Q05 | — | BR-499, BR-501, BR-503, BR-507 |
 | A3-Q06 | — | BR-508–BR-510, BR-512, BR-515 |
 | A3-R01–R05 | — | — |
+| A3-R06–R08 | — | BR-813 |
 | A4-Q01 | — | BR-523–BR-524, BR-526 |
 | A4-Q02 | — | BR-527, BR-529–BR-530, BR-532 |
 | A4-Q03 | — | BR-535, BR-539 |

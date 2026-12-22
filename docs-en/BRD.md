@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09, A1-R12 and A3-R08 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2016,7 +2016,7 @@ Authorized revocation takes immediate effect.
 > **V1**
 
 ### BR-325 · A2-Q03.16
-Invalidate the old invitation, recheck details and reissue. If accepted, follow the incorrect-link procedure.
+Invalidate the old invitation, recheck details and reissue. If accepted, follow the incorrect-link procedure. BR-812 covers an invitation that carries a role.
 
 > **V1**
 
@@ -2679,7 +2679,7 @@ Evaluate current assurance and step up if the destination policy is unmet.
 > **V1**
 
 ### BR-450 · A2-Q06.23
-Configure by operation, permission, transaction value and risk. Cover login identifier, MFA and admin access changes, full CCCD display, personal data exports, payout account changes, large refunds, revenue, stock and debt adjustments, security settings and high-impact administration.
+Configure by operation, permission, transaction value and risk. Cover login identifier, MFA and admin access changes, full CCCD display, personal data exports, payout account changes, large refunds, revenue, stock and debt adjustments, security settings and high-impact administration. BR-813 lists the approvals that need no separate verification.
 
 > **V1** · Require step-up for sensitive actions · **Enhance** · custom thresholds
 
@@ -3153,7 +3153,7 @@ An administrator appointed by the requester within the last 24 hours cannot appr
 Proposed acceptance scenario — Lan appoints Hà at 09:00. Hà cannot approve Lan's Accountant role before 09:00 the next day, while Nam can.
 
 ### BR-520 · A3-R05
-Use the BR-508 list for required MFA under BR-444, the 15-minute idle and 8-hour absolute limits in BR-458, and separate verification under BR-512 each time a sensitive role or option is granted to anyone. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits.
+Use the BR-508 list for required MFA under BR-444, the 15-minute idle and 8-hour absolute limits in BR-458, and separate verification under BR-512 each time a sensitive role or option is granted to anyone. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits. BR-813 sets the limits for approvals at a branch.
 
 > **V1**
 
@@ -5577,6 +5577,27 @@ Require a legal entity only for e-invoices (BR-707), tax settings (BR-710) and c
 
 Proposed acceptance scenario — A new café sells for a week without a legal entity. Its orders and shifts work, while closing the month is refused with a request to enter the entity.
 
+### BR-812 · A3-R06
+A person allowed to invite may correct the recipient of an invitation that nobody has accepted. The old link ends at once. When a role is attached, the new invitation may be sent, but the role takes effect only after Organization Admin confirms the new recipient. Show Organization Admin the old and new contact in masked form and the person who changed it. An accepted invitation follows the incorrect-link procedure in BR-325. This extends BR-325 and BR-487 and belongs to build stage 1.
+
+> **V1**
+
+Proposed acceptance scenario — HR changes the phone on Lan's Branch Manager invitation to another number. The new recipient activates an account but has no role until Organization Admin confirms.
+
+### BR-813 · A3-R07
+A session signed in with MFA is enough to approve item cancellations, discounts, refunds, shift differences and stock discrepancies at a branch. A person whose only sensitive permissions are these options keeps the limits of 30 minutes idle and 12 hours in total. A person who also holds other sensitive permissions keeps the stricter limits in BR-458. Require separate verification for approving one's own request (BR-517), exports (BR-511), receiving accounts (BR-702) and granting roles or options (BR-512). The other cases in BR-512 stay the same. This settles BR-450 and amends BR-520, and belongs to build stage 1.
+
+> **V1** · Fixed list · **Enhance** · thresholds by amount
+
+Proposed acceptance scenario — Lan signs in with MFA at 07:00 and approves 20 cancellations by noon without another code. Changing the receiving account at noon asks for a new verification.
+
+### BR-814 · A3-R08
+Place staff records, accounts and roles, menu and prices, tables, branch settings and brand settings in the management area of the business application (PA-Q02). Show each person only the functions of their roles, and refuse the others on the server (BR-472). HR sees staff records and assignments in scope, and no sales. Product Manager sees menu and prices. Notifications, personal account settings and the switch between organizations are outside the areas and available to everyone. This work belongs to build stage 1.
+
+> **V1**
+
+Proposed acceptance scenario — An HR user for CN01 opens the management area and sees staff records of CN01. The daily sales report is not shown, and its direct link is refused.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29. **Enhance**
@@ -5586,7 +5607,7 @@ Proposed acceptance scenario — A new café sells for a week without a legal en
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions. **Enhance**
 - A1-Q03. [A.1 review](A1-review.md) · BR-809–BR-811 settle A1-R10–A1-R12. Several legal entities in one organization remain **Enhance**. A tax adviser must confirm how sales made before a legal entity was entered are handled.
 - A1-Q10. Define detailed formulas and accounting in finance. **Enhance**
-- [A.3 review](A3-review.md) · BR-516–BR-520 settle A3-R01–A3-R05. A3-R06–A3-R08 are open: the recipient of an invitation, verification during service and the place of staff records and settings.
+- [A.3 review](A3-review.md) · BR-516–BR-520 and BR-812–BR-814 settle A3-R01–A3-R08.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.

@@ -2,7 +2,7 @@
 
 [Reading map](README.md) · [Decisions](modules/A-organization-management/03-roles-and-permissions.md) · [BRD](BRD.md) · [Release scope](release-scope.md)
 
-All six topics are recorded. The review found five gaps, A3-R01–A3-R05. All five are confirmed as option B in BR-516–BR-520. The 57 decisions all include V1 work. BR-517 amends BR-491 and BR-497. This is a specification review. No software tests have run.
+All six topics are recorded. The review found five gaps, A3-R01–A3-R05, confirmed as option B in BR-516–BR-520. A check before design found three more, A3-R06–A3-R08, confirmed as option B in BR-812–BR-814. The 60 decisions all include V1 work. BR-517 amends BR-491 and BR-497. This is a specification review. No software tests have run.
 
 | Topic | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
@@ -13,7 +13,8 @@ All six topics are recorded. The review found five gaps, A3-R01–A3-R05. All fi
 | A3-Q05 · Default permission matrix | BR-498–BR-507 | 6 | 0 | 4 | 0 | 10 |
 | A3-Q06 · Sensitive data access and step-up authentication | BR-508–BR-515 | 3 | 0 | 5 | 0 | 8 |
 | A3-R01–R05 · Review decisions | BR-516–BR-520 | 5 | 0 | 0 | 0 | 5 |
-| Total | BR-464–BR-520 | 32 | 0 | 25 | 0 | 57 |
+| A3-R06–R08 · Decisions before design | BR-812–BR-814 | 2 | 0 | 1 | 0 | 3 |
+| Total | BR-464–BR-520, BR-812–BR-814 | 34 | 0 | 26 | 0 | 60 |
 
 ## V1 access check
 
@@ -115,9 +116,9 @@ Confirmed: **B** (BR-520). HR without sensitive permissions keeps the regular st
 | BR-512 | A verified appointment is altered before submission. The server refuses it and records the refusal. |
 | BR-513 | A 9-hour staff session opens Organization Admin. Reauthentication creates a new session. Verifying one export does not. |
 
-## Open cases before design
+## Confirmed cases before design
 
-A check of the questions passed between groups found three that no rule answers. The options below are proposals. Nothing here is a confirmed requirement.
+A check of the questions passed between groups found three that no rule answered. All are confirmed as option B. The exact rules are in BR-812–BR-814.
 
 | Code | Question | A | B | C |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09, A1-R12 and A3-R08 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -92,6 +92,7 @@ A café can combine counter service, table service, online orders and sales of f
 - [A3-Q04](modules/A-organization-management/03-roles-and-permissions.md) · [A3-Q05](modules/A-organization-management/03-roles-and-permissions.md) (BR-490–BR-507) · **V1** · Controlled grants, scoped suspension and nine default role profiles. **Enhance** · Bulk previews, custom approvals and export templates.
 - [A3-Q06](modules/A-organization-management/03-roles-and-permissions.md) (BR-508–BR-515) · **V1** · Sensitive permissions, data classes L1–L4, server-side masking, step-up rules and access history. **Enhance** · Custom classes, approved full access and anomaly detection.
 - [A3-R01–R05](modules/A-organization-management/03-roles-and-permissions.md) (BR-516–BR-520) · **V1** · Approval options per assignment, a logged exception for one-person organizations, HR transfer requests, reviewer independence and one sensitive list.
+- [A3-R06–R08](modules/A-organization-management/03-roles-and-permissions.md) (BR-812–BR-814) · **V1** · A changed invitation recipient confirmed by Organization Admin, daily approvals after one MFA sign-in and one management area by role. **Enhance** · Verification thresholds by amount.
 - [A4-Q01](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-521–BR-526) · **V1** · Organization-owned data, fixed management levels, shared ingredient and supplier catalogs, two-sided documents and one verified owner contact. **Enhance** · Brand-specific catalogs, entry requests and multiple owners.
 - [A4-Q02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-527–BR-533) · **V1** · Access by role assignment only, a basic branch directory, warehouse availability, per-order customer contacts and safe shared catalog changes. **Enhance** · Sharing settings, stock lookup, anonymous comparisons and shared customer profiles.
 - [A4-Q03](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-534–BR-540) · **V1** · Minimal platform visibility, time-limited support access, two-person emergency access, confirmed full CSV export and limits on platform data use. **Enhance** · Ticket-linked access, scheduled and API exports.

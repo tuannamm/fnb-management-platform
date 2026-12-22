@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09 và A1-R12. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09, A1-R12 và A3-R08. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -92,6 +92,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A3-Q04](modules/A-organization-management/03-roles-and-permissions.md) · [A3-Q05](modules/A-organization-management/03-roles-and-permissions.md) (BR-490–BR-507) · **V1** · Kiểm soát cấp quyền, đình chỉ theo phạm vi và ma trận chín vai trò. **Enhance** · Xem trước hàng loạt, tùy chỉnh duyệt và mẫu xuất.
 - [A3-Q06](modules/A-organization-management/03-roles-and-permissions.md) (BR-508–BR-515) · **V1** · Quyền nhạy cảm, mức dữ liệu L1–L4, che tại máy chủ, quy tắc xác thực tăng cường và lịch sử truy cập. **Enhance** · Phân loại tùy chỉnh, xem đầy đủ có phê duyệt và phát hiện bất thường.
 - [A3-R01–R05](modules/A-organization-management/03-roles-and-permissions.md) (BR-516–BR-520) · **V1** · Tùy chọn duyệt theo lần gán, ngoại lệ có nhật ký cho doanh nghiệp một người, yêu cầu vai trò khi HR điều chuyển, người duyệt độc lập và một danh mục nhạy cảm dùng chung.
+- [A3-R06–R08](modules/A-organization-management/03-roles-and-permissions.md) (BR-812–BR-814) · **V1** · Organization Admin xác nhận khi đổi người nhận lời mời, duyệt hằng ngày sau một lần đăng nhập MFA và một khu vực quản lý theo vai trò. **Enhance** · Ngưỡng xác minh theo số tiền.
 - [A4-Q01](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-521–BR-526) · **V1** · Dữ liệu thuộc doanh nghiệp, cấp quản lý cố định, danh mục nguyên liệu và nhà cung cấp dùng chung, chứng từ hai đầu và một đầu mối chủ sở hữu đã xác minh. **Enhance** · Danh mục riêng theo thương hiệu, đề nghị thêm mục và nhiều chủ sở hữu.
 - [A4-Q02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-527–BR-533) · **V1** · Chỉ truy cập qua lần gán vai trò, danh bạ chi nhánh cơ bản, tình trạng hàng tại kho, liên hệ khách hàng theo từng đơn và kiểm soát sửa danh mục dùng chung. **Enhance** · Cấu hình chia sẻ, tra tồn, so sánh ẩn danh và hồ sơ khách hàng dùng chung.
 - [A4-Q03](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-534–BR-540) · **V1** · Nền tảng thấy tối thiểu, quyền hỗ trợ có thời hạn, truy cập khẩn cấp cần hai người, xuất CSV toàn bộ có xác nhận và giới hạn việc nền tảng dùng dữ liệu. **Enhance** · Gắn quyền với phiếu yêu cầu, xuất theo lịch và qua API.

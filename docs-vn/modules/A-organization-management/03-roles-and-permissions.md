@@ -434,6 +434,24 @@ Năm quyết định này khép các khoảng trống trong [rà soát A.3](../.
 
 ### A3-R05 — Một nhãn nhạy cảm có dùng chung cho mọi kiểm soát không?
 
-**B.** Dùng danh mục BR-508 cho MFA bắt buộc theo BR-444, hạn 15 phút không hoạt động và tối đa 8 giờ tại BR-458, và xác minh riêng theo BR-512 mỗi lần cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai. HR không có quyền nhạy cảm giữ hạn phiên của nhân viên thông thường. HR được ủy quyền quản lý tài khoản dùng hạn của quyền nhạy cảm. Platform Admin giữ hạn nghiêm ngặt hơn.
+**B.** Dùng danh mục BR-508 cho MFA bắt buộc theo BR-444, hạn 15 phút không hoạt động và tối đa 8 giờ tại BR-458, và xác minh riêng theo BR-512 mỗi lần cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai. HR không có quyền nhạy cảm giữ hạn phiên của nhân viên thông thường. HR được ủy quyền quản lý tài khoản dùng hạn của quyền nhạy cảm. Platform Admin giữ hạn nghiêm ngặt hơn. BR-813 quy định giới hạn cho việc duyệt tại chi nhánh.
+
+> **V1**
+
+### A3-R06 — Ai được đổi người nhận của lời mời đã gắn vai trò?
+
+**B.** Người có quyền mời được sửa người nhận của lời mời chưa ai chấp nhận. Liên kết cũ hết hiệu lực ngay. Khi lời mời có kèm vai trò, lời mời mới được gửi đi, nhưng vai trò chỉ có hiệu lực sau khi Organization Admin xác nhận người nhận mới. Cho Organization Admin thấy thông tin liên hệ cũ và mới ở dạng đã che, cùng người đã sửa. Lời mời đã được chấp nhận thì theo quy trình liên kết nhầm tại BR-325. Quy tắc này mở rộng BR-325 và BR-487 và thuộc đợt 1.
+
+> **V1**
+
+### A3-R07 — Người duyệt phải xác minh lại bao lâu một lần trong giờ bán?
+
+**B.** Phiên đăng nhập bằng MFA là đủ để duyệt hủy món, giảm giá, hoàn tiền, chênh lệch ca và chênh lệch kho tại chi nhánh. Người chỉ có các quyền duyệt này trong số quyền nhạy cảm giữ giới hạn 30 phút không thao tác và tổng cộng 12 giờ. Người có thêm quyền nhạy cảm khác giữ giới hạn chặt hơn tại BR-458. Yêu cầu xác minh riêng khi tự duyệt yêu cầu của mình (BR-517), xuất dữ liệu (BR-511), đổi tài khoản nhận tiền (BR-702) và cấp vai trò hoặc tùy chọn (BR-512). Các việc khác trong BR-512 giữ nguyên. Quy tắc này chốt BR-450, sửa BR-520 và thuộc đợt 1.
+
+> **V1** · Danh sách cố định · **Enhance** · ngưỡng theo số tiền
+
+### A3-R08 — Hồ sơ nhân viên, menu, tài khoản và thiết lập nằm ở đâu?
+
+**B.** Đặt hồ sơ nhân viên, tài khoản và vai trò, menu và giá, danh sách bàn, thiết lập chi nhánh và thiết lập thương hiệu trong khu vực quản lý của ứng dụng doanh nghiệp (PA-Q02). Mỗi người chỉ thấy chức năng thuộc vai trò của mình, và máy chủ từ chối các chức năng khác (BR-472). HR thấy hồ sơ và phân công nhân viên trong phạm vi, không thấy doanh số. Product Manager thấy menu và giá. Thông báo, thiết lập tài khoản cá nhân và việc chuyển doanh nghiệp nằm ngoài các khu vực và dành cho mọi người. Phần này thuộc đợt 1.
 
 > **V1**
