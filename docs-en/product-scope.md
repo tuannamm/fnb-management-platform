@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -261,6 +261,8 @@ Verify current Vietnamese requirements when specifying taxes and invoicing.
 - Multiple funds, bank accounts, fund transfers, supporting documents and approvals.
 
 ### M24. Receivables, payables and reconciliation
+
+- [E4-Q01](modules/E-payments-and-finance/04-payables-and-reconciliation.md) (BR-721–BR-727) · **V1** · Supplier debts, payments across bills, bank comparison by hand, settlements with fees, closing a month and fixed accounting files. **Enhance** · Guest credit, reminders, automatic matching and accounting links.
 
 - Customer receivables, supplier payables, credit limits, payment history and reminders.
 - Reconcile banks, payment gateways, delivery platforms and branch revenue.

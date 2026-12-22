@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3043,7 +3043,7 @@ Nghiệm thu đề xuất — Dừng bán cà phê sữa ở CN01 không ảnh h
 > **V1**
 
 ### BR-506 · A3-Q05.9
-Được xuất file đối soát thu, chi, công nợ và dữ liệu đối soát đúng phạm vi và trường được phép. Kiểm tra quyền xuất riêng với quyền xem. Loại hồ sơ nhân viên, CCCD, tài khoản đăng nhập và toàn bộ danh sách khách hàng. Bảng lương chưa chốt.
+Được xuất file đối soát thu, chi, công nợ và dữ liệu đối soát đúng phạm vi và trường được phép. Kiểm tra quyền xuất riêng với quyền xem. Loại hồ sơ nhân viên, CCCD, tài khoản đăng nhập và toàn bộ danh sách khách hàng. Bảng lương chưa chốt. BR-727 liệt kê các file.
 
 > **V1**
 
@@ -3677,7 +3677,7 @@ Chỉ người đã có sẵn vai trò hoặc tùy chọn duyệt cần thiết 
 Nghiệm thu đề xuất — Lan vắng mặt. Hà là ca trưởng có tùy chọn duyệt hủy món và duyệt yêu cầu của Nam.
 
 ### BR-585 · A6-Q03.7
-Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đã thu, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. Nhóm tài chính quyết định việc khóa kỳ kế toán.
+Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đã thu, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. BR-726 quy định riêng việc khóa sổ tháng.
 
 > **V1** · Tổng kết ngày · **Enhance** · khóa ngày đã chốt
 
@@ -4744,7 +4744,7 @@ Không. Khách trả theo giá trên menu sau khi trừ giảm giá. Quán muố
 Nghiệm thu đề xuất — Hai món có giá 65.000đ trên menu. Hóa đơn là 65.000đ vào ngày thường và ngày lễ.
 
 ### BR-714 · E3-Q01.1
-Theo dõi một két cho mỗi chi nhánh và các tài khoản ngân hàng của doanh nghiệp. Số dư quỹ được tính từ các khoản đã ghi, như ví dụ dưới đây. Chuyển quỹ là chứng từ riêng, không tính vào thu hoặc chi. Số dư ngân hàng trong hệ thống là số tính ra và được đối chiếu với sao kê tại E.4.
+Theo dõi một két cho mỗi chi nhánh và các tài khoản ngân hàng của doanh nghiệp. Số dư quỹ được tính từ các khoản đã ghi, như ví dụ dưới đây. Chuyển quỹ là chứng từ riêng, không tính vào thu hoặc chi. Số dư ngân hàng trong hệ thống là số tính ra và được đối chiếu với sao kê theo BR-724.
 
 | Két CN01 trong ngày | Số tiền |
 |---|---:|
@@ -4810,6 +4810,75 @@ Không. Accountant nhập từng lần và được sao chép một chứng từ
 
 Nghiệm thu đề xuất — Accountant sao chép phiếu tiền thuê tháng 5 và đổi sang tháng 6. Không có gì tự được trả hoặc duyệt.
 
+### BR-721 · E4-Q01.1
+Có. Ghi khoản nợ khi nhận hàng hoặc nhập hóa đơn mà chưa trả đủ, gồm nhà cung cấp, số tiền và hạn thanh toán. Liệt kê theo ngày đến hạn và hiện rõ khoản quá hạn. Số tiền và giá nhập là trường được bảo vệ (BR-524), nên người chỉ có vai trò kho không thấy.
+
+> **V1** · Nợ kèm hạn thanh toán · **Enhance** · hạn mức nợ và nhắc tự động
+
+Nghiệm thu đề xuất — K01 nhận sữa trị giá 18.000.000đ mà chưa trả tiền. Accountant thấy khoản nợ, nhân viên kho chỉ thấy số lượng.
+
+### BR-722 · E4-Q01.2
+Một lần trả thanh toán được một phần hoặc nhiều hóa đơn của cùng nhà cung cấp, như ví dụ dưới. Đây là phiếu chi, cần chọn quỹ và được duyệt (BR-715). Từ chối số tiền vượt khoản nợ, trừ khi ghi rõ là ứng trước để trừ vào hóa đơn sau. Trả nợ không làm chi phí bị tính hai lần.
+
+| Hóa đơn của nhà cung cấp sữa | Còn nợ | Lần trả 25.000.000đ |
+|---|---:|---:|
+| Ngày 05 | 18.000.000đ | 18.000.000đ |
+| Ngày 20 | 22.000.000đ | 7.000.000đ |
+| Còn phải trả | | 15.000.000đ |
+
+> **V1**
+
+Nghiệm thu đề xuất — Sau khi trả 25.000.000đ, nợ nhà cung cấp sữa còn 15.000.000đ.
+
+### BR-723 · E4-Q01.3
+Không. Mọi đơn phải được trả đủ hoặc hủy (BR-567, BR-700).
+
+> **V1** · Trả đủ · **Enhance** · khách có tên mua nợ
+
+Nghiệm thu đề xuất — Khách quen muốn trả cuối tháng. V1 không đóng được đơn khi chưa thanh toán.
+
+### BR-724 · E4-Q01.4
+Accountant so các khoản chuyển đã ghi trong một khoảng thời gian với sao kê và đánh dấu từng khoản khớp. Khoản có trên hệ thống mà không có trên sao kê thì đánh dấu chưa nhận được (BR-705). Khoản có trên sao kê mà không có trên hệ thống thì ghi vào danh sách cần tìm hiểu kèm số tiền, ngày và ghi chú. Hiện tỷ lệ đã đối chiếu của khoảng thời gian.
+
+> **V1** · Đối chiếu thủ công · **Enhance** · nhập sao kê và tự khớp
+
+Nghiệm thu đề xuất — Trong 80 khoản chuyển ngày 5, 79 khoản khớp. Khoản còn lại được đánh dấu chưa nhận được và hiện cùng ca.
+
+### BR-725 · E4-Q01.5
+Accountant ghi khoản kết toán cho một phương thức và khoảng thời gian, gồm tổng tiền, phí và số thực nhận như ví dụ dưới. Phí được ghi là chi phí, số thực nhận vào quỹ ngân hàng. Hiện phần chênh khi tổng tiền không bằng các khoản thanh toán đã ghi.
+
+| Khoản kết toán máy cà thẻ | Số tiền |
+|---|---:|
+| Tổng khách đã trả | 10.000.000đ |
+| Phí ngân hàng, ghi là chi phí | − 150.000đ |
+| Thực nhận vào tài khoản | 9.850.000đ |
+
+> **V1** · Kết toán thủ công · **Enhance** · kết toán với nền tảng giao hàng
+
+Nghiệm thu đề xuất — Doanh thu vẫn là 10.000.000đ, chi phí 150.000đ và tài khoản tăng 9.850.000đ.
+
+### BR-726 · E4-Q01.6
+Accountant có phạm vi bao gồm chủ thể pháp lý được khóa sổ tháng cho chủ thể đó. Trước khi khóa, liệt kê ca chưa đóng, chứng từ chờ duyệt, khoản chuyển chưa đối chiếu và hóa đơn chưa lập được. Chỉ khóa được sau khi hết thời gian nhập bù tại BR-582. Sau đó không lập, sửa hoặc đảo chứng từ mang ngày của tháng đã khóa, việc sửa sai mang ngày hiện tại. Mở khóa cần lý do và người khác duyệt, trừ ngoại lệ tại BR-517. Khóa sổ không bao giờ chặn bán hàng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Tháng 5 đã khóa sổ. Lỗi trên phiếu chi tháng 5 được sửa trong tháng 6 và số liệu tháng 5 giữ nguyên.
+
+### BR-727 · E4-Q01.7
+Cung cấp các file CSV cố định dưới đây theo khoảng thời gian, trong phạm vi của người xuất. Việc xuất theo BR-506 và quy tắc xác minh tại BR-511. Các file không chứa thông tin liên hệ của khách.
+
+| File | Nội dung | Không có |
+|---|---|---|
+| Bán hàng | Đơn, món, giảm giá, thuế, chi nhánh | Ghi chú và dấu dị ứng |
+| Thanh toán | Đơn, phương thức, số tiền, ca, hoàn tiền | Số tài khoản của khách |
+| Hóa đơn | Số hóa đơn, mã tra cứu, trạng thái, số tiền | Email người mua |
+| Thu chi | Quỹ, nhóm, số tiền, trạng thái | File đính kèm |
+| Công nợ | Nhà cung cấp, hóa đơn, còn nợ, hạn | Tài khoản ngân hàng của nhà cung cấp |
+
+> **V1** · File CSV cố định · **Enhance** · kết nối thẳng phần mềm kế toán
+
+Nghiệm thu đề xuất — Accountant của CN01 xuất thanh toán tháng 5. File không có khoản nào của CN02.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4827,7 +4896,8 @@ Nghiệm thu đề xuất — Accountant sao chép phiếu tiền thuê tháng 5
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
 - Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
-- [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · E4-Q01 đang mở: nợ nhà cung cấp, trả nợ, khách mua nợ, đối chiếu ngân hàng, phí thẻ và ví, khóa sổ tháng và file cho kế toán.
+- [Rà soát nhóm D và E](E-review.md) · Còn mở E4-R01 khách chuyển sai số tiền và E4-R02 bộ tùy chọn duyệt.
+- [F.1](modules/F-inventory-and-supply/01-materials.md) · F1-Q01 đang mở: loại hàng, đơn vị tính, cách tính giá vốn, hạn dùng, tồn tối thiểu và nguyên liệu còn thiếu.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

@@ -168,7 +168,7 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 
 ### A6-Q03.7 — Ngày kinh doanh kết thúc thế nào?
 
-**B.** Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đã thu, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. Nhóm tài chính quyết định việc khóa kỳ kế toán.
+**B.** Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đã thu, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. BR-726 quy định riêng việc khóa sổ tháng.
 
 > **V1** · Tổng kết ngày · **Enhance** · khóa ngày đã chốt
 

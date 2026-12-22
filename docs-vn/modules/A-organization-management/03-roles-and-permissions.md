@@ -312,7 +312,7 @@ Hà · Mây Coffee
 
 ### A3-Q05.9 — Accountant được xuất gì?
 
-**B.** Được xuất file đối soát thu, chi, công nợ và dữ liệu đối soát đúng phạm vi và trường được phép. Kiểm tra quyền xuất riêng với quyền xem. Loại hồ sơ nhân viên, CCCD, tài khoản đăng nhập và toàn bộ danh sách khách hàng. Bảng lương chưa chốt.
+**B.** Được xuất file đối soát thu, chi, công nợ và dữ liệu đối soát đúng phạm vi và trường được phép. Kiểm tra quyền xuất riêng với quyền xem. Loại hồ sơ nhân viên, CCCD, tài khoản đăng nhập và toàn bộ danh sách khách hàng. Bảng lương chưa chốt. BR-727 liệt kê các file.
 
 > **V1**
 

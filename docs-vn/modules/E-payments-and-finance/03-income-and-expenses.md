@@ -14,7 +14,7 @@ Phần việc này thuộc đợt 2. Trong đợt 1, tiền lấy khỏi ngăn k
 
 ### E3-Q01.1 — V1 theo dõi những quỹ nào?
 
-**B.** Theo dõi một két cho mỗi chi nhánh và các tài khoản ngân hàng của doanh nghiệp. Số dư quỹ được tính từ các khoản đã ghi, như ví dụ dưới đây. Chuyển quỹ là chứng từ riêng, không tính vào thu hoặc chi. Số dư ngân hàng trong hệ thống là số tính ra và được đối chiếu với sao kê tại E.4.
+**B.** Theo dõi một két cho mỗi chi nhánh và các tài khoản ngân hàng của doanh nghiệp. Số dư quỹ được tính từ các khoản đã ghi, như ví dụ dưới đây. Chuyển quỹ là chứng từ riêng, không tính vào thu hoặc chi. Số dư ngân hàng trong hệ thống là số tính ra và được đối chiếu với sao kê theo BR-724.
 
 | Két CN01 trong ngày | Số tiền |
 |---|---:|

@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3043,7 +3043,7 @@ Allow stock quantities and movement history within assigned warehouses. Exclude 
 > **V1**
 
 ### BR-506 · A3-Q05.9
-Allow scoped reconciliation files for receipts, expenses, balances and reconciliation using permitted fields. Check export separately from viewing. Exclude employee profiles, citizen IDs, logins and full customer lists. Payroll is pending.
+Allow scoped reconciliation files for receipts, expenses, balances and reconciliation using permitted fields. Check export separately from viewing. Exclude employee profiles, citizen IDs, logins and full customer lists. Payroll is pending. BR-727 lists the files.
 
 > **V1**
 
@@ -3677,7 +3677,7 @@ Only a person who already holds the needed role or approval option may act. Orga
 Proposed acceptance scenario — Lan is away. Hà, a shift lead with the item cancellation option, approves Nam's request.
 
 ### BR-585 · A6-Q03.7
-After the cutoff, create a summary for Branch Manager with collected revenue, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. Finance decides accounting period locks.
+After the cutoff, create a summary for Branch Manager with collected revenue, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. BR-726 closes a month separately.
 
 > **V1** · Daily summary · **Enhance** · locking a closed day
 
@@ -4744,7 +4744,7 @@ No. The guest pays the menu prices minus any discount. A café that charges more
 Proposed acceptance scenario — Two items cost 65,000 VND on the menu. The bill is 65,000 VND on an ordinary day and on a holiday.
 
 ### BR-714 · E3-Q01.1
-Track one safe for each branch and the bank accounts of the organization. The balance of a fund is calculated from its recorded entries, as in the example below. A transfer between funds is its own document and counts as neither income nor expense. A bank balance in the system is a calculated figure and is compared with the statement in E.4.
+Track one safe for each branch and the bank accounts of the organization. The balance of a fund is calculated from its recorded entries, as in the example below. A transfer between funds is its own document and counts as neither income nor expense. A bank balance in the system is a calculated figure and is compared with the statement under BR-724.
 
 | CN01 safe in one day | Amount |
 |---|---:|
@@ -4810,6 +4810,75 @@ No. Accountant enters each expense and may copy an earlier document as a new dra
 
 Proposed acceptance scenario — The Accountant copies the May rent and changes the date to June. Nothing is paid or approved automatically.
 
+### BR-721 · E4-Q01.1
+Yes. Record a debt when goods are received or a bill is entered without full payment, with the supplier, amount and due date. List debts by due date and show overdue ones clearly. Amounts and purchase prices are protected fields (BR-524), so a person with only a warehouse role does not see them.
+
+> **V1** · Debts with due dates · **Enhance** · credit limits and automatic reminders
+
+Proposed acceptance scenario — K01 receives milk worth 18,000,000 VND without paying. The Accountant sees the debt and the warehouse staff see only the quantity.
+
+### BR-722 · E4-Q01.2
+One payment may settle part of a bill or several bills of the same supplier, as in the example. It is an expense document that names a fund and needs approval (BR-715). Refuse an amount above the debt unless it is marked as an advance, which reduces later bills. Paying a debt does not count the expense a second time.
+
+| Bills from the milk supplier | Still owed | Payment of 25,000,000 VND |
+|---|---:|---:|
+| 5th | 18,000,000 | 18,000,000 |
+| 20th | 22,000,000 | 7,000,000 |
+| Left to pay | | 15,000,000 |
+
+> **V1**
+
+Proposed acceptance scenario — After a payment of 25,000,000 VND, the debt to the milk supplier is 15,000,000 VND.
+
+### BR-723 · E4-Q01.3
+No. Every order is paid in full or cancelled (BR-567, BR-700).
+
+> **V1** · Full payment · **Enhance** · credit for named guests
+
+Proposed acceptance scenario — A regular guest asks to pay at the end of the month. V1 cannot close the order without payment.
+
+### BR-724 · E4-Q01.4
+Accountant compares the recorded transfers of a period with the bank statement and ticks each match. Mark a recorded transfer that is missing from the statement as not received (BR-705). Add a statement entry that is missing from the system to a list for follow-up with its amount, date and note. Show how much of a period has been compared.
+
+> **V1** · Comparison by hand · **Enhance** · statement import and automatic matching
+
+Proposed acceptance scenario — Of 80 transfers on the 5th, 79 match. The last one is marked as not received and appears with its shift.
+
+### BR-725 · E4-Q01.5
+Accountant records a settlement for a payment method and period with the total, the fee and the amount received, as in the example. The fee becomes an expense and the amount received enters the bank fund. Show the difference when the total does not equal the recorded payments.
+
+| Card terminal settlement | Amount |
+|---|---:|
+| Total paid by guests | 10,000,000 VND |
+| Bank fee, recorded as an expense | − 150,000 VND |
+| Received in the account | 9,850,000 VND |
+
+> **V1** · Settlements by hand · **Enhance** · settlements with delivery platforms
+
+Proposed acceptance scenario — Sales stay at 10,000,000 VND, the expense is 150,000 VND and the account rises by 9,850,000 VND.
+
+### BR-726 · E4-Q01.6
+Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared and invoices not issued. A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
+
+> **V1**
+
+Proposed acceptance scenario — May is closed. An error in a May expense is corrected in June, and the May totals stay as reported.
+
+### BR-727 · E4-Q01.7
+Provide the fixed CSV files below for a chosen period, within the scope of the person who exports. Exporting follows BR-506 and the verification in BR-511. The files hold no guest contact details.
+
+| File | Contents | Left out |
+|---|---|---|
+| Sales | Orders, items, discounts, tax, branch | Notes and allergy marks |
+| Payments | Orders, methods, amounts, shifts, refunds | Guests' account numbers |
+| Invoices | Invoice number, lookup code, state, amount | Buyers' email |
+| Income and expenses | Fund, category, amount, state | Attachments |
+| Debts | Supplier, bill, amount owed, due date | Suppliers' bank accounts |
+
+> **V1** · Fixed CSV files · **Enhance** · direct accounting links
+
+Proposed acceptance scenario — An Accountant for CN01 exports May payments. The file contains no CN02 payment.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4827,7 +4896,8 @@ Proposed acceptance scenario — The Accountant copies the May rent and changes 
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
-- [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · E4-Q01 is open: supplier debts, supplier payments, guest debts, bank comparison, card and wallet fees, closing a month and files for accounting.
+- [Groups D and E review](E-review.md) · E4-R01 transfers of the wrong amount and E4-R02 sets of approval options remain open.
+- [F.1](modules/F-inventory-and-supply/01-materials.md) · F1-Q01 is open: kinds of goods, units, cost method, expiry dates, minimum stock and missing ingredients.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

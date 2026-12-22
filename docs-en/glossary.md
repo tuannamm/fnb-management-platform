@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -269,6 +269,10 @@ An **e-invoice** is the legal tax invoice in electronic form. A **cash-register 
 
 A **fund** is a place where money is kept, such as the branch safe or a bank account. A **cash drawer** belongs to one shift (BR-572) and differs from the **branch safe**. An **expense document** records money spent. **Other income** is money received outside sales, such as selling scrap. A **fund transfer** moves money between funds and is neither income nor expense. A **reversal** cancels a document through an opposite entry.
 
-## E4-Q01 — Payables and reconciliation (open)
+## E4-Q01 — Payables and reconciliation
 
-A **supplier debt** is money the café still owes for goods or services. A **supplier payment** settles all or part of one or more debts. **Bank comparison** checks recorded transfers against the bank statement. A **settlement** is the amount a bank or wallet pays out after deducting its **fee**. **Closing a month** stops changes to that month's documents. It differs from the **daily summary** (BR-585), which locks nothing. The rules are under discussion.
+A **supplier debt** is money the café still owes for goods or services. A **supplier payment** settles all or part of one or more debts. **Bank comparison** checks recorded transfers against the bank statement. A **settlement** is the amount a bank or wallet pays out after deducting its **fee**. **Closing a month** stops changes to that month's documents. It differs from the **daily summary** (BR-585), which locks nothing.
+
+## F1-Q01 — Materials (open)
+
+**Goods** are everything kept in stock: ingredients, packaging and consumables, and ready-made goods. A **semi-finished good** is prepared in advance, such as cooked pearls. The **base unit** is used for stock (BR-533). A **purchase unit** is how the supplier sells, such as a case. A **conversion** states how many base units one purchase unit holds. **Average cost** spreads the purchase price over all units in a warehouse. **Minimum stock** is the level below which a warehouse should reorder. The rules are under discussion.

@@ -6,20 +6,74 @@ E.4 covers M24. It does not reopen funds and expense approval (BR-714–BR-715),
 
 | Topic | Question | Status |
 |---|---|---|
-| E4-Q01 | How does the café track debts and check its figures against real money? | Open |
+| E4-Q01 | How does the café track debts and check its figures against real money? | Confirmed · BR-721–BR-727 |
 
-## E4-Q01 — Payables and reconciliation · Open
+## E4-Q01 — Payables and reconciliation · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. The proposal places this work in build stage 2.
+This work belongs to build stage 2.
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| E4-Q01.1 | Does V1 track supplier debts? | No | Yes, from goods received and unpaid bills, with a due date | Also with credit limits and automatic reminders |
-| E4-Q01.2 | How is a supplier paid? | Each bill in full | One payment may cover part of a bill or several bills, with approval | Automatically from the bank |
-| E4-Q01.3 | May guests buy on credit? | No, every order is paid in full | Yes, for named guests | Yes, with limits and interest |
-| E4-Q01.4 | How are transfers compared with the bank? | They are not | Accountant ticks each recorded transfer against the statement, and the rest is listed | The statement is imported and matched automatically |
-| E4-Q01.5 | How are card and wallet fees handled? | Ignored | A settlement records the total, the fee as an expense and the amount received | Calculated from the contract |
-| E4-Q01.6 | Can a month be closed? | Never | Accountant closes it, and later corrections fall in the current month | It locks by itself |
-| E4-Q01.7 | Which files does V1 provide for accounting? | None | Fixed CSV files for sales, payments, invoices, expenses and debts | A direct link to accounting software |
+### E4-Q01.1 — Does V1 track supplier debts?
 
-**Enhance** · Credit limits, reminders, statement import and matching, guest credit, delivery platform settlements and accounting links.
+**B.** Yes. Record a debt when goods are received or a bill is entered without full payment, with the supplier, amount and due date. List debts by due date and show overdue ones clearly. Amounts and purchase prices are protected fields (BR-524), so a person with only a warehouse role does not see them.
+
+> **V1** · Debts with due dates · **Enhance** · credit limits and automatic reminders
+
+### E4-Q01.2 — How is a supplier paid?
+
+**B.** One payment may settle part of a bill or several bills of the same supplier, as in the example. It is an expense document that names a fund and needs approval (BR-715). Refuse an amount above the debt unless it is marked as an advance, which reduces later bills. Paying a debt does not count the expense a second time.
+
+| Bills from the milk supplier | Still owed | Payment of 25,000,000 VND |
+|---|---:|---:|
+| 5th | 18,000,000 | 18,000,000 |
+| 20th | 22,000,000 | 7,000,000 |
+| Left to pay | | 15,000,000 |
+
+> **V1**
+
+### E4-Q01.3 — May guests buy on credit?
+
+**A.** No. Every order is paid in full or cancelled (BR-567, BR-700).
+
+> **V1** · Full payment · **Enhance** · credit for named guests
+
+### E4-Q01.4 — How are transfers compared with the bank?
+
+**B.** Accountant compares the recorded transfers of a period with the bank statement and ticks each match. Mark a recorded transfer that is missing from the statement as not received (BR-705). Add a statement entry that is missing from the system to a list for follow-up with its amount, date and note. Show how much of a period has been compared.
+
+> **V1** · Comparison by hand · **Enhance** · statement import and automatic matching
+
+### E4-Q01.5 — How are card and wallet fees handled?
+
+**B.** Accountant records a settlement for a payment method and period with the total, the fee and the amount received, as in the example. The fee becomes an expense and the amount received enters the bank fund. Show the difference when the total does not equal the recorded payments.
+
+| Card terminal settlement | Amount |
+|---|---:|
+| Total paid by guests | 10,000,000 VND |
+| Bank fee, recorded as an expense | − 150,000 VND |
+| Received in the account | 9,850,000 VND |
+
+> **V1** · Settlements by hand · **Enhance** · settlements with delivery platforms
+
+### E4-Q01.6 — Can a month be closed?
+
+**B.** Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared and invoices not issued. A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
+
+> **V1**
+
+### E4-Q01.7 — Which files does V1 provide for accounting?
+
+**B.** Provide the fixed CSV files below for a chosen period, within the scope of the person who exports. Exporting follows BR-506 and the verification in BR-511. The files hold no guest contact details.
+
+| File | Contents | Left out |
+|---|---|---|
+| Sales | Orders, items, discounts, tax, branch | Notes and allergy marks |
+| Payments | Orders, methods, amounts, shifts, refunds | Guests' account numbers |
+| Invoices | Invoice number, lookup code, state, amount | Buyers' email |
+| Income and expenses | Fund, category, amount, state | Attachments |
+| Debts | Supplier, bill, amount owed, due date | Suppliers' bank accounts |
+
+> **V1** · Fixed CSV files · **Enhance** · direct accounting links
+
+## Groups D and E review
+
+All parts are recorded. See the [groups D and E review](../../E-review.md) for two open cases, E4-R01–E4-R02.

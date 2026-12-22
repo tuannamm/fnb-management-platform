@@ -312,7 +312,7 @@ Active → Revoked or Ended → New assignment required
 
 ### A3-Q05.9 — What may Accountant export?
 
-**B.** Allow scoped reconciliation files for receipts, expenses, balances and reconciliation using permitted fields. Check export separately from viewing. Exclude employee profiles, citizen IDs, logins and full customer lists. Payroll is pending.
+**B.** Allow scoped reconciliation files for receipts, expenses, balances and reconciliation using permitted fields. Check export separately from viewing. Exclude employee profiles, citizen IDs, logins and full customer lists. Payroll is pending. BR-727 lists the files.
 
 > **V1**
 

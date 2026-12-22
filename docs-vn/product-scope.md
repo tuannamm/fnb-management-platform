@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -261,6 +261,8 @@ Cần xác minh quy định Việt Nam hiện hành khi đặc tả thuế và h
 - Nhiều quỹ, tài khoản ngân hàng, chuyển quỹ, chứng từ đính kèm và phê duyệt.
 
 ### M24. Công nợ và đối soát
+
+- [E4-Q01](modules/E-payments-and-finance/04-payables-and-reconciliation.md) (BR-721–BR-727) · **V1** · Nợ nhà cung cấp, trả nhiều hóa đơn, đối chiếu ngân hàng thủ công, kết toán có phí, khóa sổ tháng và file kế toán cố định. **Enhance** · Khách mua nợ, nhắc nợ, tự đối chiếu và kết nối kế toán.
 
 - Công nợ khách hàng và nhà cung cấp, hạn mức ghi nợ, lịch sử thanh toán và nhắc nợ.
 - Đối soát ngân hàng, cổng thanh toán, nền tảng giao hàng và doanh thu chi nhánh.

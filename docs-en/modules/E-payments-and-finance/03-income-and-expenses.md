@@ -14,7 +14,7 @@ This work belongs to build stage 2. In stage 1, cash taken from a drawer is reco
 
 ### E3-Q01.1 — Which funds does V1 track?
 
-**B.** Track one safe for each branch and the bank accounts of the organization. The balance of a fund is calculated from its recorded entries, as in the example below. A transfer between funds is its own document and counts as neither income nor expense. A bank balance in the system is a calculated figure and is compared with the statement in E.4.
+**B.** Track one safe for each branch and the bank accounts of the organization. The balance of a fund is calculated from its recorded entries, as in the example below. A transfer between funds is its own document and counts as neither income nor expense. A bank balance in the system is a calculated figure and is compared with the statement under BR-724.
 
 | CN01 safe in one day | Amount |
 |---|---:|
