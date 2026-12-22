@@ -8,7 +8,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 |---|---|---|
 | A7-Q01 | Chi nhánh và thương hiệu đóng, lưu trữ và mở lại thế nào? | Đã chốt · BR-589–BR-595 |
 | A7-Q02 | Doanh nghiệp bị tạm ngưng, đóng hoặc khôi phục thế nào? | Đã chốt · BR-596–BR-602 |
-| A7-Q03 | Dữ liệu được giữ bao lâu và khi nào bị xóa? | Đang thảo luận |
+| A7-Q03 | Dữ liệu được giữ bao lâu và khi nào bị xóa? | Đã chốt · BR-603–BR-609 |
 
 ## A7-Q01 — Đóng và lưu trữ đơn vị · **V1 + Enhance**
 
@@ -96,7 +96,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 ### A7-Q02.6 — Có thời gian chờ không?
 
-**B.** Sau khi xác nhận, giữ doanh nghiệp ở trạng thái chỉ xem trong 30 ngày. Chỉ Organization Admin được truy cập để xem, xuất dữ liệu hoặc hủy yêu cầu. Khi hủy, doanh nghiệp hoạt động trở lại và từng chi nhánh đã lưu trữ vẫn phải mở lại theo BR-594. Hết 30 ngày, doanh nghiệp đã đóng và không ai trong doanh nghiệp còn quyền truy cập. A7-Q03 quyết định dữ liệu được xử lý thế nào.
+**B.** Sau khi xác nhận, giữ doanh nghiệp ở trạng thái chỉ xem trong 30 ngày. Chỉ Organization Admin được truy cập để xem, xuất dữ liệu hoặc hủy yêu cầu. Khi hủy, doanh nghiệp hoạt động trở lại và từng chi nhánh đã lưu trữ vẫn phải mở lại theo BR-594. Hết 30 ngày, doanh nghiệp đã đóng và không ai trong doanh nghiệp còn quyền truy cập. BR-607 quy định cách xử lý dữ liệu.
 
 > **V1**
 
@@ -106,23 +106,69 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 > **V1**
 
-## A7-Q03 — Hạn lưu và xóa dữ liệu · Đang thảo luận
-
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Mọi thời hạn cần rà soát pháp lý trước khi phát hành. Hạn lưu và người đọc nhật ký thuộc A.8.
+## A7-Q03 — Hạn lưu và xóa dữ liệu · **V1 + Enhance**
 
 Các điểm pháp lý cần luật sư xác nhận:
 
 - Nghị định 174/2016/NĐ-CP được dẫn là có ba mức cho tài liệu kế toán: tối thiểu 5 năm, tối thiểu 10 năm và vĩnh viễn. Cần xác nhận văn bản còn hiệu lực ([trả lời của Bộ Tài chính](https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/162984)).
 - Luật 91/2025/QH15 được dẫn là yêu cầu doanh nghiệp xóa dữ liệu cá nhân của người lao động khi chấm dứt hợp đồng, trừ khi có thỏa thuận hoặc pháp luật khác quy định ([Tạp chí Luật sư Việt Nam](https://lsvn.vn/doanh-nghiep-phai-xoa-du-lieu-ca-nhan-nguoi-lao-dong-sau-khi-cham-dut-hop-dong-a160294.html)).
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| A7-Q03.1 | Ai quyết định giữ dữ liệu bao lâu? | Không ai, giữ mọi thứ | Nền tảng đặt thời hạn cho từng loại bản ghi | Mỗi doanh nghiệp tự đặt mọi thời hạn |
-| A7-Q03.2 | Giữ chứng từ tài chính bao lâu khi doanh nghiệp còn hoạt động? | 5 năm | 10 năm từ khi kết thúc năm tài chính | Vĩnh viễn |
-| A7-Q03.3 | Dữ liệu của nhân viên đã nghỉ ra sao? | Giữ tất cả | Xóa thông tin cá nhân không còn cần sau 30 ngày, giữ lịch sử công việc và hồ sơ pháp luật yêu cầu | Xóa tất cả, kể cả trên chứng từ cũ |
-| A7-Q03.4 | Ai xử lý yêu cầu xóa dữ liệu của một người? | Nền tảng xóa hết ngay | Từng doanh nghiệp xử lý hồ sơ của mình, nền tảng xử lý tài khoản, có trả lời kèm lý do | Không nhận yêu cầu |
-| A7-Q03.5 | Dữ liệu của doanh nghiệp đã đóng ra sao? | Xóa ngay ngày đóng | Khóa 90 ngày, báo lần cuối rồi xóa | Giữ 10 năm |
-| A7-Q03.6 | Bản sao lưu thì sao? | Sửa ngay | Tự hết hạn theo chu kỳ 30 ngày, khi khôi phục phải áp dụng lại các lần xóa trước đó | Không áp dụng quy tắc |
-| A7-Q03.7 | Việc xóa thực hiện thế nào? | Làm bằng tay | Tự động theo lịch, có lệnh giữ lại khi tranh chấp và nhật ký không chứa nội dung đã xóa | Chỉ khi hết dung lượng |
+### A7-Q03.1 — Ai quyết định giữ dữ liệu bao lâu?
 
-**Enhance** · Thời hạn dài hơn do doanh nghiệp chọn, kho lưu trữ cho dữ liệu cũ, cổng tự phục vụ về dữ liệu cá nhân và giấy xác nhận đã xóa.
+**B.** Nền tảng đặt một thời hạn cho từng loại bản ghi và áp dụng cho mọi doanh nghiệp, bắt đầu với các giá trị dưới đây. Các giá trị này là tạm thời cho đến khi rà soát pháp lý trước khi phát hành, nền tảng có thể điều chỉnh sau đó. Từng module nêu thời hạn cho loại bản ghi mới của mình.
+
+| Loại bản ghi | Thời hạn |
+|---|---|
+| Chứng từ tài chính, đơn hàng, thanh toán, ca, biến động kho | 10 năm từ khi kết thúc năm tài chính |
+| Liên hệ cá nhân của nhân viên đã nghỉ | 30 ngày sau khi nghỉ việc |
+| Liên hệ khách hàng trên đơn | 90 ngày sau khi hoàn tất đơn, rồi ẩn danh |
+| Lời mời chưa kích hoạt | 30 ngày sau khi hết hạn |
+| Chi nhánh nháp chưa dùng | Đến khi doanh nghiệp xóa |
+
+> **V1** · Thời hạn cố định theo loại bản ghi · **Enhance** · thời hạn dài hơn do doanh nghiệp chọn
+
+### A7-Q03.2 — Giữ chứng từ tài chính bao lâu khi doanh nghiệp còn hoạt động?
+
+**B.** Giữ 10 năm từ khi kết thúc năm tài chính của chứng từ, không tách nhóm ngắn hơn. Doanh nghiệp tự lưu ngoài hệ thống những hồ sơ mà pháp luật yêu cầu giữ vĩnh viễn. Lưu trữ chi nhánh không rút ngắn thời hạn.
+
+> **V1**
+
+### A7-Q03.3 — Dữ liệu của nhân viên đã nghỉ ra sao?
+
+**B.** Ba mươi ngày sau khi nghỉ việc, xóa thông tin cá nhân không còn cần như liên hệ cá nhân và địa chỉ nhà. Giữ tên, mã nhân viên, thời gian làm việc, thao tác trên chứng từ và hồ sơ pháp luật yêu cầu, mỗi loại theo thời hạn riêng. Quay lại trong 30 ngày thì dùng lại thông tin sẵn có. Tài khoản cá nhân trên nền tảng là phần riêng (BR-267).
+
+> **V1**
+
+### A7-Q03.4 — Ai xử lý yêu cầu xóa dữ liệu của một người?
+
+**B.** Mỗi bên xử lý phần dữ liệu mình giữ, theo bảng dưới, sau khi xác minh người yêu cầu. Câu trả lời nêu phần đã xóa, phần còn giữ và lý do. Bên này không xóa hoặc tiết lộ dữ liệu của bên khác. Thời hạn trả lời do rà soát pháp lý xác định.
+
+| Người yêu cầu | Dữ liệu | Bên xử lý |
+|---|---|---|
+| Nhân viên | Hồ sơ nhân viên tại doanh nghiệp | Doanh nghiệp đó |
+| Chủ tài khoản | Tài khoản cá nhân trên nền tảng | Nền tảng |
+| Khách hàng | Liên hệ ghi trên đơn | Doanh nghiệp nhận đơn |
+
+> **V1** · Người phụ trách xử lý yêu cầu · **Enhance** · cổng tự phục vụ
+
+### A7-Q03.5 — Dữ liệu của doanh nghiệp đã đóng ra sao?
+
+**B.** Khóa dữ liệu 90 ngày sau khi đóng. Không ai trong doanh nghiệp còn quyền truy cập. Trong thời gian này, đầu mối chủ sở hữu đã xác minh được nhận một bản xuất toàn bộ qua cách xác nhận tại BR-541. Báo lần cuối trước khi xóa, rồi xóa dữ liệu của doanh nghiệp. Chỉ giữ phần nền tảng cần để chứng minh hợp đồng, việc đóng và việc xóa.
+
+> **V1**
+
+### A7-Q03.6 — Bản sao lưu thì sao?
+
+**B.** Không sửa bản sao lưu. Mỗi bản hết hạn sau 30 ngày. Sau khi khôi phục từ bản sao lưu, áp dụng lại mọi lần xóa đã thực hiện từ thời điểm sao lưu trước khi mở cho người dùng.
+
+> **V1**
+
+### A7-Q03.7 — Việc xóa thực hiện thế nào?
+
+**B.** Xóa tự động theo lịch. Organization Admin được đặt lệnh giữ lại cho bản ghi cụ thể khi có tranh chấp hoặc yêu cầu của cơ quan có thẩm quyền, kèm lý do. Bản ghi đang được giữ lại không bị xóa. Nhật ký ghi loại bản ghi, số lượng và thời gian mỗi lần xóa, không ghi nội dung đã xóa.
+
+> **V1** · Xóa theo lịch có lệnh giữ lại · **Enhance** · giấy xác nhận đã xóa
+
+## Rà soát A.7
+
+Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.7](../../A7-review.md) với ba tình huống còn mở, A7-R01–A7-R03.

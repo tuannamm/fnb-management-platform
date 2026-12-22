@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -204,3 +204,7 @@ A **long pause** keeps a branch, its staff and its stock while it is closed for 
 ## A7-Q02 — Suspending and closing
 
 **Organization suspension** limits an organization for one of the reasons in BR-596 and can be lifted. **Read-only** allows viewing and export but no new orders or records. The **waiting period** is the 30 days between a confirmed closing request and final closing. A **closed organization** has no users with access. Suspending an organization differs from **suspending a person's access** (BR-495) and from **pausing a branch** (BR-579).
+
+## A7-Q03 — Retention and deletion
+
+A **retention period** states how long a record type is kept. **Deleting** removes data. **Anonymizing** keeps a record and removes what identifies a person. A **hold** stops deletion of specific records because of a dispute or a lawful request. The **locked period** is the 90 days after closing in which nobody in the organization has access. **Archiving** a branch keeps its history and is not deletion.

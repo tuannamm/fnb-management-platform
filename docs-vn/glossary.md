@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -204,3 +204,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A7-Q02 — Tạm ngưng và đóng doanh nghiệp
 
 **Tạm ngưng doanh nghiệp** giới hạn cả doanh nghiệp vì một trong các lý do tại BR-596 và gỡ được. **Chỉ xem** cho phép xem và xuất dữ liệu, không tạo đơn hoặc chứng từ mới. **Thời gian chờ** là 30 ngày từ khi yêu cầu đóng được xác nhận đến khi đóng hẳn. **Doanh nghiệp đã đóng** không còn người dùng nào có quyền truy cập. Tạm ngưng doanh nghiệp khác với **đình chỉ quyền của một người** (BR-495) và **tạm dừng chi nhánh** (BR-579).
+
+## A7-Q03 — Hạn lưu và xóa
+
+**Hạn lưu** cho biết một loại bản ghi được giữ bao lâu. **Xóa** loại bỏ dữ liệu. **Ẩn danh** giữ bản ghi và bỏ phần nhận diện được một người. **Lệnh giữ lại** ngừng xóa các bản ghi cụ thể vì tranh chấp hoặc yêu cầu hợp pháp. **Thời gian khóa** là 90 ngày sau khi đóng, khi không ai trong doanh nghiệp còn quyền truy cập. **Lưu trữ** chi nhánh giữ lại lịch sử, không phải là xóa.

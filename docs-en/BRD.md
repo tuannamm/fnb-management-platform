@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3796,7 +3796,7 @@ Archive every branch under BR-590 and offer a full export. The organization may 
 Proposed acceptance scenario — Mây Coffee owes one month of fees. It can still export its data and request closing.
 
 ### BR-601 · A7-Q02.6
-After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. A7-Q03 decides what happens to its data.
+After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. BR-607 decides what happens to its data.
 
 > **V1**
 
@@ -3808,6 +3808,69 @@ End every membership in the closed organization. Personal accounts and membershi
 > **V1**
 
 Proposed acceptance scenario — Hà also works at Lá Tea. After Mây Coffee closes, Hà signs in and sees only Lá Tea.
+
+### BR-603 · A7-Q03.1
+The platform sets one period for each record type and applies it to every organization, starting with the values below. These values are provisional until legal review before launch, and the platform may change them afterwards. Each module states the period for its new record types.
+
+| Record type | Period |
+|---|---|
+| Financial records, orders, payments, shifts, stock movements | 10 years from the end of the financial year |
+| Former employees' personal contact details | 30 days after employment ends |
+| Customer contacts on an order | 90 days after the order is completed, then anonymized |
+| Invitations never activated | 30 days after expiry |
+| Unused draft branches | Until the organization deletes them |
+
+> **V1** · Fixed periods by record type · **Enhance** · longer periods chosen by the organization
+
+Proposed acceptance scenario — Ninety days after an order is completed, its phone number is gone while its items and amount remain.
+
+### BR-604 · A7-Q03.2
+Keep them for 10 years from the end of their financial year, without separating shorter classes. The organization keeps any record that the law requires permanently outside the system. Archiving a branch does not shorten the period.
+
+> **V1**
+
+Proposed acceptance scenario — CN02 is archived in 2027. Its 2026 payments stay available until the end of 2036.
+
+### BR-605 · A7-Q03.3
+Thirty days after employment ends, delete personal details that are no longer needed, such as private contacts and home address. Keep the name, employee code, employment dates, actions on records and documents the law requires, each for its own period. Rejoining within 30 days reuses the existing details. The personal account on the platform is separate (BR-267).
+
+> **V1**
+
+Proposed acceptance scenario — Hà left two months ago. The home address is gone and past payments still show who confirmed them.
+
+### BR-606 · A7-Q03.4
+Each holder handles its own data, as listed below, after verifying the requester. The answer states what was deleted, what is kept and why. One holder never deletes or reveals the data of another. Legal review sets the response deadline.
+
+| Requester | Data | Handled by |
+|---|---|---|
+| Employee | Employee record in an organization | That organization |
+| Account holder | Personal account on the platform | The platform |
+| Customer | Contact recorded on an order | The organization that took the order |
+
+> **V1** · Requests handled by staff · **Enhance** · self-service privacy portal
+
+Proposed acceptance scenario — Hà asks Mây Coffee to delete everything. The answer explains that payment records stay and Hà's work at Lá Tea is not mentioned.
+
+### BR-607 · A7-Q03.5
+Lock the data for 90 days after closing. Nobody in the organization has access. During that time the verified owner contact may obtain one full export through the confirmation in BR-541. Send a final notice before deletion, then delete the organization's data. Keep only what the platform needs to prove the contract, the closing and the deletion.
+
+> **V1**
+
+Proposed acceptance scenario — On day 60 Nam asks for the export. It is delivered, and the data is still deleted after day 90.
+
+### BR-608 · A7-Q03.6
+Do not edit backups. Each backup expires after 30 days. After restoring a backup, apply every deletion made since that backup before users can access the system.
+
+> **V1**
+
+Proposed acceptance scenario — A backup from ten days ago is restored. An address deleted five days ago does not reappear.
+
+### BR-609 · A7-Q03.7
+Run deletion automatically on schedule. Organization Admin may place a hold on specific records because of a dispute or a request from a competent authority, with a reason. Held records are not deleted. Log the record type, number and time of each deletion without the deleted content.
+
+> **V1** · Scheduled deletion with holds · **Enhance** · deletion certificates
+
+Proposed acceptance scenario — A shortage in Nam's shift is disputed. A hold keeps that shift's records past their period.
 
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
@@ -3822,6 +3885,7 @@ Proposed acceptance scenario — Hà also works at Lá Tea. After Mây Coffee cl
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
-- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q03 is open: retention by record type, financial records, former employees, deletion requests, closed organizations, backups and holds. Every period needs legal review before launch.
+- [A.7 review](A7-review.md) · A7-R01 unused personal accounts, A7-R02 length of holds and A7-R03 organizations that never pay remain open. Every retention period needs legal review before launch.
+- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q01 is open: log readers, protection, events, retention, displayed values, export and alerts.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

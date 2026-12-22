@@ -8,7 +8,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 |---|---|---|
 | A7-Q01 | How do branches and brands close, get archived and reopen? | Confirmed · BR-589–BR-595 |
 | A7-Q02 | How is an organization suspended, closed or restored? | Confirmed · BR-596–BR-602 |
-| A7-Q03 | How long is data kept, and when is it deleted? | Open |
+| A7-Q03 | How long is data kept, and when is it deleted? | Confirmed · BR-603–BR-609 |
 
 ## A7-Q01 — Closing and archiving units · **V1 + Enhance**
 
@@ -96,7 +96,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 ### A7-Q02.6 — Is there a waiting period?
 
-**B.** After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. A7-Q03 decides what happens to its data.
+**B.** After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. BR-607 decides what happens to its data.
 
 > **V1**
 
@@ -106,23 +106,69 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 > **V1**
 
-## A7-Q03 — Data retention and deletion · Open
-
-The options below are proposals. Nothing here is a confirmed requirement. Every period needs legal review before launch. Log retention and log readers belong to A.8.
+## A7-Q03 — Data retention and deletion · **V1 + Enhance**
 
 Legal points to verify with counsel:
 
 - Decree 174/2016/ND-CP is reported to set three levels for accounting records: at least 5 years, at least 10 years and permanent. Confirm that it is still current ([Ministry of Finance answer](https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/162984)).
 - Law 91/2025/QH15 is reported to require employers to delete employees' personal data when the contract ends, unless an agreement or another law says otherwise ([Vietnam Lawyer Journal](https://lsvn.vn/doanh-nghiep-phai-xoa-du-lieu-ca-nhan-nguoi-lao-dong-sau-khi-cham-dut-hop-dong-a160294.html)).
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| A7-Q03.1 | Who decides how long data is kept? | Nobody, everything stays | The platform sets a period for each record type | Each organization sets every period |
-| A7-Q03.2 | How long are financial records kept while the organization is active? | 5 years | 10 years from the end of the financial year | Permanently |
-| A7-Q03.3 | What happens to a former employee's data? | Everything stays | Unneeded personal details are deleted after 30 days, while work history and legally required records stay | Everything is deleted, including past documents |
-| A7-Q03.4 | Who handles a person's deletion request? | The platform deletes everything at once | Each organization handles its own records and the platform handles the account, with an answer giving reasons | Requests are not accepted |
-| A7-Q03.5 | What happens to a closed organization's data? | Deleted on the closing day | Locked for 90 days, then deleted after a final notice | Kept for 10 years |
-| A7-Q03.6 | What about backups? | Edited at once | They expire on a 30-day cycle, and a restored backup applies earlier deletions again | They are left out of the rules |
-| A7-Q03.7 | How does deletion run? | By hand | Automatically on schedule, with a hold for disputes and a log without the deleted content | Only when storage is full |
+### A7-Q03.1 — Who decides how long data is kept?
 
-**Enhance** · Longer periods chosen by the organization, archive storage for old data, a self-service privacy portal and deletion certificates.
+**B.** The platform sets one period for each record type and applies it to every organization, starting with the values below. These values are provisional until legal review before launch, and the platform may change them afterwards. Each module states the period for its new record types.
+
+| Record type | Period |
+|---|---|
+| Financial records, orders, payments, shifts, stock movements | 10 years from the end of the financial year |
+| Former employees' personal contact details | 30 days after employment ends |
+| Customer contacts on an order | 90 days after the order is completed, then anonymized |
+| Invitations never activated | 30 days after expiry |
+| Unused draft branches | Until the organization deletes them |
+
+> **V1** · Fixed periods by record type · **Enhance** · longer periods chosen by the organization
+
+### A7-Q03.2 — How long are financial records kept while the organization is active?
+
+**B.** Keep them for 10 years from the end of their financial year, without separating shorter classes. The organization keeps any record that the law requires permanently outside the system. Archiving a branch does not shorten the period.
+
+> **V1**
+
+### A7-Q03.3 — What happens to a former employee's data?
+
+**B.** Thirty days after employment ends, delete personal details that are no longer needed, such as private contacts and home address. Keep the name, employee code, employment dates, actions on records and documents the law requires, each for its own period. Rejoining within 30 days reuses the existing details. The personal account on the platform is separate (BR-267).
+
+> **V1**
+
+### A7-Q03.4 — Who handles a person's deletion request?
+
+**B.** Each holder handles its own data, as listed below, after verifying the requester. The answer states what was deleted, what is kept and why. One holder never deletes or reveals the data of another. Legal review sets the response deadline.
+
+| Requester | Data | Handled by |
+|---|---|---|
+| Employee | Employee record in an organization | That organization |
+| Account holder | Personal account on the platform | The platform |
+| Customer | Contact recorded on an order | The organization that took the order |
+
+> **V1** · Requests handled by staff · **Enhance** · self-service privacy portal
+
+### A7-Q03.5 — What happens to a closed organization's data?
+
+**B.** Lock the data for 90 days after closing. Nobody in the organization has access. During that time the verified owner contact may obtain one full export through the confirmation in BR-541. Send a final notice before deletion, then delete the organization's data. Keep only what the platform needs to prove the contract, the closing and the deletion.
+
+> **V1**
+
+### A7-Q03.6 — What about backups?
+
+**B.** Do not edit backups. Each backup expires after 30 days. After restoring a backup, apply every deletion made since that backup before users can access the system.
+
+> **V1**
+
+### A7-Q03.7 — How does deletion run?
+
+**B.** Run deletion automatically on schedule. Organization Admin may place a hold on specific records because of a dispute or a request from a competent authority, with a reason. Held records are not deleted. Log the record type, number and time of each deletion without the deleted content.
+
+> **V1** · Scheduled deletion with holds · **Enhance** · deletion certificates
+
+## A.7 review
+
+All three topics are recorded. See the [A.7 review](../../A7-review.md) for three open cases, A7-R01–A7-R03.
