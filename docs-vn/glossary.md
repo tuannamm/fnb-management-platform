@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-R03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -223,4 +223,8 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## A8-R03 · B1-Q01 — Đợt xây dựng và món
 
-**Đợt xây dựng** sắp thứ tự công việc trong V1 (BR-636). **Enhance** là phần tùy chọn sau V1. Các thuật ngữ dưới đây đang được thảo luận tại B1-Q01. **Món** là thứ khách gọi được. **Món chế biến** được làm khi khách gọi. **Hàng bán sẵn** được bán nguyên như khi nhập, ví dụ nước đóng chai. **Nguyên liệu** dùng để làm món và thuộc danh mục dùng chung (BR-523). **Danh mục** nhóm các món cho nhân viên và khách.
+**Đợt xây dựng** sắp thứ tự công việc trong V1 (BR-636). **Enhance** là phần tùy chọn sau V1. **Món** là thứ khách gọi được. **Món chế biến** được làm khi khách gọi. **Hàng bán sẵn** được bán nguyên như khi nhập, ví dụ nước đóng chai. **Nguyên liệu** dùng để làm món và thuộc danh mục dùng chung (BR-523). **Danh mục** nhóm các món cho nhân viên và khách.
+
+## B1-Q01 · B2-Q01 — Thông tin món và tùy chọn
+
+**Ngừng kinh doanh** nghĩa là thương hiệu không còn bán món ở đâu. Khác với **không bán tại quán** và **tạm dừng**, vốn chỉ thuộc một chi nhánh. **Chưa khai báo** nghĩa là chưa ai ghi thông tin dị ứng, không có nghĩa là không có chất gây dị ứng. Các thuật ngữ dưới đây đang được thảo luận tại B2-Q01. **Size** là phiên bản của món có giá riêng. **Tùy chọn** thay đổi cách làm món, ví dụ ít đá. **Nhóm tùy chọn** gom các tùy chọn liên quan. **Topping** là tùy chọn thường có tính thêm tiền. **Phụ thu** là số tiền một tùy chọn cộng thêm.

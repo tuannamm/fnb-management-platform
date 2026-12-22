@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-R03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -223,4 +223,8 @@ An **incident** is an unplanned fault or security event. **Maintenance** is plan
 
 ## A8-R03 · B1-Q01 — Build stages and items
 
-A **build stage** orders work inside V1 (BR-636). **Enhance** is optional work after V1. The terms below are under discussion in B1-Q01. An **item** is something a guest can order. A **prepared item** is made when ordered. A **ready-made item** is sold as received, such as bottled water. An **ingredient** is used to make items and belongs to the shared catalog (BR-523). A **category** groups items for staff and guests.
+A **build stage** orders work inside V1 (BR-636). **Enhance** is optional work after V1. An **item** is something a guest can order. A **prepared item** is made when ordered. A **ready-made item** is sold as received, such as bottled water. An **ingredient** is used to make items and belongs to the shared catalog (BR-523). A **category** groups items for staff and guests.
+
+## B1-Q01 · B2-Q01 — Item details and options
+
+**Discontinued** means the brand no longer sells an item anywhere. It differs from **not sold here** and **paused**, which concern one branch. **Not declared** means nobody has recorded allergens and does not mean there are none. The terms below are under discussion in B2-Q01. A **size** is a version of an item with its own price. An **option** changes how an item is made, such as less ice. An **option group** collects related options. A **topping** is an option that usually costs extra. A **surcharge** is the amount an option adds.

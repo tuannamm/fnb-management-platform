@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-R03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4124,6 +4124,61 @@ Xây V1 theo ba đợt dưới đây. V1 chỉ hoàn tất sau đợt 3 và khô
 
 Nghiệm thu đề xuất — Quán đầu tiên dùng đợt 1. Dữ liệu của quán đã được mã hóa và sao lưu, dù chưa có cấp hàng từ kho tổng.
 
+### BR-637 · B1-Q01.1
+Hỗ trợ món chế biến và hàng bán sẵn. Món chế biến vào danh sách cần làm tại BR-568. Hàng bán sẵn đưa thẳng cho khách và không vào danh sách đó. Không đổi được loại sau lần bán đầu tiên.
+
+> **V1** · Món chế biến và hàng bán sẵn · **Enhance** · bán theo cân hoặc theo giờ
+
+Nghiệm thu đề xuất — Bàn 4 gọi cà phê sữa và nước suối. Chỉ cà phê xuất hiện trong danh sách cần làm.
+
+### BR-638 · B1-Q01.2
+Cần tên, loại, danh mục và đơn vị bán để lưu món. Cần giá đã duyệt trước khi bán (BR-548, BR-553). Ảnh và mô tả là tùy chọn. Cảnh báo khi trùng tên trong cùng thương hiệu và vẫn cho lưu.
+
+> **V1** · Thông tin chính, ảnh và mô tả · **Enhance** · nhiều ngôn ngữ, video, nhập từ file và sao chép giữa thương hiệu
+
+Nghiệm thu đề xuất — Món được lưu khi chưa có giá. Nhân viên không gọi được món và API cũng từ chối.
+
+### BR-639 · B1-Q01.3
+Hệ thống cấp cho mỗi món một mã duy nhất trong doanh nghiệp, không đổi và không dùng lại. Có ô tùy chọn riêng cho mã cũ của quán, khi dùng thì không được trùng trong thương hiệu.
+
+> **V1** · Mã tự động · **Enhance** · quét mã vạch
+
+Nghiệm thu đề xuất — Một món ngừng kinh doanh. Món mới cùng tên nhận mã khác.
+
+### BR-640 · B1-Q01.4
+Mỗi thương hiệu có danh mục riêng, tối đa hai cấp. Mỗi món thuộc đúng một danh mục nên tổng theo danh mục không tính trùng. Không xóa được danh mục còn món. Chuyển món sang danh mục khác chỉ ảnh hưởng lần bán sau, lần bán trước giữ danh mục đã ghi.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bạc xỉu chuyển từ Cà phê sang Đồ uống sữa trong tháng 6. Báo cáo tháng 5 vẫn tính vào Cà phê.
+
+### BR-641 · B1-Q01.5
+Tách trạng thái của món khỏi trạng thái tại từng quán, theo bảng dưới. Nhân viên chỉ gọi được món khi món đang bán, có bán tại quán, không tạm dừng và có giá đã duyệt. Món ngừng kinh doanh vẫn hiện trên đơn cũ, báo cáo và có thể bán lại.
+
+| Cấp | Trạng thái | Người đổi |
+|---|---|---|
+| Món | Bản nháp, đang bán, ngừng kinh doanh | Product Manager |
+| Chi nhánh | Có bán hoặc không bán tại quán | Product Manager (BR-549) |
+| Chi nhánh | Tạm dừng hoặc mở bán lại | Branch Manager (BR-502) |
+
+> **V1**
+
+Nghiệm thu đề xuất — Cà phê sữa ngừng kinh doanh. Quản lý CN01 không tự mở bán lại được và báo cáo tháng trước vẫn có doanh thu món này.
+
+### BR-642 · B1-Q01.6
+Product Manager được chọn chất gây dị ứng từ danh sách chung. Ghi một trong ba kết quả: có chứa các chất đã chọn, đã kiểm tra và không chứa chất nào trong danh sách, hoặc chưa khai báo. Mục để trống luôn hiện "chưa khai báo", không bao giờ hiện "không có". Hiển thị cho nhân viên khi ghi đơn. Nền tảng không kiểm chứng nội dung doanh nghiệp khai báo.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khách dị ứng đậu phộng hỏi về món chưa nhập. Nhân viên thấy "chưa khai báo" và hỏi lại bếp.
+
+### BR-643 · B1-Q01.7
+Liên kết hàng bán sẵn với một mục trong danh mục dùng chung (BR-523) có cùng đơn vị. Bán một thì trừ một ở nguồn tồn của quán khi quán theo dõi tồn kho (BR-65). Món chưa liên kết vẫn bán được và hiện là không theo dõi tồn. Nhóm F quyết định thời điểm trừ tồn. Phần việc này thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 theo dõi tồn và bán một chai nước suối. Số dư giảm từ 24 còn 23.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4138,7 +4193,7 @@ Nghiệm thu đề xuất — Quán đầu tiên dùng đợt 1. Dữ liệu c�
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [B.1](modules/B-products-and-menus/01-products.md) · B1-Q01 đang mở: loại món, thông tin bắt buộc, mã, danh mục, trạng thái, thông tin dị ứng và liên kết tồn kho.
+- [B.2](modules/B-products-and-menus/02-variants-and-options.md) · B2-Q01 đang mở: size và tùy chọn, nhóm tùy chọn dùng chung, giới hạn lựa chọn, phụ thu, tùy chọn hết hàng, ghi chú và thay đổi về sau.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

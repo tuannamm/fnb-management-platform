@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-R03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -119,6 +119,8 @@ A café can combine counter service, table service, online orders and sales of f
 ## B. Products and menus
 
 ### M06. Products
+
+- [B1-Q01](modules/B-products-and-menus/01-products.md) (BR-637–BR-643) · **V1** · Prepared and ready-made items, automatic codes, two-level categories, item states, declared allergens and a one-to-one stock link. **Enhance** · Sale by weight or time, barcodes, languages and import.
 
 - Categories, subcategories, food, drinks, packaged goods and sales by weight or duration.
 - SKUs, barcodes, photos, videos, descriptions, ingredients, allergens, units and available, sold-out or discontinued status.

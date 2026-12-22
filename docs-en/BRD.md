@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-R03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4124,6 +4124,61 @@ Build V1 in the three stages below. V1 is complete only after stage 3, and no V1
 
 Proposed acceptance scenario — The first café starts using stage 1. Its data is encrypted and backed up, although central warehouse supply is not available yet.
 
+### BR-637 · B1-Q01.1
+Support prepared items and ready-made items. A prepared item goes to the preparation list in BR-568. A ready-made item is handed over directly and never enters that list. The kind cannot change after the first sale.
+
+> **V1** · Prepared and ready-made items · **Enhance** · sale by weight or time
+
+Proposed acceptance scenario — Table 4 orders a milk coffee and a bottle of water. Only the coffee appears on the preparation list.
+
+### BR-638 · B1-Q01.2
+Require a name, kind, category and sales unit to save an item. Require an approved price before it can be sold (BR-548, BR-553). A photo and description are optional. Warn about a duplicate name in the same brand and still allow saving.
+
+> **V1** · Core details, photo and description · **Enhance** · languages, video, file import and copying between brands
+
+Proposed acceptance scenario — An item is saved without a price. Staff cannot order it, and the API refuses it too.
+
+### BR-639 · B1-Q01.3
+The system gives each item a code that is unique in the organization, never changes and is never reused. A separate optional field holds the café's own earlier code, which must be unique within the brand when used.
+
+> **V1** · Automatic code · **Enhance** · barcode scanning
+
+Proposed acceptance scenario — An item is discontinued. A new item with the same name receives another code.
+
+### BR-640 · B1-Q01.4
+Each brand has its own categories with at most two levels. An item belongs to exactly one category, so category totals never count a sale twice. A category that still contains items cannot be deleted. Moving an item to another category affects later sales only, and earlier sales keep the recorded category.
+
+> **V1**
+
+Proposed acceptance scenario — Bạc xỉu moves from Coffee to Milk drinks in June. The May report still counts it under Coffee.
+
+### BR-641 · B1-Q01.5
+Keep the item's own state apart from its state at each branch, as shown below. Staff can order it only when it is on sale, sold at that branch, not paused and has an approved price. A discontinued item stays on earlier orders and reports and can return to sale.
+
+| Level | State | Changed by |
+|---|---|---|
+| Item | Draft, on sale, discontinued | Product Manager |
+| Branch | Sold here or not sold here | Product Manager (BR-549) |
+| Branch | Paused or resumed | Branch Manager (BR-502) |
+
+> **V1**
+
+Proposed acceptance scenario — Milk coffee is discontinued. The CN01 manager cannot resume it, and last month's report still shows its sales.
+
+### BR-642 · B1-Q01.6
+Product Manager may choose allergens from a common list. Record one of three results: contains the listed allergens, checked and contains none of them, or not declared. An empty entry always shows "not declared" and never "none". Show this to staff when they take an order. The platform does not verify what the organization declares.
+
+> **V1**
+
+Proposed acceptance scenario — A guest with a peanut allergy asks about an item with no entry. Staff see "not declared" and ask the kitchen.
+
+### BR-643 · B1-Q01.7
+Link a ready-made item to one entry in the shared catalog (BR-523) with the same unit. Selling one deducts one from the branch's stock source when the branch tracks inventory (BR-65). An item without a link can still be sold and shows as not tracked. Group F decides when stock is deducted. This work belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 tracks stock and sells one bottle of water. Its balance falls from 24 to 23.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4138,7 +4193,7 @@ Proposed acceptance scenario — The first café starts using stage 1. Its data 
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [B.1](modules/B-products-and-menus/01-products.md) · B1-Q01 is open: item kinds, required details, codes, categories, states, allergens and link to stock.
+- [B.2](modules/B-products-and-menus/02-variants-and-options.md) · B2-Q01 is open: sizes and options, shared option groups, choice limits, surcharges, unavailable options, notes and later changes.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

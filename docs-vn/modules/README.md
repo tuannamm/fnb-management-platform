@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-R03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -15,7 +15,7 @@
 ## B. Sản phẩm và thực đơn
 
 - M06. Sản phẩm · [B1-Q01](B-products-and-menus/01-products.md)
-- M07. Biến thể và tùy chọn món
+- M07. Biến thể và tùy chọn món · [B2-Q01](B-products-and-menus/02-variants-and-options.md)
 - M08. Combo và set menu
 - M09. Thực đơn
 - M10. Giá bán
