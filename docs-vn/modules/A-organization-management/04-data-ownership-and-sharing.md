@@ -115,7 +115,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 ### A4-Q03.3 — Nền tảng có được truy cập khẩn cấp khi chưa có đồng ý không?
 
-**B.** Cần hai người khác nhau của nền tảng duyệt, có lý do, phạm vi và thời hạn. Báo cho doanh nghiệp ngay khi mở quyền và ghi nhật ký mọi lần xem. Vẫn áp dụng các giới hạn tại BR-535. Không có ngoại lệ cho một người. Khi nền tảng chỉ có một người đủ điều kiện thì phải chờ doanh nghiệp đồng ý.
+**B.** Cần hai người khác nhau của nền tảng duyệt, có lý do, phạm vi và thời hạn. Báo cho doanh nghiệp ngay khi mở quyền và ghi nhật ký mọi lần xem. Vẫn áp dụng các giới hạn tại BR-535. Không có ngoại lệ cho một người. Khi nền tảng chỉ có một người đủ điều kiện thì phải chờ doanh nghiệp đồng ý. BR-808 quy định khi đang có quyền hỗ trợ cùng lúc.
 
 > **V1**
 

@@ -15,8 +15,8 @@ Group A is recorded in 8 parts and 636 decisions. Of these, 388 include V1 work.
 | A.5 · Configuration and inheritance | BR-543–BR-564 | 11 | 0 | 11 | 0 | 22 | [A.5](A5-review.md) |
 | A.6 · Branch operations | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 | [A.6](A6-review.md) |
 | A.7 · Lifecycle management | BR-589–BR-612 | 17 | 0 | 7 | 0 | 24 | [A.7](A7-review.md) |
-| A.8 · Audit, security and platform | BR-613–BR-636 | 14 | 0 | 10 | 0 | 24 | [A.8](A8-review.md) |
-| Total | BR-01–BR-636 | 244 | 237 | 144 | 11 | 636 | |
+| A.8 · Audit, security and platform | BR-613–BR-636, BR-803–BR-808 | 20 | 0 | 10 | 0 | 30 | [A.8](A8-review.md) |
+| Total | BR-01–BR-636, BR-803–BR-808 | 250 | 237 | 144 | 11 | 642 | |
 
 ## What V1 can do
 

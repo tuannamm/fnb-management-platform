@@ -90,7 +90,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 ### A8-Q02.1 — V1 cần những vai trò nền tảng nào?
 
-**B.** Dùng ba vai trò nền tảng theo bảng dưới, trên tài khoản tách khỏi tài khoản nghiệp vụ (BR-272). Một người được giữ nhiều vai trò, nhưng mọi việc cần duyệt đều phải có hai người khác nhau. Nền tảng phải có ít nhất hai người đủ điều kiện trước khi phát hành.
+**B.** Dùng ba vai trò nền tảng theo bảng dưới, trên tài khoản tách khỏi tài khoản nghiệp vụ (BR-272). Một người được giữ nhiều vai trò, nhưng mọi việc cần duyệt đều phải có hai người khác nhau. Nền tảng phải có ít nhất hai người đủ điều kiện trước khi phát hành. BR-803 phân công sự cố, bảo trì và khôi phục thử.
 
 | Vai trò | Được làm | Không được làm |
 |---|---|---|
@@ -108,7 +108,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 ### A8-Q02.3 — Khôi phục doanh nghiệp mất quản trị viên duy nhất thế nào?
 
-**B.** Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624.
+**B.** Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624. BR-806 quy định trường hợp khóa vì tranh chấp trong lúc chờ.
 
 | Loại hình | Bằng chứng đối chiếu |
 |---|---|
@@ -224,5 +224,41 @@ Các quyết định này khép những tình huống trong [rà soát A.8](../.
 | 1 | Một quán bán được trọn ngày | Thiết lập, tài khoản, MFA, vai trò, menu, giá, đơn hàng, thanh toán, ca, mã hóa, nhật ký, sao lưu |
 | 2 | Một chuỗi vận hành nhiều quán | Kho, yêu cầu cấp hàng, nhiều thương hiệu, ủy quyền, điều chuyển giữa các quán, lưu trữ chi nhánh |
 | 3 | Nền tảng phục vụ nhiều doanh nghiệp | Quyền hỗ trợ, xuất toàn bộ, tạm ngưng, đóng doanh nghiệp, xóa tự động theo hạn, trang trạng thái |
+
+> **V1**
+
+### A8-R04 — Vai trò nền tảng nào xử lý sự cố, bảo trì và khôi phục thử?
+
+**B.** Người trực, giữ vai trò nền tảng bất kỳ, nhận sự cố và cập nhật (BR-627). Platform Admin đăng trạng thái và lên lịch bảo trì (BR-631, BR-633). Khi có sự cố mà không có Platform Admin, người trực được đăng trạng thái, và nhật ký ghi rõ việc đó. Platform Admin ghi kết quả từng lần khôi phục thử, và một Người duyệt là người khác xác nhận kết quả (BR-630). Quy tắc này mở rộng BR-620.
+
+> **V1**
+
+### A8-R05 — Thời gian chờ đóng ra sao khi khóa vì tranh chấp?
+
+**B.** Khi việc khóa vì tranh chấp bắt đầu trong 30 ngày chờ tại BR-601, thời gian chờ tạm dừng. Hết khóa, thời gian chờ chạy tiếp với số ngày còn lại. Trong lúc đó doanh nghiệp vẫn chỉ xem, và thông báo khóa cho mọi bên đã biết nêu số ngày còn lại. Quy tắc này sửa BR-601 và thuộc đợt 3.
+
+> **V1**
+
+### A8-R06 — Khóa vì tranh chấp có hoãn việc đóng do chưa trả phí không?
+
+**B.** Việc khóa vì tranh chấp hoãn việc đóng do chưa trả phí hoặc hết dùng thử. Doanh nghiệp vẫn chỉ xem, các mốc trong BR-612 và BR-802 tạm dừng và chạy tiếp khi hết khóa. Khoản nợ vẫn còn, và trả nợ thì dùng lại bình thường ngay cả khi đang khóa. Quy tắc này sửa BR-612 và thuộc đợt 3.
+
+> **V1**
+
+### A8-R07 — Yêu cầu khôi phục quản trị viên ra sao khi khóa vì tranh chấp?
+
+**B.** Khi việc khóa vì tranh chấp bắt đầu trong 24 giờ chờ tại BR-622, yêu cầu khôi phục dừng hẳn. Không thêm hoặc gỡ quản trị viên nào. Sau tranh chấp, yêu cầu mới cần đầu mối chủ sở hữu xác nhận lại và hai người duyệt lại. Việc chặn tài khoản bị chiếm theo BR-598 vẫn giữ nguyên. Quy tắc này sửa BR-622 và thuộc đợt 3.
+
+> **V1**
+
+### A8-R08 — Doanh nghiệp đang bị hạn chế có được yêu cầu đóng không?
+
+**B.** Doanh nghiệp đang chỉ xem vì quá hạn phí hoặc hết dùng thử được yêu cầu đóng theo BR-599. Doanh nghiệp cũng được làm nốt việc còn lại tại BR-590, nhưng không được bán đơn mới. Từ chối yêu cầu khi đang khóa vì tranh chấp (BR-624) hoặc khi cả doanh nghiệp bị chặn vì bảo mật (BR-598), và hiện lý do. Quy tắc này giữ đúng BR-600, theo đó phí chưa trả không chặn việc đóng, và thuộc đợt 3.
+
+> **V1**
+
+### A8-R09 — Truy cập khẩn cấp có thay quyền hỗ trợ đã cấp không?
+
+**B.** Truy cập khẩn cấp (BR-536) và quyền hỗ trợ do doanh nghiệp cấp (BR-535) tồn tại song song. Mỗi quyền giữ người dùng, phạm vi, thời hạn và nhật ký riêng, và kết thúc quyền này không làm hết quyền kia. Người có cả hai thấy rõ mỗi lần xem đang dùng quyền nào. Doanh nghiệp thấy cả hai và chỉ thu hồi được quyền do mình cấp. Phần này thuộc đợt 3.
 
 > **V1**

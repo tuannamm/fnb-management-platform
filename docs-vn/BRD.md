@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04 và A8-R09. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3272,7 +3272,7 @@ Organization Admin cấp quyền chỉ xem cho một nhân viên hỗ trợ cụ
 Nghiệm thu đề xuất — Lan cấp cho S01 quyền xem K01 trong 4 giờ. S01 không mở được doanh thu CN01 và quyền tự hết sau 4 giờ.
 
 ### BR-536 · A4-Q03.3
-Cần hai người khác nhau của nền tảng duyệt, có lý do, phạm vi và thời hạn. Báo cho doanh nghiệp ngay khi mở quyền và ghi nhật ký mọi lần xem. Vẫn áp dụng các giới hạn tại BR-535. Không có ngoại lệ cho một người. Khi nền tảng chỉ có một người đủ điều kiện thì phải chờ doanh nghiệp đồng ý.
+Cần hai người khác nhau của nền tảng duyệt, có lý do, phạm vi và thời hạn. Báo cho doanh nghiệp ngay khi mở quyền và ghi nhật ký mọi lần xem. Vẫn áp dụng các giới hạn tại BR-535. Không có ngoại lệ cho một người. Khi nền tảng chỉ có một người đủ điều kiện thì phải chờ doanh nghiệp đồng ý. BR-808 quy định khi đang có quyền hỗ trợ cùng lúc.
 
 > **V1**
 
@@ -3783,7 +3783,7 @@ Chặn ngay tài khoản hoặc phạm vi bị ảnh hưởng, không cần báo
 Nghiệm thu đề xuất — Tài khoản của Lan bị chiếm. Tài khoản bị chặn, mọi phiên kết thúc và các chi nhánh vẫn bán hàng.
 
 ### BR-599 · A7-Q02.4
-Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên. Nền tảng chỉ đóng doanh nghiệp theo BR-612.
+Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên. Nền tảng chỉ đóng doanh nghiệp theo BR-612. BR-807 quy định trường hợp doanh nghiệp đang bị hạn chế.
 
 > **V1**
 
@@ -3797,7 +3797,7 @@ Lưu trữ mọi chi nhánh theo BR-590 và mời xuất toàn bộ dữ liệu.
 Nghiệm thu đề xuất — Mây Coffee nợ một tháng phí. Doanh nghiệp vẫn xuất được dữ liệu và yêu cầu đóng.
 
 ### BR-601 · A7-Q02.6
-Sau khi xác nhận, giữ doanh nghiệp ở trạng thái chỉ xem trong 30 ngày. Chỉ Organization Admin được truy cập để xem, xuất dữ liệu hoặc hủy yêu cầu. Khi hủy, doanh nghiệp hoạt động trở lại và từng chi nhánh đã lưu trữ vẫn phải mở lại theo BR-594. Hết 30 ngày, doanh nghiệp đã đóng và không ai trong doanh nghiệp còn quyền truy cập. BR-607 quy định cách xử lý dữ liệu.
+Sau khi xác nhận, giữ doanh nghiệp ở trạng thái chỉ xem trong 30 ngày. Chỉ Organization Admin được truy cập để xem, xuất dữ liệu hoặc hủy yêu cầu. Khi hủy, doanh nghiệp hoạt động trở lại và từng chi nhánh đã lưu trữ vẫn phải mở lại theo BR-594. Hết 30 ngày, doanh nghiệp đã đóng và không ai trong doanh nghiệp còn quyền truy cập. BR-607 quy định cách xử lý dữ liệu. BR-804 tạm dừng thời gian chờ khi khóa vì tranh chấp.
 
 > **V1**
 
@@ -3888,7 +3888,7 @@ Xem lại mỗi lệnh giữ lại sau 180 ngày. Organization Admin gia hạn k
 Nghiệm thu đề xuất — Tranh chấp về một ca đã xong và không ai gia hạn. Sau hai lần nhắc, ca đó theo thời hạn thông thường.
 
 ### BR-612 · A7-R03
-Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành. BR-802 áp dụng cùng các mốc này khi hết dùng thử mà chưa ký dịch vụ.
+Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành. BR-802 áp dụng cùng các mốc này khi hết dùng thử mà chưa ký dịch vụ. BR-805 tạm dừng các mốc này khi khóa vì tranh chấp.
 
 > **V1**
 
@@ -3976,7 +3976,7 @@ Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. 
 Nghiệm thu đề xuất — Mây Coffee có một quản trị viên. MFA của tài khoản đó bị xóa và đầu mối chủ sở hữu Nam nhận được cảnh báo.
 
 ### BR-620 · A8-Q02.1
-Dùng ba vai trò nền tảng theo bảng dưới, trên tài khoản tách khỏi tài khoản nghiệp vụ (BR-272). Một người được giữ nhiều vai trò, nhưng mọi việc cần duyệt đều phải có hai người khác nhau. Nền tảng phải có ít nhất hai người đủ điều kiện trước khi phát hành.
+Dùng ba vai trò nền tảng theo bảng dưới, trên tài khoản tách khỏi tài khoản nghiệp vụ (BR-272). Một người được giữ nhiều vai trò, nhưng mọi việc cần duyệt đều phải có hai người khác nhau. Nền tảng phải có ít nhất hai người đủ điều kiện trước khi phát hành. BR-803 phân công sự cố, bảo trì và khôi phục thử.
 
 | Vai trò | Được làm | Không được làm |
 |---|---|---|
@@ -3996,7 +3996,7 @@ Platform Admin đề xuất thay đổi vai trò, một Người duyệt khác d
 Nghiệm thu đề xuất — Platform Admin đề xuất vai trò Hỗ trợ cho đồng nghiệp mới. Quyền chỉ có hiệu lực sau khi người khác duyệt.
 
 ### BR-622 · A8-Q02.3
-Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624.
+Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624. BR-806 quy định trường hợp khóa vì tranh chấp trong lúc chờ.
 
 | Loại hình | Bằng chứng đối chiếu |
 |---|---|
@@ -5514,15 +5514,57 @@ Doanh nghiệp hết dùng thử mà chưa ký dịch vụ đi theo các mốc c
 
 Nghiệm thu đề xuất — Một quán ký dịch vụ vào ngày thứ 100 sau khi hết dùng thử. Quán dùng lại bình thường với toàn bộ dữ liệu.
 
+### BR-803 · A8-R04
+Người trực, giữ vai trò nền tảng bất kỳ, nhận sự cố và cập nhật (BR-627). Platform Admin đăng trạng thái và lên lịch bảo trì (BR-631, BR-633). Khi có sự cố mà không có Platform Admin, người trực được đăng trạng thái, và nhật ký ghi rõ việc đó. Platform Admin ghi kết quả từng lần khôi phục thử, và một Người duyệt là người khác xác nhận kết quả (BR-630). Quy tắc này mở rộng BR-620.
+
+> **V1**
+
+Nghiệm thu đề xuất — Một nhân viên Hỗ trợ đang trực nhận sự cố lúc 02:40. Kết quả khôi phục thử do Platform Admin ghi vẫn chưa được xác nhận cho đến khi một người khác có vai trò Người duyệt kiểm tra.
+
+### BR-804 · A8-R05
+Khi việc khóa vì tranh chấp bắt đầu trong 30 ngày chờ tại BR-601, thời gian chờ tạm dừng. Hết khóa, thời gian chờ chạy tiếp với số ngày còn lại. Trong lúc đó doanh nghiệp vẫn chỉ xem, và thông báo khóa cho mọi bên đã biết nêu số ngày còn lại. Quy tắc này sửa BR-601 và thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — Việc khóa bắt đầu ngày thứ 20 và kéo dài 30 ngày. Doanh nghiệp đóng sau khi hết khóa 10 ngày, không đóng ngay ngày hết khóa.
+
+### BR-805 · A8-R06
+Việc khóa vì tranh chấp hoãn việc đóng do chưa trả phí hoặc hết dùng thử. Doanh nghiệp vẫn chỉ xem, các mốc trong BR-612 và BR-802 tạm dừng và chạy tiếp khi hết khóa. Khoản nợ vẫn còn, và trả nợ thì dùng lại bình thường ngay cả khi đang khóa. Quy tắc này sửa BR-612 và thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — Việc khóa bắt đầu ngày thứ 15 của thông báo đóng trước 30 ngày. Hết khóa, còn 15 ngày báo trước rồi mới đóng.
+
+### BR-806 · A8-R07
+Khi việc khóa vì tranh chấp bắt đầu trong 24 giờ chờ tại BR-622, yêu cầu khôi phục dừng hẳn. Không thêm hoặc gỡ quản trị viên nào. Sau tranh chấp, yêu cầu mới cần đầu mối chủ sở hữu xác nhận lại và hai người duyệt lại. Việc chặn tài khoản bị chiếm theo BR-598 vẫn giữ nguyên. Quy tắc này sửa BR-622 và thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — Việc khóa bắt đầu khi đã chờ 10 giờ. Yêu cầu cũ không bao giờ hoàn tất, kể cả sau khi hết khóa.
+
+### BR-807 · A8-R08
+Doanh nghiệp đang chỉ xem vì quá hạn phí hoặc hết dùng thử được yêu cầu đóng theo BR-599. Doanh nghiệp cũng được làm nốt việc còn lại tại BR-590, nhưng không được bán đơn mới. Từ chối yêu cầu khi đang khóa vì tranh chấp (BR-624) hoặc khi cả doanh nghiệp bị chặn vì bảo mật (BR-598), và hiện lý do. Quy tắc này giữ đúng BR-600, theo đó phí chưa trả không chặn việc đóng, và thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — Mây Coffee nợ một tháng phí và đang chỉ xem. Doanh nghiệp chuyển hết tồn của CN02 đi, lưu trữ chi nhánh và yêu cầu đóng, còn đơn mới bị từ chối.
+
+### BR-808 · A8-R09
+Truy cập khẩn cấp (BR-536) và quyền hỗ trợ do doanh nghiệp cấp (BR-535) tồn tại song song. Mỗi quyền giữ người dùng, phạm vi, thời hạn và nhật ký riêng, và kết thúc quyền này không làm hết quyền kia. Người có cả hai thấy rõ mỗi lần xem đang dùng quyền nào. Doanh nghiệp thấy cả hai và chỉ thu hồi được quyền do mình cấp. Phần này thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — S01 được cấp quyền xem K01 đến 18:00, còn S02 mở truy cập khẩn cấp vào CN01 đến 16:00. Lúc 16:00 chỉ quyền của S02 kết thúc.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
-- A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
-- A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt và kiểm soát khác chủ thể. BR-738 đã chốt thời điểm trừ tồn.
-- A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
-- A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
-- M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
-- A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
-- A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
+- A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29. **Enhance**
+- A1-Q07. BR-738, BR-740 và BR-761 đã chốt việc trừ tồn, tồn âm và điều chuyển trong V1. Còn mở cách chọn kho khi cấu hình xung đột. **Enhance**
+- A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện. **Enhance**
+- A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính. **Enhance**
+- M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp. **Enhance**
+- A1-Q03. [Rà soát A.1](A1-review.md) · A1-R10–A1-R12 đang mở: số chủ thể pháp lý trong V1, người duyệt khi đổi và việc nào bắt buộc có chủ thể. Xem [bảng thuật ngữ](glossary.md).
+- A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính. **Enhance**
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
@@ -5535,7 +5577,7 @@ Nghiệm thu đề xuất — Một quán ký dịch vụ vào ngày thứ 100 s
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
 - Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
 - [Rà soát nhóm G–J](J-review.md) · BR-799–BR-802 đã chốt J3-R01–J3-R04. Các điều kiện nêu tại đó phải hoàn thành trước khi phát hành.
-- [Rà soát A.8](A8-review.md) · A8-R04–A8-R09 đang mở: vai trò nền tảng xử lý sự cố, khóa khi tranh chấp trong lúc đóng hoặc khôi phục, đóng khi đang bị hạn chế, và quyền khẩn cấp bên cạnh quyền hỗ trợ. PA-Q02 đã chốt các ứng dụng của V1.
+- [Rà soát A.8](A8-review.md) · BR-634–BR-636 và BR-803–BR-808 đã chốt A8-R01–A8-R09.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.

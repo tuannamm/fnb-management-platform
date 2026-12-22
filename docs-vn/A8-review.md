@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](README.md) · [Quyết định](modules/A-organization-management/08-audit-security-and-platform.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md) · [Tổng kết nhóm A](A-summary.md)
 
-Đã ghi nhận đủ ba chủ đề. Bản rà soát phát hiện ba khoảng trống A8-R01–A8-R03. Cả ba đã chốt theo phương án B tại BR-634–BR-636. Cả 24 quyết định đều có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ ba chủ đề. Bản rà soát phát hiện ba khoảng trống A8-R01–A8-R03, đã chốt theo phương án B tại BR-634–BR-636. Mockup Platform cho thấy thêm sáu khoảng trống A8-R04–A8-R09, đã chốt theo phương án B tại BR-803–BR-808. Cả 30 quyết định đều có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Chủ đề | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
@@ -10,7 +10,8 @@
 | A8-Q02 · Nhân sự nền tảng, khôi phục và tranh chấp | BR-620–BR-626 | 3 | 0 | 4 | 0 | 7 |
 | A8-Q03 · Sự cố, sao lưu và phục hồi | BR-627–BR-633 | 4 | 0 | 3 | 0 | 7 |
 | A8-R01–R03 · Quyết định từ rà soát | BR-634–BR-636 | 3 | 0 | 0 | 0 | 3 |
-| Tổng | BR-613–BR-636 | 14 | 0 | 10 | 0 | 24 |
+| A8-R04–R09 · Quyết định từ mockup Platform | BR-803–BR-808 | 6 | 0 | 0 | 0 | 6 |
+| Tổng | BR-613–BR-636, BR-803–BR-808 | 20 | 0 | 10 | 0 | 30 |
 
 ## Đối chiếu nghiệp vụ
 
@@ -64,9 +65,9 @@ Riêng nhóm A có 385 quyết định có phần việc V1. Làm xong tất c�
 
 Đã chốt: **B** (BR-636). Các biện pháp bảo vệ dữ liệu khách hàng thật phải có ngay từ đợt 1. Trước đợt 3, nhân sự nền tảng xử lý yêu cầu xuất, xóa và đóng theo quy trình bằng văn bản cần hai người.
 
-## Tình huống đang mở từ mockup Platform
+## Tình huống đã chốt từ mockup Platform
 
-Mockup Platform cho thấy thêm sáu khoảng trống. Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+Mockup Platform cho thấy thêm sáu khoảng trống. Tất cả đã chốt theo phương án B. Quy tắc chính xác nằm tại BR-803–BR-808.
 
 | Mã | Câu hỏi | A | B | C |
 |---|---|---|---|---|

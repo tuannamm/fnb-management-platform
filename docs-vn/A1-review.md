@@ -1,6 +1,6 @@
 # Rà soát A.1 · Cấu trúc doanh nghiệp và quyền sở hữu
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04 và A8-R09. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Quyết định nghiệp vụ](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Lộ trình đọc](README.md)
 
@@ -72,3 +72,13 @@ Lan giữ 25 trong 35 điểm phần trăm để chuyển. Một thay đổi v�
 - BR-41 đổi thương hiệu trong một doanh nghiệp. BR-186 tạo hồ sơ kế nhiệm khi chuyển hoạt động sang doanh nghiệp khác.
 
 - BR-47 và BR-62 cho dùng chung hồ sơ trong một doanh nghiệp. BR-219 cho dùng cùng cơ sở giữa nhiều doanh nghiệp với số dư riêng. BR-223 cho đặt hàng mà không chuyển quyền điều hành bếp.
+
+## 4. Tình huống V1 còn mở về chủ thể pháp lý
+
+Việc rà danh sách còn mở trước khi thiết kế phát hiện một mâu thuẫn và hai quy tắc còn thiếu. Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+
+| Mã | Câu hỏi | A | B | C |
+|---|---|---|---|---|
+| A1-R10 | Trong V1, một doanh nghiệp có mấy chủ thể pháp lý? BR-08 và BR-11 cho phép một, còn BR-726 và BR-761 mô tả hai công ty trong một doanh nghiệp | Nhiều, chọn theo từng chi nhánh | Một. Bên có hai công ty dùng hai doanh nghiệp trên nền tảng. Việc từ chối tại BR-761 giữ lại để bảo vệ cho Enhance | Mỗi thương hiệu một chủ thể |
+| A1-R11 | Ai duyệt việc đổi chủ thể pháp lý? (BR-10, BR-12) | Một Organization Admin tự đổi | Organization Admin đề xuất và một Organization Admin khác duyệt, trừ trường hợp BR-517. Chủ thể mới áp dụng từ ngày đầu tháng, chứng từ trước đó giữ chủ thể cũ | Nền tảng duyệt |
+| A1-R12 | Việc nào bắt buộc có chủ thể pháp lý? (BR-09, BR-67) | Mọi giao dịch bán hàng | Chỉ hóa đơn điện tử (BR-707), thiết lập thuế (BR-710) và khóa sổ tháng (BR-726). Bán hàng, ca và kho vẫn chạy khi chưa có | Không việc nào |

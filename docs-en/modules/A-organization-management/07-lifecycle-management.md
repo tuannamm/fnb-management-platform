@@ -84,7 +84,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 ### A7-Q02.4 — Who may close an organization?
 
-**B.** Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators. The platform closes an organization only under BR-612.
+**B.** Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators. The platform closes an organization only under BR-612. BR-807 covers an organization that is restricted.
 
 > **V1**
 
@@ -96,7 +96,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 ### A7-Q02.6 — Is there a waiting period?
 
-**B.** After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. BR-607 decides what happens to its data.
+**B.** After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. BR-607 decides what happens to its data. BR-804 pauses the wait during a dispute freeze.
 
 > **V1**
 
@@ -187,6 +187,6 @@ These decisions close the cases found in the [A.7 review](../../A7-review.md).
 
 ### A7-R03 — What happens to an organization that never pays?
 
-**B.** After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch. BR-802 applies the same periods to a trial without an agreement.
+**B.** After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch. BR-802 applies the same periods to a trial without an agreement. BR-805 pauses these periods during a dispute freeze.
 
 > **V1**

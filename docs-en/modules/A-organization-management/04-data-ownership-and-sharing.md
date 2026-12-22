@@ -115,7 +115,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 ### A4-Q03.3 — May the platform access data without consent in an emergency?
 
-**B.** Two different platform staff must approve, with a reason, a scope and a time limit. Notify the organization as soon as access opens and log every view. The limits in BR-535 also apply. There is no exception for one person. When the platform has only one eligible person, wait for the organization's consent.
+**B.** Two different platform staff must approve, with a reason, a scope and a time limit. Notify the organization as soon as access opens and log every view. The limits in BR-535 also apply. There is no exception for one person. When the platform has only one eligible person, wait for the organization's consent. BR-808 covers support access that exists at the same time.
 
 > **V1**
 

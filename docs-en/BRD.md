@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 and A8-R09 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3272,7 +3272,7 @@ Organization Admin grants a named support person read-only access with a chosen 
 Proposed acceptance scenario — Lan grants S01 access to K01 for 4 hours. S01 cannot open CN01 revenue, and access ends after 4 hours.
 
 ### BR-536 · A4-Q03.3
-Two different platform staff must approve, with a reason, a scope and a time limit. Notify the organization as soon as access opens and log every view. The limits in BR-535 also apply. There is no exception for one person. When the platform has only one eligible person, wait for the organization's consent.
+Two different platform staff must approve, with a reason, a scope and a time limit. Notify the organization as soon as access opens and log every view. The limits in BR-535 also apply. There is no exception for one person. When the platform has only one eligible person, wait for the organization's consent. BR-808 covers support access that exists at the same time.
 
 > **V1**
 
@@ -3783,7 +3783,7 @@ Block the affected account or scope at once, without prior notice. Block the who
 Proposed acceptance scenario — Lan's account is taken over. It is blocked and all sessions end, while every branch keeps selling.
 
 ### BR-599 · A7-Q02.4
-Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators. The platform closes an organization only under BR-612.
+Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators. The platform closes an organization only under BR-612. BR-807 covers an organization that is restricted.
 
 > **V1**
 
@@ -3797,7 +3797,7 @@ Archive every branch under BR-590 and offer a full export. The organization may 
 Proposed acceptance scenario — Mây Coffee owes one month of fees. It can still export its data and request closing.
 
 ### BR-601 · A7-Q02.6
-After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. BR-607 decides what happens to its data.
+After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. BR-607 decides what happens to its data. BR-804 pauses the wait during a dispute freeze.
 
 > **V1**
 
@@ -3888,7 +3888,7 @@ Review each hold every 180 days. Organization Admin renews it with a reason. Aft
 Proposed acceptance scenario — A dispute over a shift is settled and nobody renews the hold. After two reminders the shift follows its normal period.
 
 ### BR-612 · A7-R03
-After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch. BR-802 applies the same periods to a trial without an agreement.
+After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch. BR-802 applies the same periods to a trial without an agreement. BR-805 pauses these periods during a dispute freeze.
 
 > **V1**
 
@@ -3976,7 +3976,7 @@ Send the fixed alerts below to every Organization Admin. When an organization ha
 Proposed acceptance scenario — Mây Coffee has one administrator. MFA is removed from that account and Nam, the owner contact, is alerted.
 
 ### BR-620 · A8-Q02.1
-Use three platform roles, as listed below, on accounts separate from business accounts (BR-272). One person may hold several roles, but every action that needs approval needs two different people. The platform must have at least two eligible people before launch.
+Use three platform roles, as listed below, on accounts separate from business accounts (BR-272). One person may hold several roles, but every action that needs approval needs two different people. The platform must have at least two eligible people before launch. BR-803 assigns incidents, maintenance and restore tests.
 
 | Role | May do | May not do |
 |---|---|---|
@@ -3996,7 +3996,7 @@ A Platform Admin proposes a role change and a Reviewer who is another person app
 Proposed acceptance scenario — A Platform Admin proposes a Support role for a new colleague. Access starts only after another person approves.
 
 ### BR-622 · A8-Q02.3
-The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624.
+The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624. BR-806 covers a dispute freeze during the wait.
 
 | Business type | Evidence to match |
 |---|---|
@@ -5514,15 +5514,57 @@ A trial that ends without a service agreement follows the periods in BR-612: 90 
 
 Proposed acceptance scenario — A café signs an agreement on day 100 after its trial ended. It returns to normal use with all of its data.
 
+### BR-803 · A8-R04
+The on-call person, who may hold any platform role, takes an incident and updates it (BR-627). Platform Admin publishes the status and plans maintenance (BR-631, BR-633). When no Platform Admin is available during an incident, the on-call person may publish the status, and the log shows it. Platform Admin records each restore test, and a Reviewer who is another person confirms the result (BR-630). This extends BR-620.
+
+> **V1**
+
+Proposed acceptance scenario — A Support user on call takes an incident at 02:40. A restore test recorded by Platform Admin stays unconfirmed until another person with the Reviewer role checks it.
+
+### BR-804 · A8-R05
+When a dispute freeze starts during the 30-day wait in BR-601, the wait pauses. After the freeze ends, it continues with the days that were left. The organization stays read-only meanwhile, and the notice of the freeze tells every known party the days left. This amends BR-601 and belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — A freeze starts on day 20 and lasts 30 days. The organization closes 10 days after the freeze ends, not on the day it ends.
+
+### BR-805 · A8-R06
+A dispute freeze delays closing for an unpaid fee or an ended trial. The organization stays read-only, the periods in BR-612 and BR-802 pause, and they continue after the freeze. The debt remains, and paying it restores normal use even during the freeze. This amends BR-612 and belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — A freeze starts on day 15 of the 30-day closing notice. After it ends, 15 days of notice remain before closing.
+
+### BR-806 · A8-R07
+A dispute freeze that starts during the 24-hour wait in BR-622 stops the recovery request. No administrator is added or removed. After the dispute, a new request needs a new confirmation by the owner contact and a new approval by two people. A security block of a stolen account under BR-598 stays in force. This amends BR-622 and belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — A freeze starts 10 hours into the wait. The old request never completes, even after the freeze ends.
+
+### BR-807 · A8-R08
+An organization that is read-only because of an overdue fee or an ended trial may request closing under BR-599. It may also complete the remaining work in BR-590, but no new sale. Refuse the request during a dispute freeze (BR-624) or while the whole organization is blocked for security (BR-598), and show the reason. This keeps BR-600, under which an unpaid fee does not block closing, and belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — Mây Coffee owes one month and is read-only. It moves the last stock of CN02 out, archives the branch and requests closing, while a new order is refused.
+
+### BR-808 · A8-R09
+Emergency access (BR-536) and support access granted by the organization (BR-535) exist side by side. Each keeps its own person, scope, end time and log, and ending one does not end the other. A person with both sees which access applies to each view. The organization sees both and may revoke only the access that it granted. This work belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — S01 has granted access to K01 until 18:00, and S02 opens emergency access to CN01 until 16:00. At 16:00 only the access of S02 ends.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
-- A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
-- A1-Q07. Define source selection when ingredient settings conflict, approval thresholds and controls across legal entities in group F. BR-738 settles the time of deduction.
-- A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
-- A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.
-- M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
-- A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
-- A1-Q10. Define detailed formulas and accounting in finance.
+- A1-Q08. Define rules for creating, approving and releasing automated production orders in M29. **Enhance**
+- A1-Q07. BR-738, BR-740 and BR-761 settle deduction, negative stock and transfers in V1. Source selection when settings conflict remains open. **Enhance**
+- A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities. **Enhance**
+- A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed. **Enhance**
+- M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions. **Enhance**
+- A1-Q03. [A.1 review](A1-review.md) · A1-R10–A1-R12 are open: the number of legal entities in V1, approval of a change and the work that needs an entity. See the [glossary](glossary.md).
+- A1-Q10. Define detailed formulas and accounting in finance. **Enhance**
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
@@ -5535,7 +5577,7 @@ Proposed acceptance scenario — A café signs an agreement on day 100 after its
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
 - Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
 - [Groups G–J review](J-review.md) · BR-799–BR-802 settle J3-R01–J3-R04. The conditions listed there must be met before launch.
-- [A.8 review](A8-review.md) · A8-R04–A8-R09 are open: platform roles for incidents, dispute freezes during closing or recovery, closing while restricted, and emergency access next to support access. PA-Q02 settles the V1 applications.
+- [A.8 review](A8-review.md) · BR-634–BR-636 and BR-803–BR-808 settle A8-R01–A8-R09.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.

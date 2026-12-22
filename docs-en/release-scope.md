@@ -20,9 +20,9 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 
 | Stage | Goal | Main content |
 |---|---|---|
-| 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, e-invoices, shifts, encryption, logs, backups · Daily, item and reason reports (BR-782, BR-784, BR-786–BR-787) · Notification list (BR-789–BR-790) |
+| 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, e-invoices, shifts, encryption, logs, backups · Daily, item and reason reports (BR-782, BR-784, BR-786–BR-787) · Notification list (BR-789–BR-790) · Duties for incidents and restore tests (BR-803) |
 | 2 | A chain runs several branches | Warehouses, supply requests, several brands, combos, guest menu page, bulk price changes, income and expenses, supplier debts, reconciliation, delegation, transfers between branches, archiving · Pending work across branches (BR-779) · Platform sales, branch comparison and expenses next to sales (BR-783, BR-785, BR-788) · Platform refunds, comparison of own branches and matching files (BR-799–BR-801) |
-| 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page · Trial and service fee records (BR-794–BR-798) · Closing after a trial (BR-802) |
+| 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page · Trial and service fee records (BR-794–BR-798) · Closing after a trial (BR-802) · Freezes, closing and access at the same time (BR-804–BR-808) |
 
 Stage 1 adds the brand name and available logo to receipts (BR-774). Stage 2 adds branch details and branding to the read-only menu (BR-772, BR-774), manual entry of platform orders and manual settlement (BR-770). Automatic platform connections remain in Enhance.
 
@@ -76,6 +76,7 @@ Stage 1 adds the brand name and available logo to receipts (BR-774). Stage 2 add
 | A8-Q02 · Platform staff, recovery and disputes | 3 | 0 | 4 | 0 |
 | A8-Q03 · Incidents, backup and recovery | 4 | 0 | 3 | 0 |
 | A8-R01–R03 · A.8 review decisions | 3 | 0 | 0 | 0 |
+| A8-R04–R09 · Decisions from the Platform mockup | 6 | 0 | 0 | 0 |
 | B1-Q01 · Items and categories | 4 | 0 | 3 | 0 |
 | B2-Q01 · Sizes and options | 4 | 0 | 3 | 0 |
 | B3-Q01 · Combos | 4 | 0 | 2 | 0 |
@@ -104,7 +105,7 @@ Stage 1 adds the brand name and available logo to receipts (BR-774). Stage 2 add
 | J2-Q01 · Notifications, integrations and devices | 0 | 1 | 4 | 0 |
 | J3-Q01 · Service plans and fees | 2 | 0 | 3 | 0 |
 | J3-R01–R04 · Groups G–J review decisions | 4 | 0 | 0 | 0 |
-| Total | 320 | 252 | 219 | 11 |
+| Total | 326 | 252 | 219 | 11 |
 
 ## Removed decisions
 

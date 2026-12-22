@@ -15,8 +15,8 @@ Nhóm A đã ghi nhận đủ 8 phần với 636 quyết định, trong đó 388
 | A.5 · Cấu hình và kế thừa | BR-543–BR-564 | 11 | 0 | 11 | 0 | 22 | [A.5](A5-review.md) |
 | A.6 · Vận hành chi nhánh | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 | [A.6](A6-review.md) |
 | A.7 · Quản lý vòng đời | BR-589–BR-612 | 17 | 0 | 7 | 0 | 24 | [A.7](A7-review.md) |
-| A.8 · Kiểm soát, bảo mật và nền tảng | BR-613–BR-636 | 14 | 0 | 10 | 0 | 24 | [A.8](A8-review.md) |
-| Tổng | BR-01–BR-636 | 244 | 237 | 144 | 11 | 636 | |
+| A.8 · Kiểm soát, bảo mật và nền tảng | BR-613–BR-636, BR-803–BR-808 | 20 | 0 | 10 | 0 | 30 | [A.8](A8-review.md) |
+| Tổng | BR-01–BR-636, BR-803–BR-808 | 250 | 237 | 144 | 11 | 642 | |
 
 ## V1 làm được gì
 

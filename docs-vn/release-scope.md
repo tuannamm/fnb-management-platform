@@ -20,9 +20,9 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 
 | Đợt | Mục tiêu | Nội dung chính |
 |---|---|---|
-| 1 | Một quán bán được trọn ngày | Thiết lập, tài khoản, MFA, vai trò, menu, giá, đơn hàng, thanh toán, hóa đơn điện tử, ca, mã hóa, nhật ký, sao lưu · Báo cáo ngày, theo món và theo lý do (BR-782, BR-784, BR-786–BR-787) · Danh sách thông báo (BR-789–BR-790) |
+| 1 | Một quán bán được trọn ngày | Thiết lập, tài khoản, MFA, vai trò, menu, giá, đơn hàng, thanh toán, hóa đơn điện tử, ca, mã hóa, nhật ký, sao lưu · Báo cáo ngày, theo món và theo lý do (BR-782, BR-784, BR-786–BR-787) · Danh sách thông báo (BR-789–BR-790) · Phân công sự cố và khôi phục thử (BR-803) |
 | 2 | Một chuỗi vận hành nhiều quán | Kho, yêu cầu cấp hàng, nhiều thương hiệu, combo, trang menu cho khách, đổi giá hàng loạt, thu chi, công nợ, đối soát, ủy quyền, điều chuyển giữa các quán, lưu trữ chi nhánh · Việc cần xử lý liên chi nhánh (BR-779) · Tiền bán nền tảng, so sánh chi nhánh và chi phí bên cạnh tiền bán (BR-783, BR-785, BR-788) · Hoàn tiền trên nền tảng, so sánh các chi nhánh của mình và file khớp báo cáo (BR-799–BR-801) |
-| 3 | Nền tảng phục vụ nhiều doanh nghiệp | Quyền hỗ trợ, xuất toàn bộ, tạm ngưng, đóng doanh nghiệp, xóa tự động theo hạn, trang trạng thái · Dùng thử và ghi nhận phí dịch vụ (BR-794–BR-798) · Đóng sau khi hết dùng thử (BR-802) |
+| 3 | Nền tảng phục vụ nhiều doanh nghiệp | Quyền hỗ trợ, xuất toàn bộ, tạm ngưng, đóng doanh nghiệp, xóa tự động theo hạn, trang trạng thái · Dùng thử và ghi nhận phí dịch vụ (BR-794–BR-798) · Đóng sau khi hết dùng thử (BR-802) · Khóa vì tranh chấp, đóng và các quyền truy cập song song (BR-804–BR-808) |
 
 Đợt 1 hiển thị tên thương hiệu và logo nếu có trên biên nhận (BR-774). Đợt 2 bổ sung thông tin chi nhánh và nhận diện thương hiệu trên trang menu chỉ để xem (BR-772, BR-774), nhập tay đơn từ nền tảng và đối soát thủ công (BR-770). Kết nối tự động với nền tảng thuộc Enhance.
 
@@ -76,6 +76,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A8-Q02 · Nhân sự nền tảng, khôi phục và tranh chấp | 3 | 0 | 4 | 0 |
 | A8-Q03 · Sự cố, sao lưu và phục hồi | 4 | 0 | 3 | 0 |
 | A8-R01–R03 · Quyết định từ rà soát A.8 | 3 | 0 | 0 | 0 |
+| A8-R04–R09 · Quyết định từ mockup Platform | 6 | 0 | 0 | 0 |
 | B1-Q01 · Món và danh mục | 4 | 0 | 3 | 0 |
 | B2-Q01 · Size và tùy chọn | 4 | 0 | 3 | 0 |
 | B3-Q01 · Combo | 4 | 0 | 2 | 0 |
@@ -104,7 +105,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | J2-Q01 · Thông báo, tích hợp và thiết bị | 0 | 1 | 4 | 0 |
 | J3-Q01 · Gói dịch vụ và phí | 2 | 0 | 3 | 0 |
 | J3-R01–R04 · Quyết định từ rà soát nhóm G–J | 4 | 0 | 0 | 0 |
-| Tổng | 320 | 252 | 219 | 11 |
+| Tổng | 326 | 252 | 219 | 11 |
 
 ## Quyết định đã loại
 

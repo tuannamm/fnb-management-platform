@@ -84,7 +84,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 ### A7-Q02.4 — Ai được đóng doanh nghiệp?
 
-**B.** Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên. Nền tảng chỉ đóng doanh nghiệp theo BR-612.
+**B.** Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên. Nền tảng chỉ đóng doanh nghiệp theo BR-612. BR-807 quy định trường hợp doanh nghiệp đang bị hạn chế.
 
 > **V1**
 
@@ -96,7 +96,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 ### A7-Q02.6 — Có thời gian chờ không?
 
-**B.** Sau khi xác nhận, giữ doanh nghiệp ở trạng thái chỉ xem trong 30 ngày. Chỉ Organization Admin được truy cập để xem, xuất dữ liệu hoặc hủy yêu cầu. Khi hủy, doanh nghiệp hoạt động trở lại và từng chi nhánh đã lưu trữ vẫn phải mở lại theo BR-594. Hết 30 ngày, doanh nghiệp đã đóng và không ai trong doanh nghiệp còn quyền truy cập. BR-607 quy định cách xử lý dữ liệu.
+**B.** Sau khi xác nhận, giữ doanh nghiệp ở trạng thái chỉ xem trong 30 ngày. Chỉ Organization Admin được truy cập để xem, xuất dữ liệu hoặc hủy yêu cầu. Khi hủy, doanh nghiệp hoạt động trở lại và từng chi nhánh đã lưu trữ vẫn phải mở lại theo BR-594. Hết 30 ngày, doanh nghiệp đã đóng và không ai trong doanh nghiệp còn quyền truy cập. BR-607 quy định cách xử lý dữ liệu. BR-804 tạm dừng thời gian chờ khi khóa vì tranh chấp.
 
 > **V1**
 
@@ -187,6 +187,6 @@ Các quyết định này khép những tình huống trong [rà soát A.7](../.
 
 ### A7-R03 — Doanh nghiệp không bao giờ thanh toán thì sao?
 
-**B.** Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành. BR-802 áp dụng cùng các mốc này khi hết dùng thử mà chưa ký dịch vụ.
+**B.** Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành. BR-802 áp dụng cùng các mốc này khi hết dùng thử mà chưa ký dịch vụ. BR-805 tạm dừng các mốc này khi khóa vì tranh chấp.
 
 > **V1**

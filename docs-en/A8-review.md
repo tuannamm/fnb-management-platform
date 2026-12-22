@@ -2,7 +2,7 @@
 
 [Reading map](README.md) · [Decisions](modules/A-organization-management/08-audit-security-and-platform.md) · [BRD](BRD.md) · [Release scope](release-scope.md) · [Group A summary](A-summary.md)
 
-All three topics are recorded. The review found three gaps, A8-R01–A8-R03. All are confirmed as option B in BR-634–BR-636. All 24 decisions include V1 work. This is a specification review. No software tests have run.
+All three topics are recorded. The review found three gaps, A8-R01–A8-R03, confirmed as option B in BR-634–BR-636. The Platform mockup showed six more, A8-R04–A8-R09, confirmed as option B in BR-803–BR-808. All 30 decisions include V1 work. This is a specification review. No software tests have run.
 
 | Topic | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
@@ -10,7 +10,8 @@ All three topics are recorded. The review found three gaps, A8-R01–A8-R03. All
 | A8-Q02 · Platform staff, recovery and disputes | BR-620–BR-626 | 3 | 0 | 4 | 0 | 7 |
 | A8-Q03 · Incidents, backup and recovery | BR-627–BR-633 | 4 | 0 | 3 | 0 | 7 |
 | A8-R01–R03 · Review decisions | BR-634–BR-636 | 3 | 0 | 0 | 0 | 3 |
-| Total | BR-613–BR-636 | 14 | 0 | 10 | 0 | 24 |
+| A8-R04–R09 · Decisions from the Platform mockup | BR-803–BR-808 | 6 | 0 | 0 | 0 | 6 |
+| Total | BR-613–BR-636, BR-803–BR-808 | 20 | 0 | 10 | 0 | 30 |
 
 ## Consistency checks
 
@@ -64,9 +65,9 @@ Group A alone has 385 decisions with V1 work. Building everything before the fir
 
 Confirmed: **B** (BR-636). Safeguards needed for real customer data stay in stage 1. Until stage 3, platform staff handle export, deletion and closing requests by a written two-person procedure.
 
-## Open cases from the Platform mockup
+## Confirmed cases from the Platform mockup
 
-The Platform mockup showed six further gaps. The options below are proposals. Nothing here is a confirmed requirement.
+The Platform mockup showed six further gaps. All are confirmed as option B. The exact rules are in BR-803–BR-808.
 
 | Code | Question | A | B | C |
 |---|---|---|---|---|

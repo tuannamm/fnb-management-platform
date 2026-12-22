@@ -1,6 +1,6 @@
 # A.1 review · Business structure and ownership
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 and A8-R09 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Decision record](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Reading map](README.md)
 
@@ -72,3 +72,13 @@ Lan reserves 25 of 35 percentage points for transfer. A scheduled capital change
 - BR-41 changes a branch’s brand inside one organization. BR-186 creates a successor record when the operator changes organizations.
 
 - BR-47 and BR-62 permit shared records inside one organization. BR-219 allows common premises across organizations with separate balances. BR-223 permits ordering from a provider without transferring control of its kitchen.
+
+## 4. Open V1 cases about legal entities
+
+A check of the open list before design found one contradiction and two missing rules. The options below are proposals. Nothing here is a confirmed requirement.
+
+| Code | Question | A | B | C |
+|---|---|---|---|---|
+| A1-R10 | How many legal entities may an organization have in V1? BR-08 and BR-11 allow one, while BR-726 and BR-761 describe two companies in one organization | Several, chosen for each branch | One. A business with two companies uses two organizations. The refusal in BR-761 stays as protection for Enhance | One for each brand |
+| A1-R11 | Who approves a change of legal entity? (BR-10, BR-12) | One Organization Admin alone | Organization Admin proposes and another Organization Admin approves, except under BR-517. The new entity applies from the first day of a month, and earlier records keep the old one | The platform approves |
+| A1-R12 | Which work needs a legal entity? (BR-09, BR-67) | All sales | Only e-invoices (BR-707), tax settings (BR-710) and closing a month (BR-726). Selling, shifts and stock work without it | Nothing |

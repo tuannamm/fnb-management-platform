@@ -90,7 +90,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 ### A8-Q02.1 — Which platform roles does V1 need?
 
-**B.** Use three platform roles, as listed below, on accounts separate from business accounts (BR-272). One person may hold several roles, but every action that needs approval needs two different people. The platform must have at least two eligible people before launch.
+**B.** Use three platform roles, as listed below, on accounts separate from business accounts (BR-272). One person may hold several roles, but every action that needs approval needs two different people. The platform must have at least two eligible people before launch. BR-803 assigns incidents, maintenance and restore tests.
 
 | Role | May do | May not do |
 |---|---|---|
@@ -108,7 +108,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 ### A8-Q02.3 — How is an organization recovered when its only administrator is lost?
 
-**B.** The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624.
+**B.** The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624. BR-806 covers a dispute freeze during the wait.
 
 | Business type | Evidence to match |
 |---|---|
@@ -224,5 +224,41 @@ These decisions close the cases found in the [A.8 review](../../A8-review.md). S
 | 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, shifts, encryption, logs, backups |
 | 2 | A chain runs several branches | Warehouses, supply requests, several brands, delegation, transfers between branches, archiving |
 | 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page |
+
+> **V1**
+
+### A8-R04 — Which platform role handles incidents, maintenance and restore tests?
+
+**B.** The on-call person, who may hold any platform role, takes an incident and updates it (BR-627). Platform Admin publishes the status and plans maintenance (BR-631, BR-633). When no Platform Admin is available during an incident, the on-call person may publish the status, and the log shows it. Platform Admin records each restore test, and a Reviewer who is another person confirms the result (BR-630). This extends BR-620.
+
+> **V1**
+
+### A8-R05 — What happens to the closing wait during a freeze?
+
+**B.** When a dispute freeze starts during the 30-day wait in BR-601, the wait pauses. After the freeze ends, it continues with the days that were left. The organization stays read-only meanwhile, and the notice of the freeze tells every known party the days left. This amends BR-601 and belongs to build stage 3.
+
+> **V1**
+
+### A8-R06 — Does a freeze delay closing for an unpaid fee?
+
+**B.** A dispute freeze delays closing for an unpaid fee or an ended trial. The organization stays read-only, the periods in BR-612 and BR-802 pause, and they continue after the freeze. The debt remains, and paying it restores normal use even during the freeze. This amends BR-612 and belongs to build stage 3.
+
+> **V1**
+
+### A8-R07 — What happens to an administrator recovery during a freeze?
+
+**B.** A dispute freeze that starts during the 24-hour wait in BR-622 stops the recovery request. No administrator is added or removed. After the dispute, a new request needs a new confirmation by the owner contact and a new approval by two people. A security block of a stolen account under BR-598 stays in force. This amends BR-622 and belongs to build stage 3.
+
+> **V1**
+
+### A8-R08 — Can a restricted organization request closing?
+
+**B.** An organization that is read-only because of an overdue fee or an ended trial may request closing under BR-599. It may also complete the remaining work in BR-590, but no new sale. Refuse the request during a dispute freeze (BR-624) or while the whole organization is blocked for security (BR-598), and show the reason. This keeps BR-600, under which an unpaid fee does not block closing, and belongs to build stage 3.
+
+> **V1**
+
+### A8-R09 — Does emergency access replace granted support access?
+
+**B.** Emergency access (BR-536) and support access granted by the organization (BR-535) exist side by side. Each keeps its own person, scope, end time and log, and ending one does not end the other. A person with both sees which access applies to each view. The organization sees both and may revoke only the access that it granted. This work belongs to build stage 3.
 
 > **V1**
