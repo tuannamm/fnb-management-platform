@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3202,7 +3202,7 @@ Dùng một chứng từ chung. Bên gửi là đơn vị quản lý, bên nhậ
 Nghiệm thu đề xuất — K01 ghi xuất 10 kg và CN01 ghi nhận 9 kg trên cùng chứng từ. CN01 không sửa được số 10 kg và không thấy tồn của K01.
 
 ### BR-526 · A4-Q01.6
-Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468 và xác nhận bản xuất toàn bộ theo BR-538. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
+Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
@@ -3760,6 +3760,55 @@ Organization Admin chỉ lưu trữ thương hiệu sau khi mọi chi nhánh đ�
 
 Nghiệm thu đề xuất — Brand B còn CN04 đang hoạt động. Hệ thống từ chối lưu trữ Brand B và chỉ ra CN04.
 
+### BR-596 · A7-Q02.1
+Chỉ khi doanh nghiệp yêu cầu, quá hạn phí dịch vụ, vi phạm điều khoản dịch vụ hoặc có sự cố bảo mật. Ghi lý do, người thực hiện và phạm vi. Thông báo cho các Organization Admin và đầu mối chủ sở hữu đã xác minh. Doanh nghiệp xem được lý do và cách khắc phục.
+
+> **V1**
+
+Nghiệm thu đề xuất — Platform Admin tạm ngưng Mây Coffee mà không chọn lý do. Hệ thống từ chối.
+
+### BR-597 · A7-Q02.2
+Báo trước 7 ngày rồi chuyển doanh nghiệp sang chỉ xem. Từng chi nhánh chuyển sau giờ chốt ngày của mình, không chuyển giữa giờ bán. Ở trạng thái chỉ xem, từ chối đơn và chứng từ mới. Vẫn cho xem, thu tiền đơn đang mở, đóng ca đang mở và xuất toàn bộ theo BR-538. Khôi phục bình thường khi đã thanh toán. Không giữ dữ liệu để đòi phí.
+
+> **V1** · Báo trước rồi chỉ xem · **Enhance** · nhắc tự động theo gói dịch vụ
+
+Nghiệm thu đề xuất — Thời hạn báo trước hết lúc trưa ngày 10. CN01 vẫn bán và chuyển sang chỉ xem sau giờ chốt đêm đó.
+
+### BR-598 · A7-Q02.3
+Chặn ngay tài khoản hoặc phạm vi bị ảnh hưởng, không cần báo trước. Chỉ chặn cả doanh nghiệp khi không khoanh vùng hẹp hơn được và ghi rõ vì sao. Báo ngay cho các Organization Admin và đầu mối chủ sở hữu. Khôi phục theo BR-496 và BR-468.
+
+> **V1**
+
+Nghiệm thu đề xuất — Tài khoản của Lan bị chiếm. Tài khoản bị chặn, mọi phiên kết thúc và các chi nhánh vẫn bán hàng.
+
+### BR-599 · A7-Q02.4
+Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên.
+
+> **V1**
+
+Nghiệm thu đề xuất — Yêu cầu đóng được gửi từ tài khoản bị chiếm. Đầu mối chủ sở hữu Nam từ chối và không có gì thay đổi.
+
+### BR-600 · A7-Q02.5
+Lưu trữ mọi chi nhánh theo BR-590 và mời xuất toàn bộ dữ liệu. Doanh nghiệp được từ chối xuất, lựa chọn đó được ghi lại. Giải thích rằng sau khi đóng, doanh nghiệp phải tự giữ hồ sơ mà pháp luật yêu cầu. Phí dịch vụ chưa trả xử lý theo hợp đồng, không chặn việc đóng hoặc xuất dữ liệu.
+
+> **V1** · Xuất file · **Enhance** · chuyển thẳng sang nhà cung cấp khác
+
+Nghiệm thu đề xuất — Mây Coffee nợ một tháng phí. Doanh nghiệp vẫn xuất được dữ liệu và yêu cầu đóng.
+
+### BR-601 · A7-Q02.6
+Sau khi xác nhận, giữ doanh nghiệp ở trạng thái chỉ xem trong 30 ngày. Chỉ Organization Admin được truy cập để xem, xuất dữ liệu hoặc hủy yêu cầu. Khi hủy, doanh nghiệp hoạt động trở lại và từng chi nhánh đã lưu trữ vẫn phải mở lại theo BR-594. Hết 30 ngày, doanh nghiệp đã đóng và không ai trong doanh nghiệp còn quyền truy cập. A7-Q03 quyết định dữ liệu được xử lý thế nào.
+
+> **V1**
+
+Nghiệm thu đề xuất — Ngày thứ 20, quản trị viên hủy yêu cầu. Mây Coffee dùng lại được và CN01 trở về bản nháp khi mở lại.
+
+### BR-602 · A7-Q02.7
+Kết thúc mọi tư cách thành viên trong doanh nghiệp đã đóng. Tài khoản cá nhân và tư cách thành viên tại doanh nghiệp khác vẫn có hiệu lực (BR-267). Bỏ doanh nghiệp đã đóng khỏi danh sách chọn của người dùng và từ chối các liên kết cũ.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà cũng làm tại Lá Tea. Sau khi Mây Coffee đóng, Hà đăng nhập và chỉ thấy Lá Tea.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3773,5 +3822,6 @@ Nghiệm thu đề xuất — Brand B còn CN04 đang hoạt động. Hệ thố
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
-- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q02 đang mở: lý do và các bước tạm ngưng, người đóng doanh nghiệp, điều kiện, thời gian chờ, tài khoản và khôi phục. Gói dịch vụ và phí thuộc M50, chưa được chốt.
+- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q03 đang mở: hạn lưu theo loại bản ghi, chứng từ tài chính, nhân viên đã nghỉ, yêu cầu xóa, doanh nghiệp đã đóng, bản sao lưu và lệnh giữ lại. Mọi thời hạn cần rà soát pháp lý trước khi phát hành.
+- M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

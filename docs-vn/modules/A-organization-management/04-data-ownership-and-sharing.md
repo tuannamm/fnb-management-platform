@@ -51,7 +51,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 ### A4-Q01.6 — V1 có ghi nhận chủ sở hữu không?
 
-**B.** Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468 và xác nhận bản xuất toàn bộ theo BR-538. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
+**B.** Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 

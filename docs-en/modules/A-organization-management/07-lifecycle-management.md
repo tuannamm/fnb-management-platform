@@ -7,8 +7,8 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 | Topic | Question | Status |
 |---|---|---|
 | A7-Q01 | How do branches and brands close, get archived and reopen? | Confirmed · BR-589–BR-595 |
-| A7-Q02 | How is an organization suspended, closed or restored? | Open |
-| A7-Q03 | How long is data kept, and when is it deleted? | Planned |
+| A7-Q02 | How is an organization suspended, closed or restored? | Confirmed · BR-596–BR-602 |
+| A7-Q03 | How long is data kept, and when is it deleted? | Open |
 
 ## A7-Q01 — Closing and archiving units · **V1 + Enhance**
 
@@ -62,18 +62,67 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 > **V1** · After all branches are archived · **Enhance** · moving branches to another brand (BR-41)
 
-## A7-Q02 — Suspending and closing an organization · Open
+## A7-Q02 — Suspending and closing an organization · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. Service plans and fees belong to M50. This topic only decides what happens to access and data.
+### A7-Q02.1 — When may the platform suspend an organization?
+
+**B.** Only at the organization's request, for overdue service fees, for a breach of the service terms or for a security incident. Record the reason, the person and the scope. Notify Organization Admins and the verified owner contact. The organization can see the reason and how to resolve it.
+
+> **V1**
+
+### A7-Q02.2 — How does suspension for overdue fees proceed?
+
+**B.** Give 7 days of notice, then switch the organization to read-only. Each branch switches after its own business-day cutoff and never during selling hours. In read-only, refuse new orders and records. Still allow viewing, payment of open orders, closing of open shifts and a full export under BR-538. Restore normal use once the fee is settled. Never withhold data to collect a fee.
+
+> **V1** · Notice, then read-only · **Enhance** · automatic reminders by plan
+
+### A7-Q02.3 — What happens in a security incident?
+
+**B.** Block the affected account or scope at once, without prior notice. Block the whole organization only when the incident cannot be contained more narrowly, and record why. Notify Organization Admins and the owner contact immediately. Restoration follows BR-496 and BR-468.
+
+> **V1**
+
+### A7-Q02.4 — Who may close an organization?
+
+**B.** Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators.
+
+> **V1**
+
+### A7-Q02.5 — What must be done before closing?
+
+**B.** Archive every branch under BR-590 and offer a full export. The organization may decline the export, and that choice is recorded. Explain that it must keep its own legally required records after closing. Unpaid service fees are handled under the contract and do not block closing or export.
+
+> **V1** · Export files · **Enhance** · direct transfer to another provider
+
+### A7-Q02.6 — Is there a waiting period?
+
+**B.** After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. A7-Q03 decides what happens to its data.
+
+> **V1**
+
+### A7-Q02.7 — What happens to staff accounts?
+
+**B.** End every membership in the closed organization. Personal accounts and memberships in other organizations stay valid (BR-267). Remove the closed organization from the user's selection list and refuse old links to it.
+
+> **V1**
+
+## A7-Q03 — Data retention and deletion · Open
+
+The options below are proposals. Nothing here is a confirmed requirement. Every period needs legal review before launch. Log retention and log readers belong to A.8.
+
+Legal points to verify with counsel:
+
+- Decree 174/2016/ND-CP is reported to set three levels for accounting records: at least 5 years, at least 10 years and permanent. Confirm that it is still current ([Ministry of Finance answer](https://portal.mof.gov.vn/hoidapcstc/home/cthoidap/162984)).
+- Law 91/2025/QH15 is reported to require employers to delete employees' personal data when the contract ends, unless an agreement or another law says otherwise ([Vietnam Lawyer Journal](https://lsvn.vn/doanh-nghiep-phai-xoa-du-lieu-ca-nhan-nguoi-lao-dong-sau-khi-cham-dut-hop-dong-a160294.html)).
 
 | Code | Question | A | B | C |
 |---|---|---|---|---|
-| A7-Q02.1 | When may the platform suspend an organization? | Whenever a Platform Admin decides | At its own request, for overdue fees, a breach of terms or a security incident, with a recorded reason | Never |
-| A7-Q02.2 | How does suspension for overdue fees proceed? | Immediate full block | Notice for 7 days, then read-only with export still available | Reminders only |
-| A7-Q02.3 | What happens in a security incident? | The same 7-day notice | Immediate block of the affected accounts or scope, wider only when needed | The whole organization is always blocked |
-| A7-Q02.4 | Who may close an organization? | One Organization Admin | Organization Admin requests and the owner contact confirms | The platform on request by email |
-| A7-Q02.5 | What must be done before closing? | Nothing | All branches archived and a full export offered | All service fees paid first |
-| A7-Q02.6 | Is there a waiting period? | No, closing is final at once | 30 days read-only, during which closing can be cancelled | One year |
-| A7-Q02.7 | What happens to staff accounts? | Accounts are deleted | Membership ends, while personal accounts and work elsewhere stay | Access continues |
+| A7-Q03.1 | Who decides how long data is kept? | Nobody, everything stays | The platform sets a period for each record type | Each organization sets every period |
+| A7-Q03.2 | How long are financial records kept while the organization is active? | 5 years | 10 years from the end of the financial year | Permanently |
+| A7-Q03.3 | What happens to a former employee's data? | Everything stays | Unneeded personal details are deleted after 30 days, while work history and legally required records stay | Everything is deleted, including past documents |
+| A7-Q03.4 | Who handles a person's deletion request? | The platform deletes everything at once | Each organization handles its own records and the platform handles the account, with an answer giving reasons | Requests are not accepted |
+| A7-Q03.5 | What happens to a closed organization's data? | Deleted on the closing day | Locked for 90 days, then deleted after a final notice | Kept for 10 years |
+| A7-Q03.6 | What about backups? | Edited at once | They expire on a 30-day cycle, and a restored backup applies earlier deletions again | They are left out of the rules |
+| A7-Q03.7 | How does deletion run? | By hand | Automatically on schedule, with a hold for disputes and a log without the deleted content | Only when storage is full |
 
-**Enhance** · Automatic reminders by plan, partial suspension by module, transfer of an organization to a new owner and moving data directly to another provider.
+**Enhance** · Longer periods chosen by the organization, archive storage for old data, a self-service privacy portal and deletion certificates.

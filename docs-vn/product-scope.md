@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -105,6 +105,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A6-Q03](modules/A-organization-management/06-branch-operations.md) (BR-579–BR-585) · **V1** · Trạng thái mở, tạm dừng và đóng, giới hạn khi đóng, đơn nhập bù sau khi mất mạng, thông báo nội bộ và tổng kết ngày. **Enhance** · Trạng thái theo kênh, lịch ngày lễ, người thay thế và khóa ngày.
 - [A6-R01–R03](modules/A-organization-management/06-branch-operations.md) (BR-586–BR-588) · **V1** · Khoản thu nhập bù đúng ca, hoàn tiền có duyệt và gợi ý tùy chọn duyệt cho Branch Manager.
 - [A7-Q01](modules/A-organization-management/07-lifecycle-management.md) (BR-589–BR-595) · **V1** · Tạm dừng dài ngày, xử lý xong việc trước khi lưu trữ, lịch sử chỉ xem và mở lại có kiểm soát. **Enhance** · Lên lịch hoặc lưu trữ hàng loạt và chuyển chi nhánh giữa thương hiệu.
+- [A7-Q02](modules/A-organization-management/07-lifecycle-management.md) (BR-596–BR-602) · **V1** · Tạm ngưng có lý do, báo trước khi chỉ xem, chặn đúng phạm vi khi có sự cố, đóng có xác nhận và chờ 30 ngày. **Enhance** · Nhắc theo gói dịch vụ và chuyển thẳng sang nhà cung cấp khác.
 
 ### M05. Nhật ký và kiểm soát
 

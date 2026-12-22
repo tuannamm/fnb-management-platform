@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -163,7 +163,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## A4-Q01 — Sở hữu dữ liệu
 
-**Sở hữu dữ liệu** cho biết dữ liệu thuộc doanh nghiệp nào. **Đơn vị quản lý** là doanh nghiệp, thương hiệu, chi nhánh hoặc kho duy nhất chịu trách nhiệm với bản ghi. **Đơn vị tham gia** cùng dùng một chứng từ nhưng không quản lý chứng từ đó. **Quyền truy cập** cho biết ai được xem hoặc sửa. **Danh mục dùng chung** chứa nguyên liệu, đơn vị tính và nhà cung cấp cho cả doanh nghiệp. **Đầu mối chủ sở hữu đã xác minh** chỉ dùng để liên hệ, khôi phục và xác nhận bản xuất toàn bộ. Đầu mối này không có quyền truy cập (BR-464, BR-526, BR-538).
+**Sở hữu dữ liệu** cho biết dữ liệu thuộc doanh nghiệp nào. **Đơn vị quản lý** là doanh nghiệp, thương hiệu, chi nhánh hoặc kho duy nhất chịu trách nhiệm với bản ghi. **Đơn vị tham gia** cùng dùng một chứng từ nhưng không quản lý chứng từ đó. **Quyền truy cập** cho biết ai được xem hoặc sửa. **Danh mục dùng chung** chứa nguyên liệu, đơn vị tính và nhà cung cấp cho cả doanh nghiệp. **Đầu mối chủ sở hữu đã xác minh** chỉ dùng để liên hệ, khôi phục và xác nhận bản xuất toàn bộ hoặc việc đóng doanh nghiệp. Đầu mối này không có quyền truy cập (BR-464, BR-526, BR-538, BR-599).
 
 ## A4-Q02 — Chia sẻ trong doanh nghiệp
 
@@ -200,3 +200,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A7-Q01 — Đóng đơn vị
 
 **Tạm dừng dài ngày** giữ nguyên chi nhánh, nhân viên và tồn kho trong thời gian đóng cửa nhiều tuần hoặc nhiều tháng. **Lưu trữ** kết thúc kinh doanh tại chi nhánh hoặc thương hiệu và giữ lịch sử ở dạng chỉ xem. **Xóa** loại bỏ bản nháp chưa từng dùng. **Mở lại** đưa chi nhánh đã lưu trữ về bản nháp kèm lịch sử. Lưu trữ chi nhánh kết thúc quyền tại đó, không chấm dứt **quan hệ làm việc**.
+
+## A7-Q02 — Tạm ngưng và đóng doanh nghiệp
+
+**Tạm ngưng doanh nghiệp** giới hạn cả doanh nghiệp vì một trong các lý do tại BR-596 và gỡ được. **Chỉ xem** cho phép xem và xuất dữ liệu, không tạo đơn hoặc chứng từ mới. **Thời gian chờ** là 30 ngày từ khi yêu cầu đóng được xác nhận đến khi đóng hẳn. **Doanh nghiệp đã đóng** không còn người dùng nào có quyền truy cập. Tạm ngưng doanh nghiệp khác với **đình chỉ quyền của một người** (BR-495) và **tạm dừng chi nhánh** (BR-579).

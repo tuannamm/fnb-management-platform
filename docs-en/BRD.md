@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3202,7 +3202,7 @@ Use one shared document. The sending unit is its managing unit and the receiving
 Proposed acceptance scenario — K01 records 10 kg dispatched and CN01 records 9 kg received on the same document. CN01 cannot change the 10 kg or see K01's balance.
 
 ### BR-526 · A4-Q01.6
-Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468 and confirming a full export under BR-538. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
+Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
 
 > **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
 
@@ -3760,6 +3760,55 @@ Organization Admin archives a brand only after all its branches are archived. Th
 
 Proposed acceptance scenario — Brand B still has CN04 active. Archiving Brand B is refused and CN04 is shown.
 
+### BR-596 · A7-Q02.1
+Only at the organization's request, for overdue service fees, for a breach of the service terms or for a security incident. Record the reason, the person and the scope. Notify Organization Admins and the verified owner contact. The organization can see the reason and how to resolve it.
+
+> **V1**
+
+Proposed acceptance scenario — A Platform Admin tries to suspend Mây Coffee without a reason. The action is refused.
+
+### BR-597 · A7-Q02.2
+Give 7 days of notice, then switch the organization to read-only. Each branch switches after its own business-day cutoff and never during selling hours. In read-only, refuse new orders and records. Still allow viewing, payment of open orders, closing of open shifts and a full export under BR-538. Restore normal use once the fee is settled. Never withhold data to collect a fee.
+
+> **V1** · Notice, then read-only · **Enhance** · automatic reminders by plan
+
+Proposed acceptance scenario — Notice ends on the 10th at noon. CN01 keeps selling and becomes read-only after its cutoff that night.
+
+### BR-598 · A7-Q02.3
+Block the affected account or scope at once, without prior notice. Block the whole organization only when the incident cannot be contained more narrowly, and record why. Notify Organization Admins and the owner contact immediately. Restoration follows BR-496 and BR-468.
+
+> **V1**
+
+Proposed acceptance scenario — Lan's account is taken over. It is blocked and all sessions end, while every branch keeps selling.
+
+### BR-599 · A7-Q02.4
+Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators.
+
+> **V1**
+
+Proposed acceptance scenario — A closing request is sent from a stolen account. Nam, the owner contact, refuses and nothing changes.
+
+### BR-600 · A7-Q02.5
+Archive every branch under BR-590 and offer a full export. The organization may decline the export, and that choice is recorded. Explain that it must keep its own legally required records after closing. Unpaid service fees are handled under the contract and do not block closing or export.
+
+> **V1** · Export files · **Enhance** · direct transfer to another provider
+
+Proposed acceptance scenario — Mây Coffee owes one month of fees. It can still export its data and request closing.
+
+### BR-601 · A7-Q02.6
+After confirmation, keep the organization read-only for 30 days. Only Organization Admins have access, and they may view, export or cancel the request. Cancelling returns the organization to use, and each archived branch still reopens under BR-594. After 30 days the organization is closed and nobody in it has access. A7-Q03 decides what happens to its data.
+
+> **V1**
+
+Proposed acceptance scenario — On day 20 an administrator cancels the request. Mây Coffee becomes usable and CN01 returns as a draft when reopened.
+
+### BR-602 · A7-Q02.7
+End every membership in the closed organization. Personal accounts and memberships in other organizations stay valid (BR-267). Remove the closed organization from the user's selection list and refuse old links to it.
+
+> **V1**
+
+Proposed acceptance scenario — Hà also works at Lá Tea. After Mây Coffee closes, Hà signs in and sees only Lá Tea.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3773,5 +3822,6 @@ Proposed acceptance scenario — Brand B still has CN04 active. Archiving Brand 
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
-- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q02 is open: reasons and stages of suspension, who closes an organization, conditions, waiting period, accounts and restoration. Service plans and fees belong to M50 and are undecided.
+- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q03 is open: retention by record type, financial records, former employees, deletion requests, closed organizations, backups and holds. Every period needs legal review before launch.
+- M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -105,6 +105,7 @@ A café can combine counter service, table service, online orders and sales of f
 - [A6-Q03](modules/A-organization-management/06-branch-operations.md) (BR-579–BR-585) · **V1** · Open, paused and closed states, limits while closed, marked late entries after an outage, internal notices and a daily summary. **Enhance** · Channel states, holiday schedules, substitutes and day locks.
 - [A6-R01–R03](modules/A-organization-management/06-branch-operations.md) (BR-586–BR-588) · **V1** · Late payments in the right shift, approved refunds and suggested approval options for Branch Manager.
 - [A7-Q01](modules/A-organization-management/07-lifecycle-management.md) (BR-589–BR-595) · **V1** · Long pauses, settled work before archiving, read-only history and controlled reopening. **Enhance** · Scheduled or bulk archiving and moving branches between brands.
+- [A7-Q02](modules/A-organization-management/07-lifecycle-management.md) (BR-596–BR-602) · **V1** · Reasoned suspension, notice before read-only, contained security blocks, confirmed closing and a 30-day waiting period. **Enhance** · Reminders by plan and direct transfer to another provider.
 
 ### M05. Audit and oversight
 

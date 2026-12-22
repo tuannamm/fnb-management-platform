@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -163,7 +163,7 @@ An **approval option** is a predefined right to approve or view costs, attached 
 
 ## A4-Q01 — Data ownership
 
-**Data ownership** states which organization the data belongs to. The **managing unit** is the one organization, brand, branch or warehouse responsible for a record. A **participating unit** takes part in a shared document without managing it. **Access** states who may see or change data. The **shared catalog** holds ingredients, units and suppliers for the whole organization. The **verified owner contact** is used only for contact, recovery and confirming a full export. It grants no access (BR-464, BR-526, BR-538).
+**Data ownership** states which organization the data belongs to. The **managing unit** is the one organization, brand, branch or warehouse responsible for a record. A **participating unit** takes part in a shared document without managing it. **Access** states who may see or change data. The **shared catalog** holds ingredients, units and suppliers for the whole organization. The **verified owner contact** is used only for contact, recovery and confirming a full export or the closing of the organization. It grants no access (BR-464, BR-526, BR-538, BR-599).
 
 ## A4-Q02 — Sharing inside an organization
 
@@ -200,3 +200,7 @@ A **sales shift** covers one cashier's payments with one cash drawer. It differs
 ## A7-Q01 — Closing units
 
 A **long pause** keeps a branch, its staff and its stock while it is closed for weeks or months. **Archiving** ends business at a branch or brand and keeps its history read-only. **Deleting** removes a draft that was never used. **Reopening** returns an archived branch to draft with its history. Archiving a branch ends local rights and does not end **employment**.
+
+## A7-Q02 — Suspending and closing
+
+**Organization suspension** limits an organization for one of the reasons in BR-596 and can be lifted. **Read-only** allows viewing and export but no new orders or records. The **waiting period** is the 30 days between a confirmed closing request and final closing. A **closed organization** has no users with access. Suspending an organization differs from **suspending a person's access** (BR-495) and from **pausing a branch** (BR-579).

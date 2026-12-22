@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A7-Q01. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A7-Q02. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -57,7 +57,8 @@ Read the priority under each decision in [A.1](modules/A-organization-management
 | A6-Q03 · Branch status and interruptions | 2 | 0 | 5 | 0 |
 | A6-R01–R03 · A.6 review decisions | 3 | 0 | 0 | 0 |
 | A7-Q01 · Closing and archiving units | 5 | 0 | 2 | 0 |
-| Total | 218 | 237 | 129 | 11 |
+| A7-Q02 · Suspending and closing an organization | 5 | 0 | 2 | 0 |
+| Total | 223 | 237 | 131 | 11 |
 
 ## Removed decisions
 
@@ -110,3 +111,4 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | A6-Q03 | — | BR-579–BR-580, BR-583–BR-585 |
 | A6-R01–R03 | — | — |
 | A7-Q01 | — | BR-591, BR-595 |
+| A7-Q02 | — | BR-597, BR-600 |
