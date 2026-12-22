@@ -8,7 +8,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 |---|---|---|
 | A8-Q01 | What is logged, who reads it and how long is it kept? | Confirmed · BR-613–BR-619 |
 | A8-Q02 | Which roles run the platform, and how are recovery and ownership disputes handled? | Confirmed · BR-620–BR-626 |
-| A8-Q03 | How are incidents, backups and service recovery handled? | Open |
+| A8-Q03 | How are incidents, backups and service recovery handled? | Confirmed · BR-627–BR-633 |
 
 ## A8-Q01 — Audit logs · **V1 + Enhance**
 
@@ -149,21 +149,11 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 > **V1** · Assisted recovery · **Enhance** · electronic identity verification
 
-## A8-Q03 — Incidents, backup and recovery · Open
+## A8-Q03 — Incidents, backup and recovery · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. The times are service targets that need agreement with the technical design and the service terms.
+### A8-Q03.1 — How are incidents ranked?
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| A8-Q03.1 | How are incidents ranked? | All treated the same | Three levels with a response time each | A full international framework from the start |
-| A8-Q03.2 | How much recent data may be lost in the worst case? | Up to 24 hours | Up to 15 minutes | None at all |
-| A8-Q03.3 | How fast must selling work again? | No commitment | Within 4 hours | Within a few minutes |
-| A8-Q03.4 | How are backups protected? | On the same server | Encrypted, in a separate place with separate access, and restored as a test every 90 days | Copied by hand |
-| A8-Q03.5 | How are organizations told about an outage? | They are not told | A status page outside the main system and a message to Organization Admins | By phone to each customer |
-| A8-Q03.6 | What if personal data leaks? | Handled quietly | Affected organizations are told within 24 hours of confirmation, and authorities as the law requires | Told only when somebody asks |
-| A8-Q03.7 | When does planned maintenance happen? | At any time | Announced 3 days ahead, between 02:00 and 05:00 | The system never stops |
-
-Proposed levels for A8-Q03.1:
+**B.** Rank each incident at one of the three levels below. A first response means that a named person has taken the incident and reported its status, not that it is fixed. The critical level needs an on-call rota before launch.
 
 | Level | Example | First response |
 |---|---|---|
@@ -171,4 +161,44 @@ Proposed levels for A8-Q03.1:
 | Major | One main function fails, such as closing shifts | 4 hours, 07:00–22:00 |
 | Minor | A report column is misaligned | Next working day |
 
-**Enhance** · Service commitments by plan, a standby system in another region, automatic failure switching and an independent security test programme.
+> **V1** · Three levels · **Enhance** · service commitments by plan
+
+### A8-Q03.2 — How much recent data may be lost in the worst case?
+
+**B.** At most 15 minutes. Tell each affected organization which period was lost so that branches can add late entries under BR-582. Technical design must confirm this target before it appears in the service terms.
+
+> **V1**
+
+### A8-Q03.3 — How fast must selling work again?
+
+**B.** Restore orders, payments and shifts within 4 hours. Reports and exports may return later. Branches use paper meanwhile. When an outage passes a business day, the platform extends the late-entry limit in BR-582 for the affected branches. Technical design must confirm this target before it appears in the service terms.
+
+> **V1** · Restore within 4 hours · **Enhance** · standby system in another region
+
+### A8-Q03.4 — How are backups protected?
+
+**B.** Encrypt backups and keep them in a separate place, with access separate from the main system. Restore one as a test every 90 days and record the time it took and the data recovered. Backups expire under BR-608.
+
+> **V1** · Separate tested backups · **Enhance** · independent security test programme
+
+### A8-Q03.5 — How are organizations told about an outage?
+
+**B.** Publish status on a page hosted outside the main system. Message Organization Admins when a critical or major outage starts and ends. After a critical incident, share its cause and the prevention steps within 5 working days.
+
+> **V1**
+
+### A8-Q03.6 — What if personal data leaks?
+
+**B.** Within 24 hours of confirming a leak, tell each affected organization which data and period are involved, what has been done and what it should do. Notify authorities and individuals within the legal deadline. Counsel confirms the deadline and who must notify before launch. Give the organization the information it needs to inform its employees and customers.
+
+> **V1**
+
+### A8-Q03.7 — When does planned maintenance happen?
+
+**B.** Announce it 3 days ahead and run it between 02:00 and 05:00 Vietnam time. Tell branches that sell during that window separately so they can prepare paper orders. Urgent security fixes may run earlier, with notice as soon as possible.
+
+> **V1**
+
+## A.8 review
+
+All three topics are recorded. See the [A.8 review](../../A8-review.md) for three open cases, A8-R01–A8-R03, and the [group A summary](../../A-summary.md).

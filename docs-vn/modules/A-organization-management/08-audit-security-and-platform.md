@@ -8,7 +8,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 |---|---|---|
 | A8-Q01 | Ghi nhật ký những gì, ai đọc và giữ bao lâu? | Đã chốt · BR-613–BR-619 |
 | A8-Q02 | Vai trò nào vận hành nền tảng, xử lý khôi phục và tranh chấp sở hữu thế nào? | Đã chốt · BR-620–BR-626 |
-| A8-Q03 | Xử lý sự cố, sao lưu và phục hồi dịch vụ thế nào? | Đang thảo luận |
+| A8-Q03 | Xử lý sự cố, sao lưu và phục hồi dịch vụ thế nào? | Đã chốt · BR-627–BR-633 |
 
 ## A8-Q01 — Nhật ký kiểm soát · **V1 + Enhance**
 
@@ -149,21 +149,11 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 > **V1** · Khôi phục có hỗ trợ · **Enhance** · xác minh danh tính điện tử
 
-## A8-Q03 — Sự cố, sao lưu và phục hồi · Đang thảo luận
+## A8-Q03 — Sự cố, sao lưu và phục hồi · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Các mốc thời gian là mục tiêu dịch vụ, cần thống nhất với thiết kế kỹ thuật và điều khoản dịch vụ.
+### A8-Q03.1 — Phân loại sự cố thế nào?
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| A8-Q03.1 | Phân loại sự cố thế nào? | Xử lý như nhau | Ba mức, mỗi mức có thời gian phản hồi | Áp dụng cả bộ khung quốc tế ngay từ đầu |
-| A8-Q03.2 | Trường hợp xấu nhất được mất bao nhiêu dữ liệu gần nhất? | Tối đa 24 giờ | Tối đa 15 phút | Không mất gì |
-| A8-Q03.3 | Bao lâu thì phải bán hàng lại được? | Không cam kết | Trong 4 giờ | Trong vài phút |
-| A8-Q03.4 | Bảo vệ bản sao lưu thế nào? | Để cùng máy chủ | Mã hóa, để nơi khác với quyền truy cập riêng, 90 ngày khôi phục thử một lần | Sao chép bằng tay |
-| A8-Q03.5 | Báo cho doanh nghiệp khi ngừng dịch vụ thế nào? | Không báo | Trang trạng thái nằm ngoài hệ thống chính và tin nhắn cho Organization Admin | Gọi điện từng khách hàng |
-| A8-Q03.6 | Lộ dữ liệu cá nhân thì sao? | Xử lý âm thầm | Báo doanh nghiệp bị ảnh hưởng trong 24 giờ sau khi xác nhận, báo cơ quan chức năng theo luật | Chỉ báo khi có người hỏi |
-| A8-Q03.7 | Bảo trì định kỳ vào lúc nào? | Bất cứ lúc nào | Báo trước 3 ngày, trong khung 02:00–05:00 | Hệ thống không bao giờ dừng |
-
-Các mức đề xuất cho A8-Q03.1:
+**B.** Xếp mỗi sự cố vào một trong ba mức dưới đây. Phản hồi đầu tiên nghĩa là đã có người cụ thể nhận xử lý và báo tình trạng, chưa phải đã sửa xong. Mức nghiêm trọng cần có lịch trực luân phiên trước khi phát hành.
 
 | Mức | Ví dụ | Phản hồi đầu tiên |
 |---|---|---|
@@ -171,4 +161,44 @@ Các mức đề xuất cho A8-Q03.1:
 | Lớn | Hỏng một chức năng chính, ví dụ đóng ca | 4 giờ, trong khung 07:00–22:00 |
 | Nhỏ | Lệch cột trên báo cáo | Ngày làm việc kế tiếp |
 
-**Enhance** · Cam kết dịch vụ theo gói, hệ thống dự phòng ở khu vực khác, tự động chuyển khi hỏng và chương trình kiểm thử bảo mật độc lập.
+> **V1** · Ba mức · **Enhance** · cam kết dịch vụ theo gói
+
+### A8-Q03.2 — Trường hợp xấu nhất được mất bao nhiêu dữ liệu gần nhất?
+
+**B.** Tối đa 15 phút. Báo cho từng doanh nghiệp bị ảnh hưởng khoảng thời gian bị mất để quán nhập bù theo BR-582. Thiết kế kỹ thuật phải xác nhận mục tiêu này trước khi đưa vào điều khoản dịch vụ.
+
+> **V1**
+
+### A8-Q03.3 — Bao lâu thì phải bán hàng lại được?
+
+**B.** Phục hồi việc ghi đơn, thu tiền và ca trong 4 giờ. Báo cáo và xuất dữ liệu có thể phục hồi sau. Trong lúc chờ, quán ghi giấy. Khi ngừng dịch vụ kéo dài qua một ngày kinh doanh, nền tảng nới giới hạn nhập bù tại BR-582 cho các chi nhánh bị ảnh hưởng. Thiết kế kỹ thuật phải xác nhận mục tiêu này trước khi đưa vào điều khoản dịch vụ.
+
+> **V1** · Phục hồi trong 4 giờ · **Enhance** · hệ thống dự phòng ở khu vực khác
+
+### A8-Q03.4 — Bảo vệ bản sao lưu thế nào?
+
+**B.** Mã hóa bản sao lưu và để ở nơi khác, với quyền truy cập tách khỏi hệ thống chính. 90 ngày khôi phục thử một lần, ghi thời gian thực hiện và dữ liệu phục hồi được. Bản sao lưu hết hạn theo BR-608.
+
+> **V1** · Sao lưu tách riêng có khôi phục thử · **Enhance** · chương trình kiểm thử bảo mật độc lập
+
+### A8-Q03.5 — Báo cho doanh nghiệp khi ngừng dịch vụ thế nào?
+
+**B.** Công bố tình trạng trên một trang đặt ngoài hệ thống chính. Nhắn cho Organization Admin khi sự cố nghiêm trọng hoặc lớn bắt đầu và kết thúc. Sau sự cố nghiêm trọng, gửi nguyên nhân và cách phòng tránh trong 5 ngày làm việc.
+
+> **V1**
+
+### A8-Q03.6 — Lộ dữ liệu cá nhân thì sao?
+
+**B.** Trong 24 giờ sau khi xác nhận, báo cho từng doanh nghiệp bị ảnh hưởng dữ liệu nào, khoảng thời gian nào, đã làm gì và họ cần làm gì. Báo cơ quan chức năng và cá nhân liên quan trong thời hạn của pháp luật. Luật sư xác nhận thời hạn và bên có trách nhiệm báo trước khi phát hành. Cung cấp thông tin để doanh nghiệp báo cho nhân viên và khách hàng của mình.
+
+> **V1**
+
+### A8-Q03.7 — Bảo trì định kỳ vào lúc nào?
+
+**B.** Báo trước 3 ngày và thực hiện trong khung 02:00–05:00 giờ Việt Nam. Báo riêng cho các quán bán trong khung đó để chuẩn bị ghi giấy. Bản vá bảo mật khẩn cấp được làm sớm hơn và báo ngay khi có thể.
+
+> **V1**
+
+## Rà soát A.8
+
+Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.8](../../A8-review.md) với ba tình huống còn mở, A8-R01–A8-R03, và [tổng kết nhóm A](../../A-summary.md).

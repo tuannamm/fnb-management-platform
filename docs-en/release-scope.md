@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A8-Q02. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at A8-Q03. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -62,7 +62,8 @@ Read the priority under each decision in [A.1](modules/A-organization-management
 | A7-R01–R03 · A.7 review decisions | 3 | 0 | 0 | 0 |
 | A8-Q01 · Audit logs | 4 | 0 | 3 | 0 |
 | A8-Q02 · Platform staff, recovery and disputes | 3 | 0 | 4 | 0 |
-| Total | 237 | 237 | 141 | 11 |
+| A8-Q03 · Incidents, backup and recovery | 4 | 0 | 3 | 0 |
+| Total | 241 | 237 | 144 | 11 |
 
 ## Removed decisions
 
@@ -120,3 +121,4 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | A7-R01–R03 | — | — |
 | A8-Q01 | — | BR-613, BR-618–BR-619 |
 | A8-Q02 | — | BR-620–BR-622, BR-626 |
+| A8-Q03 | — | BR-627, BR-629–BR-630 |

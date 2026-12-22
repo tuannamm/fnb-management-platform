@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3647,7 +3647,7 @@ Refuse new orders and added items. Continue preparing items already sent, taking
 Proposed acceptance scenario — CN01 is paused with three tables seated. All three can pay, but none can add a drink.
 
 ### BR-582 · A6-Q03.4
-Show that the connection is lost and stop submissions. Never save orders on the device for later sending. The branch may write orders on paper. After reconnection, a cashier first checks whether the order already exists, then enters it as a late entry with a reason. Allow late entries only for the current or previous business day and always mark them. Record them as shown below.
+Show that the connection is lost and stop submissions. Never save orders on the device for later sending. The branch may write orders on paper. After reconnection, a cashier first checks whether the order already exists, then enters it as a late entry with a reason. Allow late entries only for the current or previous business day, unless BR-629 extends the limit after a platform outage, and always mark them. Record them as shown below.
 
 | Late entry | How it is recorded |
 |---|---|
@@ -4042,6 +4042,61 @@ Organization Admin confirms only that the person works there. Platform support v
 
 Proposed acceptance scenario — Someone pretends to be Hà. The real Hà sees the notice on the old email and objects, so the reset stops.
 
+### BR-627 · A8-Q03.1
+Rank each incident at one of the three levels below. A first response means that a named person has taken the incident and reported its status, not that it is fixed. The critical level needs an on-call rota before launch.
+
+| Level | Example | First response |
+|---|---|---|
+| Critical | Data leak, data loss or no branch can sell | 1 hour, day and night |
+| Major | One main function fails, such as closing shifts | 4 hours, 07:00–22:00 |
+| Minor | A report column is misaligned | Next working day |
+
+> **V1** · Three levels · **Enhance** · service commitments by plan
+
+Proposed acceptance scenario — At 02:30 no branch can sign in. The on-call person takes the incident before 03:30.
+
+### BR-628 · A8-Q03.2
+At most 15 minutes. Tell each affected organization which period was lost so that branches can add late entries under BR-582. Technical design must confirm this target before it appears in the service terms.
+
+> **V1**
+
+Proposed acceptance scenario — The server fails at 12:15. Data is restored to 12:00 or later and branches re-enter the missing orders.
+
+### BR-629 · A8-Q03.3
+Restore orders, payments and shifts within 4 hours. Reports and exports may return later. Branches use paper meanwhile. When an outage passes a business day, the platform extends the late-entry limit in BR-582 for the affected branches. Technical design must confirm this target before it appears in the service terms.
+
+> **V1** · Restore within 4 hours · **Enhance** · standby system in another region
+
+Proposed acceptance scenario — An outage starts at 12:15. Cashiers can confirm payments again by 16:15, while reports return in the evening.
+
+### BR-630 · A8-Q03.4
+Encrypt backups and keep them in a separate place, with access separate from the main system. Restore one as a test every 90 days and record the time it took and the data recovered. Backups expire under BR-608.
+
+> **V1** · Separate tested backups · **Enhance** · independent security test programme
+
+Proposed acceptance scenario — An attacker gains the main server account. That account cannot delete the backups.
+
+### BR-631 · A8-Q03.5
+Publish status on a page hosted outside the main system. Message Organization Admins when a critical or major outage starts and ends. After a critical incident, share its cause and the prevention steps within 5 working days.
+
+> **V1**
+
+Proposed acceptance scenario — The main system is down. The status page still opens and shows the latest update.
+
+### BR-632 · A8-Q03.6
+Within 24 hours of confirming a leak, tell each affected organization which data and period are involved, what has been done and what it should do. Notify authorities and individuals within the legal deadline. Counsel confirms the deadline and who must notify before launch. Give the organization the information it needs to inform its employees and customers.
+
+> **V1**
+
+Proposed acceptance scenario — A leak affects Mây Coffee only. Lá Tea receives no message about Mây Coffee's data.
+
+### BR-633 · A8-Q03.7
+Announce it 3 days ahead and run it between 02:00 and 05:00 Vietnam time. Tell branches that sell during that window separately so they can prepare paper orders. Urgent security fixes may run earlier, with notice as soon as possible.
+
+> **V1**
+
+Proposed acceptance scenario — Maintenance is planned for Friday at 02:00. Organization Admins are told by Tuesday at 02:00.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622 and BR-626 settle recovery. The default invitation lifetime under BR-322 is still undecided.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4056,7 +4111,8 @@ Proposed acceptance scenario — Someone pretends to be Hà. The real Hà sees t
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q03 is open: incident levels, acceptable data loss, recovery time, backup protection, outage notices, data leaks and maintenance windows.
+- [A.8 review](A8-review.md) · A8-R01 invitation lifetime, A8-R02 limits on dispute freezes and A8-R03 V1 build order remain open.
+- [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

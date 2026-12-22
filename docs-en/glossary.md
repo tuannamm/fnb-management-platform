@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -216,3 +216,7 @@ An **audit log** records who did what, when, where and with what result. A **cha
 ## A8-Q02 — Platform staff and disputes
 
 A **Platform Admin** runs the platform and differs from an **Organization Admin**, who runs one organization. **Support** helps users with access an organization grants. A **Reviewer** approves another platform person's request. **Organization recovery** gives an organization a new administrator (BR-622). **Account recovery** lets one person sign in again (BR-626). A **dispute freeze** blocks high-impact actions and differs from **organization suspension**, which limits daily business (BR-597). A **data correction** repairs damage caused by the software.
+
+## A8-Q03 — Incidents and recovery
+
+An **incident** is an unplanned fault or security event. **Maintenance** is planned. The **data loss target** (RPO) is the longest period of recent data that may be lost. The **recovery time target** (RTO) is the longest time before selling works again. A **backup** is a separate copy used to restore data. A **standby system** runs alongside the main one and is Enhance. **Data recovery** differs from **organization recovery** and **account recovery**, which concern access.

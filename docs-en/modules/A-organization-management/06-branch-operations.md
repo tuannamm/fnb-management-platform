@@ -142,7 +142,7 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 
 ### A6-Q03.4 — What happens when the connection is lost?
 
-**B.** Show that the connection is lost and stop submissions. Never save orders on the device for later sending. The branch may write orders on paper. After reconnection, a cashier first checks whether the order already exists, then enters it as a late entry with a reason. Allow late entries only for the current or previous business day and always mark them. Record them as shown below.
+**B.** Show that the connection is lost and stop submissions. Never save orders on the device for later sending. The branch may write orders on paper. After reconnection, a cashier first checks whether the order already exists, then enters it as a late entry with a reason. Allow late entries only for the current or previous business day, unless BR-629 extends the limit after a platform outage, and always mark them. Record them as shown below.
 
 | Late entry | How it is recorded |
 |---|---|

@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3647,7 +3647,7 @@ Từ chối đơn mới và món gọi thêm. Vẫn làm xong món đã gửi, t
 Nghiệm thu đề xuất — CN01 tạm dừng khi còn ba bàn. Cả ba bàn trả tiền được nhưng không gọi thêm nước được.
 
 ### BR-582 · A6-Q03.4
-Báo mất kết nối và ngừng gửi. Không lưu đơn trên thiết bị để gửi sau. Quán được ghi đơn ra giấy. Khi có mạng, thu ngân kiểm tra đơn đã có trên hệ thống chưa, rồi nhập bù kèm lý do. Chỉ nhập bù cho ngày kinh doanh hiện tại hoặc ngày liền trước và luôn đánh dấu rõ. Cách ghi theo bảng dưới.
+Báo mất kết nối và ngừng gửi. Không lưu đơn trên thiết bị để gửi sau. Quán được ghi đơn ra giấy. Khi có mạng, thu ngân kiểm tra đơn đã có trên hệ thống chưa, rồi nhập bù kèm lý do. Chỉ nhập bù cho ngày kinh doanh hiện tại hoặc ngày liền trước, trừ khi BR-629 nới giới hạn sau sự cố của nền tảng, và luôn đánh dấu rõ. Cách ghi theo bảng dưới.
 
 | Đơn nhập bù | Cách ghi |
 |---|---|
@@ -4042,6 +4042,61 @@ Organization Admin chỉ xác nhận người đó đang làm việc tại doanh
 
 Nghiệm thu đề xuất — Có người giả làm Hà. Hà thật thấy thông báo ở email cũ và phản đối, việc đặt lại dừng lại.
 
+### BR-627 · A8-Q03.1
+Xếp mỗi sự cố vào một trong ba mức dưới đây. Phản hồi đầu tiên nghĩa là đã có người cụ thể nhận xử lý và báo tình trạng, chưa phải đã sửa xong. Mức nghiêm trọng cần có lịch trực luân phiên trước khi phát hành.
+
+| Mức | Ví dụ | Phản hồi đầu tiên |
+|---|---|---|
+| Nghiêm trọng | Lộ dữ liệu, mất dữ liệu hoặc không chi nhánh nào bán được | 1 giờ, cả ngày lẫn đêm |
+| Lớn | Hỏng một chức năng chính, ví dụ đóng ca | 4 giờ, trong khung 07:00–22:00 |
+| Nhỏ | Lệch cột trên báo cáo | Ngày làm việc kế tiếp |
+
+> **V1** · Ba mức · **Enhance** · cam kết dịch vụ theo gói
+
+Nghiệm thu đề xuất — Lúc 02:30 không chi nhánh nào đăng nhập được. Người trực nhận xử lý trước 03:30.
+
+### BR-628 · A8-Q03.2
+Tối đa 15 phút. Báo cho từng doanh nghiệp bị ảnh hưởng khoảng thời gian bị mất để quán nhập bù theo BR-582. Thiết kế kỹ thuật phải xác nhận mục tiêu này trước khi đưa vào điều khoản dịch vụ.
+
+> **V1**
+
+Nghiệm thu đề xuất — Máy chủ hỏng lúc 12:15. Dữ liệu được khôi phục đến 12:00 hoặc muộn hơn và quán nhập lại các đơn bị thiếu.
+
+### BR-629 · A8-Q03.3
+Phục hồi việc ghi đơn, thu tiền và ca trong 4 giờ. Báo cáo và xuất dữ liệu có thể phục hồi sau. Trong lúc chờ, quán ghi giấy. Khi ngừng dịch vụ kéo dài qua một ngày kinh doanh, nền tảng nới giới hạn nhập bù tại BR-582 cho các chi nhánh bị ảnh hưởng. Thiết kế kỹ thuật phải xác nhận mục tiêu này trước khi đưa vào điều khoản dịch vụ.
+
+> **V1** · Phục hồi trong 4 giờ · **Enhance** · hệ thống dự phòng ở khu vực khác
+
+Nghiệm thu đề xuất — Sự cố bắt đầu lúc 12:15. Thu ngân xác nhận thanh toán lại được trước 16:15, báo cáo có lại vào buổi tối.
+
+### BR-630 · A8-Q03.4
+Mã hóa bản sao lưu và để ở nơi khác, với quyền truy cập tách khỏi hệ thống chính. 90 ngày khôi phục thử một lần, ghi thời gian thực hiện và dữ liệu phục hồi được. Bản sao lưu hết hạn theo BR-608.
+
+> **V1** · Sao lưu tách riêng có khôi phục thử · **Enhance** · chương trình kiểm thử bảo mật độc lập
+
+Nghiệm thu đề xuất — Kẻ tấn công chiếm tài khoản máy chủ chính. Tài khoản đó không xóa được bản sao lưu.
+
+### BR-631 · A8-Q03.5
+Công bố tình trạng trên một trang đặt ngoài hệ thống chính. Nhắn cho Organization Admin khi sự cố nghiêm trọng hoặc lớn bắt đầu và kết thúc. Sau sự cố nghiêm trọng, gửi nguyên nhân và cách phòng tránh trong 5 ngày làm việc.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hệ thống chính ngừng hoạt động. Trang trạng thái vẫn mở được và hiện cập nhật mới nhất.
+
+### BR-632 · A8-Q03.6
+Trong 24 giờ sau khi xác nhận, báo cho từng doanh nghiệp bị ảnh hưởng dữ liệu nào, khoảng thời gian nào, đã làm gì và họ cần làm gì. Báo cơ quan chức năng và cá nhân liên quan trong thời hạn của pháp luật. Luật sư xác nhận thời hạn và bên có trách nhiệm báo trước khi phát hành. Cung cấp thông tin để doanh nghiệp báo cho nhân viên và khách hàng của mình.
+
+> **V1**
+
+Nghiệm thu đề xuất — Vụ lộ dữ liệu chỉ ảnh hưởng Mây Coffee. Lá Tea không nhận thông tin về dữ liệu của Mây Coffee.
+
+### BR-633 · A8-Q03.7
+Báo trước 3 ngày và thực hiện trong khung 02:00–05:00 giờ Việt Nam. Báo riêng cho các quán bán trong khung đó để chuẩn bị ghi giấy. Bản vá bảo mật khẩn cấp được làm sớm hơn và báo ngay khi có thể.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bảo trì dự kiến lúc 02:00 thứ Sáu. Organization Admin được báo trước 02:00 thứ Ba.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622 và BR-626 đã chốt việc khôi phục. Hạn mặc định của lời mời theo BR-322 vẫn chưa được chốt.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4056,7 +4111,8 @@ Nghiệm thu đề xuất — Có người giả làm Hà. Hà thật thấy th�
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q03 đang mở: mức sự cố, lượng dữ liệu được mất, thời gian phục hồi, bảo vệ bản sao lưu, thông báo ngừng dịch vụ, lộ dữ liệu và khung bảo trì.
+- [Rà soát A.8](A8-review.md) · Còn mở A8-R01 hạn của lời mời, A8-R02 giới hạn việc khóa khi tranh chấp và A8-R03 thứ tự xây dựng V1.
+- [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

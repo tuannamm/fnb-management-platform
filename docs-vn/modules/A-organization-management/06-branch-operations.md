@@ -142,7 +142,7 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 
 ### A6-Q03.4 — Mất mạng thì xử lý thế nào?
 
-**B.** Báo mất kết nối và ngừng gửi. Không lưu đơn trên thiết bị để gửi sau. Quán được ghi đơn ra giấy. Khi có mạng, thu ngân kiểm tra đơn đã có trên hệ thống chưa, rồi nhập bù kèm lý do. Chỉ nhập bù cho ngày kinh doanh hiện tại hoặc ngày liền trước và luôn đánh dấu rõ. Cách ghi theo bảng dưới.
+**B.** Báo mất kết nối và ngừng gửi. Không lưu đơn trên thiết bị để gửi sau. Quán được ghi đơn ra giấy. Khi có mạng, thu ngân kiểm tra đơn đã có trên hệ thống chưa, rồi nhập bù kèm lý do. Chỉ nhập bù cho ngày kinh doanh hiện tại hoặc ngày liền trước, trừ khi BR-629 nới giới hạn sau sự cố của nền tảng, và luôn đánh dấu rõ. Cách ghi theo bảng dưới.
 
 | Đơn nhập bù | Cách ghi |
 |---|---|

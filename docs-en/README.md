@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at A8-Q03 — Incidents, backup and recovery.** [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [A.7 review](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [A.6 review](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Group A is recorded. Confirm A8-R01–A8-R03, then start group B — Products, menus and prices.** [Group A summary](A-summary.md) · [A.8 review](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [A.7 review](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [A.6 review](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -90,6 +90,8 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
 - [A.8](modules/A-organization-management/08-audit-security-and-platform.md) Audit, security and platform governance
   - A8-Q01 Audit logs · confirmed (BR-613–BR-619) · **V1 + Enhance**
   - A8-Q02 Platform staff, recovery and disputes · confirmed (BR-620–BR-626) · **V1 + Enhance**
-  - A8-Q03 Incidents, backup and recovery · open
+  - A8-Q03 Incidents, backup and recovery · confirmed (BR-627–BR-633) · **V1 + Enhance**
+  - [A.8 review](A8-review.md) · A8-R01–A8-R03 open
+- [Group A summary](A-summary.md)
 
 [Optional discussion · App boundaries](product-architecture.md)

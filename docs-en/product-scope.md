@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -410,6 +410,7 @@ The candidates below require verification of APIs, partner terms and access perm
 ### M50. Platform administration
 
 - [A8-Q02](modules/A-organization-management/08-audit-security-and-platform.md) (BR-620–BR-626) · **V1** · Three platform roles, two-person appointment and recovery, short-lived document copies, dispute freezes, controlled data correction and assisted account recovery. **Enhance** · Regional teams, temporary rights and electronic identity checks.
+- [A8-Q03](modules/A-organization-management/08-audit-security-and-platform.md) (BR-627–BR-633) · **V1** · Three incident levels, 15-minute data loss and 4-hour recovery targets, separate tested backups, a status page, leak notices and planned maintenance. **Enhance** · Commitments by plan, a standby region and independent security tests.
 
 - Platform operators manage tenants, organizations, brands, branches, system accounts, modules, templates, domains and integrations.
 - System health and error monitoring, backups, recovery, imports, exports and tenant data lifecycle management.

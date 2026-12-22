@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -216,3 +216,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A8-Q02 — Nhân sự nền tảng và tranh chấp
 
 **Platform Admin** vận hành nền tảng, khác với **Organization Admin** quản trị một doanh nghiệp. **Hỗ trợ (Support)** giúp người dùng bằng quyền do doanh nghiệp cấp. **Người duyệt (Reviewer)** duyệt yêu cầu của người khác trong nền tảng. **Khôi phục doanh nghiệp** cấp quản trị viên mới cho doanh nghiệp (BR-622). **Khôi phục tài khoản** giúp một người đăng nhập lại (BR-626). **Khóa khi tranh chấp** chặn thao tác ảnh hưởng lớn, khác với **tạm ngưng doanh nghiệp** giới hạn kinh doanh hằng ngày (BR-597). **Sửa dữ liệu** khắc phục hỏng hóc do phần mềm gây ra.
+
+## A8-Q03 — Sự cố và phục hồi
+
+**Sự cố** là lỗi hoặc sự kiện bảo mật ngoài kế hoạch. **Bảo trì** có kế hoạch trước. **Mục tiêu mất dữ liệu** (RPO) là khoảng dữ liệu gần nhất dài nhất có thể bị mất. **Mục tiêu thời gian phục hồi** (RTO) là thời gian dài nhất trước khi bán hàng lại được. **Bản sao lưu** là bản riêng dùng để khôi phục dữ liệu. **Hệ thống dự phòng** chạy song song với hệ thống chính và thuộc Enhance. **Phục hồi dữ liệu** khác với **khôi phục doanh nghiệp** và **khôi phục tài khoản**, vốn liên quan đến quyền truy cập.
