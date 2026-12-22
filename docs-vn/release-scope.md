@@ -6,7 +6,7 @@
 
 ## Cách đọc bản rà soát
 
-Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A5-Q01. Phần danh mục còn lại vẫn mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A5-Q02. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
@@ -49,7 +49,8 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A4-Q03 · Nền tảng truy cập và xuất dữ liệu | 5 | 0 | 2 | 0 |
 | A4-R01–R02 · Quyết định từ rà soát A.4 | 2 | 0 | 0 | 0 |
 | A5-Q01 · Kế thừa và giá trị riêng | 3 | 0 | 4 | 0 |
-| Tổng | 191 | 237 | 110 | 11 |
+| A5-Q02 · Thay đổi cấu hình | 4 | 0 | 3 | 0 |
+| Tổng | 195 | 237 | 113 | 11 |
 
 ## Quyết định đã loại
 
@@ -94,3 +95,4 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A4-Q03 | — | BR-535, BR-539 |
 | A4-R01–R02 | — | — |
 | A5-Q01 | — | BR-543–BR-544, BR-547–BR-548 |
+| A5-Q02 | — | BR-551, BR-553, BR-555 |

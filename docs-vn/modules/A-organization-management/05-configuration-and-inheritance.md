@@ -7,8 +7,8 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
 | A5-Q01 | Cấp dưới dùng theo hoặc thay giá trị chung thế nào? | Đã chốt · BR-543–BR-549 |
-| A5-Q02 | Ai được đổi cấu hình, khi nào áp dụng và khôi phục ra sao? | Đang thảo luận |
-| A5-Q03 | V1 cần những cấu hình nào và phải sẵn sàng gì trước khi mở bán? | Dự kiến |
+| A5-Q02 | Ai được đổi cấu hình, khi nào áp dụng và khôi phục ra sao? | Đã chốt · BR-550–BR-556 |
+| A5-Q03 | V1 cần những cấu hình nào và phải sẵn sàng gì trước khi mở bán? | Đang thảo luận |
 
 ## A5-Q01 — Kế thừa và giá trị riêng · **V1 + Enhance**
 
@@ -54,7 +54,7 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 ### A5-Q01.6 — Giá bán theo chi nhánh đặt thế nào?
 
-**B.** Đặt giá thương hiệu và cho phép giá riêng tại chi nhánh khi cần. Tạo, đổi hoặc bỏ một trong hai loại giá đều cần tùy chọn duyệt giá tại BR-516 với phạm vi bao gồm nơi bị ảnh hưởng. M10 quy định chi tiết về giá.
+**B.** Đặt giá thương hiệu và cho phép giá riêng tại chi nhánh khi cần. Tạo, đổi hoặc bỏ một trong hai loại giá đều cần tùy chọn duyệt giá tại BR-516 với phạm vi bao gồm nơi bị ảnh hưởng. BR-553 quy định việc duyệt. M10 quy định chi tiết về giá.
 
 > **V1** · Giá thương hiệu và chi nhánh · **Enhance** · bảng giá theo giờ, kênh hoặc ngày lễ
 
@@ -64,21 +64,11 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 > **V1**
 
-## A5-Q02 — Thay đổi cấu hình · Đang thảo luận
+## A5-Q02 — Thay đổi cấu hình · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+### A5-Q02.1 — Ai được đổi cấu hình?
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| A5-Q02.1 | Ai được đổi cấu hình? | Organization Admin đổi mọi thứ | Vai trò phụ trách từng nhóm cấu hình | Bất kỳ ai có phạm vi phù hợp |
-| A5-Q02.2 | Thay đổi áp dụng khi nào? | Ngay khi lưu hoặc được duyệt | Theo ngày giờ đã lên lịch | Từ đầu ngày kinh doanh kế tiếp |
-| A5-Q02.3 | Đơn đang mở xử lý thế nào khi giá đổi? | Tính lại cả đơn | Món đã gọi giữ giá cũ, món gọi thêm theo giá mới | Cả đơn giữ giá cũ |
-| A5-Q02.4 | Thay đổi nào cần duyệt? | Tất cả | Chỉ giá bán và chủ thể pháp lý | Không cần |
-| A5-Q02.5 | Hai người cùng sửa một cấu hình thì sao? | Người lưu sau thắng | Chặn người lưu sau đến khi xem lại giá trị mới | Người mở trước khóa màn hình |
-| A5-Q02.6 | Khôi phục giá trị cũ thế nào? | Tự nhớ và nhập lại | Chọn từ lịch sử, tạo thành một thay đổi mới | Đưa toàn bộ cấu hình về một ngày |
-| A5-Q02.7 | Cấu hình nào bị khóa sau khi có giao dịch? | Không có | Khóa tiền tệ, múi giờ và giờ chốt ngày mới áp dụng từ ngày kinh doanh kế tiếp | Mọi cấu hình cấp doanh nghiệp |
-
-Người phụ trách đề xuất cho A5-Q02.1:
+**B.** Vai trò phụ trách từng nhóm cấu hình được đổi trong phạm vi được giao, theo bảng dưới. Vai trò khác được xem khi công việc cần đến. Từng module nêu vai trò phụ trách cấu hình của mình.
 
 | Nhóm | Người phụ trách |
 |---|---|
@@ -88,4 +78,64 @@ Người phụ trách đề xuất cho A5-Q02.1:
 | Giá bán | Product Manager đề xuất, người có quyền duyệt giá duyệt (BR-516) |
 | Giờ hoạt động, giờ chốt ngày, hình thức phục vụ | Branch Manager |
 
-**Enhance** · Lên lịch thay đổi, đổi hàng loạt tại các chi nhánh được chọn, tùy chỉnh cấp duyệt và khôi phục cả bộ cấu hình.
+> **V1**
+
+### A5-Q02.2 — Thay đổi áp dụng khi nào?
+
+**A.** Áp dụng ngay khi lưu, hoặc ngay khi được duyệt nếu thay đổi cần duyệt. Ngoại lệ là múi giờ và giờ chốt ngày tại BR-556.
+
+> **V1** · Áp dụng ngay · **Enhance** · lên lịch thay đổi
+
+### A5-Q02.3 — Đơn đang mở xử lý thế nào khi giá đổi?
+
+**B.** Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. Không tính lại đơn đã đóng. M13 quy định việc sửa và hủy đơn.
+
+> **V1**
+
+### A5-Q02.4 — Thay đổi nào cần duyệt?
+
+**B.** V1 chỉ cần duyệt giá bán và chủ thể pháp lý. Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
+
+> **V1** · Danh sách cố định · **Enhance** · tùy chỉnh cấp duyệt
+
+### A5-Q02.5 — Hai người cùng sửa một cấu hình thì sao?
+
+**B.** Chặn lần lưu sau nếu giá trị đã đổi kể từ khi người đó mở. Cho thấy giá trị hiện tại, người đổi và thời gian, rồi yêu cầu xem lại trước khi lưu. Cũng kiểm tra như vậy khi người duyệt mở một đề xuất mà giá trị gốc đã thay đổi.
+
+> **V1**
+
+### A5-Q02.6 — Khôi phục giá trị cũ thế nào?
+
+**B.** Lưu lịch sử từng cấu hình gồm người đổi, thời gian, giá trị trước và sau. Khôi phục giá trị cũ tạo thành một thay đổi mới, theo đúng quyền và bước duyệt. Không xóa lịch sử sau đó.
+
+> **V1** · Khôi phục từng cấu hình · **Enhance** · khôi phục cả bộ
+
+### A5-Q02.7 — Cấu hình nào bị khóa sau khi có giao dịch?
+
+**B.** Khóa tiền tệ sau giao dịch đầu tiên của doanh nghiệp. Múi giờ hoặc giờ chốt ngày mới áp dụng từ ngày kinh doanh kế tiếp. Giao dịch cũ giữ nguyên ngày kinh doanh, thời gian và số tiền đã ghi.
+
+> **V1**
+
+## A5-Q03 — Cấu hình V1 và danh sách thiết lập ban đầu · Đang thảo luận
+
+Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Kích hoạt chi nhánh là mở những chức năng V1 cung cấp. V1 có ghi nhận bán hàng hay không là quyết định riêng còn mở.
+
+| Mã | Câu hỏi | A | B | C |
+|---|---|---|---|---|
+| A5-Q03.1 | Thiết lập doanh nghiệp mới thế nào? | Người dùng tự tìm từng màn hình | Danh sách có hướng dẫn, lưu tiến độ và làm theo thứ tự nào cũng được | Nền tảng nhập thay toàn bộ |
+| A5-Q03.2 | Phải có gì trước khi kích hoạt chi nhánh? | Không cần gì | Một danh sách ngắn dữ liệu bắt buộc | Mọi cấu hình |
+| A5-Q03.3 | Thiếu dữ liệu bắt buộc thì sao? | Cảnh báo rồi cho qua | Chặn riêng chi nhánh đó, chỉ ra phần thiếu và người phụ trách | Chặn cả doanh nghiệp |
+| A5-Q03.4 | Ai kích hoạt chi nhánh? | Hệ thống tự kích hoạt khi đủ danh sách | Organization Admin hoặc Brand Admin được cấp quyền | Nền tảng |
+| A5-Q03.5 | Tập dùng trước khi mở thế nào? | Dùng dữ liệu thật rồi xóa | Chi nhánh nháp nhận cấu hình nhưng không nhận giao dịch thật | Một bản sao riêng để tập |
+| A5-Q03.6 | Dữ liệu bắt buộc bị xóa sau đó thì sao? | Cho phép | Chặn việc xóa, hoặc chỉ dừng thao tác bị ảnh hưởng | Tạm dừng cả chi nhánh |
+| A5-Q03.7 | V1 gợi ý sẵn giá trị nào? | Không gợi ý | Mặc định cho Việt Nam để người dùng xác nhận | Mặc định theo quốc gia được chọn |
+
+Dữ liệu bắt buộc đề xuất cho A5-Q03.2:
+
+| Cấp | Bắt buộc | Có thể bổ sung sau |
+|---|---|---|
+| Doanh nghiệp | Tên, Organization Admin đã kích hoạt, tiền tệ, múi giờ | Chủ thể pháp lý, đến khi nghiệp vụ cần (BR-09) |
+| Thương hiệu | Tên, một món có giá đã duyệt | Logo |
+| Chi nhánh | Tên, địa chỉ, giờ hoạt động, giờ chốt ngày, một hình thức phục vụ, một món được bán, một người có vai trò còn hiệu lực | Kho (BR-65), giá riêng |
+
+**Enhance** · Mẫu thiết lập theo loại hình kinh doanh, nhập từ file, môi trường tập riêng và mặc định theo quốc gia.

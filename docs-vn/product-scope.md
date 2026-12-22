@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -97,6 +97,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A4-Q03](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-534–BR-540) · **V1** · Nền tảng thấy tối thiểu, quyền hỗ trợ có thời hạn, truy cập khẩn cấp cần hai người, xuất CSV toàn bộ có xác nhận và giới hạn việc nền tảng dùng dữ liệu. **Enhance** · Gắn quyền với phiếu yêu cầu, xuất theo lịch và qua API.
 - [A4-R01–R02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-541–BR-542) · **V1** · Xác nhận dùng một lần của chủ sở hữu và một đơn vị chính cho mỗi nhân viên.
 - [A5-Q01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-543–BR-549) · **V1** · Giá trị chung ở cấp doanh nghiệp và thương hiệu, giá trị riêng ở nơi được phép, giá và món bán theo chi nhánh. **Enhance** · Cấp thiết bị và nhóm chi nhánh, khóa theo doanh nghiệp, mẫu và bảng giá theo giờ hoặc kênh.
+- [A5-Q02](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-550–BR-556) · **V1** · Vai trò phụ trách, áp dụng ngay, giữ giá trên đơn, duyệt giá và chủ thể pháp lý, xung đột khi sửa, lịch sử và cấu hình bị khóa. **Enhance** · Lên lịch, tùy chỉnh cấp duyệt và khôi phục cả bộ.
 
 ### M05. Nhật ký và kiểm soát
 

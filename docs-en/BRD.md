@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -254,7 +254,7 @@ Configure days, intervals, channels, service modes, holidays, overnight hours an
 Proposed acceptance scenario — Check a holiday delivery cutoff while pickup stays open.
 
 ### BR-37 · A1-Q05.11
-Set a business-day cutoff per branch.
+Set a business-day cutoff per branch. A new cutoff applies from the next business day (BR-556).
 
 > **V1**
 
@@ -3366,7 +3366,7 @@ A new branch follows the shared values from the start and enters only settings t
 Proposed acceptance scenario — CN11 is created and shows brand prices at once. Its opening hours are empty and must be entered.
 
 ### BR-548 · A5-Q01.6
-Set a brand price and allow an own branch price where needed. Creating, changing or removing either price requires the price approval option in BR-516 with a scope that covers the affected places. M10 defines detailed pricing.
+Set a brand price and allow an own branch price where needed. Creating, changing or removing either price requires the price approval option in BR-516 with a scope that covers the affected places. BR-553 defines the approval. M10 defines detailed pricing.
 
 > **V1** · Brand and branch prices · **Enhance** · price lists by time, channel or holiday
 
@@ -3379,6 +3379,63 @@ Use one menu per brand. Product Manager chooses which branches sell each item wi
 
 Proposed acceptance scenario — CN02 has no oven, so Product Manager removes croissants there. The CN02 manager cannot switch them back on.
 
+### BR-550 · A5-Q02.1
+The role responsible for each group of settings changes it within its assigned scope, as listed below. Other roles may view a setting when their work needs it. Each module names the responsible role for its own settings.
+
+| Group | Responsible |
+|---|---|
+| Currency, time zone, legal entity | Organization Admin |
+| Name, logo | Brand Admin |
+| Items, items on sale | Product Manager |
+| Prices | Product Manager proposes, a price approver approves (BR-516) |
+| Opening hours, business-day cutoff, service modes | Branch Manager |
+
+> **V1**
+
+Proposed acceptance scenario — The CN01 manager changes CN01 opening hours. The same manager cannot change CN02 hours or the currency.
+
+### BR-551 · A5-Q02.2
+Apply a change as soon as it is saved, or as soon as it is approved when approval is required. Exceptions are the time zone and business-day cutoff in BR-556.
+
+> **V1** · Immediate · **Enhance** · scheduled changes
+
+Proposed acceptance scenario — A price approved at 22:30 after closing is the price used when CN01 opens the next morning.
+
+### BR-552 · A5-Q02.3
+Items already added keep the price recorded when they were added. Items added later use the new price. Never recalculate closed orders. M13 defines order edits and cancellations.
+
+> **V1**
+
+Proposed acceptance scenario — Table 4 orders two milk coffees at 30,000 VND and one more after the price becomes 35,000. The total is 95,000 VND.
+
+### BR-553 · A5-Q02.4
+Only prices and the legal entity need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
+
+> **V1** · Fixed list · **Enhance** · configurable approval
+
+Proposed acceptance scenario — Product Manager proposes 35,000 VND. Orders keep using 30,000 VND until an approver accepts it.
+
+### BR-554 · A5-Q02.5
+Block the later save when the value has changed since that person opened it. Show the current value, who changed it and when, then require a new review before saving. The same check applies when an approver opens a proposal whose original value has changed.
+
+> **V1**
+
+Proposed acceptance scenario — Lan saves 35,000 VND. Nam, who still sees 30,000, tries to save 32,000. The save is blocked and Lan's value is shown.
+
+### BR-555 · A5-Q02.6
+Keep a history of each setting with the actor, time, old value and new value. Restoring an earlier value creates a new change that follows the same rights and approval. It never erases later history.
+
+> **V1** · Restore one setting · **Enhance** · restore a full set
+
+Proposed acceptance scenario — Restoring the 30,000 VND price waits for approval like any other price change.
+
+### BR-556 · A5-Q02.7
+Lock the currency after the organization's first transaction. A new time zone or business-day cutoff applies from the next business day. Earlier transactions keep their recorded business day, time and amount.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 moves its cutoff from 00:00 to 02:00 on the 5th. A sale at 00:30 on the 5th keeps its original business day.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3390,5 +3447,6 @@ Proposed acceptance scenario — CN02 has no oven, so Product Manager removes cr
 - A1-Q10. Define detailed formulas and accounting in finance.
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
-- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q02 is open: who changes settings, effective time, open orders, approval, concurrent edits, history and locked settings.
+- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q03 is open: guided setup, minimum data, activation, trial data and Vietnam defaults.
+- V1 sales scope · None of the nine roles in A3-Q02 may create orders or collect payments, and M13, M20 and M22 are undecided. Settle whether V1 records sales, and which role does so, before A.6.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

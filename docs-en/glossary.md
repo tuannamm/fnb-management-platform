@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -176,3 +176,7 @@ The **branch directory** lists basic branch details and contains no staff or bus
 ## A5-Q01 — Inheritance
 
 A **shared value** is set at a higher level and followed by lower levels. An **own value** replaces it at one level and stays when the shared value changes. **Following** means later changes to the shared value apply automatically. **Copying** takes the value once and does not follow later changes. V1 follows and does not copy. **Not sold here** means Product Manager has not chosen the item for that branch. **Paused** means Branch Manager has temporarily stopped selling it. The **primary unit** is the unit whose HR edits an employee's shared details (BR-542). It differs from the **managing unit** of a record, which is the organization for employee records.
+
+## A5-Q02 — Changing settings
+
+A **setting** is a value that controls how the organization, a brand or a branch works. A **proposal** is a change waiting for approval and has no effect yet. The **recorded price** is the price stored on an order item when it was added. **Restoring** reuses an earlier value through a new change. A **locked setting** can no longer change.

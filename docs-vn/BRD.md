@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -254,7 +254,7 @@ Cấu hình theo ngày, khung giờ, kênh, hình thức phục vụ, ngày lễ
 Nghiệm thu đề xuất — Kiểm tra giờ ngừng giao ngày lễ khi vẫn cho đến lấy.
 
 ### BR-37 · A1-Q05.11
-Cho phép cấu hình mốc kết thúc ngày kinh doanh riêng mỗi chi nhánh.
+Cho phép cấu hình mốc kết thúc ngày kinh doanh riêng mỗi chi nhánh. Mốc mới áp dụng từ ngày kinh doanh kế tiếp (BR-556).
 
 > **V1**
 
@@ -3366,7 +3366,7 @@ Chi nhánh mới dùng theo giá trị chung ngay từ đầu và chỉ nhập c
 Nghiệm thu đề xuất — Tạo CN11 thì thấy ngay giá của thương hiệu. Giờ hoạt động còn trống và phải nhập.
 
 ### BR-548 · A5-Q01.6
-Đặt giá thương hiệu và cho phép giá riêng tại chi nhánh khi cần. Tạo, đổi hoặc bỏ một trong hai loại giá đều cần tùy chọn duyệt giá tại BR-516 với phạm vi bao gồm nơi bị ảnh hưởng. M10 quy định chi tiết về giá.
+Đặt giá thương hiệu và cho phép giá riêng tại chi nhánh khi cần. Tạo, đổi hoặc bỏ một trong hai loại giá đều cần tùy chọn duyệt giá tại BR-516 với phạm vi bao gồm nơi bị ảnh hưởng. BR-553 quy định việc duyệt. M10 quy định chi tiết về giá.
 
 > **V1** · Giá thương hiệu và chi nhánh · **Enhance** · bảng giá theo giờ, kênh hoặc ngày lễ
 
@@ -3379,6 +3379,63 @@ Mỗi thương hiệu dùng một menu. Product Manager chọn chi nhánh đư�
 
 Nghiệm thu đề xuất — CN02 không có lò nướng nên Product Manager bỏ bánh sừng bò tại đó. Quản lý CN02 không tự bật lại được.
 
+### BR-550 · A5-Q02.1
+Vai trò phụ trách từng nhóm cấu hình được đổi trong phạm vi được giao, theo bảng dưới. Vai trò khác được xem khi công việc cần đến. Từng module nêu vai trò phụ trách cấu hình của mình.
+
+| Nhóm | Người phụ trách |
+|---|---|
+| Tiền tệ, múi giờ, chủ thể pháp lý | Organization Admin |
+| Tên, logo | Brand Admin |
+| Món, món được bán | Product Manager |
+| Giá bán | Product Manager đề xuất, người có quyền duyệt giá duyệt (BR-516) |
+| Giờ hoạt động, giờ chốt ngày, hình thức phục vụ | Branch Manager |
+
+> **V1**
+
+Nghiệm thu đề xuất — Quản lý CN01 đổi được giờ hoạt động của CN01, không đổi được giờ của CN02 hoặc tiền tệ.
+
+### BR-551 · A5-Q02.2
+Áp dụng ngay khi lưu, hoặc ngay khi được duyệt nếu thay đổi cần duyệt. Ngoại lệ là múi giờ và giờ chốt ngày tại BR-556.
+
+> **V1** · Áp dụng ngay · **Enhance** · lên lịch thay đổi
+
+Nghiệm thu đề xuất — Giá được duyệt lúc 22:30 sau giờ đóng cửa là giá áp dụng khi CN01 mở cửa sáng hôm sau.
+
+### BR-552 · A5-Q02.3
+Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. Không tính lại đơn đã đóng. M13 quy định việc sửa và hủy đơn.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bàn 4 gọi hai cà phê sữa giá 30.000đ và thêm một ly sau khi giá lên 35.000đ. Tổng là 95.000đ.
+
+### BR-553 · A5-Q02.4
+V1 chỉ cần duyệt giá bán và chủ thể pháp lý. Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
+
+> **V1** · Danh sách cố định · **Enhance** · tùy chỉnh cấp duyệt
+
+Nghiệm thu đề xuất — Product Manager đề xuất 35.000đ. Đơn mới vẫn dùng 30.000đ cho đến khi người duyệt chấp nhận.
+
+### BR-554 · A5-Q02.5
+Chặn lần lưu sau nếu giá trị đã đổi kể từ khi người đó mở. Cho thấy giá trị hiện tại, người đổi và thời gian, rồi yêu cầu xem lại trước khi lưu. Cũng kiểm tra như vậy khi người duyệt mở một đề xuất mà giá trị gốc đã thay đổi.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan lưu 35.000đ. Nam vẫn thấy 30.000đ và lưu 32.000đ. Hệ thống chặn và hiện giá trị của Lan.
+
+### BR-555 · A5-Q02.6
+Lưu lịch sử từng cấu hình gồm người đổi, thời gian, giá trị trước và sau. Khôi phục giá trị cũ tạo thành một thay đổi mới, theo đúng quyền và bước duyệt. Không xóa lịch sử sau đó.
+
+> **V1** · Khôi phục từng cấu hình · **Enhance** · khôi phục cả bộ
+
+Nghiệm thu đề xuất — Khôi phục giá 30.000đ vẫn phải chờ duyệt như mọi thay đổi giá khác.
+
+### BR-556 · A5-Q02.7
+Khóa tiền tệ sau giao dịch đầu tiên của doanh nghiệp. Múi giờ hoặc giờ chốt ngày mới áp dụng từ ngày kinh doanh kế tiếp. Giao dịch cũ giữ nguyên ngày kinh doanh, thời gian và số tiền đã ghi.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 đổi giờ chốt từ 00:00 sang 02:00 trong ngày 5. Giao dịch lúc 00:30 ngày 5 giữ nguyên ngày kinh doanh ban đầu.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3390,5 +3447,6 @@ Nghiệm thu đề xuất — CN02 không có lò nướng nên Product Manager 
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
-- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q02 đang mở: người đổi cấu hình, thời điểm áp dụng, đơn đang mở, phê duyệt, sửa đồng thời, lịch sử và cấu hình bị khóa.
+- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q03 đang mở: thiết lập có hướng dẫn, dữ liệu tối thiểu, kích hoạt, dữ liệu dùng thử và mặc định cho Việt Nam.
+- Phạm vi bán hàng V1 · Chưa vai trò nào trong chín vai trò tại A3-Q02 được tạo đơn hoặc thu tiền, và M13, M20, M22 chưa được chốt. Cần chốt V1 có ghi nhận bán hàng không và vai trò nào thực hiện trước A.6.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

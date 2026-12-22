@@ -1,6 +1,6 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 
@@ -303,7 +303,7 @@ Example of configured routing. A brand can start online without a physical store
 
 ### A1-Q05.11 — How is business date set?
 
-**B.** Set a business-day cutoff per branch.
+**B.** Set a business-day cutoff per branch. A new cutoff applies from the next business day (BR-556).
 
 > **V1**
 

@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -176,3 +176,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A5-Q01 — Kế thừa
 
 **Giá trị chung** được đặt ở cấp trên và các cấp dưới dùng theo. **Giá trị riêng** thay thế giá trị chung tại một cấp và được giữ khi giá trị chung thay đổi. **Dùng theo** nghĩa là thay đổi sau này của giá trị chung tự áp dụng. **Sao chép** chỉ lấy giá trị một lần và không theo thay đổi sau này. V1 dùng theo, không sao chép. **Không bán tại quán** nghĩa là Product Manager không chọn món cho chi nhánh đó. **Tạm dừng** nghĩa là Branch Manager tạm ngừng bán. **Đơn vị chính** là đơn vị có HR được sửa thông tin chung của nhân viên (BR-542). Khác với **đơn vị quản lý** của bản ghi, với hồ sơ nhân viên là doanh nghiệp.
+
+## A5-Q02 — Thay đổi cấu hình
+
+**Cấu hình** là giá trị điều khiển cách doanh nghiệp, thương hiệu hoặc chi nhánh vận hành. **Đề xuất** là thay đổi đang chờ duyệt và chưa có hiệu lực. **Giá đã ghi** là giá lưu trên món trong đơn tại lúc gọi. **Khôi phục** dùng lại giá trị cũ bằng một thay đổi mới. **Cấu hình bị khóa** không đổi được nữa.

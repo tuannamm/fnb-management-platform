@@ -1,6 +1,6 @@
 # A.1 — Cấu trúc tổ chức và quyền sở hữu
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt) · **V1**
 
@@ -303,7 +303,7 @@ Ví dụ điều phối theo cấu hình. Thương hiệu có thể bán online 
 
 ### A1-Q05.11 — Xác định ngày kinh doanh thế nào?
 
-**B.** Cho phép cấu hình mốc kết thúc ngày kinh doanh riêng mỗi chi nhánh.
+**B.** Cho phép cấu hình mốc kết thúc ngày kinh doanh riêng mỗi chi nhánh. Mốc mới áp dụng từ ngày kinh doanh kế tiếp (BR-556).
 
 > **V1**
 
