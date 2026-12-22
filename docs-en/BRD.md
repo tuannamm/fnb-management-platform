@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4179,6 +4179,63 @@ Link a ready-made item to one entry in the shared catalog (BR-523) with the same
 
 Proposed acceptance scenario — CN01 tracks stock and sells one bottle of water. Its balance falls from 24 to 23.
 
+### BR-644 · B2-Q01.1
+A size belongs to one item and has its own price. An item without sizes has one price. An option changes how the item is made. Reports count sizes and options separately under the item.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 sells 30 M and 20 L milk teas. The report shows one item with 50 cups and both size counts.
+
+### BR-645 · B2-Q01.2
+Option groups belong to a brand and can be attached to many items. An item may leave out specific options of a group. Options and their amounts are never shared between brands (BR-523).
+
+> **V1** · Shared groups per brand · **Enhance** · photos for options
+
+Proposed acceptance scenario — Pudding is added to the topping group. All 20 milk teas using the group offer it, except one that leaves it out.
+
+### BR-646 · B2-Q01.3
+Each group has a minimum, a maximum and optional defaults. Staff cannot send an item until every required group is complete, and the server checks the same limits. The same option may be chosen more than once only when the group allows it.
+
+> **V1** · Limits per group · **Enhance** · choices that depend on other choices
+
+Proposed acceptance scenario — A milk tea is sent without a size. It is refused, and the size group is highlighted.
+
+### BR-647 · B2-Q01.4
+Each size has its own price. An option may add a fixed amount of zero or more, the same for every item and size that uses it. Size prices and surcharges need the approval in BR-553 and may have an own value at a branch (BR-548). The table shows one cup.
+
+| Choice | Amount |
+|---|---:|
+| Size L | 40,000 VND |
+| 50% sugar, less ice | 0 VND |
+| Pearls | 5,000 VND |
+| Cheese foam | 10,000 VND |
+| Total | 55,000 VND |
+
+> **V1** · Fixed surcharge · **Enhance** · surcharges by size and free toppings
+
+Proposed acceptance scenario — A pearl surcharge changes from 5,000 to 6,000 VND. New orders keep 5,000 VND until an approver accepts it.
+
+### BR-648 · B2-Q01.5
+Branch Manager may pause and resume one option or one size at the branch, as with an item in BR-502. When a required group no longer has enough choices, the item cannot be ordered there until one returns. A paused default is not selected automatically, and staff must choose another.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 pauses pearls. Milk tea still sells there with other toppings, and CN02 still offers pearls.
+
+### BR-649 · B2-Q01.6
+Allow a short note on each item, shown on the preparation list. A note never changes the price. A separate allergy mark stands out on the list and on the item. Options also declare allergens under BR-642, and staff see the result for the item together with its chosen options. Notes follow the same retention as order contacts in BR-603.
+
+> **V1**
+
+Proposed acceptance scenario — A guest with a milk allergy orders fruit tea with cheese foam. The order screen shows that the chosen foam contains milk.
+
+### BR-650 · B2-Q01.7
+Earlier orders keep the recorded option names and amounts (BR-552). Before saving, show how many items use the group. An option or size that has been sold can only be discontinued and never deleted.
+
+> **V1**
+
+Proposed acceptance scenario — Pudding is discontinued. Yesterday's receipt still shows pudding at 7,000 VND.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4193,7 +4250,7 @@ Proposed acceptance scenario — CN01 tracks stock and sells one bottle of water
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [B.2](modules/B-products-and-menus/02-variants-and-options.md) · B2-Q01 is open: sizes and options, shared option groups, choice limits, surcharges, unavailable options, notes and later changes.
+- [B.3](modules/B-products-and-menus/03-combos.md) · B3-Q01 is open: combo kinds, slots, price, revenue allocation, unavailable components and cancellation.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

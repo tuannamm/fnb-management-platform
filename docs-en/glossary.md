@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -227,4 +227,8 @@ A **build stage** orders work inside V1 (BR-636). **Enhance** is optional work a
 
 ## B1-Q01 · B2-Q01 — Item details and options
 
-**Discontinued** means the brand no longer sells an item anywhere. It differs from **not sold here** and **paused**, which concern one branch. **Not declared** means nobody has recorded allergens and does not mean there are none. The terms below are under discussion in B2-Q01. A **size** is a version of an item with its own price. An **option** changes how an item is made, such as less ice. An **option group** collects related options. A **topping** is an option that usually costs extra. A **surcharge** is the amount an option adds.
+**Discontinued** means the brand no longer sells an item anywhere. It differs from **not sold here** and **paused**, which concern one branch. **Not declared** means nobody has recorded allergens and does not mean there are none. A **size** is a version of an item with its own price. An **option** changes how an item is made, such as less ice. An **option group** collects related options. A **topping** is an option that usually costs extra. A **surcharge** is the amount an option adds.
+
+## B3-Q01 — Combos (open)
+
+A **combo** sells several items together at one price. A **slot** is one place in a combo, such as the drink, with the items a guest may choose. A **component** is the item chosen for a slot. **Revenue allocation** divides the combo price between its components for reports and refunds. A combo differs from an **option group**, which changes one item. The rules are under discussion.

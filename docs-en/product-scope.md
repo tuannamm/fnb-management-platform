@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -126,6 +126,8 @@ A café can combine counter service, table service, online orders and sales of f
 - SKUs, barcodes, photos, videos, descriptions, ingredients, allergens, units and available, sold-out or discontinued status.
 
 ### M07. Variants and modifiers
+
+- [B2-Q01](modules/B-products-and-menus/02-variants-and-options.md) (BR-644–BR-650) · **V1** · Sizes with own prices, option groups shared by brand, choice limits, fixed surcharges, options paused by branch and notes with an allergy mark. **Enhance** · Dependent choices, surcharges by size and free toppings.
 
 - S/M/L sizes, toppings, sugar, ice, spice, doneness and ingredient selection, additions or removals.
 - Required or optional choices, quantity limits, surcharges and dependencies.

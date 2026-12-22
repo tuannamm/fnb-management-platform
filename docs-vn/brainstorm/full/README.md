@@ -83,4 +83,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [A8-Q03](A8-Q03.md) · Đã chốt
 - [A8-R01–R03](A8-R01-R03.md) · Đã chốt
 - [B1-Q01](B1-Q01.md) · Đã chốt
-- [B2-Q01](B2-Q01.md) · Đang thảo luận
+- [B2-Q01](B2-Q01.md) · Đã chốt
+- [B3-Q01](B3-Q01.md) · Đang thảo luận

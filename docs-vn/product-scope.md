@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -126,6 +126,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - SKU, mã vạch, ảnh, video, mô tả, thành phần, thông tin dị ứng, đơn vị tính và trạng thái đang bán, hết món hoặc ngừng bán.
 
 ### M07. Biến thể và tùy chọn món
+
+- [B2-Q01](modules/B-products-and-menus/02-variants-and-options.md) (BR-644–BR-650) · **V1** · Size có giá riêng, nhóm tùy chọn dùng chung theo thương hiệu, giới hạn lựa chọn, phụ thu cố định, tạm dừng tùy chọn tại quán và ghi chú có dấu dị ứng. **Enhance** · Lựa chọn phụ thuộc nhau, phụ thu theo size và topping miễn phí.
 
 - Size S/M/L, topping, đường, đá, độ cay, độ chín, chọn, thêm hoặc bỏ nguyên liệu.
 - Tùy chọn bắt buộc hoặc tự chọn, giới hạn số lượng, phụ thu và phụ thuộc giữa các lựa chọn.

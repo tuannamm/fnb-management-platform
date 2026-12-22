@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4179,6 +4179,63 @@ Liên kết hàng bán sẵn với một mục trong danh mục dùng chung (BR-
 
 Nghiệm thu đề xuất — CN01 theo dõi tồn và bán một chai nước suối. Số dư giảm từ 24 còn 23.
 
+### BR-644 · B2-Q01.1
+Size thuộc một món và có giá riêng. Món không có size thì chỉ có một giá. Tùy chọn thay đổi cách làm món. Báo cáo đếm riêng size và tùy chọn bên trong món.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 bán 30 ly M và 20 ly L trà sữa. Báo cáo hiện một món 50 ly kèm số ly từng size.
+
+### BR-645 · B2-Q01.2
+Nhóm tùy chọn thuộc một thương hiệu và gắn được vào nhiều món. Từng món được bỏ bớt một số tùy chọn trong nhóm. Không dùng chung tùy chọn và phụ thu giữa các thương hiệu (BR-523).
+
+> **V1** · Nhóm dùng chung theo thương hiệu · **Enhance** · ảnh cho tùy chọn
+
+Nghiệm thu đề xuất — Thêm pudding vào nhóm topping. Cả 20 loại trà sữa dùng nhóm này đều có pudding, trừ một món đã bỏ bớt.
+
+### BR-646 · B2-Q01.3
+Mỗi nhóm có số tối thiểu, tối đa và lựa chọn mặc định nếu cần. Nhân viên chưa gửi được món khi nhóm bắt buộc chưa đủ, máy chủ cũng kiểm tra các giới hạn này. Chỉ được chọn một tùy chọn nhiều lần khi nhóm cho phép.
+
+> **V1** · Giới hạn theo nhóm · **Enhance** · lựa chọn phụ thuộc nhau
+
+Nghiệm thu đề xuất — Trà sữa được gửi khi chưa chọn size. Hệ thống từ chối và chỉ ra nhóm size.
+
+### BR-647 · B2-Q01.4
+Mỗi size có giá riêng. Tùy chọn có thể cộng một số tiền cố định từ 0đ trở lên, giống nhau ở mọi món và size dùng tùy chọn đó. Giá size và phụ thu cần duyệt theo BR-553 và được có giá trị riêng tại chi nhánh (BR-548). Bảng dưới là ví dụ một ly.
+
+| Lựa chọn | Số tiền |
+|---|---:|
+| Size L | 40.000đ |
+| 50% đường, ít đá | 0đ |
+| Trân châu | 5.000đ |
+| Kem cheese | 10.000đ |
+| Tổng | 55.000đ |
+
+> **V1** · Phụ thu cố định · **Enhance** · phụ thu theo size và topping miễn phí
+
+Nghiệm thu đề xuất — Phụ thu trân châu đổi từ 5.000đ lên 6.000đ. Đơn mới vẫn tính 5.000đ cho đến khi được duyệt.
+
+### BR-648 · B2-Q01.5
+Branch Manager được tạm dừng và mở lại một tùy chọn hoặc một size tại quán, giống như với món tại BR-502. Khi nhóm bắt buộc không còn đủ lựa chọn, món không gọi được tại quán đó cho đến khi có lại. Lựa chọn mặc định đang tạm dừng không được tự chọn, nhân viên phải chọn mục khác.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 tạm dừng trân châu. Quán vẫn bán trà sữa với topping khác và CN02 vẫn có trân châu.
+
+### BR-649 · B2-Q01.6
+Cho ghi chú ngắn theo từng món, hiện trong danh sách cần làm. Ghi chú không bao giờ đổi giá. Dấu dị ứng riêng hiện nổi bật trong danh sách và trên món. Tùy chọn cũng khai báo chất gây dị ứng theo BR-642, nhân viên thấy kết quả của món cùng các tùy chọn đã chọn. Ghi chú có hạn lưu như liên hệ trên đơn tại BR-603.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khách dị ứng sữa gọi trà trái cây thêm kem cheese. Màn hình ghi đơn cho thấy kem cheese có chứa sữa.
+
+### BR-650 · B2-Q01.7
+Đơn cũ giữ tên và số tiền đã ghi của tùy chọn (BR-552). Trước khi lưu, hiện số món đang dùng nhóm. Tùy chọn hoặc size đã bán chỉ được ngừng dùng, không được xóa.
+
+> **V1**
+
+Nghiệm thu đề xuất — Pudding ngừng dùng. Hóa đơn hôm qua vẫn hiện pudding 7.000đ.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4193,7 +4250,7 @@ Nghiệm thu đề xuất — CN01 theo dõi tồn và bán một chai nước s
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [B.2](modules/B-products-and-menus/02-variants-and-options.md) · B2-Q01 đang mở: size và tùy chọn, nhóm tùy chọn dùng chung, giới hạn lựa chọn, phụ thu, tùy chọn hết hàng, ghi chú và thay đổi về sau.
+- [B.3](modules/B-products-and-menus/03-combos.md) · B3-Q01 đang mở: loại combo, ô lựa chọn, giá, phân bổ doanh thu, thành phần hết hàng và hủy.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
