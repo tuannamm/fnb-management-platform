@@ -5535,7 +5535,7 @@ Proposed acceptance scenario — A café signs an agreement on day 100 after its
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
 - Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
 - [Groups G–J review](J-review.md) · BR-799–BR-802 settle J3-R01–J3-R04. The conditions listed there must be met before launch.
-- [Applications](product-architecture.md) · PA-Q02 · Applications in V1 · Open
+- [A.8 review](A8-review.md) · A8-R04–A8-R09 are open: platform roles for incidents, dispute freezes during closing or recovery, closing while restricted, and emergency access next to support access. PA-Q02 settles the V1 applications.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.

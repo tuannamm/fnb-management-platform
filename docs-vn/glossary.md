@@ -98,7 +98,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## PA-Q01 · Ứng dụng
 
-**Ứng dụng** là nơi người dùng mở để làm việc. **Module** nhóm các chức năng nghiệp vụ. **App Launcher** là màn hình liệt kê các ứng dụng được phép theo doanh nghiệp đang chọn. Quyền mở ứng dụng không tự cấp mọi thao tác bên trong.
+**Ứng dụng** là nơi người dùng mở để làm việc. **Module** nhóm các chức năng nghiệp vụ. **App Launcher** là màn hình liệt kê các ứng dụng được phép theo doanh nghiệp đang chọn. Quyền mở ứng dụng không tự cấp mọi thao tác bên trong. **Khu vực làm việc** là một phần của ứng dụng cho doanh nghiệp, như bán hàng hoặc kho (PA-Q02).
 
 ## A2-Q03 — Khởi tạo và kích hoạt tài khoản
 

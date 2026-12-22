@@ -5535,7 +5535,7 @@ Nghiệm thu đề xuất — Một quán ký dịch vụ vào ngày thứ 100 s
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
 - Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
 - [Rà soát nhóm G–J](J-review.md) · BR-799–BR-802 đã chốt J3-R01–J3-R04. Các điều kiện nêu tại đó phải hoàn thành trước khi phát hành.
-- [Ứng dụng](product-architecture.md) · PA-Q02 · Ứng dụng trong V1 · Đang thảo luận
+- [Rà soát A.8](A8-review.md) · A8-R04–A8-R09 đang mở: vai trò nền tảng xử lý sự cố, khóa khi tranh chấp trong lúc đóng hoặc khôi phục, đóng khi đang bị hạn chế, và quyền khẩn cấp bên cạnh quyền hỗ trợ. PA-Q02 đã chốt các ứng dụng của V1.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.

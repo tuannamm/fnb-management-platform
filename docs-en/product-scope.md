@@ -6,7 +6,7 @@ This catalog includes optional ideas. Use the release notes under each BRD entry
 
 ## 7 candidate interfaces
 
-These interfaces reflect user journeys and may be combined during implementation.
+These interfaces reflect user journeys. V1 combines them into two web applications and the guest menu page ([PA-Q02](product-architecture.md)).
 
 - APP-01 Platform Admin serves platform operators.
 - APP-02 Management Portal serves owners, managers and accountants.

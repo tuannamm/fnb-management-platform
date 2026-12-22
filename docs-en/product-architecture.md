@@ -8,7 +8,7 @@
 
 **V1** · Central login. Check access for the selected organization and app, including direct links. Recheck access on organization switch.
 
-**V1** · Derive app access from usable functions and enforce each action and scope server-side (BR-472). The launcher layout is open.
+**V1** · Derive app access from usable functions and enforce each action and scope server-side (BR-472). PA-Q02.2 sets the layout.
 
 **Enhance** · Cross-app SSO (BR-378).
 
@@ -22,18 +22,34 @@ Business account
         └── Another authorized app, if any
 ```
 
-## PA-Q02 — Applications in V1 · Open
+## PA-Q02 — Applications in V1 (confirmed)
 
-The options below are proposals. Nothing here is a confirmed requirement.
+### PA-Q02.1 — How many applications does V1 have?
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| PA-Q02.1 | How many applications does V1 have? | One for each interface in the product scope | Two web applications, Platform Admin and one application for businesses, plus the guest menu page without sign-in | One application for everyone |
-| PA-Q02.2 | What does a user see after sign-in? | Always a launcher | The work area the user has rights to, with a switcher when there are several | The same dashboard for everyone |
-| PA-Q02.3 | Which screens come first? | Desktop only | Phone and tablet for sales and preparation, desktop for management, and every screen usable on a phone | Native mobile apps |
+**V1** · Build two web applications. Platform Admin (APP-01) serves platform staff with separate accounts (BR-272, BR-620). One business application serves every user of an organization and is divided into the work areas below. Guests use only the menu page without sign-in (BR-662). Keep the areas clearly separated in the source code.
 
-With option B of PA-Q02.1, the areas of the business application are sales, preparation, management, stock and finance. The interfaces APP-02, APP-04, APP-05 and APP-07 become areas or views of it. APP-06 is only the guest menu page in V1, and APP-08 is Enhance.
+| Work area | Main users | Candidate interface |
+|---|---|---|
+| Sales | Service Staff, Cashier | APP-04 |
+| Preparation | Staff who make items, with either of these two roles (BR-568) | APP-05 |
+| Management | Owner, Branch Manager and other management roles | APP-02, APP-07 |
+| Stock | Inventory Staff, Warehouse Manager | APP-02 |
+| Finance | Accountant | APP-02 |
+
+An area grants no right. It appears when the user can use at least one function in it (BR-472). APP-06 is only the guest menu page in V1. APP-08 is Enhance.
+
+### PA-Q02.2 — What does a user see after sign-in?
+
+**V1** · Open the work area the user has rights to in the selected organization. Show a switcher only when there are several areas. Never show an area without a usable function, and refuse its direct links (PA-Q01.1). This settles the launcher layout left open in PA-Q01.1.
+
+### PA-Q02.3 — Which screens come first?
+
+**V1** · Design sales and preparation for phone and tablet first, and management, stock and finance for desktop first. Every screen stays usable on a phone. V1 has no installed mobile app.
+
+**Enhance** · Installed mobile apps and the queue display (APP-08).
+
+Nam holds the Cashier role at CN01 and opens the sales area directly. Lan manages CN01 and also sells, so Lan sees a switcher with sales, preparation and management.
 
 ## Open design choices
 
-The seven interfaces in [product scope](product-scope.md) are candidates. App boundaries, deployments and the HR permission matrix remain open.
+The seven interfaces in [product scope](product-scope.md) are candidates, and PA-Q02 maps them to the V1 applications. Deployments and the HR permission matrix remain open.

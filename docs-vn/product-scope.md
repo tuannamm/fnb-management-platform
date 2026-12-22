@@ -6,7 +6,7 @@ Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng m�
 
 ## 7 giao diện dự kiến
 
-Các giao diện phân theo trải nghiệm và có thể được gộp khi triển khai.
+Các giao diện phân theo trải nghiệm. V1 gộp chúng thành hai ứng dụng web và trang menu cho khách ([PA-Q02](product-architecture.md)).
 
 - APP-01 Platform Admin dành cho đội ngũ vận hành nền tảng.
 - APP-02 Management Portal dành cho chủ doanh nghiệp, quản lý và kế toán.

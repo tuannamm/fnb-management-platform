@@ -64,6 +64,19 @@ Riêng nhóm A có 385 quyết định có phần việc V1. Làm xong tất c�
 
 Đã chốt: **B** (BR-636). Các biện pháp bảo vệ dữ liệu khách hàng thật phải có ngay từ đợt 1. Trước đợt 3, nhân sự nền tảng xử lý yêu cầu xuất, xóa và đóng theo quy trình bằng văn bản cần hai người.
 
+## Tình huống đang mở từ mockup Platform
+
+Mockup Platform cho thấy thêm sáu khoảng trống. Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+
+| Mã | Câu hỏi | A | B | C |
+|---|---|---|---|---|
+| A8-R04 | Vai trò nền tảng nào xử lý sự cố, bảo trì và khôi phục thử? (BR-620, BR-627–BR-633) | Vai trò nào cũng được | Người trực thuộc vai trò bất kỳ nhận sự cố và cập nhật. Platform Admin đăng trạng thái và lên lịch bảo trì. Platform Admin ghi kết quả khôi phục thử và một Reviewer là người khác xác nhận | Thêm vai trò Vận hành |
+| A8-R05 | Khóa khi tranh chấp bắt đầu trong 30 ngày chờ đóng thì thời gian chờ ra sao? (BR-601, BR-624, BR-635) | Vẫn chạy, và chỉ đóng khi hết khóa | Tạm dừng, hết khóa thì chạy tiếp số ngày còn lại | Hủy yêu cầu đóng |
+| A8-R06 | Khóa khi tranh chấp có hoãn việc đóng vì không trả phí không? (BR-612, BR-624) | Không | Có. Doanh nghiệp vẫn chỉ xem, các mốc trong BR-612 tạm dừng và chạy tiếp khi hết khóa | Xóa khoản nợ |
+| A8-R07 | Khóa khi tranh chấp bắt đầu trong 24 giờ chờ khôi phục quản trị viên thì yêu cầu ra sao? (BR-622, BR-624) | Vẫn tiếp tục | Dừng hẳn. Sau tranh chấp phải gửi yêu cầu mới và xác nhận lại | Tạm dừng |
+| A8-R08 | Doanh nghiệp đang bị hạn chế có được yêu cầu đóng không? (BR-596, BR-598–BR-600) | Không, phải gỡ hạn chế trước | Có, khi đang chỉ xem vì phí hoặc hết dùng thử, kể cả làm nốt việc còn lại tại BR-590. Không, khi đang khóa vì tranh chấp hoặc bị chặn toàn bộ vì bảo mật | Luôn được |
+| A8-R09 | Quyền truy cập khẩn cấp có thay quyền hỗ trợ mà doanh nghiệp đã cấp không? (BR-535–BR-536) | Có, quyền mới thay quyền cũ | Không. Mỗi quyền giữ người dùng, phạm vi, thời hạn và nhật ký riêng, kết thúc quyền này không làm hết quyền kia | Từ chối truy cập khẩn cấp khi đang có quyền hỗ trợ |
+
 ## Tình huống nghiệm thu đề xuất
 
 | Yêu cầu | Tình huống và kết quả mong đợi |

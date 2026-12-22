@@ -98,7 +98,7 @@ Example. ABC manages the Mây Coffee brand. The District 1 branch uses business 
 
 ## PA-Q01 · Apps
 
-An **app** is a user-facing entry point. A **module** groups business capabilities. The **app launcher** lists permitted apps for the selected organization. Access to an app alone does not authorize every action within it.
+An **app** is a user-facing entry point. A **module** groups business capabilities. The **app launcher** lists permitted apps for the selected organization. Access to an app alone does not authorize every action within it. A **work area** is a part of the business application, such as sales or stock (PA-Q02).
 
 ## A2-Q03 — Account provisioning and activation
 

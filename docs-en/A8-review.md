@@ -64,6 +64,19 @@ Group A alone has 385 decisions with V1 work. Building everything before the fir
 
 Confirmed: **B** (BR-636). Safeguards needed for real customer data stay in stage 1. Until stage 3, platform staff handle export, deletion and closing requests by a written two-person procedure.
 
+## Open cases from the Platform mockup
+
+The Platform mockup showed six further gaps. The options below are proposals. Nothing here is a confirmed requirement.
+
+| Code | Question | A | B | C |
+|---|---|---|---|---|
+| A8-R04 | Which platform role handles incidents, maintenance and restore tests? (BR-620, BR-627–BR-633) | Any platform role | The on-call person of any role takes an incident and updates it. Platform Admin publishes status and plans maintenance. Platform Admin records a restore test and a Reviewer who is another person confirms it | A new Operations role |
+| A8-R05 | A freeze starts during the 30-day wait before closing. What happens to the wait? (BR-601, BR-624, BR-635) | It keeps running and closing waits for the end of the freeze | It pauses and continues with the days left after the freeze | The closing request is cancelled |
+| A8-R06 | Does a freeze delay closing for an unpaid fee? (BR-612, BR-624) | No | Yes. The organization stays read-only, the periods in BR-612 pause and continue after the freeze | The debt is cancelled |
+| A8-R07 | A freeze starts during the 24-hour wait of an administrator recovery. What happens to the request? (BR-622, BR-624) | It continues | It stops. After the dispute a new request with a new confirmation is needed | It pauses |
+| A8-R08 | Can a restricted organization request closing? (BR-596, BR-598–BR-600) | No, the restriction must be lifted first | Yes when it is read-only because of a fee or a finished trial, including the remaining work in BR-590. No during a freeze or while the whole organization is blocked for security | Yes, always |
+| A8-R09 | Does emergency access replace support access that the organization granted? (BR-535–BR-536) | Yes, the new one replaces the old one | No. Each keeps its own person, scope, end time and log, and ending one does not end the other | Emergency access is refused while support access exists |
+
 ## Proposed acceptance cases
 
 | Requirements | Scenario and expected outcome |
