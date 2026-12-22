@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại A8-Q02 — Nhân sự nền tảng, khôi phục và tranh chấp.** [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [Rà soát A.7](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [Rà soát A.6](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A8-Q03 — Sự cố, sao lưu và phục hồi.** [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [Rà soát A.7](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [Rà soát A.6](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -89,7 +89,7 @@ mindmap
   - [Rà soát A.7](A7-review.md) · đã chốt A7-R01–A7-R03 (BR-610–BR-612) · **V1**
 - [A.8](modules/A-organization-management/08-audit-security-and-platform.md) Kiểm soát, bảo mật và quản trị nền tảng
   - A8-Q01 Nhật ký kiểm soát · đã chốt (BR-613–BR-619) · **V1 + Enhance**
-  - A8-Q02 Nhân sự nền tảng, khôi phục và tranh chấp · đang thảo luận
-  - A8-Q03 Sự cố, sao lưu và phục hồi · dự kiến
+  - A8-Q02 Nhân sự nền tảng, khôi phục và tranh chấp · đã chốt (BR-620–BR-626) · **V1 + Enhance**
+  - A8-Q03 Sự cố, sao lưu và phục hồi · đang thảo luận
 
 [Thảo luận riêng · Phân chia ứng dụng](product-architecture.md)

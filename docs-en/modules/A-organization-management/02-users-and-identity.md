@@ -1,6 +1,6 @@
 # A.2 — Users and identity
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A2-Q01 — Account and identity model · **V1 + Enhance**
 
@@ -1307,7 +1307,7 @@ Removed from scope. The former decision is retained in the historical archive.
 
 ### A2-Q06.24 — How is access restored after losing an MFA phone?
 
-**C.** Use a backup method, recovery code or controlled identity verification.
+**C.** Use a backup method, recovery code or controlled identity verification (BR-626).
 
 > **V1** · One-time recovery codes and controlled recovery · **Enhance** · extra backup methods
 

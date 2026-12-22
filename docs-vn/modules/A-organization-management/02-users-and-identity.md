@@ -1,6 +1,6 @@
 # A.2 — Người dùng và định danh
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A2-Q01 — Mô hình tài khoản và định danh người dùng · **V1 + Enhance**
 
@@ -1307,7 +1307,7 @@ Từ 01/07, Hà mất quyền duyệt ca CN03. Quyền đầu tư và công vi�
 
 ### A2-Q06.24 — Mất điện thoại chứa MFA thì sao?
 
-**C.** Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát.
+**C.** Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát (BR-626).
 
 > **V1** · Mã khôi phục dùng một lần và khôi phục có kiểm soát · **Enhance** · thêm phương thức dự phòng
 

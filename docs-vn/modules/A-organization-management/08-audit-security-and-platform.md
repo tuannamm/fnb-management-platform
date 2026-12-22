@@ -7,8 +7,8 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
 | A8-Q01 | Ghi nhật ký những gì, ai đọc và giữ bao lâu? | Đã chốt · BR-613–BR-619 |
-| A8-Q02 | Vai trò nào vận hành nền tảng, xử lý khôi phục và tranh chấp sở hữu thế nào? | Đang thảo luận |
-| A8-Q03 | Xử lý sự cố, sao lưu và phục hồi dịch vụ thế nào? | Dự kiến |
+| A8-Q02 | Vai trò nào vận hành nền tảng, xử lý khôi phục và tranh chấp sở hữu thế nào? | Đã chốt · BR-620–BR-626 |
+| A8-Q03 | Xử lý sự cố, sao lưu và phục hồi dịch vụ thế nào? | Đang thảo luận |
 
 ## A8-Q01 — Nhật ký kiểm soát · **V1 + Enhance**
 
@@ -86,28 +86,89 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 > **V1** · Cảnh báo cố định · **Enhance** · cảnh báo do doanh nghiệp chọn và phát hiện bất thường
 
-## A8-Q02 — Nhân sự nền tảng, khôi phục và tranh chấp · Đang thảo luận
+## A8-Q02 — Nhân sự nền tảng, khôi phục và tranh chấp · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+### A8-Q02.1 — V1 cần những vai trò nền tảng nào?
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| A8-Q02.1 | V1 cần những vai trò nền tảng nào? | Một vai trò Platform Admin | Platform Admin, Hỗ trợ và Người duyệt | Vai trò chi tiết cho từng việc |
-| A8-Q02.2 | Ai bổ nhiệm nhân sự nền tảng? | Một Platform Admin tự quyết | Platform Admin đề xuất, người khác duyệt | Sửa thẳng trong cơ sở dữ liệu |
-| A8-Q02.3 | Khôi phục doanh nghiệp mất quản trị viên duy nhất thế nào? | Gọi điện là đủ | Đầu mối chủ sở hữu xác nhận, bằng chứng khớp, hai người của nền tảng và chờ 24 giờ | Yêu cầu qua email |
-| A8-Q02.4 | Có giữ bản chụp giấy tờ tùy thân không? | Giữ vĩnh viễn | Dùng để kiểm tra, xóa 30 ngày sau khi xong việc, chỉ giữ kết quả | Không bao giờ yêu cầu giấy tờ |
-| A8-Q02.5 | Hai người cùng nhận là chủ doanh nghiệp thì sao? | Ai yêu cầu trước được trước | Khóa thao tác ảnh hưởng lớn, vẫn cho kinh doanh hằng ngày và chờ bằng chứng pháp lý | Tạm ngưng cả doanh nghiệp |
-| A8-Q02.6 | Sửa dữ liệu hỏng do lỗi phần mềm thế nào? | Lập trình viên sửa thẳng cơ sở dữ liệu | Có phương án sửa, người khác duyệt, chạy thử trên bản sao, ghi nhật ký và thông báo | Không bao giờ sửa |
-| A8-Q02.7 | Người dùng mất cả điện thoại lẫn mã khôi phục thì sao? | Organization Admin đặt lại | Doanh nghiệp xác nhận đúng người, nền tảng xác minh, chờ 24 giờ rồi đặt lại | Tạo tài khoản mới |
-
-Vai trò nền tảng đề xuất cho A8-Q02.1:
+**B.** Dùng ba vai trò nền tảng theo bảng dưới, trên tài khoản tách khỏi tài khoản nghiệp vụ (BR-272). Một người được giữ nhiều vai trò, nhưng mọi việc cần duyệt đều phải có hai người khác nhau. Nền tảng phải có ít nhất hai người đủ điều kiện trước khi phát hành.
 
 | Vai trò | Được làm | Không được làm |
 |---|---|---|
 | Platform Admin | Tạo, tạm ngưng và đóng doanh nghiệp theo quy tắc, đề xuất nhân sự | Mặc định xem dữ liệu kinh doanh hoặc tự duyệt yêu cầu của mình |
-| Hỗ trợ (Support) | Hướng dẫn người dùng, dùng quyền hỗ trợ được cấp | Sửa dữ liệu kinh doanh, mở truy cập khẩn cấp |
+| Hỗ trợ (Support) | Hướng dẫn người dùng, dùng quyền hỗ trợ được cấp | Sửa dữ liệu kinh doanh hoặc mở truy cập khẩn cấp |
 | Người duyệt (Reviewer) | Duyệt truy cập khẩn cấp, khôi phục, sửa dữ liệu và bổ nhiệm nhân sự | Tự duyệt yêu cầu của mình |
 
-Một người được giữ nhiều vai trò, nhưng mọi việc cần duyệt đều phải có hai người khác nhau.
+> **V1** · Ba vai trò · **Enhance** · nhóm hỗ trợ theo khu vực
 
-**Enhance** · Nhóm hỗ trợ theo khu vực, quyền tạm thời cho nhân sự, xác minh danh tính điện tử và công cụ quản lý vụ việc.
+### A8-Q02.2 — Ai bổ nhiệm nhân sự nền tảng?
+
+**B.** Platform Admin đề xuất thay đổi vai trò, một Người duyệt khác duyệt. Mọi tài khoản nền tảng dùng MFA chống lừa đảo (BR-446). Thu hồi quyền của người nghỉ việc ngay trong ngày. Tạo hai tài khoản đầu tiên khi triển khai hệ thống và ghi lại người chấp thuận.
+
+> **V1** · Bổ nhiệm cần hai người · **Enhance** · quyền tạm thời cho nhân sự
+
+### A8-Q02.3 — Khôi phục doanh nghiệp mất quản trị viên duy nhất thế nào?
+
+**B.** Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624.
+
+| Loại hình | Bằng chứng đối chiếu |
+|---|---|
+| Công ty | Giấy đăng ký doanh nghiệp và giấy tờ người đại diện |
+| Hộ kinh doanh | Giấy đăng ký hộ kinh doanh và giấy tờ chủ hộ |
+| Cá nhân | Giấy tờ tùy thân và thông tin thanh toán dịch vụ trước đây |
+
+> **V1** · Quy trình xác minh thủ công · **Enhance** · công cụ quản lý vụ việc
+
+### A8-Q02.4 — Có giữ bản chụp giấy tờ tùy thân không?
+
+**B.** Chỉ dùng bản chụp để kiểm tra một vụ việc. Mã hóa như dữ liệu L4 và chỉ người xử lý vụ việc được xem. Xóa 30 ngày sau khi xong việc. Chỉ giữ loại giấy tờ, người kiểm tra, ngày và kết quả.
+
+> **V1**
+
+### A8-Q02.5 — Hai người cùng nhận là chủ doanh nghiệp thì sao?
+
+**B.** Chỉ khóa các thao tác ảnh hưởng lớn dưới đây và giữ kinh doanh hằng ngày bình thường. Nền tảng không phân xử ai là chủ. Mở khóa khi các bên thống nhất bằng văn bản hoặc có quyết định của cơ quan có thẩm quyền. Việc khóa hoặc mở khóa cần hai người của nền tảng và được báo cho mọi bên đã biết.
+
+| Bị khóa | Vẫn hoạt động |
+|---|---|
+| Đổi đầu mối chủ sở hữu | Đơn hàng và thanh toán |
+| Xuất toàn bộ dữ liệu | Nhập xuất kho |
+| Đóng doanh nghiệp | Phân công nhân viên và cấp vai trò thông thường |
+| Thêm hoặc gỡ Organization Admin | Báo cáo theo quyền hiện có |
+
+> **V1**
+
+### A8-Q02.6 — Sửa dữ liệu hỏng do lỗi phần mềm thế nào?
+
+**B.** Viết phương án sửa và lý do, để một Người duyệt khác duyệt, chạy thử trên bản sao và sao lưu trước khi chạy thật. Ghi số bản ghi và giá trị trước, sau theo BR-617. Báo cho từng doanh nghiệp bị ảnh hưởng. Sửa chứng từ tài chính đã phát hành bằng bút toán điều chỉnh và giữ nguyên số gốc.
+
+> **V1**
+
+### A8-Q02.7 — Người dùng mất cả điện thoại lẫn mã khôi phục thì sao?
+
+**B.** Organization Admin chỉ xác nhận người đó đang làm việc tại doanh nghiệp. Bộ phận hỗ trợ của nền tảng xác minh danh tính, một Người duyệt duyệt, hệ thống báo đến điện thoại và email cũ. Sau 24 giờ không có phản đối, đặt lại phương thức đăng nhập và kết thúc mọi phiên cũ. Organization Admin không bao giờ trực tiếp đặt lại tài khoản cá nhân (BR-453). Người không thuộc doanh nghiệp nào chỉ qua bước xác minh danh tính.
+
+> **V1** · Khôi phục có hỗ trợ · **Enhance** · xác minh danh tính điện tử
+
+## A8-Q03 — Sự cố, sao lưu và phục hồi · Đang thảo luận
+
+Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Các mốc thời gian là mục tiêu dịch vụ, cần thống nhất với thiết kế kỹ thuật và điều khoản dịch vụ.
+
+| Mã | Câu hỏi | A | B | C |
+|---|---|---|---|---|
+| A8-Q03.1 | Phân loại sự cố thế nào? | Xử lý như nhau | Ba mức, mỗi mức có thời gian phản hồi | Áp dụng cả bộ khung quốc tế ngay từ đầu |
+| A8-Q03.2 | Trường hợp xấu nhất được mất bao nhiêu dữ liệu gần nhất? | Tối đa 24 giờ | Tối đa 15 phút | Không mất gì |
+| A8-Q03.3 | Bao lâu thì phải bán hàng lại được? | Không cam kết | Trong 4 giờ | Trong vài phút |
+| A8-Q03.4 | Bảo vệ bản sao lưu thế nào? | Để cùng máy chủ | Mã hóa, để nơi khác với quyền truy cập riêng, 90 ngày khôi phục thử một lần | Sao chép bằng tay |
+| A8-Q03.5 | Báo cho doanh nghiệp khi ngừng dịch vụ thế nào? | Không báo | Trang trạng thái nằm ngoài hệ thống chính và tin nhắn cho Organization Admin | Gọi điện từng khách hàng |
+| A8-Q03.6 | Lộ dữ liệu cá nhân thì sao? | Xử lý âm thầm | Báo doanh nghiệp bị ảnh hưởng trong 24 giờ sau khi xác nhận, báo cơ quan chức năng theo luật | Chỉ báo khi có người hỏi |
+| A8-Q03.7 | Bảo trì định kỳ vào lúc nào? | Bất cứ lúc nào | Báo trước 3 ngày, trong khung 02:00–05:00 | Hệ thống không bao giờ dừng |
+
+Các mức đề xuất cho A8-Q03.1:
+
+| Mức | Ví dụ | Phản hồi đầu tiên |
+|---|---|---|
+| Nghiêm trọng | Lộ dữ liệu, mất dữ liệu hoặc không chi nhánh nào bán được | 1 giờ, cả ngày lẫn đêm |
+| Lớn | Hỏng một chức năng chính, ví dụ đóng ca | 4 giờ, trong khung 07:00–22:00 |
+| Nhỏ | Lệch cột trên báo cáo | Ngày làm việc kế tiếp |
+
+**Enhance** · Cam kết dịch vụ theo gói, hệ thống dự phòng ở khu vực khác, tự động chuyển khi hỏng và chương trình kiểm thử bảo mật độc lập.

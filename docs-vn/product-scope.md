@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -408,6 +408,8 @@ Các ứng viên dưới đây cần xác minh API, điều kiện đối tác v
 - Lưu cục bộ, đồng bộ khi có mạng, xử lý xung đột, ngăn trùng đơn và giao dịch, quản lý hàng đợi và cảnh báo lỗi đồng bộ.
 
 ### M50. Quản trị nền tảng
+
+- [A8-Q02](modules/A-organization-management/08-audit-security-and-platform.md) (BR-620–BR-626) · **V1** · Ba vai trò nền tảng, bổ nhiệm và khôi phục cần hai người, bản chụp giấy tờ giữ ngắn hạn, khóa khi tranh chấp, sửa dữ liệu có kiểm soát và khôi phục tài khoản có hỗ trợ. **Enhance** · Nhóm theo khu vực, quyền tạm thời và xác minh danh tính điện tử.
 
 - Đội ngũ nền tảng quản lý tenant, doanh nghiệp, thương hiệu, chi nhánh, tài khoản hệ thống, module, mẫu, tên miền và tích hợp.
 - Theo dõi tình trạng hệ thống và lỗi, sao lưu, khôi phục, nhập xuất và quản lý vòng đời dữ liệu tenant.

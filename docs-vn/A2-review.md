@@ -43,11 +43,11 @@ Các câu hỏi sau dành cho những lượt rà soát tiếp theo. Chưa thay 
 
 | Ưu tiên | Cần quyết định | Rủi ro cần tránh |
 |---|---|---|
-| Quản trị nền tảng · BR-464–BR-468 | Đã chốt sở hữu và bàn giao. Ai xác minh thẩm quyền khôi phục ngoại lệ và cần bằng chứng gì? | Chiếm quyền quản trị doanh nghiệp. |
+| Đã chốt · BR-468, BR-622 | BR-622 quy định người xác minh thẩm quyền và bằng chứng cần có. | Chiếm quyền quản trị doanh nghiệp. |
 | Đã chốt · BR-491, BR-508 | Danh mục quyền nhạy cảm nằm tại BR-508. BR-519 giữ tính độc lập của người duyệt. | Tự cấp quyền thiếu kiểm soát. |
 | Đã chốt · BR-444, BR-449, BR-458, BR-513, BR-520 | BR-513 đã chốt cách tính thời gian phiên. BR-520 dùng danh mục BR-508 cho cả MFA và hạn phiên. | Phiên nhân viên kéo dài vượt giới hạn của quyền nhạy cảm. |
-| Kích hoạt và khôi phục · BR-263, BR-322, BR-328, BR-451–BR-453 | Chọn hạn lời mời, kênh xác minh và người chịu trách nhiệm khôi phục khi mất cả điện thoại lẫn mã dự phòng. | Người nhận lại số điện thoại cũ chiếm tài khoản. |
-| Dữ liệu và nhật ký · BR-309, BR-427, BR-463 | Xác định hạn lưu, người được đọc nhật ký và quyền giải mã theo mục đích. | Lộ dữ liệu nhạy cảm qua nhật ký hoặc giữ dữ liệu vô thời hạn. |
+| Chốt một phần · BR-263, BR-322, BR-328, BR-451–BR-453, BR-626 | BR-626 đã chốt việc khôi phục. Cần chọn hạn mặc định của lời mời. | Người nhận lại số điện thoại cũ chiếm tài khoản. |
+| Đã chốt, chờ rà soát pháp lý · BR-309, BR-427, BR-463, BR-603, BR-613, BR-616 | Đã đặt hạn lưu và người đọc nhật ký. Luật sư xác nhận các thời hạn. | Lộ dữ liệu nhạy cảm qua nhật ký hoặc giữ dữ liệu vô thời hạn. |
 | Module giao dịch · BR-462 | Từng nghiệp vụ nhận diện yêu cầu đã gửi và xử lý kết quả chưa rõ bằng cách nào? | Tạo trùng phiếu kho hoặc thanh toán. |
 
 Mốc cảnh báo trước hai phút là ví dụ khi brainstorm. Yêu cầu đã chốt là cảnh báo trước khi hết hạn. Các tình huống trên không cần quản trị từng thiết bị, POS hay xử lý ngoại tuyến.

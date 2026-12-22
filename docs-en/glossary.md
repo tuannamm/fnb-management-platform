@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -212,3 +212,7 @@ A **retention period** states how long a record type is kept. **Deleting** remov
 ## A8-Q01 — Audit logs
 
 An **audit log** records who did what, when, where and with what result. A **change history** shows how one record changed and lives as long as that record. An **alert** tells people about an event at once. A **correction entry** explains an earlier entry without changing it. A log differs from a **report**, which summarizes business results.
+
+## A8-Q02 — Platform staff and disputes
+
+A **Platform Admin** runs the platform and differs from an **Organization Admin**, who runs one organization. **Support** helps users with access an organization grants. A **Reviewer** approves another platform person's request. **Organization recovery** gives an organization a new administrator (BR-622). **Account recovery** lets one person sign in again (BR-626). A **dispute freeze** blocks high-impact actions and differs from **organization suspension**, which limits daily business (BR-597). A **data correction** repairs damage caused by the software.

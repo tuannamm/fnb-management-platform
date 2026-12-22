@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -408,6 +408,8 @@ The candidates below require verification of APIs, partner terms and access perm
 - Local storage, synchronization on reconnection, conflict resolution, order and transaction deduplication, queues and sync error alerts.
 
 ### M50. Platform administration
+
+- [A8-Q02](modules/A-organization-management/08-audit-security-and-platform.md) (BR-620–BR-626) · **V1** · Three platform roles, two-person appointment and recovery, short-lived document copies, dispute freezes, controlled data correction and assisted account recovery. **Enhance** · Regional teams, temporary rights and electronic identity checks.
 
 - Platform operators manage tenants, organizations, brands, branches, system accounts, modules, templates, domains and integrations.
 - System health and error monitoring, backups, recovery, imports, exports and tenant data lifecycle management.

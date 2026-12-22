@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -212,3 +212,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A8-Q01 — Nhật ký kiểm soát
 
 **Nhật ký kiểm soát** ghi ai làm gì, khi nào, ở đâu và kết quả ra sao. **Lịch sử thay đổi** cho biết một bản ghi đã đổi thế nào và được giữ bằng thời hạn của bản ghi đó. **Cảnh báo** báo ngay cho người liên quan về một sự kiện. **Dòng đính chính** giải thích một dòng trước đó mà không sửa dòng đó. Nhật ký khác với **báo cáo** dùng để tổng hợp kết quả kinh doanh.
+
+## A8-Q02 — Nhân sự nền tảng và tranh chấp
+
+**Platform Admin** vận hành nền tảng, khác với **Organization Admin** quản trị một doanh nghiệp. **Hỗ trợ (Support)** giúp người dùng bằng quyền do doanh nghiệp cấp. **Người duyệt (Reviewer)** duyệt yêu cầu của người khác trong nền tảng. **Khôi phục doanh nghiệp** cấp quản trị viên mới cho doanh nghiệp (BR-622). **Khôi phục tài khoản** giúp một người đăng nhập lại (BR-626). **Khóa khi tranh chấp** chặn thao tác ảnh hưởng lớn, khác với **tạm ngưng doanh nghiệp** giới hạn kinh doanh hằng ngày (BR-597). **Sửa dữ liệu** khắc phục hỏng hóc do phần mềm gây ra.

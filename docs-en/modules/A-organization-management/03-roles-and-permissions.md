@@ -30,7 +30,7 @@
 
 ### A3-Q01.5 — What if the only administrator is compromised or locked out?
 
-**C.** Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts. BR-526 records whom to verify.
+**C.** Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts. BR-526 records whom to verify and BR-622 defines the steps.
 
 > **V1**
 

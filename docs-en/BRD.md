@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2684,7 +2684,7 @@ Configure by operation, permission, transaction value and risk. Cover login iden
 > **V1** · Require step-up for sensitive actions · **Enhance** · custom thresholds
 
 ### BR-451 · A2-Q06.24
-Use a backup method, recovery code or controlled identity verification.
+Use a backup method, recovery code or controlled identity verification (BR-626).
 
 > **V1** · One-time recovery codes and controlled recovery · **Enhance** · extra backup methods
 
@@ -2803,7 +2803,7 @@ Block ordinary departure or removal until an eligible replacement is active. A p
 Proposed acceptance scenario — Lan can hand over only once Nam has activated and meets the security conditions.
 
 ### BR-468 · A3-Q01.5
-Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts. BR-526 records whom to verify.
+Allow immediate emergency suspension even for the last administrator. Support exceptional recovery through the platform with verification of authority and an audit trail. This does not authorize Platform Admin to create regular staff accounts. BR-526 records whom to verify and BR-622 defines the steps.
 
 > **V1**
 
@@ -3202,7 +3202,7 @@ Use one shared document. The sending unit is its managing unit and the receiving
 Proposed acceptance scenario — K01 records 10 kg dispatched and CN01 records 9 kg received on the same document. CN01 cannot change the 10 kg or see K01's balance.
 
 ### BR-526 · A4-Q01.6
-Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. A.8 defines acceptable evidence and how disputes are handled.
+Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. BR-622 defines the evidence and BR-624 covers disputes.
 
 > **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
 
@@ -3279,7 +3279,7 @@ Two different platform staff must approve, with a reason, a scope and a time lim
 Proposed acceptance scenario — A fault is corrupting stock at K01 and no administrator answers. Two platform staff approve 2 hours of access and Mây Coffee is notified at once.
 
 ### BR-537 · A4-Q03.4
-No. Support gives guidance and an authorized user of the organization makes the change. Correct faults caused by the software through a separate technical procedure with approval, a log and notice to the organization. A.8 defines that procedure.
+No. Support gives guidance and an authorized user of the organization makes the change. Correct faults caused by the software through a separate technical procedure with approval, a log and notice to the organization. BR-625 defines that procedure.
 
 > **V1**
 
@@ -3974,8 +3974,76 @@ Send the fixed alerts below to every Organization Admin. When an organization ha
 
 Proposed acceptance scenario — Mây Coffee has one administrator. MFA is removed from that account and Nam, the owner contact, is alerted.
 
+### BR-620 · A8-Q02.1
+Use three platform roles, as listed below, on accounts separate from business accounts (BR-272). One person may hold several roles, but every action that needs approval needs two different people. The platform must have at least two eligible people before launch.
+
+| Role | May do | May not do |
+|---|---|---|
+| Platform Admin | Create, suspend and close organizations under the rules, propose staff | View business data by default or approve their own request |
+| Support | Guide users, use granted support access | Change business data or open emergency access |
+| Reviewer | Approve emergency access, recovery, data correction and staff appointments | Approve their own request |
+
+> **V1** · Three roles · **Enhance** · regional support teams
+
+Proposed acceptance scenario — A Support user tries to close an organization through the API. The server refuses it.
+
+### BR-621 · A8-Q02.2
+A Platform Admin proposes a role change and a Reviewer who is another person approves it. Every platform account uses phishing-resistant MFA (BR-446). Revoke the access of a departing person on the same day. Create the first two accounts during deployment and record who approved them.
+
+> **V1** · Two-person appointment · **Enhance** · temporary staff rights
+
+Proposed acceptance scenario — A Platform Admin proposes a Support role for a new colleague. Access starts only after another person approves.
+
+### BR-622 · A8-Q02.3
+The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624.
+
+| Business type | Evidence to match |
+|---|---|
+| Company | Business registration and the representative's identity document |
+| Household business | Household business registration and the owner's identity document |
+| Individual | Identity document and details of earlier service payments |
+
+> **V1** · Manual verified process · **Enhance** · case management tool
+
+Proposed acceptance scenario — Someone calls at 21:00 claiming to own Mây Coffee. Nothing changes because the owner contact has not confirmed.
+
+### BR-623 · A8-Q02.4
+Use a copy only to check one case. Encrypt it as L4 data and limit it to the people handling that case. Delete it 30 days after the case closes. Keep only the document type, who checked it, the date and the result.
+
+> **V1**
+
+Proposed acceptance scenario — A recovery case closed 40 days ago. The case shows that an identity document was checked, and the copy is gone.
+
+### BR-624 · A8-Q02.5
+Freeze only the high-impact actions below and keep daily business running. The platform does not decide who owns the organization. Lift the freeze when the parties agree in writing or a competent authority decides. Opening or lifting a freeze needs two platform staff and is notified to every known party.
+
+| Frozen | Still working |
+|---|---|
+| Changing the owner contact | Orders and payments |
+| Full export | Stock work |
+| Closing the organization | Staff assignments and ordinary role grants |
+| Adding or removing an Organization Admin | Reports within existing rights |
+
+> **V1**
+
+Proposed acceptance scenario — Two partners dispute Mây Coffee. CN01 keeps selling and a full export request is refused.
+
+### BR-625 · A8-Q02.6
+Write the correction and its reason, have a Reviewer who is another person approve it, test it on a copy and back up before running it. Record the number of records and the values before and after under BR-617. Notify each affected organization. Correct issued financial records with an adjusting entry and keep the original numbers.
+
+> **V1**
+
+Proposed acceptance scenario — A fault doubled one stock receipt. The correction adds an adjusting entry, and K01 can see why its balance changed.
+
+### BR-626 · A8-Q02.7
+Organization Admin confirms only that the person works there. Platform support verifies the identity, a Reviewer approves, and the system notifies the old phone and email. After 24 hours without an objection, reset the sign-in methods and end all earlier sessions. Organization Admin never resets a personal account directly (BR-453). A person without any organization goes through identity verification alone.
+
+> **V1** · Assisted recovery · **Enhance** · electronic identity verification
+
+Proposed acceptance scenario — Someone pretends to be Hà. The real Hà sees the notice on the old email and objects, so the reset stops.
+
 ## 4. Open decisions and risks
-- [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
+- [A.2 review](A2-review.md) · BR-622 and BR-626 settle recovery. The default invitation lifetime under BR-322 is still undecided.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
@@ -3988,6 +4056,7 @@ Proposed acceptance scenario — Mây Coffee has one administrator. MFA is remov
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q02 is open: platform roles, their appointment, recovery evidence, document copies, ownership disputes, technical data correction and lost sign-in factors.
+- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q03 is open: incident levels, acceptable data loss, recovery time, backup protection, outage notices, data leaks and maintenance windows.
+- Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

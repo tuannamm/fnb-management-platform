@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2684,7 +2684,7 @@ Cấu hình theo nghiệp vụ, quyền, giá trị giao dịch và rủi ro. Ba
 > **V1** · Xác thực tăng cường cho thao tác nhạy cảm · **Enhance** · tùy chỉnh ngưỡng
 
 ### BR-451 · A2-Q06.24
-Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát.
+Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát (BR-626).
 
 > **V1** · Mã khôi phục dùng một lần và khôi phục có kiểm soát · **Enhance** · thêm phương thức dự phòng
 
@@ -2803,7 +2803,7 @@ Chặn việc rời hoặc gỡ quyền thông thường cho đến khi người
 Nghiệm thu đề xuất — Lan chỉ hoàn tất bàn giao sau khi Nam kích hoạt và đáp ứng điều kiện bảo mật.
 
 ### BR-468 · A3-Q01.5
-Cho phép khóa khẩn cấp ngay cả với quản trị viên cuối cùng. Hỗ trợ khôi phục ngoại lệ qua Platform sau khi xác minh thẩm quyền và ghi nhật ký. Quy trình này không cho phép Platform Admin tạo tài khoản nhân viên thường. BR-526 ghi nhận người cần xác minh.
+Cho phép khóa khẩn cấp ngay cả với quản trị viên cuối cùng. Hỗ trợ khôi phục ngoại lệ qua Platform sau khi xác minh thẩm quyền và ghi nhật ký. Quy trình này không cho phép Platform Admin tạo tài khoản nhân viên thường. BR-526 ghi nhận người cần xác minh và BR-622 quy định các bước.
 
 > **V1**
 
@@ -3202,7 +3202,7 @@ Dùng một chứng từ chung. Bên gửi là đơn vị quản lý, bên nhậ
 Nghiệm thu đề xuất — K01 ghi xuất 10 kg và CN01 ghi nhận 9 kg trên cùng chứng từ. CN01 không sửa được số 10 kg và không thấy tồn của K01.
 
 ### BR-526 · A4-Q01.6
-Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. A.8 quy định bằng chứng hợp lệ và cách xử lý tranh chấp.
+Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. BR-622 quy định bằng chứng và BR-624 quy định cách xử lý tranh chấp.
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
@@ -3279,7 +3279,7 @@ Cần hai người khác nhau của nền tảng duyệt, có lý do, phạm vi 
 Nghiệm thu đề xuất — Lỗi hệ thống làm sai tồn tại K01 và không liên hệ được quản trị viên. Hai người của nền tảng duyệt mở quyền 2 giờ, Mây Coffee được báo ngay.
 
 ### BR-537 · A4-Q03.4
-Không. Bộ phận hỗ trợ hướng dẫn, người có quyền của doanh nghiệp tự sửa. Lỗi do phần mềm được sửa bằng quy trình kỹ thuật riêng, có duyệt, có nhật ký và báo cho doanh nghiệp. A.8 quy định quy trình này.
+Không. Bộ phận hỗ trợ hướng dẫn, người có quyền của doanh nghiệp tự sửa. Lỗi do phần mềm được sửa bằng quy trình kỹ thuật riêng, có duyệt, có nhật ký và báo cho doanh nghiệp. BR-625 quy định quy trình này.
 
 > **V1**
 
@@ -3974,8 +3974,76 @@ Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. 
 
 Nghiệm thu đề xuất — Mây Coffee có một quản trị viên. MFA của tài khoản đó bị xóa và đầu mối chủ sở hữu Nam nhận được cảnh báo.
 
+### BR-620 · A8-Q02.1
+Dùng ba vai trò nền tảng theo bảng dưới, trên tài khoản tách khỏi tài khoản nghiệp vụ (BR-272). Một người được giữ nhiều vai trò, nhưng mọi việc cần duyệt đều phải có hai người khác nhau. Nền tảng phải có ít nhất hai người đủ điều kiện trước khi phát hành.
+
+| Vai trò | Được làm | Không được làm |
+|---|---|---|
+| Platform Admin | Tạo, tạm ngưng và đóng doanh nghiệp theo quy tắc, đề xuất nhân sự | Mặc định xem dữ liệu kinh doanh hoặc tự duyệt yêu cầu của mình |
+| Hỗ trợ (Support) | Hướng dẫn người dùng, dùng quyền hỗ trợ được cấp | Sửa dữ liệu kinh doanh hoặc mở truy cập khẩn cấp |
+| Người duyệt (Reviewer) | Duyệt truy cập khẩn cấp, khôi phục, sửa dữ liệu và bổ nhiệm nhân sự | Tự duyệt yêu cầu của mình |
+
+> **V1** · Ba vai trò · **Enhance** · nhóm hỗ trợ theo khu vực
+
+Nghiệm thu đề xuất — Nhân viên Hỗ trợ gọi API để đóng một doanh nghiệp. Máy chủ từ chối.
+
+### BR-621 · A8-Q02.2
+Platform Admin đề xuất thay đổi vai trò, một Người duyệt khác duyệt. Mọi tài khoản nền tảng dùng MFA chống lừa đảo (BR-446). Thu hồi quyền của người nghỉ việc ngay trong ngày. Tạo hai tài khoản đầu tiên khi triển khai hệ thống và ghi lại người chấp thuận.
+
+> **V1** · Bổ nhiệm cần hai người · **Enhance** · quyền tạm thời cho nhân sự
+
+Nghiệm thu đề xuất — Platform Admin đề xuất vai trò Hỗ trợ cho đồng nghiệp mới. Quyền chỉ có hiệu lực sau khi người khác duyệt.
+
+### BR-622 · A8-Q02.3
+Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624.
+
+| Loại hình | Bằng chứng đối chiếu |
+|---|---|
+| Công ty | Giấy đăng ký doanh nghiệp và giấy tờ người đại diện |
+| Hộ kinh doanh | Giấy đăng ký hộ kinh doanh và giấy tờ chủ hộ |
+| Cá nhân | Giấy tờ tùy thân và thông tin thanh toán dịch vụ trước đây |
+
+> **V1** · Quy trình xác minh thủ công · **Enhance** · công cụ quản lý vụ việc
+
+Nghiệm thu đề xuất — Một người gọi lúc 21:00 và nhận là chủ Mây Coffee. Không có gì thay đổi vì đầu mối chủ sở hữu chưa xác nhận.
+
+### BR-623 · A8-Q02.4
+Chỉ dùng bản chụp để kiểm tra một vụ việc. Mã hóa như dữ liệu L4 và chỉ người xử lý vụ việc được xem. Xóa 30 ngày sau khi xong việc. Chỉ giữ loại giấy tờ, người kiểm tra, ngày và kết quả.
+
+> **V1**
+
+Nghiệm thu đề xuất — Vụ khôi phục đã xong 40 ngày. Hồ sơ cho biết đã kiểm tra giấy tờ tùy thân và bản chụp không còn.
+
+### BR-624 · A8-Q02.5
+Chỉ khóa các thao tác ảnh hưởng lớn dưới đây và giữ kinh doanh hằng ngày bình thường. Nền tảng không phân xử ai là chủ. Mở khóa khi các bên thống nhất bằng văn bản hoặc có quyết định của cơ quan có thẩm quyền. Việc khóa hoặc mở khóa cần hai người của nền tảng và được báo cho mọi bên đã biết.
+
+| Bị khóa | Vẫn hoạt động |
+|---|---|
+| Đổi đầu mối chủ sở hữu | Đơn hàng và thanh toán |
+| Xuất toàn bộ dữ liệu | Nhập xuất kho |
+| Đóng doanh nghiệp | Phân công nhân viên và cấp vai trò thông thường |
+| Thêm hoặc gỡ Organization Admin | Báo cáo theo quyền hiện có |
+
+> **V1**
+
+Nghiệm thu đề xuất — Hai người góp vốn tranh chấp Mây Coffee. CN01 vẫn bán hàng và yêu cầu xuất toàn bộ bị từ chối.
+
+### BR-625 · A8-Q02.6
+Viết phương án sửa và lý do, để một Người duyệt khác duyệt, chạy thử trên bản sao và sao lưu trước khi chạy thật. Ghi số bản ghi và giá trị trước, sau theo BR-617. Báo cho từng doanh nghiệp bị ảnh hưởng. Sửa chứng từ tài chính đã phát hành bằng bút toán điều chỉnh và giữ nguyên số gốc.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lỗi phần mềm nhân đôi một phiếu nhập. Việc sửa tạo một bút toán điều chỉnh và K01 thấy lý do số dư thay đổi.
+
+### BR-626 · A8-Q02.7
+Organization Admin chỉ xác nhận người đó đang làm việc tại doanh nghiệp. Bộ phận hỗ trợ của nền tảng xác minh danh tính, một Người duyệt duyệt, hệ thống báo đến điện thoại và email cũ. Sau 24 giờ không có phản đối, đặt lại phương thức đăng nhập và kết thúc mọi phiên cũ. Organization Admin không bao giờ trực tiếp đặt lại tài khoản cá nhân (BR-453). Người không thuộc doanh nghiệp nào chỉ qua bước xác minh danh tính.
+
+> **V1** · Khôi phục có hỗ trợ · **Enhance** · xác minh danh tính điện tử
+
+Nghiệm thu đề xuất — Có người giả làm Hà. Hà thật thấy thông báo ở email cũ và phản đối, việc đặt lại dừng lại.
+
 ## 4. Vấn đề còn mở và rủi ro
-- [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
+- [Rà soát A.2](A2-review.md) · BR-622 và BR-626 đã chốt việc khôi phục. Hạn mặc định của lời mời theo BR-322 vẫn chưa được chốt.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
@@ -3988,6 +4056,7 @@ Nghiệm thu đề xuất — Mây Coffee có một quản trị viên. MFA củ
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q02 đang mở: vai trò nền tảng, cách bổ nhiệm, bằng chứng khôi phục, bản chụp giấy tờ, tranh chấp sở hữu, sửa dữ liệu kỹ thuật và mất phương thức đăng nhập.
+- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q03 đang mở: mức sự cố, lượng dữ liệu được mất, thời gian phục hồi, bảo vệ bản sao lưu, thông báo ngừng dịch vụ, lộ dữ liệu và khung bảo trì.
+- Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.
