@@ -40,7 +40,7 @@ J.1 does not reopen data scope (BR-488, BR-530), on-screen viewing for Report Vi
 
 ### J1-Q01.4 — How are branches compared?
 
-**B.** Show branches side by side in one table for the same period, by branch and sales channel. Restrict data to the user's scope before adding totals (BR-488), and require a role with brand or organization scope (BR-530). Open an original order only with the right to view it. This work belongs to build stage 2.
+**B.** Show branches side by side in one table for the same period, by branch and sales channel. Restrict data to the user's scope before adding totals (BR-488), and require a role with brand or organization scope (BR-530). Open an original order only with the right to view it. This work belongs to build stage 2. BR-800 extends this to managers of several branches.
 
 > **V1** · One comparison table · **Enhance** · rankings, custom filters and scheduled reports
 

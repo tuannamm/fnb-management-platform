@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3230,7 +3230,7 @@ Khi lập yêu cầu cấp hàng, chi nhánh thấy còn hoặc hết cho từng
 Nghiệm thu đề xuất — K01 còn 120 lít sữa. CN01 chỉ thấy sữa còn, kể cả khi gọi qua API.
 
 ### BR-530 · A4-Q02.4
-Người có phạm vi chi nhánh chỉ xem kết quả của chi nhánh đó. So sánh nhiều quán cần vai trò có phạm vi thương hiệu hoặc doanh nghiệp. V1 không hiện mức trung bình hoặc xếp hạng cho người dùng cấp chi nhánh vì nhóm nhỏ sẽ làm lộ kết quả của quán khác.
+Người có phạm vi chi nhánh chỉ xem kết quả của chi nhánh đó. So sánh nhiều quán cần vai trò có phạm vi thương hiệu hoặc doanh nghiệp. V1 không hiện mức trung bình hoặc xếp hạng cho người dùng cấp chi nhánh vì nhóm nhỏ sẽ làm lộ kết quả của quán khác. BR-800 cho phép so sánh các chi nhánh của chính người dùng.
 
 > **V1** · Kết quả của mình · **Enhance** · so sánh ẩn danh khi đủ số chi nhánh
 
@@ -3888,7 +3888,7 @@ Xem lại mỗi lệnh giữ lại sau 180 ngày. Organization Admin gia hạn k
 Nghiệm thu đề xuất — Tranh chấp về một ca đã xong và không ai gia hạn. Sau hai lần nhắc, ca đó theo thời hạn thông thường.
 
 ### BR-612 · A7-R03
-Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành.
+Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành. BR-802 áp dụng cùng các mốc này khi hết dùng thử mà chưa ký dịch vụ.
 
 > **V1**
 
@@ -4683,7 +4683,7 @@ Accountant hoặc Branch Manager đánh dấu khoản thanh toán chưa nhận �
 Nghiệm thu đề xuất — Sao kê không có 65.000đ của đơn 27. Báo cáo hiện 65.000đ chưa thu thay vì đã nhận.
 
 ### BR-706 · E1-Q01.8
-Hoàn theo món đã chọn hoặc theo số tiền, có duyệt theo BR-587. Món được hoàn theo số tiền thực trả sau giảm giá. Tổng các lần hoàn của một đơn không vượt số đã trả, đơn hiện đã hoàn một phần hoặc toàn bộ. Ghi phương thức hoàn. Tiền mặt trừ vào ca đang mở của người yêu cầu. Với chuyển khoản, người có quyền chuyển thực hiện tại ngân hàng và ghi mã giao dịch.
+Hoàn theo món đã chọn hoặc theo số tiền, có duyệt theo BR-587. Món được hoàn theo số tiền thực trả sau giảm giá. Tổng các lần hoàn của một đơn không vượt số đã trả, đơn hiện đã hoàn một phần hoặc toàn bộ. Ghi phương thức hoàn. Tiền mặt trừ vào ca đang mở của người yêu cầu. Với chuyển khoản, người có quyền chuyển thực hiện tại ngân hàng và ghi mã giao dịch. BR-799 quy định khoản hoàn do nền tảng giao hàng thực hiện.
 
 > **V1**
 
@@ -4865,7 +4865,7 @@ Accountant có phạm vi bao gồm chủ thể pháp lý được khóa sổ th�
 Nghiệm thu đề xuất — Tháng 5 đã khóa sổ. Lỗi trên phiếu chi tháng 5 được sửa trong tháng 6 và số liệu tháng 5 giữ nguyên.
 
 ### BR-727 · E4-Q01.7
-Cung cấp các file CSV cố định dưới đây theo khoảng thời gian, trong phạm vi của người xuất. Việc xuất theo BR-506 và quy tắc xác minh tại BR-511. Các file không chứa thông tin liên hệ của khách.
+Cung cấp các file CSV cố định dưới đây theo khoảng thời gian, trong phạm vi của người xuất. Việc xuất theo BR-506 và quy tắc xác minh tại BR-511. Các file không chứa thông tin liên hệ của khách. BR-801 thêm trường vào file bán hàng và file thanh toán.
 
 | File | Nội dung | Không có |
 |---|---|---|
@@ -5373,7 +5373,7 @@ Tính khoản hoàn vào ngày kinh doanh ghi nhận việc hoàn và liên kế
 Nghiệm thu đề xuất — Đơn 100.000đ hôm thứ Hai được hoàn 30.000đ hôm thứ Ba. Thứ Hai vẫn là 100.000đ, thứ Ba không có đơn khác nên hiện −30.000đ, và cả hai ngày cộng lại là 70.000đ.
 
 ### BR-785 · J1-Q01.4
-Hiện các chi nhánh trong một bảng cho cùng kỳ, theo chi nhánh và kênh bán. Giới hạn dữ liệu theo phạm vi của người dùng trước khi tính tổng (BR-488) và yêu cầu vai trò có phạm vi thương hiệu hoặc doanh nghiệp (BR-530). Chỉ mở được đơn gốc khi có quyền xem đơn. Phần này thuộc đợt 2.
+Hiện các chi nhánh trong một bảng cho cùng kỳ, theo chi nhánh và kênh bán. Giới hạn dữ liệu theo phạm vi của người dùng trước khi tính tổng (BR-488) và yêu cầu vai trò có phạm vi thương hiệu hoặc doanh nghiệp (BR-530). Chỉ mở được đơn gốc khi có quyền xem đơn. Phần này thuộc đợt 2. BR-800 mở rộng cho người quản lý nhiều chi nhánh.
 
 > **V1** · Một bảng so sánh · **Enhance** · xếp hạng, bộ lọc tùy chỉnh và gửi báo cáo định kỳ
 
@@ -5486,6 +5486,34 @@ Tính các chi nhánh có vòng đời đang hoạt động (BR-579) vào ngày 
 
 Nghiệm thu đề xuất — CN04 được kích hoạt ngày 10. Tháng này không tính thêm và CN04 được tính từ tháng sau.
 
+### BR-799 · J3-R01
+Khi nền tảng giao hàng hủy đơn hoặc trả tiền cho khách, ghi một khoản hoàn với phương thức là nền tảng đó, kèm lý do và người duyệt theo BR-587. Khoản hoàn có thể là cả đơn hoặc một phần, không vượt số đã trả. Tiền bán giảm vào ngày hoàn (BR-784) và số tiền chờ đối soát giảm theo (BR-725). Két và quỹ ngân hàng không đổi. Thu ngân cho biết món đã làm hay chưa, và tồn kho theo BR-739. Quy tắc này mở rộng BR-706 và thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — GrabFood hủy đơn 50.000đ sau khi cà phê đã làm xong. Tiền bán sau hoàn giảm 50.000đ, két không đổi và ly cà phê được ghi là hao hụt.
+
+### BR-800 · J3-R02
+Hiện bảng so sánh tại BR-785 cho người được xem doanh thu ở từ hai chi nhánh trở lên, với đúng các chi nhánh đó. Tổng chỉ gồm các chi nhánh này và ghi rõ số chi nhánh. Không hiện trung bình, xếp hạng hay dấu hiệu nào về chi nhánh khác. Quy tắc này sửa BR-530 và BR-785 và thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan quản lý CN01 và CN02 trong thương hiệu có bốn chi nhánh. Bảng hiện CN01, CN02 và "Tổng 2 chi nhánh", không có gì về hai chi nhánh còn lại.
+
+### BR-801 · J3-R03
+Thêm kênh bán, mã đơn nền tảng và chênh lệch giá trên nền tảng vào file bán hàng, thêm ngày kinh doanh của từng khoản hoàn vào file thanh toán. Với cùng kỳ và cùng phạm vi, các file cộng lại bằng tiền bán sau giảm giá và sau hoàn tại BR-782. Quy tắc này sửa BR-727 và thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — Kế toán xuất dữ liệu tháng 5 của CN01. File bán hàng cùng các khoản hoàn trong file thanh toán cho ra đúng tiền bán sau hoàn của báo cáo tháng 5.
+
+### BR-802 · J3-R04
+Doanh nghiệp hết dùng thử mà chưa ký dịch vụ đi theo các mốc của BR-612: 90 ngày chỉ xem, thông báo đóng trước 30 ngày, rồi đóng theo BR-607. Vẫn xuất được dữ liệu cho đến ngày đóng. Ký dịch vụ trước ngày đó thì hoạt động trở lại. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành. Quy tắc này mở rộng BR-612 và thuộc đợt 3.
+
+> **V1**
+
+Nghiệm thu đề xuất — Một quán ký dịch vụ vào ngày thứ 100 sau khi hết dùng thử. Quán dùng lại bình thường với toàn bộ dữ liệu.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5506,7 +5534,8 @@ Nghiệm thu đề xuất — CN04 được kích hoạt ngày 10. Tháng này k
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
 - Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [Rà soát nhóm G–J](J-review.md) · J3-R01–J3-R04 đang mở: đơn bị nền tảng giao hàng hủy, so sánh cho người quản lý nhiều chi nhánh, file bán hàng và báo cáo, và dùng thử xong mà không ký dịch vụ.
+- [Rà soát nhóm G–J](J-review.md) · BR-799–BR-802 đã chốt J3-R01–J3-R04. Các điều kiện nêu tại đó phải hoàn thành trước khi phát hành.
+- [Ứng dụng](product-architecture.md) · PA-Q02 · Ứng dụng trong V1 · Đang thảo luận
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.

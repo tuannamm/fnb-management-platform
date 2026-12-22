@@ -62,7 +62,7 @@ Phần việc này thuộc đợt 2.
 
 ### E4-Q01.7 — V1 cung cấp file nào cho kế toán?
 
-**B.** Cung cấp các file CSV cố định dưới đây theo khoảng thời gian, trong phạm vi của người xuất. Việc xuất theo BR-506 và quy tắc xác minh tại BR-511. Các file không chứa thông tin liên hệ của khách.
+**B.** Cung cấp các file CSV cố định dưới đây theo khoảng thời gian, trong phạm vi của người xuất. Việc xuất theo BR-506 và quy tắc xác minh tại BR-511. Các file không chứa thông tin liên hệ của khách. BR-801 thêm trường vào file bán hàng và file thanh toán.
 
 | File | Nội dung | Không có |
 |---|---|---|

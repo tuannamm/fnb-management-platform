@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3230,7 +3230,7 @@ When preparing a supply request, a branch sees available or unavailable for each
 Proposed acceptance scenario — K01 has 120 L of milk. CN01 sees only that milk is available, including through the API.
 
 ### BR-530 · A4-Q02.4
-A user with branch scope sees only that branch's results. Comparing branches requires a role with brand or organization scope. V1 shows no averages or rankings to branch users because a small group reveals the others' results.
+A user with branch scope sees only that branch's results. Comparing branches requires a role with brand or organization scope. V1 shows no averages or rankings to branch users because a small group reveals the others' results. BR-800 allows a comparison of a user's own branches.
 
 > **V1** · Own results · **Enhance** · anonymous comparisons with enough branches
 
@@ -3888,7 +3888,7 @@ Review each hold every 180 days. Organization Admin renews it with a reason. Aft
 Proposed acceptance scenario — A dispute over a shift is settled and nobody renews the hold. After two reminders the shift follows its normal period.
 
 ### BR-612 · A7-R03
-After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch.
+After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch. BR-802 applies the same periods to a trial without an agreement.
 
 > **V1**
 
@@ -4683,7 +4683,7 @@ Accountant or Branch Manager marks the payment as not received, with a reason. T
 Proposed acceptance scenario — The bank statement has no 65,000 VND for order 27. The report shows 65,000 VND uncollected instead of received.
 
 ### BR-706 · E1-Q01.8
-Refund chosen items or an amount, with the approval in BR-587. An item is refunded at the amount actually paid for it after discounts. All refunds of one order together never exceed what was paid, and the order shows as partly or fully refunded. Record the refund method. Cash leaves the open shift of the requester. For a transfer, someone with the right to send money does so at the bank and records the bank reference.
+Refund chosen items or an amount, with the approval in BR-587. An item is refunded at the amount actually paid for it after discounts. All refunds of one order together never exceed what was paid, and the order shows as partly or fully refunded. Record the refund method. Cash leaves the open shift of the requester. For a transfer, someone with the right to send money does so at the bank and records the bank reference. BR-799 covers refunds made by a delivery platform.
 
 > **V1**
 
@@ -4865,7 +4865,7 @@ Accountant with a scope that covers the legal entity closes a month for that ent
 Proposed acceptance scenario — May is closed. An error in a May expense is corrected in June, and the May totals stay as reported.
 
 ### BR-727 · E4-Q01.7
-Provide the fixed CSV files below for a chosen period, within the scope of the person who exports. Exporting follows BR-506 and the verification in BR-511. The files hold no guest contact details.
+Provide the fixed CSV files below for a chosen period, within the scope of the person who exports. Exporting follows BR-506 and the verification in BR-511. The files hold no guest contact details. BR-801 adds fields to the sales and payments files.
 
 | File | Contents | Left out |
 |---|---|---|
@@ -5373,7 +5373,7 @@ Count a refund on the business day on which it is recorded and link it to the or
 Proposed acceptance scenario — An order of 100,000 VND on Monday is refunded by 30,000 VND on Tuesday. Monday stays at 100,000 VND, Tuesday without other sales shows −30,000 VND, and both days together show 70,000 VND.
 
 ### BR-785 · J1-Q01.4
-Show branches side by side in one table for the same period, by branch and sales channel. Restrict data to the user's scope before adding totals (BR-488), and require a role with brand or organization scope (BR-530). Open an original order only with the right to view it. This work belongs to build stage 2.
+Show branches side by side in one table for the same period, by branch and sales channel. Restrict data to the user's scope before adding totals (BR-488), and require a role with brand or organization scope (BR-530). Open an original order only with the right to view it. This work belongs to build stage 2. BR-800 extends this to managers of several branches.
 
 > **V1** · One comparison table · **Enhance** · rankings, custom filters and scheduled reports
 
@@ -5486,6 +5486,34 @@ Count the branches whose lifecycle is active (BR-579) on the first day of the mo
 
 Proposed acceptance scenario — CN04 is activated on the 10th. It adds nothing this month and counts from the next month.
 
+### BR-799 · J3-R01
+When a delivery platform cancels an order or returns money to the guest, record a refund with that platform as the method, a reason and the approval in BR-587. It may cover the whole order or part of it, up to the amount paid. Sales fall on the day of the refund (BR-784), and the amount expected at settlement falls with it (BR-725). The drawer and the bank fund do not change. The cashier states whether the items were made, and stock follows BR-739. This extends BR-706 and belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — GrabFood cancels an order of 50,000 VND after the coffee was made. Sales after refunds fall by 50,000 VND, the drawer does not change and the coffee is recorded as a loss.
+
+### BR-800 · J3-R02
+Show the comparison table in BR-785 to anyone who may see revenue at two or more branches, with exactly those branches. The total covers only them and is labelled with their number. Show no average, no ranking and no sign of other branches. This amends BR-530 and BR-785 and belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — Lan manages CN01 and CN02 in a brand with four branches. The table shows CN01, CN02 and "Total of 2 branches", and nothing about the other two.
+
+### BR-801 · J3-R03
+Add the sales channel, platform order code and platform price difference to the sales file, and the business day of each refund to the payments file. For the same period and scope, the files then add up to sales after discounts and refunds in BR-782. This amends BR-727 and belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — The Accountant exports May for CN01. The sales file and the refunds in the payments file give the same sales after refunds as the May report.
+
+### BR-802 · J3-R04
+A trial that ends without a service agreement follows the periods in BR-612: 90 days read-only, a 30-day closing notice, then closing under BR-607. Export stays available until the closing day. Signing an agreement before that day restores normal use. The service terms must state this rule before launch. This extends BR-612 and belongs to build stage 3.
+
+> **V1**
+
+Proposed acceptance scenario — A café signs an agreement on day 100 after its trial ended. It returns to normal use with all of its data.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5506,7 +5534,8 @@ Proposed acceptance scenario — CN04 is activated on the 10th. It adds nothing 
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
 - Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [Groups G–J review](J-review.md) · J3-R01–J3-R04 are open: orders cancelled by a delivery platform, comparison for a manager of several branches, sales file and report, and a trial that never becomes a service.
+- [Groups G–J review](J-review.md) · BR-799–BR-802 settle J3-R01–J3-R04. The conditions listed there must be met before launch.
+- [Applications](product-architecture.md) · PA-Q02 · Applications in V1 · Open
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.

@@ -40,7 +40,7 @@ J.1 không mở lại phạm vi dữ liệu (BR-488, BR-530), việc Report View
 
 ### J1-Q01.4 — So sánh chi nhánh thế nào?
 
-**B.** Hiện các chi nhánh trong một bảng cho cùng kỳ, theo chi nhánh và kênh bán. Giới hạn dữ liệu theo phạm vi của người dùng trước khi tính tổng (BR-488) và yêu cầu vai trò có phạm vi thương hiệu hoặc doanh nghiệp (BR-530). Chỉ mở được đơn gốc khi có quyền xem đơn. Phần này thuộc đợt 2.
+**B.** Hiện các chi nhánh trong một bảng cho cùng kỳ, theo chi nhánh và kênh bán. Giới hạn dữ liệu theo phạm vi của người dùng trước khi tính tổng (BR-488) và yêu cầu vai trò có phạm vi thương hiệu hoặc doanh nghiệp (BR-530). Chỉ mở được đơn gốc khi có quyền xem đơn. Phần này thuộc đợt 2. BR-800 mở rộng cho người quản lý nhiều chi nhánh.
 
 > **V1** · Một bảng so sánh · **Enhance** · xếp hạng, bộ lọc tùy chỉnh và gửi báo cáo định kỳ
 

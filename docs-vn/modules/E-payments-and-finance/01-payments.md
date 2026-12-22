@@ -56,6 +56,6 @@ Phần việc này thuộc đợt 1.
 
 ### E1-Q01.8 — Hoàn một phần thế nào?
 
-**B.** Hoàn theo món đã chọn hoặc theo số tiền, có duyệt theo BR-587. Món được hoàn theo số tiền thực trả sau giảm giá. Tổng các lần hoàn của một đơn không vượt số đã trả, đơn hiện đã hoàn một phần hoặc toàn bộ. Ghi phương thức hoàn. Tiền mặt trừ vào ca đang mở của người yêu cầu. Với chuyển khoản, người có quyền chuyển thực hiện tại ngân hàng và ghi mã giao dịch.
+**B.** Hoàn theo món đã chọn hoặc theo số tiền, có duyệt theo BR-587. Món được hoàn theo số tiền thực trả sau giảm giá. Tổng các lần hoàn của một đơn không vượt số đã trả, đơn hiện đã hoàn một phần hoặc toàn bộ. Ghi phương thức hoàn. Tiền mặt trừ vào ca đang mở của người yêu cầu. Với chuyển khoản, người có quyền chuyển thực hiện tại ngân hàng và ghi mã giao dịch. BR-799 quy định khoản hoàn do nền tảng giao hàng thực hiện.
 
 > **V1**

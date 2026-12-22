@@ -62,7 +62,7 @@ This work belongs to build stage 2.
 
 ### E4-Q01.7 — Which files does V1 provide for accounting?
 
-**B.** Provide the fixed CSV files below for a chosen period, within the scope of the person who exports. Exporting follows BR-506 and the verification in BR-511. The files hold no guest contact details.
+**B.** Provide the fixed CSV files below for a chosen period, within the scope of the person who exports. Exporting follows BR-506 and the verification in BR-511. The files hold no guest contact details. BR-801 adds fields to the sales and payments files.
 
 | File | Contents | Left out |
 |---|---|---|

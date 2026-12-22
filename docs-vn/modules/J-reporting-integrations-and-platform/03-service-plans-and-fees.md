@@ -47,3 +47,31 @@ J.3 không mở lại việc ai tạo doanh nghiệp (BR-620), chuyển sang ch�
 | Tổng trong tháng | 3 |
 
 > **V1** · Đếm vào ngày đầu tháng · **Enhance** · phí theo ngày
+
+## Quyết định từ rà soát nhóm G–J · **V1**
+
+Các quyết định này khép những tình huống trong [rà soát nhóm G–J](../../J-review.md).
+
+### J3-R01 — Nền tảng giao hàng hủy hoặc hoàn tiền một đơn thì sao?
+
+**B.** Khi nền tảng giao hàng hủy đơn hoặc trả tiền cho khách, ghi một khoản hoàn với phương thức là nền tảng đó, kèm lý do và người duyệt theo BR-587. Khoản hoàn có thể là cả đơn hoặc một phần, không vượt số đã trả. Tiền bán giảm vào ngày hoàn (BR-784) và số tiền chờ đối soát giảm theo (BR-725). Két và quỹ ngân hàng không đổi. Thu ngân cho biết món đã làm hay chưa, và tồn kho theo BR-739. Quy tắc này mở rộng BR-706 và thuộc đợt 2.
+
+> **V1**
+
+### J3-R02 — Người quản lý hai chi nhánh có so sánh được không?
+
+**B.** Hiện bảng so sánh tại BR-785 cho người được xem doanh thu ở từ hai chi nhánh trở lên, với đúng các chi nhánh đó. Tổng chỉ gồm các chi nhánh này và ghi rõ số chi nhánh. Không hiện trung bình, xếp hạng hay dấu hiệu nào về chi nhánh khác. Quy tắc này sửa BR-530 và BR-785 và thuộc đợt 2.
+
+> **V1**
+
+### J3-R03 — File bán hàng có khớp với báo cáo bán hàng không?
+
+**B.** Thêm kênh bán, mã đơn nền tảng và chênh lệch giá trên nền tảng vào file bán hàng, thêm ngày kinh doanh của từng khoản hoàn vào file thanh toán. Với cùng kỳ và cùng phạm vi, các file cộng lại bằng tiền bán sau giảm giá và sau hoàn tại BR-782. Quy tắc này sửa BR-727 và thuộc đợt 2.
+
+> **V1**
+
+### J3-R04 — Dùng thử xong mà không ký dịch vụ thì sao?
+
+**B.** Doanh nghiệp hết dùng thử mà chưa ký dịch vụ đi theo các mốc của BR-612: 90 ngày chỉ xem, thông báo đóng trước 30 ngày, rồi đóng theo BR-607. Vẫn xuất được dữ liệu cho đến ngày đóng. Ký dịch vụ trước ngày đó thì hoạt động trở lại. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành. Quy tắc này mở rộng BR-612 và thuộc đợt 3.
+
+> **V1**

@@ -56,6 +56,6 @@ This work belongs to build stage 1.
 
 ### E1-Q01.8 — How do partial refunds work?
 
-**B.** Refund chosen items or an amount, with the approval in BR-587. An item is refunded at the amount actually paid for it after discounts. All refunds of one order together never exceed what was paid, and the order shows as partly or fully refunded. Record the refund method. Cash leaves the open shift of the requester. For a transfer, someone with the right to send money does so at the bank and records the bank reference.
+**B.** Refund chosen items or an amount, with the approval in BR-587. An item is refunded at the amount actually paid for it after discounts. All refunds of one order together never exceed what was paid, and the order shows as partly or fully refunded. Record the refund method. Cash leaves the open shift of the requester. For a transfer, someone with the right to send money does so at the bank and records the bank reference. BR-799 covers refunds made by a delivery platform.
 
 > **V1**

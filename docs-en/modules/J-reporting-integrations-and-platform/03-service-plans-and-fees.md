@@ -47,3 +47,31 @@ J.3 does not reopen who creates an organization (BR-620), read-only access for o
 | Total for the month | 3 |
 
 > **V1** · Count on the first day · **Enhance** · fees by day
+
+## Groups G–J review decisions · **V1**
+
+These decisions close the cases found in the [groups G–J review](../../J-review.md).
+
+### J3-R01 — What if the platform cancels or refunds an order?
+
+**B.** When a delivery platform cancels an order or returns money to the guest, record a refund with that platform as the method, a reason and the approval in BR-587. It may cover the whole order or part of it, up to the amount paid. Sales fall on the day of the refund (BR-784), and the amount expected at settlement falls with it (BR-725). The drawer and the bank fund do not change. The cashier states whether the items were made, and stock follows BR-739. This extends BR-706 and belongs to build stage 2.
+
+> **V1**
+
+### J3-R02 — Can a manager of two branches compare them?
+
+**B.** Show the comparison table in BR-785 to anyone who may see revenue at two or more branches, with exactly those branches. The total covers only them and is labelled with their number. Show no average, no ranking and no sign of other branches. This amends BR-530 and BR-785 and belongs to build stage 2.
+
+> **V1**
+
+### J3-R03 — Does the sales file match the sales report?
+
+**B.** Add the sales channel, platform order code and platform price difference to the sales file, and the business day of each refund to the payments file. For the same period and scope, the files then add up to sales after discounts and refunds in BR-782. This amends BR-727 and belongs to build stage 2.
+
+> **V1**
+
+### J3-R04 — What happens to a trial that never becomes a service?
+
+**B.** A trial that ends without a service agreement follows the periods in BR-612: 90 days read-only, a 30-day closing notice, then closing under BR-607. Export stays available until the closing day. Signing an agreement before that day restores normal use. The service terms must state this rule before launch. This extends BR-612 and belongs to build stage 3.
+
+> **V1**

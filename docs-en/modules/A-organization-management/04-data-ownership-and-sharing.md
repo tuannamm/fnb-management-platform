@@ -77,7 +77,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 ### A4-Q02.4 — May a branch compare its results with others?
 
-**A.** A user with branch scope sees only that branch's results. Comparing branches requires a role with brand or organization scope. V1 shows no averages or rankings to branch users because a small group reveals the others' results.
+**A.** A user with branch scope sees only that branch's results. Comparing branches requires a role with brand or organization scope. V1 shows no averages or rankings to branch users because a small group reveals the others' results. BR-800 allows a comparison of a user's own branches.
 
 > **V1** · Own results · **Enhance** · anonymous comparisons with enough branches
 
