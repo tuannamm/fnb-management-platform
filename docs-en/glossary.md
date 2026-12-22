@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -208,3 +208,7 @@ A **long pause** keeps a branch, its staff and its stock while it is closed for 
 ## A7-Q03 — Retention and deletion
 
 A **retention period** states how long a record type is kept. **Deleting** removes data. **Anonymizing** keeps a record and removes what identifies a person. A **hold** stops deletion of specific records because of a dispute or a lawful request. The **locked period** is the 90 days after closing in which nobody in the organization has access. **Archiving** a branch keeps its history and is not deletion.
+
+## A8-Q01 — Audit logs
+
+An **audit log** records who did what, when, where and with what result. A **change history** shows how one record changed and lives as long as that record. An **alert** tells people about an event at once. A **correction entry** explains an earlier entry without changing it. A log differs from a **report**, which summarizes business results.

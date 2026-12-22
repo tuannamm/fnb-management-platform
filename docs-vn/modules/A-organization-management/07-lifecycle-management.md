@@ -72,7 +72,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 ### A7-Q02.2 — Tạm ngưng vì quá hạn phí diễn ra thế nào?
 
-**B.** Báo trước 7 ngày rồi chuyển doanh nghiệp sang chỉ xem. Từng chi nhánh chuyển sau giờ chốt ngày của mình, không chuyển giữa giờ bán. Ở trạng thái chỉ xem, từ chối đơn và chứng từ mới. Vẫn cho xem, thu tiền đơn đang mở, đóng ca đang mở và xuất toàn bộ theo BR-538. Khôi phục bình thường khi đã thanh toán. Không giữ dữ liệu để đòi phí.
+**B.** Báo trước 7 ngày rồi chuyển doanh nghiệp sang chỉ xem. Từng chi nhánh chuyển sau giờ chốt ngày của mình, không chuyển giữa giờ bán. Ở trạng thái chỉ xem, từ chối đơn và chứng từ mới. Vẫn cho xem, thu tiền đơn đang mở, đóng ca đang mở và xuất toàn bộ theo BR-538. Khôi phục bình thường khi đã thanh toán. Không giữ dữ liệu để đòi phí. BR-612 quy định trường hợp doanh nghiệp không bao giờ thanh toán.
 
 > **V1** · Báo trước rồi chỉ xem · **Enhance** · nhắc tự động theo gói dịch vụ
 
@@ -84,7 +84,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 ### A7-Q02.4 — Ai được đóng doanh nghiệp?
 
-**B.** Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên.
+**B.** Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên. Nền tảng chỉ đóng doanh nghiệp theo BR-612.
 
 > **V1**
 
@@ -165,10 +165,28 @@ Các điểm pháp lý cần luật sư xác nhận:
 
 ### A7-Q03.7 — Việc xóa thực hiện thế nào?
 
-**B.** Xóa tự động theo lịch. Organization Admin được đặt lệnh giữ lại cho bản ghi cụ thể khi có tranh chấp hoặc yêu cầu của cơ quan có thẩm quyền, kèm lý do. Bản ghi đang được giữ lại không bị xóa. Nhật ký ghi loại bản ghi, số lượng và thời gian mỗi lần xóa, không ghi nội dung đã xóa.
+**B.** Xóa tự động theo lịch. Organization Admin được đặt lệnh giữ lại cho bản ghi cụ thể khi có tranh chấp hoặc yêu cầu của cơ quan có thẩm quyền, kèm lý do. Bản ghi đang được giữ lại không bị xóa, BR-611 giới hạn thời gian của lệnh. Nhật ký ghi loại bản ghi, số lượng và thời gian mỗi lần xóa, không ghi nội dung đã xóa.
 
 > **V1** · Xóa theo lịch có lệnh giữ lại · **Enhance** · giấy xác nhận đã xóa
 
-## Rà soát A.7
+## Quyết định từ rà soát A.7 · **V1**
 
-Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.7](../../A7-review.md) với ba tình huống còn mở, A7-R01–A7-R03.
+Các quyết định này khép những tình huống trong [rà soát A.7](../../A7-review.md).
+
+### A7-R01 — Tài khoản cá nhân không ai dùng xử lý ra sao?
+
+**B.** Người dùng được đóng tài khoản khi không còn tư cách thành viên nào hiệu lực. Tài khoản không có tư cách thành viên hiệu lực và không đăng nhập trong 24 tháng được báo trước, 30 ngày sau thì xóa. Đăng nhập trong thời gian đó thì giữ lại tài khoản. Hồ sơ tại các doanh nghiệp giữ tên và mã riêng theo thời hạn của mình. Mốc 24 tháng chờ rà soát pháp lý cùng BR-603.
+
+> **V1**
+
+### A7-R02 — Lệnh giữ lại kéo dài bao lâu?
+
+**B.** Xem lại mỗi lệnh giữ lại sau 180 ngày. Organization Admin gia hạn kèm lý do. Sau hai lần nhắc không có trả lời, lệnh kết thúc và việc xóa trở lại bình thường. Lệnh theo yêu cầu của cơ quan có thẩm quyền chỉ kết thúc khi yêu cầu đó kết thúc.
+
+> **V1**
+
+### A7-R03 — Doanh nghiệp không bao giờ thanh toán thì sao?
+
+**B.** Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành.
+
+> **V1**

@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3118,7 +3118,7 @@ Kiểm tra lại quyền hiện tại sau khi xác minh và trước khi thực 
 Nghiệm thu đề xuất — Hà yêu cầu xuất file lúc 09:00:00, bị thu hồi vai trò Accountant lúc 09:00:10 và nhập đúng mã MFA lúc 09:00:15. Hệ thống từ chối xuất.
 
 ### BR-515 · A3-Q06.8
-Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồm người thực hiện, doanh nghiệp, phạm vi, vai trò sử dụng, tài nguyên, hành động, mức dữ liệu, thời gian, kết quả xác minh, kết quả nghiệp vụ, lý do từ chối và mã yêu cầu. Không ghi mật khẩu, PIN, OTP, mã khôi phục, giá trị phiên có thể dùng lại, số CCCD hoặc tài khoản ngân hàng đầy đủ, nội dung bảng lương, nội dung file đã xuất hay thông tin cá nhân dạng rõ không cần thiết. Người đọc và hạn lưu nhật ký chốt tại A.8.
+Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồm người thực hiện, doanh nghiệp, phạm vi, vai trò sử dụng, tài nguyên, hành động, mức dữ liệu, thời gian, kết quả xác minh, kết quả nghiệp vụ, lý do từ chối và mã yêu cầu. Không ghi mật khẩu, PIN, OTP, mã khôi phục, giá trị phiên có thể dùng lại, số CCCD hoặc tài khoản ngân hàng đầy đủ, nội dung bảng lương, nội dung file đã xuất hay thông tin cá nhân dạng rõ không cần thiết. BR-613 và BR-616 quy định người đọc và hạn lưu nhật ký.
 
 > **V1** · Lịch sử truy cập không chứa giá trị nhạy cảm · **Enhance** · bảng giám sát và phát hiện bất thường
 
@@ -3768,7 +3768,7 @@ Chỉ khi doanh nghiệp yêu cầu, quá hạn phí dịch vụ, vi phạm đi�
 Nghiệm thu đề xuất — Platform Admin tạm ngưng Mây Coffee mà không chọn lý do. Hệ thống từ chối.
 
 ### BR-597 · A7-Q02.2
-Báo trước 7 ngày rồi chuyển doanh nghiệp sang chỉ xem. Từng chi nhánh chuyển sau giờ chốt ngày của mình, không chuyển giữa giờ bán. Ở trạng thái chỉ xem, từ chối đơn và chứng từ mới. Vẫn cho xem, thu tiền đơn đang mở, đóng ca đang mở và xuất toàn bộ theo BR-538. Khôi phục bình thường khi đã thanh toán. Không giữ dữ liệu để đòi phí.
+Báo trước 7 ngày rồi chuyển doanh nghiệp sang chỉ xem. Từng chi nhánh chuyển sau giờ chốt ngày của mình, không chuyển giữa giờ bán. Ở trạng thái chỉ xem, từ chối đơn và chứng từ mới. Vẫn cho xem, thu tiền đơn đang mở, đóng ca đang mở và xuất toàn bộ theo BR-538. Khôi phục bình thường khi đã thanh toán. Không giữ dữ liệu để đòi phí. BR-612 quy định trường hợp doanh nghiệp không bao giờ thanh toán.
 
 > **V1** · Báo trước rồi chỉ xem · **Enhance** · nhắc tự động theo gói dịch vụ
 
@@ -3782,7 +3782,7 @@ Chặn ngay tài khoản hoặc phạm vi bị ảnh hưởng, không cần báo
 Nghiệm thu đề xuất — Tài khoản của Lan bị chiếm. Tài khoản bị chặn, mọi phiên kết thúc và các chi nhánh vẫn bán hàng.
 
 ### BR-599 · A7-Q02.4
-Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên.
+Organization Admin yêu cầu đóng với xác minh riêng. Đầu mối chủ sở hữu đã xác minh xác nhận theo cách tại BR-541. Khi hai vai là cùng một người, người đó xác minh riêng và thời gian chờ tại BR-601 cho phép hủy. Thông báo cho mọi quản trị viên. Nền tảng chỉ đóng doanh nghiệp theo BR-612.
 
 > **V1**
 
@@ -3866,11 +3866,113 @@ Không sửa bản sao lưu. Mỗi bản hết hạn sau 30 ngày. Sau khi khôi
 Nghiệm thu đề xuất — Khôi phục bản sao lưu cách đây mười ngày. Địa chỉ đã xóa năm ngày trước không xuất hiện lại.
 
 ### BR-609 · A7-Q03.7
-Xóa tự động theo lịch. Organization Admin được đặt lệnh giữ lại cho bản ghi cụ thể khi có tranh chấp hoặc yêu cầu của cơ quan có thẩm quyền, kèm lý do. Bản ghi đang được giữ lại không bị xóa. Nhật ký ghi loại bản ghi, số lượng và thời gian mỗi lần xóa, không ghi nội dung đã xóa.
+Xóa tự động theo lịch. Organization Admin được đặt lệnh giữ lại cho bản ghi cụ thể khi có tranh chấp hoặc yêu cầu của cơ quan có thẩm quyền, kèm lý do. Bản ghi đang được giữ lại không bị xóa, BR-611 giới hạn thời gian của lệnh. Nhật ký ghi loại bản ghi, số lượng và thời gian mỗi lần xóa, không ghi nội dung đã xóa.
 
 > **V1** · Xóa theo lịch có lệnh giữ lại · **Enhance** · giấy xác nhận đã xóa
 
 Nghiệm thu đề xuất — Khoản thiếu trong ca của Nam đang tranh chấp. Lệnh giữ lại giữ hồ sơ ca đó quá thời hạn thông thường.
+
+### BR-610 · A7-R01
+Người dùng được đóng tài khoản khi không còn tư cách thành viên nào hiệu lực. Tài khoản không có tư cách thành viên hiệu lực và không đăng nhập trong 24 tháng được báo trước, 30 ngày sau thì xóa. Đăng nhập trong thời gian đó thì giữ lại tài khoản. Hồ sơ tại các doanh nghiệp giữ tên và mã riêng theo thời hạn của mình. Mốc 24 tháng chờ rà soát pháp lý cùng BR-603.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà không làm ở đâu trong 24 tháng. Hệ thống gửi thông báo, không ai đăng nhập và tài khoản bị xóa sau 30 ngày.
+
+### BR-611 · A7-R02
+Xem lại mỗi lệnh giữ lại sau 180 ngày. Organization Admin gia hạn kèm lý do. Sau hai lần nhắc không có trả lời, lệnh kết thúc và việc xóa trở lại bình thường. Lệnh theo yêu cầu của cơ quan có thẩm quyền chỉ kết thúc khi yêu cầu đó kết thúc.
+
+> **V1**
+
+Nghiệm thu đề xuất — Tranh chấp về một ca đã xong và không ai gia hạn. Sau hai lần nhắc, ca đó theo thời hạn thông thường.
+
+### BR-612 · A7-R03
+Sau 90 ngày chỉ xem theo BR-597, gửi thông báo đóng trước 30 ngày cho các Organization Admin và đầu mối chủ sở hữu. Nếu vẫn chưa thanh toán, nền tảng đóng doanh nghiệp và áp dụng BR-607. Thanh toán trước ngày đó thì hoạt động trở lại. Vẫn xuất được dữ liệu cho đến ngày đóng. Điều khoản dịch vụ phải nêu rõ quy tắc này trước khi phát hành.
+
+> **V1**
+
+Nghiệm thu đề xuất — Mây Coffee thanh toán vào ngày thứ 25 của thông báo. Doanh nghiệp hoạt động trở lại và không mất dữ liệu.
+
+### BR-613 · A8-Q01.1
+Hiển thị nhật ký theo vai trò và phạm vi, theo bảng dưới. Đọc được một dòng nhật ký về giao dịch không cấp quyền mở toàn bộ chứng từ hoặc báo cáo. Nhân viên nền tảng chỉ đọc nhật ký của doanh nghiệp qua BR-535 hoặc BR-536.
+
+| Người đọc | Nội dung |
+|---|---|
+| Organization Admin | Đăng nhập, phân quyền, bảo mật, cấu hình doanh nghiệp, xuất dữ liệu, truy cập của nền tảng |
+| Brand Admin | Thay đổi thương hiệu, menu và giá trong phạm vi |
+| Branch Manager | Hủy món, hoàn tiền, ca và tạm dừng tại chi nhánh |
+| Accountant | Thay đổi chứng từ tài chính trong phạm vi |
+| Mỗi người dùng | Hoạt động đăng nhập của chính mình |
+
+> **V1** · Vai trò hiện có theo phạm vi · **Enhance** · vai trò kiểm soát viên riêng
+
+Nghiệm thu đề xuất — Lan ở CN01 thấy các lần hủy món tại CN01, không thấy việc đình chỉ nhân viên ở CN03.
+
+### BR-614 · A8-Q01.2
+Không ai được sửa hoặc xóa sớm nhật ký, kể cả Organization Admin và nhân viên nền tảng. Đính chính bằng một dòng mới. Nhật ký chỉ tự động bị xóa khi hết hạn lưu, trừ khi đang có lệnh giữ lại.
+
+> **V1**
+
+Nghiệm thu đề xuất — Quản trị viên gọi API để xóa dòng ghi việc tự cấp vai trò. Máy chủ từ chối.
+
+### BR-615 · A8-Q01.3
+Ghi một danh sách cố định các sự kiện quan trọng, theo bảng dưới. Mỗi dòng theo BR-515, nêu người thực hiện, thời gian, phạm vi và kết quả. Từng module bổ sung sự kiện quan trọng của mình vào danh sách.
+
+| Nhóm | Sự kiện |
+|---|---|
+| Truy cập | Đăng nhập, thất bại, đổi mật khẩu, thêm hoặc xóa MFA |
+| Phân quyền | Cấp, thu hồi, đình chỉ, ngoại lệ quản trị viên duy nhất |
+| Cấu hình | Giá, món được bán, giờ hoạt động, tiền tệ |
+| Tiền | Hủy món, hoàn tiền, chênh lệch ca, tiền ra vào ngăn kéo, tự xác nhận |
+| Kho | Điều chỉnh tồn, chênh lệch khi nhận, hao hụt |
+| Dữ liệu | Xem trường nhạy cảm, xuất file, xóa theo hạn, lệnh giữ lại |
+| Nền tảng | Quyền hỗ trợ, truy cập khẩn cấp, tạm ngưng, đóng |
+
+> **V1**
+
+Nghiệm thu đề xuất — Giá cà phê sữa đổi từ 30.000đ thành 3.000đ. Nhật ký cho biết ai đề xuất, ai duyệt và lúc nào.
+
+### BR-616 · A8-Q01.4
+Giữ nhật ký truy cập và bảo mật 2 năm. Giữ lịch sử thay đổi của chứng từ bằng thời hạn của chính chứng từ đó theo BR-603. Các thời hạn này cũng chờ rà soát pháp lý. Sau khi doanh nghiệp đóng, nhật ký theo BR-607.
+
+> **V1**
+
+Nghiệm thu đề xuất — Phiếu chi sửa năm 2026 vẫn có lịch sử thay đổi vào năm 2035. Lần đăng nhập năm 2026 không còn trong nhật ký.
+
+### BR-617 · A8-Q01.5
+Hiện giá trị cũ và mới, che dữ liệu cá nhân và thay dữ liệu L4 bằng ghi chú đã thay đổi. Các ví dụ dưới đây áp dụng cho mọi người đọc. Không lưu giá trị đầy đủ trong nhật ký.
+
+| Thay đổi | Hiển thị |
+|---|---|
+| Giá bán | 30.000đ → 3.000đ |
+| Điện thoại cá nhân | `******6789` → `******1234` |
+| CCCD | Đã thay đổi |
+
+> **V1**
+
+Nghiệm thu đề xuất — HR sửa điện thoại của nhân viên. Nhật ký chỉ hiện bốn số cuối trước và sau khi sửa.
+
+### BR-618 · A8-Q01.6
+Chỉ Organization Admin được xuất nhật ký, theo khoảng thời gian đã chọn và có xác minh riêng. File xuất che dữ liệu như trên màn hình và việc xuất cũng được ghi lại. Người đọc khác chỉ xem và lọc trên màn hình.
+
+> **V1** · Xuất file · **Enhance** · gửi nhật ký sang hệ thống khác
+
+Nghiệm thu đề xuất — Branch Manager Lan lọc được các lần hoàn tiền tại CN01 trên màn hình nhưng không có thao tác xuất.
+
+### BR-619 · A8-Q01.7
+Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này.
+
+| Cảnh báo | Ví dụ |
+|---|---|
+| Quản trị viên | Thêm hoặc gỡ Organization Admin |
+| Bảo mật đăng nhập | Xóa MFA hoặc dùng thiết bị mới trên tài khoản quản trị |
+| Ngoại lệ | Dùng ngoại lệ quản trị viên duy nhất |
+| Thao tác lớn | Yêu cầu xuất toàn bộ hoặc đóng doanh nghiệp |
+| Nền tảng | Mở truy cập khẩn cấp |
+
+> **V1** · Cảnh báo cố định · **Enhance** · cảnh báo do doanh nghiệp chọn và phát hiện bất thường
+
+Nghiệm thu đề xuất — Mây Coffee có một quản trị viên. MFA của tài khoản đó bị xóa và đầu mối chủ sở hữu Nam nhận được cảnh báo.
 
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
@@ -3885,7 +3987,7 @@ Nghiệm thu đề xuất — Khoản thiếu trong ca của Nam đang tranh ch�
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
-- [Rà soát A.7](A7-review.md) · Còn mở A7-R01 tài khoản cá nhân không dùng, A7-R02 thời gian giữ lại và A7-R03 doanh nghiệp không thanh toán. Mọi hạn lưu cần rà soát pháp lý trước khi phát hành.
-- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q01 đang mở: người đọc nhật ký, bảo vệ nhật ký, sự kiện, hạn lưu, giá trị hiển thị, xuất và cảnh báo.
+- [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
+- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q02 đang mở: vai trò nền tảng, cách bổ nhiệm, bằng chứng khôi phục, bản chụp giấy tờ, tranh chấp sở hữu, sửa dữ liệu kỹ thuật và mất phương thức đăng nhập.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

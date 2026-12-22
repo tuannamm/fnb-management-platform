@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -107,8 +107,11 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A7-Q01](modules/A-organization-management/07-lifecycle-management.md) (BR-589–BR-595) · **V1** · Tạm dừng dài ngày, xử lý xong việc trước khi lưu trữ, lịch sử chỉ xem và mở lại có kiểm soát. **Enhance** · Lên lịch hoặc lưu trữ hàng loạt và chuyển chi nhánh giữa thương hiệu.
 - [A7-Q02](modules/A-organization-management/07-lifecycle-management.md) (BR-596–BR-602) · **V1** · Tạm ngưng có lý do, báo trước khi chỉ xem, chặn đúng phạm vi khi có sự cố, đóng có xác nhận và chờ 30 ngày. **Enhance** · Nhắc theo gói dịch vụ và chuyển thẳng sang nhà cung cấp khác.
 - [A7-Q03](modules/A-organization-management/07-lifecycle-management.md) (BR-603–BR-609) · **V1** · Hạn lưu theo loại bản ghi, xóa thông tin cá nhân của nhân viên đã nghỉ, trả lời yêu cầu xóa, bản sao lưu hết hạn và lệnh giữ lại. Thời hạn chờ rà soát pháp lý. **Enhance** · Thời hạn dài hơn, cổng tự phục vụ và giấy xác nhận đã xóa.
+- [A7-R01–R03](modules/A-organization-management/07-lifecycle-management.md) (BR-610–BR-612) · **V1** · Tài khoản cá nhân không dùng, xem lại lệnh giữ lại và đóng doanh nghiệp không thanh toán lâu ngày.
 
 ### M05. Nhật ký và kiểm soát
+
+- [A8-Q01](modules/A-organization-management/08-audit-security-and-platform.md) (BR-613–BR-619) · **V1** · Nhật ký theo vai trò và phạm vi, không ai sửa được, danh sách sự kiện cố định, giá trị được che, xuất có kiểm soát và cảnh báo cố định. **Enhance** · Vai trò kiểm soát viên, cảnh báo tự chọn và phát hiện bất thường.
 
 - Lịch sử đăng nhập, thay đổi dữ liệu, sửa giá, hủy món hoặc đơn, hoàn tiền và thao tác nhân viên.
 - So sánh dữ liệu trước và sau thay đổi, cảnh báo hành vi bất thường.

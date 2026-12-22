@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -208,3 +208,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A7-Q03 — Hạn lưu và xóa
 
 **Hạn lưu** cho biết một loại bản ghi được giữ bao lâu. **Xóa** loại bỏ dữ liệu. **Ẩn danh** giữ bản ghi và bỏ phần nhận diện được một người. **Lệnh giữ lại** ngừng xóa các bản ghi cụ thể vì tranh chấp hoặc yêu cầu hợp pháp. **Thời gian khóa** là 90 ngày sau khi đóng, khi không ai trong doanh nghiệp còn quyền truy cập. **Lưu trữ** chi nhánh giữ lại lịch sử, không phải là xóa.
+
+## A8-Q01 — Nhật ký kiểm soát
+
+**Nhật ký kiểm soát** ghi ai làm gì, khi nào, ở đâu và kết quả ra sao. **Lịch sử thay đổi** cho biết một bản ghi đã đổi thế nào và được giữ bằng thời hạn của bản ghi đó. **Cảnh báo** báo ngay cho người liên quan về một sự kiện. **Dòng đính chính** giải thích một dòng trước đó mà không sửa dòng đó. Nhật ký khác với **báo cáo** dùng để tổng hợp kết quả kinh doanh.

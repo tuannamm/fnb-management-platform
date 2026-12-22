@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -107,8 +107,11 @@ A café can combine counter service, table service, online orders and sales of f
 - [A7-Q01](modules/A-organization-management/07-lifecycle-management.md) (BR-589–BR-595) · **V1** · Long pauses, settled work before archiving, read-only history and controlled reopening. **Enhance** · Scheduled or bulk archiving and moving branches between brands.
 - [A7-Q02](modules/A-organization-management/07-lifecycle-management.md) (BR-596–BR-602) · **V1** · Reasoned suspension, notice before read-only, contained security blocks, confirmed closing and a 30-day waiting period. **Enhance** · Reminders by plan and direct transfer to another provider.
 - [A7-Q03](modules/A-organization-management/07-lifecycle-management.md) (BR-603–BR-609) · **V1** · Retention by record type, deletion of former employees' personal details, answered requests, expiring backups and holds. Periods await legal review. **Enhance** · Longer periods, a privacy portal and deletion certificates.
+- [A7-R01–R03](modules/A-organization-management/07-lifecycle-management.md) (BR-610–BR-612) · **V1** · Unused personal accounts, reviewed holds and closing after long non-payment.
 
 ### M05. Audit and oversight
+
+- [A8-Q01](modules/A-organization-management/08-audit-security-and-platform.md) (BR-613–BR-619) · **V1** · Logs by role and scope, entries nobody can change, a fixed event list, masked values, controlled export and fixed alerts. **Enhance** · An auditor role, chosen alerts and anomaly detection.
 
 - Track logins, data changes, price edits, item and order cancellations, refunds and staff actions.
 - Compare previous and current values and flag unusual behavior.

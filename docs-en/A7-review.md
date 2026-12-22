@@ -2,14 +2,15 @@
 
 [Reading map](README.md) · [Decisions](modules/A-organization-management/07-lifecycle-management.md) · [BRD](BRD.md) · [Release scope](release-scope.md)
 
-All three topics are recorded. All 21 decisions include V1 work. Three cases, A7-R01–A7-R03, need a decision. Retention periods also need legal review before launch. This is a specification review. No software tests have run.
+All three topics are recorded. The review found three gaps, A7-R01–A7-R03. All are confirmed as option B in BR-610–BR-612. All 24 decisions include V1 work. Retention periods also need legal review before launch. This is a specification review. No software tests have run.
 
 | Topic | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
 | A7-Q01 · Closing and archiving units | BR-589–BR-595 | 5 | 0 | 2 | 0 | 7 |
 | A7-Q02 · Suspending and closing an organization | BR-596–BR-602 | 5 | 0 | 2 | 0 | 7 |
 | A7-Q03 · Data retention and deletion | BR-603–BR-609 | 4 | 0 | 3 | 0 | 7 |
-| Total | BR-589–BR-609 | 14 | 0 | 7 | 0 | 21 |
+| A7-R01–R03 · Review decisions | BR-610–BR-612 | 3 | 0 | 0 | 0 | 3 |
+| Total | BR-589–BR-612 | 17 | 0 | 7 | 0 | 24 |
 
 ## Closing timeline
 
@@ -31,9 +32,9 @@ Branches archived → export offered → Organization Admin requests → owner c
 | BR-532, BR-603 | Consistent. Customer contacts serve one order and are anonymized after 90 days. |
 | BR-604, BR-607 | Different by design. The 10-year period applies while an organization is a customer. After closing, the organization keeps its own records. |
 
-## Decisions needed
+## Confirmed review decisions
 
-Recommendations below are proposals. They do not change confirmed requirements.
+Each case keeps the options that were considered. The exact rules are in the BRD.
 
 ### A7-R01 · What happens to a personal account nobody uses? (BR-267, BR-602, BR-606)
 
@@ -43,7 +44,7 @@ Hà leaves every organization and never signs in again. The account keeps a phon
 - **B.** The person may close the account at any time when no membership is active. An account with no membership and no sign-in for 24 months receives a notice and is deleted 30 days later. Past records in organizations keep their own names and codes.
 - **C.** Delete it as soon as the last membership ends.
 
-Recommendation: **B**.
+Confirmed: **B** (BR-610).
 
 ### A7-R02 · How long can a hold last? (BR-609)
 
@@ -53,7 +54,7 @@ A hold stops deletion without an end date. A forgotten hold would keep personal 
 - **B.** Review each hold every 180 days. Organization Admin renews it with a reason. If nobody answers after two reminders, the hold ends and normal deletion resumes.
 - **C.** A fixed limit of 90 days without renewal.
 
-Recommendation: **B**. A hold requested by a competent authority ends only when that request ends.
+Confirmed: **B** (BR-611). A hold requested by a competent authority ends only when that request ends.
 
 ### A7-R03 · What happens to an organization that never pays? (BR-597, BR-601, BR-607)
 
@@ -63,7 +64,7 @@ An overdue organization becomes read-only but never closes. The platform would k
 - **B.** After 90 days read-only, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Export stays available until the closing day.
 - **C.** Delete the data 30 days after the fee is due.
 
-Recommendation: **B**. The service terms must state this before launch.
+Confirmed: **B** (BR-612). The service terms must state this before launch.
 
 ## Carry forward to later topics
 

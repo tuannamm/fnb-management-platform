@@ -398,7 +398,7 @@ Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every reque
 
 ### A3-Q06.8 — What is logged for sensitive access?
 
-**B.** Record allowed, denied and failed-verification attempts. Include actor, organization, scope, role used, resource, action, data class, time, verification result, business result, refusal reason and request reference. Never record passwords, PINs, OTPs, recovery codes, reusable session values, full citizen ID or bank numbers, payroll content, exported file content or unnecessary plaintext personal data. A.8 decides who reads logs and how long they are kept.
+**B.** Record allowed, denied and failed-verification attempts. Include actor, organization, scope, role used, resource, action, data class, time, verification result, business result, refusal reason and request reference. Never record passwords, PINs, OTPs, recovery codes, reusable session values, full citizen ID or bank numbers, payroll content, exported file content or unnecessary plaintext personal data. BR-613 and BR-616 decide who reads logs and how long they are kept.
 
 > **V1** · Access history without sensitive values · **Enhance** · access dashboard and anomaly detection
 

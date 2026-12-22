@@ -72,7 +72,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 ### A7-Q02.2 — How does suspension for overdue fees proceed?
 
-**B.** Give 7 days of notice, then switch the organization to read-only. Each branch switches after its own business-day cutoff and never during selling hours. In read-only, refuse new orders and records. Still allow viewing, payment of open orders, closing of open shifts and a full export under BR-538. Restore normal use once the fee is settled. Never withhold data to collect a fee.
+**B.** Give 7 days of notice, then switch the organization to read-only. Each branch switches after its own business-day cutoff and never during selling hours. In read-only, refuse new orders and records. Still allow viewing, payment of open orders, closing of open shifts and a full export under BR-538. Restore normal use once the fee is settled. Never withhold data to collect a fee. BR-612 covers an organization that never pays.
 
 > **V1** · Notice, then read-only · **Enhance** · automatic reminders by plan
 
@@ -84,7 +84,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 ### A7-Q02.4 — Who may close an organization?
 
-**B.** Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators.
+**B.** Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators. The platform closes an organization only under BR-612.
 
 > **V1**
 
@@ -165,10 +165,28 @@ Legal points to verify with counsel:
 
 ### A7-Q03.7 — How does deletion run?
 
-**B.** Run deletion automatically on schedule. Organization Admin may place a hold on specific records because of a dispute or a request from a competent authority, with a reason. Held records are not deleted. Log the record type, number and time of each deletion without the deleted content.
+**B.** Run deletion automatically on schedule. Organization Admin may place a hold on specific records because of a dispute or a request from a competent authority, with a reason. Held records are not deleted, and BR-611 limits how long a hold lasts. Log the record type, number and time of each deletion without the deleted content.
 
 > **V1** · Scheduled deletion with holds · **Enhance** · deletion certificates
 
-## A.7 review
+## A.7 review decisions · **V1**
 
-All three topics are recorded. See the [A.7 review](../../A7-review.md) for three open cases, A7-R01–A7-R03.
+These decisions close the cases found in the [A.7 review](../../A7-review.md).
+
+### A7-R01 — What happens to a personal account nobody uses?
+
+**B.** A person may close their account when no membership is active. An account with no active membership and no sign-in for 24 months receives a notice and is deleted 30 days later. Signing in during that time keeps it. Records in organizations keep their own names and codes for their own periods. The 24 months await legal review with BR-603.
+
+> **V1**
+
+### A7-R02 — How long can a hold last?
+
+**B.** Review each hold every 180 days. Organization Admin renews it with a reason. After two unanswered reminders the hold ends and normal deletion resumes. A hold requested by a competent authority ends only when that request ends.
+
+> **V1**
+
+### A7-R03 — What happens to an organization that never pays?
+
+**B.** After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch.
+
+> **V1**

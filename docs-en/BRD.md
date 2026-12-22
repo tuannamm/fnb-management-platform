@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3118,7 +3118,7 @@ Recheck current rights after verification and before execution. Refuse if member
 Proposed acceptance scenario — Hà requests an export at 09:00:00, loses the Accountant role at 09:00:10 and enters a correct MFA code at 09:00:15. The export is refused.
 
 ### BR-515 · A3-Q06.8
-Record allowed, denied and failed-verification attempts. Include actor, organization, scope, role used, resource, action, data class, time, verification result, business result, refusal reason and request reference. Never record passwords, PINs, OTPs, recovery codes, reusable session values, full citizen ID or bank numbers, payroll content, exported file content or unnecessary plaintext personal data. A.8 decides who reads logs and how long they are kept.
+Record allowed, denied and failed-verification attempts. Include actor, organization, scope, role used, resource, action, data class, time, verification result, business result, refusal reason and request reference. Never record passwords, PINs, OTPs, recovery codes, reusable session values, full citizen ID or bank numbers, payroll content, exported file content or unnecessary plaintext personal data. BR-613 and BR-616 decide who reads logs and how long they are kept.
 
 > **V1** · Access history without sensitive values · **Enhance** · access dashboard and anomaly detection
 
@@ -3768,7 +3768,7 @@ Only at the organization's request, for overdue service fees, for a breach of th
 Proposed acceptance scenario — A Platform Admin tries to suspend Mây Coffee without a reason. The action is refused.
 
 ### BR-597 · A7-Q02.2
-Give 7 days of notice, then switch the organization to read-only. Each branch switches after its own business-day cutoff and never during selling hours. In read-only, refuse new orders and records. Still allow viewing, payment of open orders, closing of open shifts and a full export under BR-538. Restore normal use once the fee is settled. Never withhold data to collect a fee.
+Give 7 days of notice, then switch the organization to read-only. Each branch switches after its own business-day cutoff and never during selling hours. In read-only, refuse new orders and records. Still allow viewing, payment of open orders, closing of open shifts and a full export under BR-538. Restore normal use once the fee is settled. Never withhold data to collect a fee. BR-612 covers an organization that never pays.
 
 > **V1** · Notice, then read-only · **Enhance** · automatic reminders by plan
 
@@ -3782,7 +3782,7 @@ Block the affected account or scope at once, without prior notice. Block the who
 Proposed acceptance scenario — Lan's account is taken over. It is blocked and all sessions end, while every branch keeps selling.
 
 ### BR-599 · A7-Q02.4
-Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators.
+Organization Admin requests closing with separate verification. The verified owner contact confirms as described in BR-541. When both are the same person, that person verifies separately and the waiting period in BR-601 gives time to cancel. Notify all administrators. The platform closes an organization only under BR-612.
 
 > **V1**
 
@@ -3866,11 +3866,113 @@ Do not edit backups. Each backup expires after 30 days. After restoring a backup
 Proposed acceptance scenario — A backup from ten days ago is restored. An address deleted five days ago does not reappear.
 
 ### BR-609 · A7-Q03.7
-Run deletion automatically on schedule. Organization Admin may place a hold on specific records because of a dispute or a request from a competent authority, with a reason. Held records are not deleted. Log the record type, number and time of each deletion without the deleted content.
+Run deletion automatically on schedule. Organization Admin may place a hold on specific records because of a dispute or a request from a competent authority, with a reason. Held records are not deleted, and BR-611 limits how long a hold lasts. Log the record type, number and time of each deletion without the deleted content.
 
 > **V1** · Scheduled deletion with holds · **Enhance** · deletion certificates
 
 Proposed acceptance scenario — A shortage in Nam's shift is disputed. A hold keeps that shift's records past their period.
+
+### BR-610 · A7-R01
+A person may close their account when no membership is active. An account with no active membership and no sign-in for 24 months receives a notice and is deleted 30 days later. Signing in during that time keeps it. Records in organizations keep their own names and codes for their own periods. The 24 months await legal review with BR-603.
+
+> **V1**
+
+Proposed acceptance scenario — Hà has worked nowhere for 24 months. A notice is sent, nobody signs in and the account is deleted 30 days later.
+
+### BR-611 · A7-R02
+Review each hold every 180 days. Organization Admin renews it with a reason. After two unanswered reminders the hold ends and normal deletion resumes. A hold requested by a competent authority ends only when that request ends.
+
+> **V1**
+
+Proposed acceptance scenario — A dispute over a shift is settled and nobody renews the hold. After two reminders the shift follows its normal period.
+
+### BR-612 · A7-R03
+After 90 days read-only under BR-597, send a 30-day closing notice to Organization Admins and the owner contact. If the fee is still unpaid, the platform closes the organization and BR-607 applies. Payment before that day restores normal use. Export stays available until the closing day. The service terms must state this rule before launch.
+
+> **V1**
+
+Proposed acceptance scenario — Mây Coffee pays on day 25 of the notice. It returns to normal use and no data is lost.
+
+### BR-613 · A8-Q01.1
+Show log entries by role and scope, as listed below. Reading an entry about a transaction grants no right to open the full record or its reports. Platform staff read an organization's log only through BR-535 or BR-536.
+
+| Reader | Content |
+|---|---|
+| Organization Admin | Sign-ins, rights, security, organization settings, exports, platform access |
+| Brand Admin | Brand, menu and price changes in scope |
+| Branch Manager | Item cancellations, refunds, shifts and pauses at the branch |
+| Accountant | Changes to financial records in scope |
+| Every user | Their own sign-in activity |
+
+> **V1** · Existing roles by scope · **Enhance** · a dedicated auditor role
+
+Proposed acceptance scenario — Lan at CN01 sees CN01 cancellations and no entry about a suspended employee at CN03.
+
+### BR-614 · A8-Q01.2
+Nobody can change a log entry or delete it early, including Organization Admin and platform staff. Add a correction as a new entry. Entries are deleted only automatically at the end of their period, subject to holds.
+
+> **V1**
+
+Proposed acceptance scenario — An administrator tries to remove the entry about their own role grant through the API. The server refuses it.
+
+### BR-615 · A8-Q01.3
+Log a fixed list of important events, as shown below. Each entry follows BR-515 and names the person, time, scope and result. Each module adds its own important events to this list.
+
+| Group | Events |
+|---|---|
+| Access | Sign-in, failure, password change, MFA added or removed |
+| Rights | Grant, revocation, suspension, sole-administrator exception |
+| Settings | Prices, items on sale, opening hours, currency |
+| Money | Item cancellation, refund, shift difference, drawer movement, self-confirmation |
+| Stock | Adjustment, receipt discrepancy, loss |
+| Data | Sensitive field view, export, scheduled deletion, hold |
+| Platform | Support access, emergency access, suspension, closing |
+
+> **V1**
+
+Proposed acceptance scenario — A milk coffee price changes from 30,000 to 3,000 VND. The log shows who proposed it, who approved it and when.
+
+### BR-616 · A8-Q01.4
+Keep access and security logs for 2 years. Keep the change history of a business record for as long as the record itself under BR-603. These periods await the same legal review. After an organization closes, BR-607 applies to its logs.
+
+> **V1**
+
+Proposed acceptance scenario — An expense changed in 2026 still shows its history in 2035. A sign-in from 2026 is no longer listed.
+
+### BR-617 · A8-Q01.5
+Show the old and new values, with personal data masked and L4 data replaced by a note that it changed. The examples below apply to every reader. The full value is never stored in the log.
+
+| Change | Display |
+|---|---|
+| Item price | 30,000 → 3,000 VND |
+| Personal phone | `******6789` → `******1234` |
+| Citizen ID | Changed |
+
+> **V1**
+
+Proposed acceptance scenario — HR corrects an employee's phone. The log shows only the last four digits before and after.
+
+### BR-618 · A8-Q01.6
+Only Organization Admin exports the log, for a chosen period and with separate verification. The export uses the same masking as the screen and is itself logged. Other readers view and filter on screen.
+
+> **V1** · File export · **Enhance** · sending logs to external systems
+
+Proposed acceptance scenario — Lan, a Branch Manager, filters CN01 refunds on screen but has no export action.
+
+### BR-619 · A8-Q01.7
+Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off.
+
+| Alert | Example |
+|---|---|
+| Administrators | Organization Admin added or removed |
+| Sign-in security | MFA removed or a new device on an administrator account |
+| Exceptions | Sole-administrator exception used |
+| Large actions | Full export or closing requested |
+| Platform | Emergency access opened |
+
+> **V1** · Fixed alerts · **Enhance** · alerts chosen by the organization and anomaly detection
+
+Proposed acceptance scenario — Mây Coffee has one administrator. MFA is removed from that account and Nam, the owner contact, is alerted.
 
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
@@ -3885,7 +3987,7 @@ Proposed acceptance scenario — A shortage in Nam's shift is disputed. A hold k
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
-- [A.7 review](A7-review.md) · A7-R01 unused personal accounts, A7-R02 length of holds and A7-R03 organizations that never pay remain open. Every retention period needs legal review before launch.
-- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q01 is open: log readers, protection, events, retention, displayed values, export and alerts.
+- [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
+- [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · A8-Q02 is open: platform roles, their appointment, recovery evidence, document copies, ownership disputes, technical data correction and lost sign-in factors.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.
