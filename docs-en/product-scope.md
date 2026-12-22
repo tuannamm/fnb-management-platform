@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -172,6 +172,7 @@ Track physical availability, service progress and reservations separately. Propo
 ### M13. Orders
 
 - [C1-Q01](modules/C-sales-and-service/01-orders.md) (BR-671–BR-677) · **V1** · Separate order, payment and item states, daily numbers, moving to a free table, changes by risk, approved discounts, no duplicate submissions and recorded walkouts. **Enhance** · Merging tables, splitting bills, scheduled preparation and promotions.
+- [C3-R01–R03](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) (BR-690–BR-692) · **V1** · Closing paid dine-in orders, payment of one exact version and further orders at prepaid tables.
 
 > **V1** · Staff-created dine-in and takeaway orders · **Enhance** · other order channels (BR-564)
 
@@ -218,6 +219,8 @@ Track physical availability, service progress and reservations separately. Propo
 Route shaking beef to the hot kitchen, salad to the cold kitchen, milk coffee to the drink station and tiramisu to pastry.
 
 ### M19. Printing
+
+- [D1-Q01](modules/D-kitchen-and-printing/01-preparation-and-printing.md) (BR-693–BR-698) · **V1** · Preparation areas, added-up items, live updates, items that cannot be made, browser receipts and marked reprints. **Enhance** · Stations, preparation tickets, cup labels and automatic printing.
 
 - Print receipts, preliminary bills, kitchen tickets, cup labels, product labels and cancellation slips.
 - Route items to printers automatically, control reprints, design templates, manage queues and flag disconnections.

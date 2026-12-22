@@ -39,13 +39,13 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 
 ### A6-Q01.4 — How does the preparation area know what to make?
 
-**B.** Show one shared web list per branch of items to make, oldest first, with quantity, options, notes and table. Service Staff and Cashier may mark an item done or undo a mistake. Preparation staff use one of these two roles in V1.
+**B.** Show one shared web list per branch of items to make, oldest first, with quantity, options, notes and table. Service Staff and Cashier may mark an item done or undo a mistake. Preparation staff use one of these two roles in V1. BR-693 adds a filter by preparation area.
 
 > **V1** · Shared preparation list · **Enhance** · kitchen display, stations and printing
 
 ### A6-Q01.5 — How are tables handled in V1?
 
-**B.** Branch Manager keeps a simple table list for the branch. Each table has at most one open order and shows as free or in use. A dine-in order must have a table when the branch has a table list. A branch without tables needs no list.
+**B.** Branch Manager keeps a simple table list for the branch. Each table has at most one open order, except as allowed by BR-692, and shows as free or in use. A dine-in order must have a table when the branch has a table list. A branch without tables needs no list.
 
 > **V1** · Table list, moving to a free table (BR-673) · **Enhance** · floor plan, reservations and merging tables
 

@@ -6,19 +6,51 @@ D.1 covers M17, M18 and M19. It does not reopen the shared preparation list and 
 
 | Topic | Question | Status |
 |---|---|---|
-| D1-Q01 | How does the kitchen use the list, and what does V1 print? | Open |
+| D1-Q01 | How does the kitchen use the list, and what does V1 print? | Confirmed · BR-693–BR-698 |
 
-## D1-Q01 — Preparation and printing · Open
+## D1-Q01 — Preparation and printing · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. All V1 work in this topic belongs to build stage 1.
+This work belongs to build stage 1 and completes group D.
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| D1-Q01.1 | How are the bar and kitchen separated? | One list for everything | Each category has a preparation area, and the list can be filtered by area | Stations with routing and several steps |
-| D1-Q01.2 | How are items grouped on the list? | By order only | By order, or added up by identical item | The system decides what to make first |
-| D1-Q01.3 | How do new items appear? | Staff reload the page | By themselves within 5 seconds, with a sound and a clear warning when the connection is lost | Only on a dedicated screen |
-| D1-Q01.4 | What if an item cannot be made? | Staff say so aloud | Mark it "cannot be made" with a reason, which alerts sales staff | It is cancelled automatically |
-| D1-Q01.5 | What does V1 print? | Nothing | A receipt from the browser on an ordinary or receipt printer | Automatic receipts, kitchen tickets and cup labels |
-| D1-Q01.6 | How are reprints handled? | Freely | Marked as a copy and logged | Never allowed |
+### D1-Q01.1 — How are the bar and kitchen separated?
 
-**Enhance** · Kitchen display with stations, preparation tickets, cup labels, automatic printing, printer management and custom receipt designs.
+**B.** Branch Manager may create preparation areas and assign categories to them. The branch still has one list, and each device shows one area or all of them. Items whose category has no area appear in every view. A branch without areas works as before (BR-568).
+
+> **V1** · Filter by area · **Enhance** · stations with routing and several steps
+
+### D1-Q01.2 — How are items grouped on the list?
+
+**B.** Offer two views: by order, or added up by identical item, size and options. An item with a note or allergy mark always stands alone. In the added-up view, marking some units done completes the oldest orders first.
+
+> **V1**
+
+### D1-Q01.3 — How do new items appear?
+
+**B.** New and changed items appear by themselves within 5 seconds under a normal connection, with a sound that each device can turn off. When the connection is lost, show a large warning and the time of the last update.
+
+> **V1**
+
+### D1-Q01.4 — What if an item cannot be made?
+
+**B.** Anyone using the list may mark an item "cannot be made" with a reason. Sales staff at the branch are alerted to offer another item (BR-674) or request cancellation (BR-570). The mark changes neither the bill nor the item's availability. Suggest that Branch Manager pauses the item.
+
+> **V1**
+
+### D1-Q01.5 — What does V1 print?
+
+**B.** After payment, staff may print a receipt from the browser on 58 mm, 80 mm or A4 paper. V1 prints nothing by itself. The receipt follows the table below and uses the names and prices recorded on the order.
+
+| On the receipt | Not on the receipt |
+|---|---|
+| Branch name, address, order number, order code, time | Cost prices |
+| Items, sizes, options, quantities, prices | Allergy marks and notes |
+| Discounts, total, payment method | Guest phone number |
+| The line "Not a tax invoice" | Data from other orders |
+
+> **V1** · Receipt from the browser · **Enhance** · preparation tickets, cup labels, automatic printing and custom designs
+
+### D1-Q01.6 — How are reprints handled?
+
+**B.** Mark every further print as a copy with its print time, and log who printed it. A receipt of a refunded order shows the refund. The system records that printing was requested and cannot confirm that paper came out.
+
+> **V1**

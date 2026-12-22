@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến D1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -172,6 +172,7 @@ Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. 
 ### M13. Đơn hàng
 
 - [C1-Q01](modules/C-sales-and-service/01-orders.md) (BR-671–BR-677) · **V1** · Tách trạng thái đơn, thanh toán và món, số đơn theo ngày, chuyển sang bàn trống, đổi món theo rủi ro, giảm giá có duyệt, không gửi trùng và ghi nhận khách bỏ đi. **Enhance** · Gộp bàn, tách hóa đơn, hẹn giờ chế biến và khuyến mãi.
+- [C3-R01–R03](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) (BR-690–BR-692) · **V1** · Đóng đơn tại chỗ đã trả tiền, thanh toán đúng một phiên bản đơn và gọi thêm tại bàn trả trước.
 
 > **V1** · Nhân viên tạo đơn tại chỗ và mang đi · **Enhance** · kênh đặt khác (BR-564)
 
@@ -218,6 +219,8 @@ Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. 
 Ví dụ bò lúc lắc đến bếp nóng, salad đến bếp lạnh, cà phê sữa đến quầy pha chế và tiramisu đến quầy bánh.
 
 ### M19. In ấn
+
+- [D1-Q01](modules/D-kitchen-and-printing/01-preparation-and-printing.md) (BR-693–BR-698) · **V1** · Khu chế biến, cộng món giống nhau, cập nhật trực tiếp, món không làm được, biên nhận từ trình duyệt và bản in lại có ghi rõ. **Enhance** · Chia trạm, phiếu bếp, tem ly và in tự động.
 
 - In hóa đơn, phiếu tạm tính, phiếu bếp, tem ly, tem sản phẩm và phiếu hủy món.
 - Tự chọn máy in theo món, kiểm soát in lại, thiết kế mẫu, quản lý hàng đợi và cảnh báo mất kết nối.

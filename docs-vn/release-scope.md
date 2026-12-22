@@ -6,7 +6,7 @@
 
 ## Cách đọc bản rà soát
 
-Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến C3-Q01. Phần danh mục còn lại vẫn mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến D1-Q01. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
@@ -83,7 +83,9 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | C1-Q01 · Vòng đời đơn hàng | 4 | 0 | 3 | 0 |
 | C2-Q01 · Bàn và phục vụ | 3 | 0 | 4 | 0 |
 | C3-Q01 · Đặt bàn và bán hàng đặc thù | 0 | 5 | 0 | 0 |
-| Tổng | 272 | 242 | 164 | 11 |
+| C3-R01–R03 · Quyết định từ rà soát nhóm C | 3 | 0 | 0 | 0 |
+| D1-Q01 · Chế biến và in ấn | 4 | 0 | 2 | 0 |
+| Tổng | 279 | 242 | 166 | 11 |
 
 ## Quyết định đã loại
 
@@ -152,3 +154,5 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | C1-Q01 | — | BR-671, BR-673, BR-675 |
 | C2-Q01 | — | BR-678–BR-681 |
 | C3-Q01 | BR-685–BR-689 | — |
+| C3-R01–R03 | — | — |
+| D1-Q01 | — | BR-693, BR-697 |

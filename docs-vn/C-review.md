@@ -2,14 +2,15 @@
 
 [Thứ tự đọc](README.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md) · [Rà soát nhóm B](B-review.md)
 
-Đã ghi nhận đủ ba phần. Trong 19 quyết định, 14 quyết định có phần việc V1 và tất cả thuộc đợt 1. Ba tình huống C3-R01–C3-R03 cần quyết định. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ ba phần. Bản rà soát phát hiện ba khoảng trống C3-R01–C3-R03. Cả ba đã chốt theo phương án B tại BR-690–BR-692. Trong 22 quyết định, 17 quyết định có phần việc V1 và tất cả thuộc đợt 1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Phần | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
 | [C.1](modules/C-sales-and-service/01-orders.md) · Vòng đời đơn hàng | BR-671–BR-677 | 4 | 0 | 3 | 0 | 7 |
 | [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · Bàn và phục vụ | BR-678–BR-684 | 3 | 0 | 4 | 0 | 7 |
 | [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · Đặt bàn và bán hàng đặc thù | BR-685–BR-689 | 0 | 5 | 0 | 0 | 5 |
-| Tổng | BR-671–BR-689 | 7 | 5 | 7 | 0 | 19 |
+| C3-R01–R03 · Quyết định từ rà soát | BR-690–BR-692 | 3 | 0 | 0 | 0 | 3 |
+| Tổng | BR-671–BR-692 | 10 | 5 | 7 | 0 | 22 |
 
 ## Đối chiếu nghiệp vụ
 
@@ -22,9 +23,9 @@
 | BR-462, BR-676 | Nhất quán. Gửi lặp lại trả về kết quả đầu tiên. |
 | BR-569, BR-673, BR-682 | Nhất quán. Một đơn chuyển bàn được, bàn phụ tách các nhóm khách. |
 
-## Cần quyết định
+## Quyết định đã chốt từ rà soát
 
-Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầu đã chốt.
+Mỗi tình huống giữ lại các phương án đã cân nhắc. Quy tắc chính xác nằm trong BRD.
 
 ### C3-R01 · Nhân viên quên đánh dấu món đã xong thì sao? (BR-568–BR-569, BR-671)
 
@@ -34,7 +35,7 @@ Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầ
 - **B.** Khi đơn tại chỗ được trả tiền, hỏi thu ngân đã phục vụ đủ món chưa. Trả lời có thì đánh dấu các món còn lại đã xong và đóng đơn. Ghi rõ là xác nhận lúc thanh toán để không làm sai thời gian chế biến. Đơn mang đi vẫn chờ dấu đã xong thật.
 - **C.** Đóng mọi đơn ngay khi trả tiền.
 
-Khuyến nghị: **B**.
+Đã chốt: **B** (BR-690).
 
 ### C3-R02 · Đơn thay đổi trong lúc đang thu tiền thì sao? (BR-676, BR-684)
 
@@ -44,7 +45,7 @@ Nam báo bàn 9 tổng 65.000đ. Trong lúc Nam đếm tiền, Hà gọi thêm b
 - **B.** Mỗi lần thanh toán xác nhận đúng một phiên bản và số tiền. Nếu đơn đã đổi kể từ khi hiện số tiền, từ chối xác nhận và hiện tổng mới kèm món vừa đổi.
 - **C.** Khóa đơn ngay khi mở tạm tính.
 
-Khuyến nghị: **B**. Khóa đơn sẽ làm kẹt bàn khi có người quên đóng màn hình tạm tính.
+Đã chốt: **B** (BR-691). Khóa đơn sẽ làm kẹt bàn khi có người quên đóng màn hình tạm tính.
 
 ### C3-R03 · Khách gọi thêm tại bàn trả trước thế nào? (BR-567, BR-569, BR-673)
 
@@ -54,7 +55,7 @@ Một số quán thu tiền trước cả với khách ngồi tại chỗ. Bàn 
 - **B.** Cho tạo đơn mới tại bàn khi mọi đơn đang mở ở đó đã trả tiền. Bàn trống trở lại khi tất cả các đơn đã đóng.
 - **C.** Cho nhiều lần thanh toán trên một đơn.
 
-Khuyến nghị: **B**. Phương án này sẽ sửa BR-569 và giữ quy tắc mỗi đơn một lần thanh toán.
+Đã chốt: **B** (BR-692). Phương án này sửa BR-569 và giữ quy tắc mỗi đơn một lần thanh toán.
 
 ## Chuyển sang chủ đề sau
 

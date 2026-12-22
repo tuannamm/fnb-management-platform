@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at D1-Q01 — Preparation and printing.** [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · [Group C review](C-review.md) · [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · [C.1](modules/C-sales-and-service/01-orders.md) · [Group B review](B-review.md) · [B.5](modules/B-products-and-menus/05-prices.md) · [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Group A summary](A-summary.md) · [A.8 review](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [A.7 review](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [A.6 review](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at E1-Q01 — Payments.** [E.1](modules/E-payments-and-finance/01-payments.md) · [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · [Group C review](C-review.md) · [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · [C.1](modules/C-sales-and-service/01-orders.md) · [Group B review](B-review.md) · [B.5](modules/B-products-and-menus/05-prices.md) · [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Group A summary](A-summary.md) · [A.8 review](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [A.7 review](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [A.6 review](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -114,10 +114,18 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - C2-Q01 Tables and floor service · confirmed (BR-678–BR-684) · **V1 + Enhance**
 - [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) Reservations and specialized sales (M14, M16)
   - C3-Q01 Reservations and specialized sales · confirmed (BR-685–BR-689) · **Enhance**
-- [Group C review](C-review.md) · C3-R01–C3-R03 open
+- [Group C review](C-review.md) · C3-R01–C3-R03 confirmed (BR-690–BR-692) · **V1**
 
 ## Discussion path for group D
 - [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) Preparation and printing (M17–M19)
-  - D1-Q01 Preparation and printing · open
+  - D1-Q01 Preparation and printing · confirmed (BR-693–BR-698) · **V1 + Enhance**
+
+## Discussion path for group E
+- [E.1](modules/E-payments-and-finance/01-payments.md) Payments (M20)
+  - E1-Q01 Payments · open
+- E.2 Taxes and invoices (M21) · planned
+- E.3 Receipts and expenses (M23) · planned
+- E.4 Payables and reconciliation (M24) · planned
+- M22 Register shifts · confirmed in A6-Q02 (BR-572–BR-578)
 
 [Optional discussion · App boundaries](product-architecture.md)

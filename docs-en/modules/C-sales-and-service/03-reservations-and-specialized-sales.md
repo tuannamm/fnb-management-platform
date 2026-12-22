@@ -42,6 +42,24 @@ None of these functions belongs to V1. Plan one only when a real customer needs 
 
 > **Enhance**
 
-## Group C review
+## Group C review decisions · **V1**
 
-All three parts are recorded. See the [group C review](../../C-review.md) for three open cases, C3-R01–C3-R03.
+These decisions close the cases found in the [group C review](../../C-review.md). They belong to build stage 1.
+
+### C3-R01 — What if staff forget to mark items done?
+
+**B.** When a dine-in order is paid, ask the cashier whether everything was served. A yes marks the remaining items done and closes the order. Record these marks as confirmed at payment and leave them out of preparation-time reports. A no keeps the order open. A takeaway order always waits for the real done mark.
+
+> **V1**
+
+### C3-R02 — What if an order changes while it is being paid?
+
+**B.** A payment confirms one exact version and amount of the order. If the order has changed since the amount was shown, refuse the confirmation and show the new total with the changed items. The cashier then collects the correct amount and confirms again.
+
+> **V1**
+
+### C3-R03 — How do guests order more at a prepaid table?
+
+**B.** Allow a new order at a table when every open order there is already paid. The table becomes free when all of its orders are closed. Moving to another table under BR-673 moves all of them together. This amends BR-569.
+
+> **V1**

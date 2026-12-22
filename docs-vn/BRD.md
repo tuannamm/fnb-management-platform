@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến D1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3499,7 +3499,7 @@ Có. V1 ghi đơn trên trình duyệt và nhân viên xác nhận thanh toán t
 | Nhân viên tạo đơn trên trình duyệt cho tại chỗ và mang đi | Khách tự đặt qua QR, website hoặc ứng dụng |
 | Nhân viên đánh dấu đã nhận tiền mặt hoặc chuyển khoản | Cổng thanh toán, thẻ và ví có xác nhận tự động |
 | Hủy đơn, hủy món kèm lý do, ca bán hàng và kiểm đếm tiền | Giao hàng và kênh đối tác |
-| Vai trò Phục vụ (Service Staff) và Thu ngân (Cashier) theo phạm vi chi nhánh | Màn hình bếp, chia trạm và in phiếu |
+| Vai trò Phục vụ (Service Staff) và Thu ngân (Cashier) theo phạm vi chi nhánh | Màn hình bếp, chia trạm và in phiếu bếp |
 
 > **V1** · Ghi đơn trên trình duyệt và xác nhận thanh toán thủ công · **Enhance** · khách tự đặt, cổng thanh toán và giao hàng
 
@@ -3534,14 +3534,14 @@ Nghiệm thu đề xuất — Hà nghỉ giữa ca. Nhân viên khác gọi thê
 Nghiệm thu đề xuất — Đơn mang đi tại CN01 chưa vào danh sách cần làm cho đến khi Nam xác nhận đã nhận tiền.
 
 ### BR-568 · A6-Q01.4
-Mỗi chi nhánh có một danh sách món cần làm dùng chung trên web, đơn cũ trước, gồm số lượng, tùy chọn, ghi chú và bàn. Phục vụ và Thu ngân được đánh dấu đã xong hoặc hoàn tác khi nhầm. Trong V1, người pha chế dùng một trong hai vai trò này.
+Mỗi chi nhánh có một danh sách món cần làm dùng chung trên web, đơn cũ trước, gồm số lượng, tùy chọn, ghi chú và bàn. Phục vụ và Thu ngân được đánh dấu đã xong hoặc hoàn tác khi nhầm. Trong V1, người pha chế dùng một trong hai vai trò này. BR-693 bổ sung cách lọc theo khu chế biến.
 
 > **V1** · Danh sách cần làm dùng chung · **Enhance** · màn hình bếp, chia trạm và in phiếu
 
 Nghiệm thu đề xuất — Hai cà phê sữa của bàn 4 xuất hiện một lần trong danh sách và biến mất khi được đánh dấu đã xong.
 
 ### BR-569 · A6-Q01.5
-Branch Manager quản lý danh sách bàn đơn giản của quán. Mỗi bàn có tối đa một đơn đang mở và hiện trống hoặc đang dùng. Đơn tại chỗ phải chọn bàn khi quán có danh sách bàn. Quán không có bàn thì không cần danh sách.
+Branch Manager quản lý danh sách bàn đơn giản của quán. Mỗi bàn có tối đa một đơn đang mở, trừ trường hợp tại BR-692, và hiện trống hoặc đang dùng. Đơn tại chỗ phải chọn bàn khi quán có danh sách bàn. Quán không có bàn thì không cần danh sách.
 
 > **V1** · Danh sách bàn, chuyển sang bàn trống (BR-673) · **Enhance** · sơ đồ, đặt chỗ và gộp bàn
 
@@ -4411,7 +4411,7 @@ Khi giá một thành phần đổi, liệt kê các combo bị ảnh hưởng v
 Nghiệm thu đề xuất — Giá mua lẻ giảm còn tổng 44.000đ trong khi combo vẫn 45.000đ. Product Manager nhận được cảnh báo.
 
 ### BR-671 · C1-Q01.1
-Theo dõi riêng đơn, thanh toán và từng món, theo bảng dưới. Hàng bán sẵn được tính là đã xong ngay khi gửi. Đơn đóng khi đã trả tiền và mọi món đã xong hoặc đã hủy. Đơn đã đóng không mở lại, sai sót sau đó được xử lý bằng hoàn tiền (BR-587).
+Theo dõi riêng đơn, thanh toán và từng món, theo bảng dưới. Hàng bán sẵn được tính là đã xong ngay khi gửi. Đơn đóng khi đã trả tiền và mọi món đã xong hoặc đã hủy. Đơn đã đóng không mở lại, sai sót sau đó được xử lý bằng hoàn tiền (BR-587). BR-690 quy định món chưa ai đánh dấu.
 
 | Mặt | Giá trị |
 |---|---|
@@ -4465,7 +4465,7 @@ Giảm đơn theo số tiền hoặc phần trăm, hoặc tặng món. Chọn l�
 Nghiệm thu đề xuất — Lan tặng bàn 9 một đĩa bánh 25.000đ vì phục vụ chậm. Hóa đơn không tăng và báo cáo ghi 25.000đ đã tặng.
 
 ### BR-676 · C1-Q01.6
-Mỗi lần gửi có một mã riêng. Khi nhận lại cùng mã, máy chủ trả về kết quả trước đó và không tạo thêm gì. Áp dụng cho đơn mới, món gọi thêm, thanh toán, giảm giá và hoàn tiền. Đây là cách phần bán hàng đáp ứng BR-462.
+Mỗi lần gửi có một mã riêng. Khi nhận lại cùng mã, máy chủ trả về kết quả trước đó và không tạo thêm gì. Áp dụng cho đơn mới, món gọi thêm, thanh toán, giảm giá và hoàn tiền. Đây là cách phần bán hàng đáp ứng BR-462. BR-691 quy định đơn thay đổi khi đang thu tiền.
 
 > **V1**
 
@@ -4562,6 +4562,76 @@ Không. Đơn tại chỗ đang mở đã cho khách trả tiền khi ra về (B
 
 Nghiệm thu đề xuất — Khách gọi bốn lượt trên một đơn đang mở và trả một lần lúc 23:00.
 
+### BR-690 · C3-R01
+Khi đơn tại chỗ được trả tiền, hỏi thu ngân đã phục vụ đủ món chưa. Trả lời có thì đánh dấu các món còn lại đã xong và đóng đơn. Ghi rõ các dấu này được xác nhận lúc thanh toán và không tính vào báo cáo thời gian chế biến. Trả lời chưa thì đơn vẫn mở. Đơn mang đi luôn chờ dấu đã xong thật.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bàn 3 trả tiền khi còn một món chưa đánh dấu. Nam xác nhận đã phục vụ đủ và bàn trống trở lại.
+
+### BR-691 · C3-R02
+Mỗi lần thanh toán xác nhận đúng một phiên bản và số tiền của đơn. Nếu đơn đã đổi kể từ khi hiện số tiền, từ chối xác nhận và hiện tổng mới kèm món vừa đổi. Thu ngân thu đúng số tiền rồi xác nhận lại.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam hiện 65.000đ và Hà gọi thêm bánh 25.000đ. Hệ thống từ chối xác nhận và hiện 90.000đ.
+
+### BR-692 · C3-R03
+Cho tạo đơn mới tại bàn khi mọi đơn đang mở ở đó đã trả tiền. Bàn trống trở lại khi mọi đơn của bàn đã đóng. Chuyển bàn theo BR-673 thì chuyển tất cả các đơn đó cùng lúc. Quyết định này sửa BR-569.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bàn 4 đã trả tiền hai ly cà phê đang làm. Hà mở đơn thứ hai cho một đĩa bánh.
+
+### BR-693 · D1-Q01.1
+Branch Manager được tạo các khu chế biến và gán danh mục vào khu. Chi nhánh vẫn có một danh sách, mỗi máy chọn xem một khu hoặc tất cả. Món có danh mục chưa gán khu xuất hiện ở mọi cách xem. Chi nhánh không tạo khu vẫn dùng như trước (BR-568).
+
+> **V1** · Lọc theo khu · **Enhance** · chia trạm có điều phối và nhiều công đoạn
+
+Nghiệm thu đề xuất — Máy ở bếp chỉ hiện đồ ăn. Danh mục mới chưa gán khu vẫn hiện ở đó cho đến khi có người gán.
+
+### BR-694 · D1-Q01.2
+Có hai cách xem: theo đơn, hoặc cộng các món giống nhau về size và tùy chọn. Món có ghi chú hoặc dấu dị ứng luôn đứng riêng. Ở cách xem cộng dồn, đánh dấu xong một số phần thì tính cho các đơn cũ nhất trước.
+
+> **V1**
+
+Nghiệm thu đề xuất — Sáu ly cà phê sữa giống nhau hiện một dòng. Đánh dấu xong bốn ly thì bốn ly cũ nhất hoàn tất.
+
+### BR-695 · D1-Q01.3
+Món mới và món vừa đổi tự hiện trong 5 giây khi kết nối bình thường, có âm báo và từng máy tắt được. Khi mất kết nối, hiện cảnh báo lớn và giờ cập nhật cuối.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bếp mất kết nối lúc 08:05. Màn hình cảnh báo danh sách được cập nhật lần cuối lúc 08:05.
+
+### BR-696 · D1-Q01.4
+Người dùng danh sách được đánh dấu món "không làm được" kèm lý do. Nhân viên bán hàng tại quán nhận thông báo để mời khách đổi món (BR-674) hoặc yêu cầu hủy (BR-570). Dấu này không làm đổi hóa đơn hoặc trạng thái bán của món. Gợi ý Branch Manager tạm dừng món.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bếp hết trứng. Hà nhận thông báo, khách chọn món khác và hóa đơn chỉ thay đổi khi đó.
+
+### BR-697 · D1-Q01.5
+Sau khi thanh toán, nhân viên in được biên nhận từ trình duyệt trên giấy 58 mm, 80 mm hoặc A4. V1 không tự động in. Biên nhận theo bảng dưới và dùng tên, giá đã ghi trên đơn.
+
+| Biên nhận có | Không có |
+|---|---|
+| Tên quán, địa chỉ, số đơn, mã đơn, thời gian | Giá vốn |
+| Món, size, tùy chọn, số lượng, giá | Dấu dị ứng và ghi chú |
+| Giảm giá, tổng tiền, phương thức thanh toán | Số điện thoại khách |
+| Dòng "Không phải hóa đơn thuế" | Dữ liệu của đơn khác |
+
+> **V1** · Biên nhận từ trình duyệt · **Enhance** · phiếu bếp, tem ly, in tự động và thiết kế mẫu
+
+Nghiệm thu đề xuất — Khách xin biên nhận đơn 27. Biên nhận hiện 65.000đ và dòng "Không phải hóa đơn thuế".
+
+### BR-698 · D1-Q01.6
+Mọi lần in sau đều ghi "Bản in lại" kèm thời gian in và lưu nhật ký người in. Biên nhận của đơn đã hoàn tiền hiện khoản hoàn. Hệ thống ghi nhận yêu cầu in, không xác nhận được giấy đã ra hay chưa.
+
+> **V1**
+
+Nghiệm thu đề xuất — Máy in kẹt giấy và Nam in lại. Tờ thứ hai có chữ "Bản in lại".
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4577,8 +4647,8 @@ Nghiệm thu đề xuất — Khách gọi bốn lượt trên một đơn đang
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
-- [Rà soát nhóm C](C-review.md) · Còn mở C3-R01 đơn không tự đóng, C3-R02 đơn thay đổi khi đang thu tiền và C3-R03 gọi thêm tại bàn trả trước.
-- [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · D1-Q01 đang mở: khu chế biến, cách gom món, cập nhật trực tiếp, món không làm được, biên nhận và in lại.
+- [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
+- [E.1](modules/E-payments-and-finance/01-payments.md) · E1-Q01 đang mở: phương thức thanh toán, trả kết hợp, tiền thối, mã QR chuyển khoản, kiểm tra chuyển khoản, sửa phương thức, chuyển khoản không nhận được và hoàn một phần.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

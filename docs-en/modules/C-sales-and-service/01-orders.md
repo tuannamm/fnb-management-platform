@@ -14,7 +14,7 @@ This work belongs to build stage 1.
 
 ### C1-Q01.1 — How is the state of an order shown?
 
-**B.** Track the order, its payment and each item separately, as listed below. A ready-made item counts as done when it is sent. An order closes when it is paid and every item is done or cancelled. A closed order never reopens, and later mistakes are handled by refund (BR-587).
+**B.** Track the order, its payment and each item separately, as listed below. A ready-made item counts as done when it is sent. An order closes when it is paid and every item is done or cancelled. A closed order never reopens, and later mistakes are handled by refund (BR-587). BR-690 covers items that nobody marked.
 
 | Aspect | Values |
 |---|---|
@@ -63,7 +63,7 @@ This work belongs to build stage 1.
 
 ### C1-Q01.6 — What if an order is sent twice?
 
-**B.** Every submission carries its own identifier. When the server receives the same one again, it returns the earlier result and creates nothing new. Apply this to new orders, added items, payments, discounts and refunds. This is how sales meet BR-462.
+**B.** Every submission carries its own identifier. When the server receives the same one again, it returns the earlier result and creates nothing new. Apply this to new orders, added items, payments, discounts and refunds. This is how sales meet BR-462. BR-691 covers an order that changes during payment.
 
 > **V1**
 

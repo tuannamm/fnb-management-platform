@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3499,7 +3499,7 @@ Yes. V1 records orders in a browser and staff confirm payment by hand, as listed
 | Staff create orders in a browser for dine-in and takeaway | Customers order by QR, website or app |
 | Staff mark cash or bank transfer as received | Payment gateway, cards and wallets with automatic confirmation |
 | Order and item cancellation with a reason, sales shifts and cash counts | Delivery and partner channels |
-| Service Staff and Cashier roles with branch scope | Kitchen display, station routing and printing |
+| Service Staff and Cashier roles with branch scope | Kitchen display, station routing and kitchen printing |
 
 > **V1** · Browser orders and manual payment confirmation · **Enhance** · self-ordering, payment gateway and delivery
 
@@ -3534,14 +3534,14 @@ Set payment timing by service mode. The default is payment after for dine-in and
 Proposed acceptance scenario — A takeaway order at CN01 stays off the preparation list until Nam confirms payment.
 
 ### BR-568 · A6-Q01.4
-Show one shared web list per branch of items to make, oldest first, with quantity, options, notes and table. Service Staff and Cashier may mark an item done or undo a mistake. Preparation staff use one of these two roles in V1.
+Show one shared web list per branch of items to make, oldest first, with quantity, options, notes and table. Service Staff and Cashier may mark an item done or undo a mistake. Preparation staff use one of these two roles in V1. BR-693 adds a filter by preparation area.
 
 > **V1** · Shared preparation list · **Enhance** · kitchen display, stations and printing
 
 Proposed acceptance scenario — Two milk coffees for table 4 appear once on the list and leave it when marked done.
 
 ### BR-569 · A6-Q01.5
-Branch Manager keeps a simple table list for the branch. Each table has at most one open order and shows as free or in use. A dine-in order must have a table when the branch has a table list. A branch without tables needs no list.
+Branch Manager keeps a simple table list for the branch. Each table has at most one open order, except as allowed by BR-692, and shows as free or in use. A dine-in order must have a table when the branch has a table list. A branch without tables needs no list.
 
 > **V1** · Table list, moving to a free table (BR-673) · **Enhance** · floor plan, reservations and merging tables
 
@@ -4411,7 +4411,7 @@ When the price of a component changes, list the affected combos and notify Produ
 Proposed acceptance scenario — Single prices fall to a total of 44,000 VND while the combo stays at 45,000 VND. Product Manager is warned.
 
 ### BR-671 · C1-Q01.1
-Track the order, its payment and each item separately, as listed below. A ready-made item counts as done when it is sent. An order closes when it is paid and every item is done or cancelled. A closed order never reopens, and later mistakes are handled by refund (BR-587).
+Track the order, its payment and each item separately, as listed below. A ready-made item counts as done when it is sent. An order closes when it is paid and every item is done or cancelled. A closed order never reopens, and later mistakes are handled by refund (BR-587). BR-690 covers items that nobody marked.
 
 | Aspect | Values |
 |---|---|
@@ -4465,7 +4465,7 @@ Reduce an order by an amount or percentage, or give an item away. Choose a reaso
 Proposed acceptance scenario — Lan gives table 9 a cake worth 25,000 VND for slow service. The bill does not rise and the report shows 25,000 VND given away.
 
 ### BR-676 · C1-Q01.6
-Every submission carries its own identifier. When the server receives the same one again, it returns the earlier result and creates nothing new. Apply this to new orders, added items, payments, discounts and refunds. This is how sales meet BR-462.
+Every submission carries its own identifier. When the server receives the same one again, it returns the earlier result and creates nothing new. Apply this to new orders, added items, payments, discounts and refunds. This is how sales meet BR-462. BR-691 covers an order that changes during payment.
 
 > **V1**
 
@@ -4562,6 +4562,76 @@ No. An open dine-in order already lets a guest pay when leaving (BR-567). Deposi
 
 Proposed acceptance scenario — A guest orders four rounds on one open order and pays once at 23:00.
 
+### BR-690 · C3-R01
+When a dine-in order is paid, ask the cashier whether everything was served. A yes marks the remaining items done and closes the order. Record these marks as confirmed at payment and leave them out of preparation-time reports. A no keeps the order open. A takeaway order always waits for the real done mark.
+
+> **V1**
+
+Proposed acceptance scenario — Table 3 pays with one item unmarked. Nam confirms that everything was served, and the table becomes free.
+
+### BR-691 · C3-R02
+A payment confirms one exact version and amount of the order. If the order has changed since the amount was shown, refuse the confirmation and show the new total with the changed items. The cashier then collects the correct amount and confirms again.
+
+> **V1**
+
+Proposed acceptance scenario — Nam shows 65,000 VND and Hà adds a 25,000 VND cake. The confirmation is refused and 90,000 VND is shown.
+
+### BR-692 · C3-R03
+Allow a new order at a table when every open order there is already paid. The table becomes free when all of its orders are closed. Moving to another table under BR-673 moves all of them together. This amends BR-569.
+
+> **V1**
+
+Proposed acceptance scenario — Table 4 has paid for two coffees that are being made. Hà opens a second order for a cake.
+
+### BR-693 · D1-Q01.1
+Branch Manager may create preparation areas and assign categories to them. The branch still has one list, and each device shows one area or all of them. Items whose category has no area appear in every view. A branch without areas works as before (BR-568).
+
+> **V1** · Filter by area · **Enhance** · stations with routing and several steps
+
+Proposed acceptance scenario — The kitchen device shows only food. A new category without an area still appears there until somebody assigns it.
+
+### BR-694 · D1-Q01.2
+Offer two views: by order, or added up by identical item, size and options. An item with a note or allergy mark always stands alone. In the added-up view, marking some units done completes the oldest orders first.
+
+> **V1**
+
+Proposed acceptance scenario — Six identical milk coffees show as one line. Marking four done completes the four oldest cups.
+
+### BR-695 · D1-Q01.3
+New and changed items appear by themselves within 5 seconds under a normal connection, with a sound that each device can turn off. When the connection is lost, show a large warning and the time of the last update.
+
+> **V1**
+
+Proposed acceptance scenario — The kitchen loses its connection at 08:05. The screen warns that the list was last updated at 08:05.
+
+### BR-696 · D1-Q01.4
+Anyone using the list may mark an item "cannot be made" with a reason. Sales staff at the branch are alerted to offer another item (BR-674) or request cancellation (BR-570). The mark changes neither the bill nor the item's availability. Suggest that Branch Manager pauses the item.
+
+> **V1**
+
+Proposed acceptance scenario — The kitchen runs out of eggs. Hà is alerted, the guest chooses another item and the bill changes only then.
+
+### BR-697 · D1-Q01.5
+After payment, staff may print a receipt from the browser on 58 mm, 80 mm or A4 paper. V1 prints nothing by itself. The receipt follows the table below and uses the names and prices recorded on the order.
+
+| On the receipt | Not on the receipt |
+|---|---|
+| Branch name, address, order number, order code, time | Cost prices |
+| Items, sizes, options, quantities, prices | Allergy marks and notes |
+| Discounts, total, payment method | Guest phone number |
+| The line "Not a tax invoice" | Data from other orders |
+
+> **V1** · Receipt from the browser · **Enhance** · preparation tickets, cup labels, automatic printing and custom designs
+
+Proposed acceptance scenario — A guest asks for a receipt for order 27. It shows 65,000 VND and the line "Not a tax invoice".
+
+### BR-698 · D1-Q01.6
+Mark every further print as a copy with its print time, and log who printed it. A receipt of a refunded order shows the refund. The system records that printing was requested and cannot confirm that paper came out.
+
+> **V1**
+
+Proposed acceptance scenario — The printer jams and Nam prints again. The second paper says that it is a copy.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4577,8 +4647,8 @@ Proposed acceptance scenario — A guest orders four rounds on one open order an
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
-- [Group C review](C-review.md) · C3-R01 orders that never close, C3-R02 orders changed during payment and C3-R03 more orders at a prepaid table remain open.
-- [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · D1-Q01 is open: preparation areas, grouping, live updates, items that cannot be made, receipts and reprints.
+- [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
+- [E.1](modules/E-payments-and-finance/01-payments.md) · E1-Q01 is open: payment methods, mixed payment, change, transfer QR codes, checking transfers, correcting a method, transfers not received and partial refunds.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

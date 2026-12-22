@@ -14,7 +14,7 @@ Phần việc này thuộc đợt 1.
 
 ### C1-Q01.1 — Thể hiện trạng thái đơn thế nào?
 
-**B.** Theo dõi riêng đơn, thanh toán và từng món, theo bảng dưới. Hàng bán sẵn được tính là đã xong ngay khi gửi. Đơn đóng khi đã trả tiền và mọi món đã xong hoặc đã hủy. Đơn đã đóng không mở lại, sai sót sau đó được xử lý bằng hoàn tiền (BR-587).
+**B.** Theo dõi riêng đơn, thanh toán và từng món, theo bảng dưới. Hàng bán sẵn được tính là đã xong ngay khi gửi. Đơn đóng khi đã trả tiền và mọi món đã xong hoặc đã hủy. Đơn đã đóng không mở lại, sai sót sau đó được xử lý bằng hoàn tiền (BR-587). BR-690 quy định món chưa ai đánh dấu.
 
 | Mặt | Giá trị |
 |---|---|
@@ -63,7 +63,7 @@ Phần việc này thuộc đợt 1.
 
 ### C1-Q01.6 — Gửi đơn hai lần thì sao?
 
-**B.** Mỗi lần gửi có một mã riêng. Khi nhận lại cùng mã, máy chủ trả về kết quả trước đó và không tạo thêm gì. Áp dụng cho đơn mới, món gọi thêm, thanh toán, giảm giá và hoàn tiền. Đây là cách phần bán hàng đáp ứng BR-462.
+**B.** Mỗi lần gửi có một mã riêng. Khi nhận lại cùng mã, máy chủ trả về kết quả trước đó và không tạo thêm gì. Áp dụng cho đơn mới, món gọi thêm, thanh toán, giảm giá và hoàn tiền. Đây là cách phần bán hàng đáp ứng BR-462. BR-691 quy định đơn thay đổi khi đang thu tiền.
 
 > **V1**
 

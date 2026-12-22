@@ -39,13 +39,13 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 
 ### A6-Q01.4 — Quầy pha chế biết phải làm món gì bằng cách nào?
 
-**B.** Mỗi chi nhánh có một danh sách món cần làm dùng chung trên web, đơn cũ trước, gồm số lượng, tùy chọn, ghi chú và bàn. Phục vụ và Thu ngân được đánh dấu đã xong hoặc hoàn tác khi nhầm. Trong V1, người pha chế dùng một trong hai vai trò này.
+**B.** Mỗi chi nhánh có một danh sách món cần làm dùng chung trên web, đơn cũ trước, gồm số lượng, tùy chọn, ghi chú và bàn. Phục vụ và Thu ngân được đánh dấu đã xong hoặc hoàn tác khi nhầm. Trong V1, người pha chế dùng một trong hai vai trò này. BR-693 bổ sung cách lọc theo khu chế biến.
 
 > **V1** · Danh sách cần làm dùng chung · **Enhance** · màn hình bếp, chia trạm và in phiếu
 
 ### A6-Q01.5 — V1 quản lý bàn thế nào?
 
-**B.** Branch Manager quản lý danh sách bàn đơn giản của quán. Mỗi bàn có tối đa một đơn đang mở và hiện trống hoặc đang dùng. Đơn tại chỗ phải chọn bàn khi quán có danh sách bàn. Quán không có bàn thì không cần danh sách.
+**B.** Branch Manager quản lý danh sách bàn đơn giản của quán. Mỗi bàn có tối đa một đơn đang mở, trừ trường hợp tại BR-692, và hiện trống hoặc đang dùng. Đơn tại chỗ phải chọn bàn khi quán có danh sách bàn. Quán không có bàn thì không cần danh sách.
 
 > **V1** · Danh sách bàn, chuyển sang bàn trống (BR-673) · **Enhance** · sơ đồ, đặt chỗ và gộp bàn
 

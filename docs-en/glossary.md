@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -253,6 +253,10 @@ An **area** groups tables, such as the first floor or garden. **Waiting time** c
 
 A **reservation** holds a table for a future time. A **waitlist** queues guests who are already there. An **advance order** asks for items to be ready later. A **pickup display** shows order numbers to waiting guests. A **bar tab** is an open order paid at the end. **Stored bottles** belong to a guest and stay at the café. All of these are Enhance except an open order paid at the end (BR-685–BR-689).
 
-## D1-Q01 — Preparation and printing (open)
+## D1-Q01 — Preparation and printing
 
-A **preparation area** is where items are made, such as the bar or kitchen. A **station** in a kitchen display is Enhance and adds routing and several steps. A **preparation ticket** is a printed note for the kitchen. A **receipt** proves that an order was paid and is not a tax **invoice** (M21). A **reprint** is a further copy of the same receipt. The rules are under discussion.
+A **preparation area** is where items are made, such as the bar or kitchen. A **station** in a kitchen display is Enhance and adds routing and several steps. A **preparation ticket** is a printed note for the kitchen. A **receipt** proves that an order was paid and is not a tax **invoice** (M21). A **reprint** is a further copy of the same receipt.
+
+## E1-Q01 — Payments (open)
+
+A **payment method** is how the guest pays, such as cash or bank transfer. A **mixed payment** uses several methods for one order. **Change** is cash returned from the amount handed over and differs from a **refund**, which returns money for a sale. A **transfer QR code** fills in the account, amount and order code and does not prove that money arrived. A **payment gateway** confirms payment automatically and is Enhance (BR-564). The rules are under discussion.
