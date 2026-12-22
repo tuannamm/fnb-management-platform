@@ -108,7 +108,7 @@ BR-564 bổ sung hai vai trò bán hàng theo phạm vi chi nhánh là Phục v�
 
 ### A3-Q02.5 — Ai quản lý sản phẩm và menu?
 
-**B.** Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. BR-524 bổ sung nguyên liệu và đơn vị tính dùng chung ở phạm vi doanh nghiệp. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan.
+**B.** Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. BR-524 bổ sung nguyên liệu và đơn vị tính dùng chung ở phạm vi doanh nghiệp. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan. BR-741 quy định về công thức.
 
 > **V1** · Product Manager · **Enhance** · vai trò riêng cho giá, menu và công thức
 
@@ -306,7 +306,7 @@ Hà · Mây Coffee
 
 ### A3-Q05.8 — Inventory Staff được tra cứu gì?
 
-**B.** Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho.
+**B.** Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho. BR-741 hiện phần trừ do bán hàng theo tổng mỗi ngày.
 
 > **V1**
 

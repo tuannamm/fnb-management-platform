@@ -1,6 +1,6 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 
@@ -553,7 +553,7 @@ The earlier two-warehouse example for one drink was rejected under A1-Q07.13. So
 
 **C.** Configure blocking, warnings or permission-controlled negative stock by warehouse and ingredient.
 
-> **V1** · Block insufficient stock · **Enhance** · configurable negative stock
+> **V1** · Block issues and transfers, warn during sales (BR-740) · **Enhance** · configurable negative stock
 
 ### A1-Q07.16 — What can be reserved?
 

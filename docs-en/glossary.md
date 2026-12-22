@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -277,6 +277,10 @@ A **supplier debt** is money the café still owes for goods or services. A **sup
 
 **Goods** are everything kept in stock: ingredients, packaging and consumables, and ready-made goods. A **semi-finished good** is prepared in advance, such as cooked pearls. The **base unit** is used for stock (BR-533). A **purchase unit** is how the supplier sells, such as a case. A **conversion** states how many base units one purchase unit holds. **Average cost** spreads the purchase price over all units in a warehouse. **Minimum stock** is the level below which a warehouse should reorder. A **provisional entry** is a good that Product Manager has not confirmed yet. **Guest money to return** is an excess transfer and is not sales.
 
-## F2-Q01 — Recipes and stock deduction (open)
+## F2-Q01 — Recipes and stock deduction
 
-A **recipe** lists the goods and quantities used for one unit of an item. A **recipe line** is one of those goods. **Stock deduction** lowers a balance because an item was made or sold. A **theoretical balance** results from recorded movements, and an **actual balance** comes from counting. **Negative stock** means the records show less than zero. **Estimated cost** is the cost of a recipe at current average costs. The rules are under discussion.
+A **recipe** lists the goods and quantities used for one unit of an item. A **recipe line** is one of those goods. **Stock deduction** lowers a balance because an item was made or sold. A **theoretical balance** results from recorded movements, and an **actual balance** comes from counting. **Negative stock** means the records show less than zero. **Estimated cost** is the cost of a recipe at current average costs, without wages or rent. A **loss** is stock used or spoiled without a sale.
+
+## F3-Q01 — Purchases and replenishment (open)
+
+A **goods receipt** records what arrived from a supplier. A **purchase order** is a request sent to a supplier before delivery. A **supply request** asks another warehouse of the same organization for goods. A **transfer** moves goods between two warehouses and is not a purchase. **In transit** means sent and not yet received. A **supplier return** sends goods back to the supplier. The rules are under discussion.

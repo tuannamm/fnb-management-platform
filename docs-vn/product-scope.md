@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -278,6 +278,8 @@ Cần xác minh quy định Việt Nam hiện hành khi đặc tả thuế và h
 - Đơn vị và quy đổi, giá nhập, giá vốn, mã lô, ngày sản xuất, hạn dùng, tồn tối thiểu và tối đa.
 
 ### M26. Công thức và định lượng
+
+- [F2-Q01](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) (BR-736–BR-743) · **V1** · Công thức cho size và tùy chọn, trừ tồn khi gửi món, ảnh hưởng tồn khi hủy món, vẫn bán khi số ghi nhận không đủ, giá vốn dự kiến và bao bì theo hình thức phục vụ. **Enhance** · Công thức nhiều cấp hoặc theo chi nhánh, tỷ lệ hao hụt, nguyên liệu thay thế và giá vốn đầy đủ.
 
 - Công thức theo món, size, topping, bán thành phẩm và nhiều cấp. Quản lý phiên bản công thức.
 - Định lượng, hao hụt, nguyên liệu thay thế, giá vốn dự kiến, tự ghi nhận tiêu hao và xử lý nguyên liệu khi hủy hoặc làm lại món.

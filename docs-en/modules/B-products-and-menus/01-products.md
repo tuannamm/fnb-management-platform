@@ -56,6 +56,6 @@ This work belongs to build stage 1, except the stock link in BR-643, which belon
 
 ### B1-Q01.7 — How does a ready-made item relate to stock?
 
-**B.** Link a ready-made item to one entry in the shared catalog (BR-523) with the same unit. Selling one deducts one from the branch's stock source when the branch tracks inventory (BR-65). An item without a link can still be sold and shows as not tracked. Group F decides when stock is deducted. This work belongs to build stage 2.
+**B.** Link a ready-made item to one entry in the shared catalog (BR-523) with the same unit. Selling one deducts one from the branch's stock source when the branch tracks inventory (BR-65). An item without a link can still be sold and shows as not tracked. BR-738 sets when stock is deducted. This work belongs to build stage 2.
 
 > **V1**

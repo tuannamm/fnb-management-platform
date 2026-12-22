@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -508,7 +508,7 @@ Nghiệm thu đề xuất — Với đơn M02 bán và M01 thực hiện, chỉ 
 ### BR-73 · A1-Q07.15
 Cấu hình chặn, cảnh báo hoặc cho phép tồn âm theo quyền, theo từng kho và nguyên liệu.
 
-> **V1** · Chặn khi thiếu tồn · **Enhance** · cấu hình tồn âm
+> **V1** · Chặn xuất kho và điều chuyển, cảnh báo khi bán (BR-740) · **Enhance** · cấu hình tồn âm
 
 Nghiệm thu đề xuất — Chặn xuất âm khi không có quyền và không tự trừ kho khác.
 
@@ -2866,7 +2866,7 @@ Tách Warehouse Manager và Inventory Staff. Quản lý kho xử lý yêu cầu 
 Nghiệm thu đề xuất — Xuất 10 kg nhưng nhận 9 kg thì người nhận ghi thực nhận 9 kg và báo thiếu 1 kg, không tự duyệt điều chỉnh.
 
 ### BR-477 · A3-Q02.5
-Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. BR-524 bổ sung nguyên liệu và đơn vị tính dùng chung ở phạm vi doanh nghiệp. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan.
+Gán riêng Product Manager để quản lý danh mục, sản phẩm, biến thể, topping, combo và menu. BR-524 bổ sung nguyên liệu và đơn vị tính dùng chung ở phạm vi doanh nghiệp. Quyền duyệt giá, xem giá vốn và công thức cần chốt riêng tại module liên quan. BR-741 quy định về công thức.
 
 > **V1** · Product Manager · **Enhance** · vai trò riêng cho giá, menu và công thức
 
@@ -3038,7 +3038,7 @@ Nghiệm thu đề xuất — Dừng bán cà phê sữa ở CN01 không ảnh h
 > **V1**
 
 ### BR-505 · A3-Q05.8
-Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho.
+Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho. BR-741 hiện phần trừ do bán hàng theo tổng mỗi ngày.
 
 > **V1**
 
@@ -4174,7 +4174,7 @@ Product Manager được chọn chất gây dị ứng từ danh sách chung. Gh
 Nghiệm thu đề xuất — Khách dị ứng đậu phộng hỏi về món chưa nhập. Nhân viên thấy "chưa khai báo" và hỏi lại bếp.
 
 ### BR-643 · B1-Q01.7
-Liên kết hàng bán sẵn với một mục trong danh mục dùng chung (BR-523) có cùng đơn vị. Bán một thì trừ một ở nguồn tồn của quán khi quán theo dõi tồn kho (BR-65). Món chưa liên kết vẫn bán được và hiện là không theo dõi tồn. Nhóm F quyết định thời điểm trừ tồn. Phần việc này thuộc đợt 2.
+Liên kết hàng bán sẵn với một mục trong danh mục dùng chung (BR-523) có cùng đơn vị. Bán một thì trừ một ở nguồn tồn của quán khi quán theo dõi tồn kho (BR-65). Món chưa liên kết vẫn bán được và hiện là không theo dõi tồn. BR-738 quy định thời điểm trừ tồn. Phần việc này thuộc đợt 2.
 
 > **V1**
 
@@ -4953,10 +4953,85 @@ Warehouse Manager được tạo mục tạm gồm tên, loại và đơn vị g
 
 Nghiệm thu đề xuất — "Sua tuoi 1L" được tạo lúc nhận hàng. Product Manager gộp vào "Sữa tươi" và chỉ còn một số tồn.
 
+### BR-736 · F2-Q01.1
+Mỗi size của món có thể có công thức, món không có size thì có một công thức. Tùy chọn có dùng nguyên liệu được khai định lượng riêng và cộng vào công thức. Tùy chọn như ít đá không cần khai. Combo trừ tồn theo từng thành phần (BR-656). Hàng bán sẵn dùng liên kết tại BR-643 và không cần công thức.
+
+> **V1** · Size và tùy chọn · **Enhance** · công thức nhiều cấp, tỷ lệ hao hụt và nguyên liệu thay thế
+
+Nghiệm thu đề xuất — Trà sữa L thêm trân châu trừ công thức size L và thêm 20 g trân châu.
+
+### BR-737 · F2-Q01.2
+Không. Món chưa có công thức vẫn bán được và không trừ tồn. Liệt kê các món này cho Product Manager và hiện số lượng món đó bên cạnh số tồn, để không ai hiểu nhầm số tồn là đầy đủ. Chi nhánh không theo dõi tồn kho (BR-65) thì không trừ gì dù món đã có công thức.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 có công thức cho 25 trong 40 món. Cả 40 món đều bán được, và màn hình tồn kho ghi "15 món chưa có công thức".
+
+### BR-738 · F2-Q01.3
+Trừ tồn của món pha chế khi món được gửi pha chế. Với đơn trả tiền trước, đó là lúc xác nhận thanh toán (BR-567). Trừ hàng bán sẵn khi nhân viên gửi đơn, hoặc khi xác nhận thanh toán nếu trước đó chưa gửi. Mỗi món chỉ trừ một lần từ nguồn tồn của chi nhánh (BR-61, BR-71). Dấu đã xong không trừ tồn.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bàn 5 gửi hai ly cà phê lúc 9:00 và trả tiền lúc 11:00. Tồn giảm lúc 9:00 và không đổi lúc 11:00.
+
+### BR-739 · F2-Q01.4
+Người yêu cầu hủy cho biết món đã làm chưa, và người duyệt thấy câu trả lời này (BR-570). Với hàng bán sẵn, câu hỏi là hàng còn bán lại được không. Món đã đánh dấu xong luôn được tính là đã làm. Tồn chỉ thay đổi khi việc hủy được duyệt. Bảng dưới nêu từng tình huống.
+
+| Tình huống | Tồn kho |
+|---|---|
+| Hủy, chưa làm | Trả lại |
+| Hủy, đã làm | Ghi là hao hụt |
+| Đổi từ M sang L, chưa làm | Trả lại M và trừ L |
+| Tặng món | Vẫn trừ, ghi là món tặng |
+| Khách bỏ đi không trả tiền, món đã làm | Ghi là hao hụt |
+| Hoàn tiền | Riêng việc này không đổi tồn |
+| Làm lại món | Trừ thêm một lần |
+
+> **V1**
+
+Nghiệm thu đề xuất — Một ly cà phê đã gửi bị hủy khi chưa làm. Sau khi duyệt, 25 g cà phê được trả lại kho.
+
+### BR-740 · F2-Q01.5
+Vẫn bán và cảnh báo nhân viên bằng tên loại hàng, không kèm số lượng. Tồn có thể âm. Liệt kê hàng tồn âm cho Branch Manager và Warehouse Manager đến khi phiếu nhập còn thiếu hoặc lần kiểm kê điều chỉnh lại. Khi tồn không dương, dùng giá vốn gần nhất đã biết. Xuất kho và điều chuyển vẫn bị chặn khi thiếu tồn. Khi hàng thật sự hết, Branch Manager tạm dừng món (BR-502). Quyết định này sửa BR-73.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hệ thống ghi 0 ml sữa trong khi tủ lạnh còn 10 hộp. Ly cà phê vẫn bán được, sữa hiện −30 ml và nằm trong danh sách. Việc điều chuyển sữa từ chính kho đó bị từ chối.
+
+### BR-741 · F2-Q01.6
+Công thức mới áp dụng cho món được gửi sau khi lưu. Lần bán cũ giữ định lượng đã dùng. Lịch sử ghi ai đổi, khi nào, giá trị trước và sau. Product Manager lập công thức trong phạm vi của mình. Chỉ Product Manager đúng phạm vi và người có quyền xem giá vốn thấy định lượng. Vai trò kho thấy phần trừ do bán hàng dưới dạng một số tổng mỗi ngày cho từng loại hàng, để lịch sử không làm lộ công thức.
+
+> **V1** · Một công thức cho cả thương hiệu · **Enhance** · công thức theo chi nhánh
+
+Nghiệm thu đề xuất — Cà phê tăng từ 25 g lên 27 g lúc 14:00. Các ly gửi buổi sáng vẫn giữ 25 g.
+
+### BR-742 · F2-Q01.7
+Hiện giá vốn dự kiến và tỷ lệ trên giá bán, chỉ cho người có quyền xem giá vốn (BR-516). Dùng giá bình quân tại nguồn tồn của chi nhánh được chọn (BR-732), như ví dụ dưới. Ghi rõ số này chưa gồm lương, mặt bằng và điện nước. Khi một loại hàng chưa có giá vốn, đánh dấu kết quả là chưa đầy đủ, không tính là 0đ.
+
+| Cà phê sữa M, mang đi | Định lượng | Giá vốn |
+|---|---:|---:|
+| Cà phê hạt | 25 g | 5.000đ |
+| Sữa đặc | 30 ml | 1.800đ |
+| Đá | 150 g | 300đ |
+| Ly, nắp, ống hút | 1 bộ | 1.200đ |
+| Giá vốn dự kiến | | 8.300đ |
+| Tỷ lệ trên giá bán 30.000đ | | khoảng 28% |
+
+> **V1** · Giá vốn dự kiến · **Enhance** · giá vốn đầy đủ gồm chi phí chung, và cảnh báo món không còn lãi
+
+Nghiệm thu đề xuất — Chủ quán thấy 8.300đ và khoảng 28%. Product Manager không có quyền xem giá vốn chỉ thấy định lượng.
+
+### BR-743 · F2-Q01.8
+Mỗi dòng công thức áp dụng cho tại chỗ, mang đi hoặc cả hai, mặc định là cả hai. Hình thức phục vụ của đơn lúc gửi món quyết định dòng nào được trừ.
+
+> **V1**
+
+Nghiệm thu đề xuất — Cùng một ly cà phê, bán mang đi thì trừ ly giấy, nắp và ống hút, uống tại chỗ thì không trừ các thứ đó.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
-- A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
+- A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt và kiểm soát khác chủ thể. BR-738 đã chốt thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
 - A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính.
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
@@ -4971,7 +5046,7 @@ Nghiệm thu đề xuất — "Sua tuoi 1L" được tạo lúc nhận hàng. Pr
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
 - Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
-- [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) · F2-Q01 đang mở: công thức theo size và tùy chọn, món chưa có công thức, thời điểm trừ tồn, món đã hủy, thiếu tồn khi bán, đổi công thức, giá vốn dự kiến và bao bì theo hình thức phục vụ.
+- [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) · F3-Q01 đang mở: ghi nhận hàng mua, người nhập giá, hóa đơn lệch với hàng, mua chợ bằng tiền mặt, yêu cầu cấp hàng, kho tổng không đủ hàng, chênh lệch điều chuyển, trả hàng và sửa phiếu.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

@@ -1,6 +1,6 @@
 # A.1 — Cấu trúc tổ chức và quyền sở hữu
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt) · **V1**
 
@@ -553,7 +553,7 @@ Ví dụ trước đây trừ hai kho cho cùng một ly đã bị loại theo A
 
 **C.** Cấu hình chặn, cảnh báo hoặc cho phép tồn âm theo quyền, theo từng kho và nguyên liệu.
 
-> **V1** · Chặn khi thiếu tồn · **Enhance** · cấu hình tồn âm
+> **V1** · Chặn xuất kho và điều chuyển, cảnh báo khi bán (BR-740) · **Enhance** · cấu hình tồn âm
 
 ### A1-Q07.16 — Có thể giữ trước những loại hàng nào?
 

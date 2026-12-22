@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -508,7 +508,7 @@ Proposed acceptance scenario — For a sale by M02 fulfilled by M01, record cons
 ### BR-73 · A1-Q07.15
 Configure blocking, warnings or permission-controlled negative stock by warehouse and ingredient.
 
-> **V1** · Block insufficient stock · **Enhance** · configurable negative stock
+> **V1** · Block issues and transfers, warn during sales (BR-740) · **Enhance** · configurable negative stock
 
 Proposed acceptance scenario — Reject an unauthorized negative issue without drawing from another warehouse.
 
@@ -2866,7 +2866,7 @@ Separate Warehouse Manager and Inventory Staff. Managers handle supply requests 
 Proposed acceptance scenario — For 10 kg dispatched and 9 kg received, the receiver records 9 kg and reports a 1 kg shortage without approving the adjustment.
 
 ### BR-477 · A3-Q02.5
-Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. BR-524 adds shared ingredients and units at organization scope. Price approval, costs and recipes require separate decisions in the relevant modules.
+Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. BR-524 adds shared ingredients and units at organization scope. Price approval, costs and recipes require separate decisions in the relevant modules. BR-741 covers recipes.
 
 > **V1** · Product Manager · **Enhance** · separate pricing, menu and recipe roles
 
@@ -3038,7 +3038,7 @@ Allow receipts, issues and counts at assigned warehouses without also assigning 
 > **V1**
 
 ### BR-505 · A3-Q05.8
-Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access.
+Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access. BR-741 shows sales deductions as daily totals.
 
 > **V1**
 
@@ -4174,7 +4174,7 @@ Product Manager may choose allergens from a common list. Record one of three res
 Proposed acceptance scenario — A guest with a peanut allergy asks about an item with no entry. Staff see "not declared" and ask the kitchen.
 
 ### BR-643 · B1-Q01.7
-Link a ready-made item to one entry in the shared catalog (BR-523) with the same unit. Selling one deducts one from the branch's stock source when the branch tracks inventory (BR-65). An item without a link can still be sold and shows as not tracked. Group F decides when stock is deducted. This work belongs to build stage 2.
+Link a ready-made item to one entry in the shared catalog (BR-523) with the same unit. Selling one deducts one from the branch's stock source when the branch tracks inventory (BR-65). An item without a link can still be sold and shows as not tracked. BR-738 sets when stock is deducted. This work belongs to build stage 2.
 
 > **V1**
 
@@ -4953,10 +4953,85 @@ Warehouse Manager may create a provisional entry with a name, kind and base unit
 
 Proposed acceptance scenario — "Sua tuoi 1L" is created at the dock. Product Manager merges it into "Fresh milk", and the balance becomes one figure.
 
+### BR-736 · F2-Q01.1
+Each size of an item, or the item itself when it has no sizes, may have a recipe. An option that uses goods may have its own quantities, which are added to the recipe. An option such as less ice needs none. A combo deducts through its components (BR-656). A ready-made item uses its link (BR-643) and needs no recipe.
+
+> **V1** · Sizes and options · **Enhance** · recipes in several levels, waste rates and substitute goods
+
+Proposed acceptance scenario — A milk tea L with pearls deducts the L recipe plus 20 g of pearls.
+
+### BR-737 · F2-Q01.2
+No. An item without a recipe can be sold and deducts nothing. List such items for Product Manager, and show their number next to stock figures so that nobody takes the figures as complete. A branch that does not track inventory (BR-65) deducts nothing even when recipes exist.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 has recipes for 25 of 40 items. All 40 can be sold, and the stock screen shows "15 items without a recipe".
+
+### BR-738 · F2-Q01.3
+Deduct a prepared item when it is sent to preparation. With payment before, that is when payment is confirmed (BR-567). Deduct a ready-made item when staff send the order, or when payment is confirmed if it was not sent before. Each item is deducted once from the branch's stock source (BR-61, BR-71). The done mark deducts nothing.
+
+> **V1**
+
+Proposed acceptance scenario — Table 5 sends two coffees at 9:00 and pays at 11:00. Stock falls at 9:00 and does not change at 11:00.
+
+### BR-739 · F2-Q01.4
+The person who requests the cancellation states whether the item was made, and the approver sees that answer (BR-570). For a ready-made item, the question is whether it can still be sold. An item marked done always counts as made. Stock changes only when the cancellation is approved. The table shows each situation.
+
+| Situation | Stock |
+|---|---|
+| Cancelled, not made | The goods return |
+| Cancelled, already made | Recorded as a loss |
+| Changed from M to L, not made | M returns and L is deducted |
+| Item given away | Stays deducted, recorded as given away |
+| Guest leaves without paying, item already made | Recorded as a loss |
+| Money refunded | No change by itself |
+| Item made again | Deducted once more |
+
+> **V1**
+
+Proposed acceptance scenario — A sent coffee is cancelled before it is made. After approval, 25 g of coffee returns to stock.
+
+### BR-740 · F2-Q01.5
+Continue the sale and warn the staff member with the name of the good, without its quantity. The balance may become negative. List negative goods for Branch Manager and Warehouse Manager until a missing receipt or a count corrects them. While the balance is not positive, use the last known cost. Issues and transfers stay blocked when stock is insufficient. When goods have really run out, Branch Manager pauses the item (BR-502). This amends BR-73.
+
+> **V1**
+
+Proposed acceptance scenario — Records show 0 ml of milk while 10 cartons are in the fridge. The drink is sold, milk shows −30 ml and appears on the list. A transfer of milk from the same warehouse is refused.
+
+### BR-741 · F2-Q01.6
+A changed recipe applies to items sent after it is saved. Earlier sales keep the quantities they used. The history shows who changed it, when, and the values before and after. Product Manager maintains recipes within scope. Only Product Manager in scope and people with cost visibility see the quantities. Warehouse roles see sales deductions as one daily total for each good, so that the history does not reveal a recipe.
+
+> **V1** · One recipe for the whole brand · **Enhance** · recipes by branch
+
+Proposed acceptance scenario — Coffee rises from 25 g to 27 g at 14:00. Drinks sent in the morning keep 25 g.
+
+### BR-742 · F2-Q01.7
+Show the estimated cost and its share of the selling price, only to people with cost visibility (BR-516). Use the average costs at the chosen branch's stock source (BR-732), as in the example. State clearly that wages, rent and electricity are not included. When a good has no cost yet, mark the result as incomplete instead of counting it as zero.
+
+| Milk coffee M, takeaway | Quantity | Cost |
+|---|---:|---:|
+| Coffee beans | 25 g | 5,000 VND |
+| Condensed milk | 30 ml | 1,800 VND |
+| Ice | 150 g | 300 VND |
+| Cup, lid, straw | 1 set | 1,200 VND |
+| Estimated cost | | 8,300 VND |
+| Share of the 30,000 VND price | | about 28% |
+
+> **V1** · Estimated cost · **Enhance** · full cost with shared expenses, and warnings when an item becomes unprofitable
+
+Proposed acceptance scenario — The owner sees 8,300 VND and about 28%. Product Manager without cost visibility sees the quantities only.
+
+### BR-743 · F2-Q01.8
+Each recipe line applies to dine-in, takeaway or both, with both as the default. The order's service mode when the item is sent decides which lines are deducted.
+
+> **V1**
+
+Proposed acceptance scenario — The same coffee deducts a paper cup, lid and straw for takeaway and none of them for dine-in.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
-- A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
+- A1-Q07. Define source selection when ingredient settings conflict, approval thresholds and controls across legal entities in group F. BR-738 settles the time of deduction.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
 - A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed.
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
@@ -4971,7 +5046,7 @@ Proposed acceptance scenario — "Sua tuoi 1L" is created at the dock. Product M
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
-- [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) · F2-Q01 is open: recipes by size and option, items without a recipe, time of deduction, cancelled items, insufficient stock during sales, recipe changes, estimated cost and packaging by service mode.
+- [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) · F3-Q01 is open: recording purchases, who enters prices, bills that differ from the goods, market purchases in cash, supply requests, shortages at the central warehouse, transfer differences, returns and corrections.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

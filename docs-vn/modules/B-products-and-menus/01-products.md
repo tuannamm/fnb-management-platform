@@ -56,6 +56,6 @@ Phần việc này thuộc đợt 1, trừ liên kết tồn kho tại BR-643 th
 
 ### B1-Q01.7 — Hàng bán sẵn liên quan đến tồn kho thế nào?
 
-**B.** Liên kết hàng bán sẵn với một mục trong danh mục dùng chung (BR-523) có cùng đơn vị. Bán một thì trừ một ở nguồn tồn của quán khi quán theo dõi tồn kho (BR-65). Món chưa liên kết vẫn bán được và hiện là không theo dõi tồn. Nhóm F quyết định thời điểm trừ tồn. Phần việc này thuộc đợt 2.
+**B.** Liên kết hàng bán sẵn với một mục trong danh mục dùng chung (BR-523) có cùng đơn vị. Bán một thì trừ một ở nguồn tồn của quán khi quán theo dõi tồn kho (BR-65). Món chưa liên kết vẫn bán được và hiện là không theo dõi tồn. BR-738 quy định thời điểm trừ tồn. Phần việc này thuộc đợt 2.
 
 > **V1**

@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -47,8 +47,8 @@
 
 - M25. Materials · [F1-Q01](F-inventory-and-supply/01-materials.md)
 - M26. Recipes and quantities · [F2-Q01](F-inventory-and-supply/02-recipes-and-stock-deduction.md)
-- M27. Stock control · **V1** · Manual requests, dispatch, receipt and discrepancy checks · **Enhance** · multiple sources, partial receipt, returns and automation
-- M28. Purchasing and suppliers · **V1** · Record purchases · **Enhance** · sourcing rules by ingredient (BR-81)
+- M27. Stock control · **V1** · Manual requests, dispatch, receipt and discrepancy checks · **Enhance** · multiple sources, partial receipt, returns and automation · [F3-Q01](F-inventory-and-supply/03-purchases-and-replenishment.md)
+- M28. Purchasing and suppliers · **V1** · Record purchases · **Enhance** · sourcing rules by ingredient (BR-81) · [F3-Q01](F-inventory-and-supply/03-purchases-and-replenishment.md)
 - M29. Production and central kitchens · **Enhance** · Production units and central kitchens (A1-Q08)
 
 ## G. Customers and marketing

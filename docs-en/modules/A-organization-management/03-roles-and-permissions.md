@@ -108,7 +108,7 @@ BR-564 adds two sales roles with branch scope: Service Staff and Cashier. BR-565
 
 ### A3-Q02.5 — Who manages products and menus?
 
-**B.** Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. BR-524 adds shared ingredients and units at organization scope. Price approval, costs and recipes require separate decisions in the relevant modules.
+**B.** Assign Product Manager separately for product categories, products, variants, modifiers, combos and menus. BR-524 adds shared ingredients and units at organization scope. Price approval, costs and recipes require separate decisions in the relevant modules. BR-741 covers recipes.
 
 > **V1** · Product Manager · **Enhance** · separate pricing, menu and recipe roles
 
@@ -306,7 +306,7 @@ Active → Revoked or Ended → New assignment required
 
 ### A3-Q05.8 — What can Inventory Staff look up?
 
-**B.** Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access.
+**B.** Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access. BR-741 shows sales deductions as daily totals.
 
 > **V1**
 

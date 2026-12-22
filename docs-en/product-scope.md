@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -278,6 +278,8 @@ Verify current Vietnamese requirements when specifying taxes and invoicing.
 - Units and conversions, purchase prices, costs, lot codes, production and expiry dates and minimum and maximum stock.
 
 ### M26. Recipes and quantities
+
+- [F2-Q01](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) (BR-736–BR-743) · **V1** · Recipes for sizes and options, deduction when sent, stock effect of cancelled items, sales despite missing stock, estimated cost and packaging by service mode. **Enhance** · Recipes in several levels or by branch, waste rates, substitutes and full cost.
 
 - Version recipes for items, sizes, toppings, intermediate goods and nested preparations.
 - Quantities, waste rates, substitutions, estimated cost, automatic consumption records and material handling for cancellations and remakes.
