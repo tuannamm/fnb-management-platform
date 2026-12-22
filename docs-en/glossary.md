@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -249,6 +249,10 @@ An **order draft** exists only on the screen of the person writing it. An **open
 
 An **area** groups tables, such as the first floor or garden. **Waiting time** counts from the moment an item is sent. **Served** means an item has reached the guest and differs from **done**, which means it is made. A **provisional bill** shows the current total before payment. It is neither a **receipt**, which proves payment, nor a tax **invoice**.
 
-## C3-Q01 — Reservations and specialized sales (open)
+## C3-Q01 — Reservations and specialized sales
 
-A **reservation** holds a table for a future time. A **waitlist** queues guests who are already there. An **advance order** asks for items to be ready later. A **pickup display** shows order numbers to waiting guests. A **bar tab** is an open order paid at the end. **Stored bottles** belong to a guest and stay at the café. Whether V1 includes them is under discussion.
+A **reservation** holds a table for a future time. A **waitlist** queues guests who are already there. An **advance order** asks for items to be ready later. A **pickup display** shows order numbers to waiting guests. A **bar tab** is an open order paid at the end. **Stored bottles** belong to a guest and stay at the café. All of these are Enhance except an open order paid at the end (BR-685–BR-689).
+
+## D1-Q01 — Preparation and printing (open)
+
+A **preparation area** is where items are made, such as the bar or kitchen. A **station** in a kitchen display is Enhance and adds routing and several steps. A **preparation ticket** is a printed note for the kitchen. A **receipt** proves that an order was paid and is not a tax **invoice** (M21). A **reprint** is a further copy of the same receipt. The rules are under discussion.

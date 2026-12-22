@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -181,6 +181,8 @@ Track physical availability, service progress and reservations separately. Propo
 
 ### M14. Reservations and waitlists
 
+> **Enhance** · Reservations, waitlists and advance orders ([C3-Q01](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), BR-685–BR-686)
+
 - Online or staff bookings, timed capacity checks, area and table selection, deposits, confirmations and reminders.
 - Reschedule, cancel, check guests in, track no-shows, manage waitlists, call guests when tables open and accept preorders.
 
@@ -192,6 +194,8 @@ Track physical availability, service progress and reservations separately. Propo
 - Monitor service times and outstanding items, confirm delivery to guests and record incidents.
 
 ### M16. Specialized sales
+
+> **Enhance** · Buffet, hourly fees, pickup display, tabs with a deposit and stored bottles ([C3-Q01](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), BR-687–BR-689)
 
 - Per-person adult and child buffet pricing, time and per-round item limits and food waste charges.
 - Hourly room fees, timed services, weighed sales, bar tabs, guest bottle storage and pickup numbers.

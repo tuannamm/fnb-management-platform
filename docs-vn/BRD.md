@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4527,6 +4527,41 @@ Hiện tạm tính của một đơn gồm món, tùy chọn, giảm giá và t�
 
 Nghiệm thu đề xuất — Hà cho bàn 3 xem tạm tính 185.000đ. Khách không thấy bàn 4 trên màn hình đó.
 
+### BR-685 · C3-Q01.1
+Không. Quán tự ghi sổ đặt bàn. Nhân viên ghi đặt bàn trên hệ thống, danh sách chờ và đặt online thuộc Enhance.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Khách gọi đặt bàn 7 lúc 19:00. Nhân viên ghi sổ và danh sách bàn trong V1 không giữ bàn đó.
+
+### BR-686 · C3-Q01.2
+Không. Nhân viên nhập đơn khi đến lúc cần làm. Giữ đơn đến giờ lấy và khách tự đặt trước online thuộc Enhance.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Khách gọi đặt mười ly cho 14:00. Nhân viên nhập đơn lúc 13:45.
+
+### BR-687 · C3-Q01.3
+Không. Nhân viên gọi số đơn ngắn tại BR-672. Trang công khai hoặc màn hình riêng hiện số đơn thuộc Enhance.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Đơn 27 đã xong. Nam gọi số 27 tại quầy.
+
+### BR-688 · C3-Q01.4
+Không. Quán có thể bán vé buffet như một món thông thường. Khi đó món khách lấy không được ghi lại nên kho không trừ. Giá theo người hoặc thời gian thuộc Enhance.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Bán hai vé buffet người lớn như hai món. Các món khách lấy không có trên đơn.
+
+### BR-689 · C3-Q01.5
+Không. Đơn tại chỗ đang mở đã cho khách trả tiền khi ra về (BR-567). Đặt cọc, giữ thẻ và rượu khách gửi thuộc Enhance.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Khách gọi bốn lượt trên một đơn đang mở và trả một lần lúc 23:00.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4542,7 +4577,8 @@ Nghiệm thu đề xuất — Hà cho bàn 3 xem tạm tính 185.000đ. Khách k
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
-- [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · C3-Q01 đang mở: V1 có gồm đặt bàn, đặt món trước, màn hình gọi số, buffet, bán theo giờ hoặc theo cân và rượu khách gửi không.
+- [Rà soát nhóm C](C-review.md) · Còn mở C3-R01 đơn không tự đóng, C3-R02 đơn thay đổi khi đang thu tiền và C3-R03 gọi thêm tại bàn trả trước.
+- [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · D1-Q01 đang mở: khu chế biến, cách gom món, cập nhật trực tiếp, món không làm được, biên nhận và in lại.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

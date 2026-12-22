@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -31,9 +31,9 @@
 
 ## D. Kitchen and beverage preparation
 
-- M17. Kitchen display system (KDS)
-- M18. Kitchen and station routing
-- M19. Printing
+- M17. Kitchen display system (KDS) · [D1-Q01](D-kitchen-and-printing/01-preparation-and-printing.md)
+- M18. Kitchen and station routing · [D1-Q01](D-kitchen-and-printing/01-preparation-and-printing.md)
+- M19. Printing · [D1-Q01](D-kitchen-and-printing/01-preparation-and-printing.md)
 
 ## E. Payments and finance
 

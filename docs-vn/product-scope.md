@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -181,6 +181,8 @@ Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. 
 
 ### M14. Đặt bàn và danh sách chờ
 
+> **Enhance** · Đặt bàn, danh sách chờ và đặt món trước ([C3-Q01](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), BR-685–BR-686)
+
 - Đặt online hoặc qua nhân viên, kiểm tra sức chứa theo giờ, chọn khu vực và bàn, đặt cọc, xác nhận và nhắc lịch.
 - Đổi hoặc hủy lịch, check-in, ghi nhận khách không đến, quản lý danh sách chờ, gọi khách khi có bàn và đặt món trước.
 
@@ -192,6 +194,8 @@ Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. 
 - Theo dõi thời gian phục vụ và món chưa lên, xác nhận đã giao món và ghi nhận sự cố.
 
 ### M16. Bán hàng đặc thù
+
+> **Enhance** · Buffet, phí theo giờ, màn hình gọi số, tab có đặt cọc và rượu khách gửi ([C3-Q01](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), BR-687–BR-689)
 
 - Buffet theo người lớn và trẻ em, giới hạn thời gian và số món từng lượt, phụ thu đồ ăn thừa.
 - Phí phòng theo giờ, dịch vụ theo thời gian, bán theo cân, tab tại bar, rượu khách gửi và số thứ tự nhận món.

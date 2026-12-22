@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -31,9 +31,9 @@
 
 ## D. Bếp và pha chế
 
-- M17. Màn hình bếp (KDS)
-- M18. Điều phối bếp và quầy
-- M19. In ấn
+- M17. Màn hình bếp (KDS) · [D1-Q01](D-kitchen-and-printing/01-preparation-and-printing.md)
+- M18. Điều phối bếp và quầy · [D1-Q01](D-kitchen-and-printing/01-preparation-and-printing.md)
+- M19. In ấn · [D1-Q01](D-kitchen-and-printing/01-preparation-and-printing.md)
 
 ## E. Thanh toán và tài chính
 

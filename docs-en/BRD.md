@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4527,6 +4527,41 @@ Show a provisional bill for one order with its items, options, discounts and tot
 
 Proposed acceptance scenario — Hà shows table 3 its bill of 185,000 VND. The guest cannot see table 4 on that screen.
 
+### BR-685 · C3-Q01.1
+No. The café keeps its own reservation book. Reservations by staff, waitlists and online booking are Enhance.
+
+> **Enhance**
+
+Proposed acceptance scenario — A guest calls to book table 7 for 19:00. Staff write it down, and the table list in V1 does not hold the table.
+
+### BR-686 · C3-Q01.2
+No. Staff enter the order when it should be made. Orders held until a pickup time and online advance orders are Enhance.
+
+> **Enhance**
+
+Proposed acceptance scenario — Ten coffees are ordered by phone for 14:00. Staff enter the order at 13:45.
+
+### BR-687 · C3-Q01.3
+No. Staff call the short order number in BR-672. A public page or dedicated screen with order numbers is Enhance.
+
+> **Enhance**
+
+Proposed acceptance scenario — Order 27 is done. Nam calls number 27 at the counter.
+
+### BR-688 · C3-Q01.4
+No. A café may sell a buffet ticket as an ordinary item. Items taken by the guest are then not recorded, so stock is not deducted for them. Prices by guest or time are Enhance.
+
+> **Enhance**
+
+Proposed acceptance scenario — Two adult buffet tickets are sold as two items. The dishes taken do not appear on the order.
+
+### BR-689 · C3-Q01.5
+No. An open dine-in order already lets a guest pay when leaving (BR-567). Deposits, card holds and stored bottles are Enhance.
+
+> **Enhance**
+
+Proposed acceptance scenario — A guest orders four rounds on one open order and pays once at 23:00.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4542,7 +4577,8 @@ Proposed acceptance scenario — Hà shows table 3 its bill of 185,000 VND. The 
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
-- [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md) · C3-Q01 is open: whether V1 includes reservations, advance orders, a pickup display, buffet, hourly or weighed sales and stored bottles.
+- [Group C review](C-review.md) · C3-R01 orders that never close, C3-R02 orders changed during payment and C3-R03 more orders at a prepaid table remain open.
+- [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md) · D1-Q01 is open: preparation areas, grouping, live updates, items that cannot be made, receipts and reprints.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
