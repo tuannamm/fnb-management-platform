@@ -1,0 +1,115 @@
+# A.3 review · Roles and permissions
+
+[Reading map](README.md) · [Decisions](modules/A-organization-management/03-roles-and-permissions.md) · [BRD](BRD.md) · [Release scope](release-scope.md)
+
+All six topics are recorded. The 52 decisions all include V1 work. No confirmed rule needs to be reversed. Five cases, A3-R01–A3-R05, need a decision before the affected V1 workflows can run. This is a specification review. No software tests have run.
+
+| Topic | BRD | V1 only | Enhance only | Split | Removed | Total |
+|---|---|---:|---:|---:|---:|---:|
+| A3-Q01 · Role and permission model | BR-464–BR-472 | 5 | 0 | 4 | 0 | 9 |
+| A3-Q02 · Default role catalog | BR-473–BR-480 | 3 | 0 | 5 | 0 | 8 |
+| A3-Q03 · Permissions and data scope | BR-481–BR-489 | 5 | 0 | 4 | 0 | 9 |
+| A3-Q04 · Role assignment, revocation and conflicts | BR-490–BR-497 | 5 | 0 | 3 | 0 | 8 |
+| A3-Q05 · Default permission matrix | BR-498–BR-507 | 6 | 0 | 4 | 0 | 10 |
+| A3-Q06 · Sensitive data access and step-up authentication | BR-508–BR-515 | 3 | 0 | 5 | 0 | 8 |
+| Total | BR-464–BR-515 | 27 | 0 | 25 | 0 | 52 |
+
+## V1 access check
+
+```text
+Request → valid session for the active privilege
+    → active membership and no matching suspension
+    → role assignment and delegation cover the action and scope
+    → step-up verification if required
+    → recheck current rights and business conditions
+    → independent approval where the module requires it
+    → return permitted fields only → record the outcome
+```
+
+## Consistency checks
+
+| Rules compared | Result |
+|---|---|
+| BR-464, BR-473, BR-478 | Consistent. Ownership grants no access. An owner needs a role to administer or view reports. |
+| BR-466, BR-491 | Consistent. Appointing another person needs reauthentication. Sensitive self-assignment needs another administrator. A3-R04 covers combining the two. |
+| BR-467, BR-468, BR-495 | Consistent. Ordinary departure needs a successor. Emergency suspension does not wait for one. |
+| BR-471, BR-484, BR-506–BR-507 | Consistent. Rights from different assignments never widen each other's scope. |
+| BR-486, BR-501, BR-509–BR-510 | Consistent. MFA alone never reveals a masked value. |
+| BR-458, BR-461, BR-513–BR-514 | Consistent. Limits follow the active privilege and rights are checked again before execution. |
+| BR-463, BR-496, BR-515 | Consistent. Changes and access are logged without sensitive values. |
+
+## Decisions needed before V1
+
+Recommendations below are proposals. They do not change confirmed requirements.
+
+### A3-R01 · Who holds approval rights in V1? (BR-476–BR-478, BR-503–BR-504)
+
+Nine roles can create or record. None approves stock discrepancies, expenses or prices by default, and dedicated approval roles are Enhance. A shortage of 1 kg would remain open because nobody can approve it. No role has an explicit right to view cost prices either.
+
+- **A.** Bring dedicated approval roles into V1.
+- **B.** Let Organization Admin grant predefined approval and cost-view options on a specific role assignment, as BR-487 does for delegation. Each module lists the eligible roles.
+- **C.** Give Organization Admin every approval right by default.
+
+Recommendation: **B**. It keeps nine roles. C contradicts BR-473.
+
+### A3-R02 · How does a one-person organization complete independently reviewed work? (BR-465, BR-491, BR-497)
+
+BR-465 permits one administrator. BR-497 blocks self-approval and BR-491 gives no exception for transactions. An owner who runs a café alone cannot complete a transaction that requires review.
+
+- **A.** Block it until a second eligible person exists.
+- **B.** When no other eligible approver exists, allow self-confirmation with MFA, a reason and a distinct "not independently reviewed" log entry. Each module may exclude specific transactions.
+- **C.** Let the organization turn independent review off.
+
+Recommendation: **B**. It would amend BR-491 and BR-497. The exception ends once another eligible approver exists.
+
+### A3-R03 · What happens to roles when HR transfers an employee? (BR-475, BR-489–BR-490, BR-493)
+
+HR changes assignments but only Organization Admin grants roles. BR-493 requires the old role to end and the new one to start together. Lan moves from CN01 to CN02 through HR and nobody has granted the CN02 role.
+
+- **A.** HR moves the same role to the new branch.
+- **B.** HR schedules the transfer and the system sends a role request to Organization Admin. The old placement-based role ends on the effective date. The new one starts only when approved, and HR is warned if it is still pending.
+- **C.** Only Organization Admin may transfer employees with roles.
+
+Recommendation: **B**. HR gains no role administration rights.
+
+### A3-R04 · How is the second administrator kept independent? (BR-466, BR-491)
+
+Lan and Nam are administrators. Lan appoints Hà, who then approves Lan's Accountant role. Or Lan suspends Nam and claims the sole-administrator exception. BR-491 prohibits the second route but gives no check that detects it.
+
+- **A.** Rely on logs and notifications.
+- **B.** An administrator appointed by the requester in the last 24 hours cannot approve that requester. The sole-administrator exception stays locked for 24 hours after the requester suspends or removes another administrator. Notify all administrators in both cases.
+- **C.** Require two-person approval for every administrator appointment in V1.
+
+Recommendation: **B**. C pulls the Enhance part of BR-466 into V1.
+
+### A3-R05 · Does one sensitive label drive every control? (BR-444, BR-458, BR-491, BR-508, BR-512)
+
+BR-508 defines sensitive permissions for self-assignment. BR-444 and BR-458 use the terms sensitive finance and HR without pointing to that list. BR-512 names appointing administrators but not granting Accountant to someone else.
+
+- **A.** Define a separate list for each control.
+- **B.** Use the BR-508 list for required MFA, the 15-minute idle and 8-hour absolute limits, and separate verification for each sensitive role granted to anyone.
+- **C.** Treat every role as sensitive.
+
+Recommendation: **B**. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits.
+
+## Carry forward to later topics
+
+| Topic | Decision needed |
+|---|---|
+| A.4 | Record ownership separately from access rights (BR-464). |
+| A.8 | Choose log readers and retention (BR-515). Specify the platform's recovery evidence (BR-468). |
+| Accounts · BR-325–BR-328 | A delegate could redirect a pending invitation to their own phone. Decide the check and notification when a recipient changes after a role is assigned. |
+| Finance | Choose customer fields allowed in receivables exports (BR-506). |
+| Reports | List V1 reports with their data class so that Report Viewer can be classified (BR-507–BR-508). |
+| Transaction modules | Mark actions that need independent approval or step-up verification (BR-450, BR-497, BR-512). |
+
+## Proposed acceptance cases
+
+| Requirements | Scenario and expected outcome |
+|---|---|
+| BR-471, BR-506–BR-507 | Hà is Accountant at CN01 and Report Viewer for Brand A. CN01 export succeeds. CN02 export is refused, including through a direct API call. |
+| BR-495–BR-496 | CN01 access is suspended while Lan also has Brand A access. CN01 is blocked and CN02 works. Lifting the suspension does not restore a role revoked meanwhile. |
+| BR-509–BR-510 | HR resends an invitation. Neither the API response, search nor the log exposes the full phone. |
+| BR-511, BR-514 | An export is generated at 09:04 and the role is revoked at 09:05. The download at 09:06 is refused. |
+| BR-512 | A verified appointment is altered before submission. The server refuses it and records the refusal. |
+| BR-513 | A 9-hour staff session opens Organization Admin. Reauthentication creates a new session. Verifying one export does not. |

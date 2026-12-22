@@ -6,7 +6,7 @@
 
 ## Cách đọc bản rà soát
 
-Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A3-Q05. Phần danh mục còn lại vẫn mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A3-Q06. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
@@ -42,7 +42,8 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A3-Q03 · Cấu trúc quyền và phạm vi dữ liệu | 5 | 0 | 4 | 0 |
 | A3-Q04 · Cấp quyền, thu hồi và xử lý xung đột quyền | 5 | 0 | 3 | 0 |
 | A3-Q05 · Ma trận phân quyền mặc định | 6 | 0 | 4 | 0 |
-| Tổng | 167 | 237 | 92 | 11 |
+| A3-Q06 · Truy cập dữ liệu nhạy cảm và xác thực tăng cường | 3 | 0 | 5 | 0 |
+| Tổng | 170 | 237 | 97 | 11 |
 
 ## Quyết định đã loại
 
@@ -80,3 +81,4 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A3-Q03 | — | BR-483–BR-484, BR-486–BR-487 |
 | A3-Q04 | — | BR-490, BR-494, BR-497 |
 | A3-Q05 | — | BR-499, BR-501, BR-503, BR-507 |
+| A3-Q06 | — | BR-508–BR-510, BR-512, BR-515 |

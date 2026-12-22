@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q05 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at A3-Q06 — Sensitive data access and step-up authentication.** [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at the A.3 review — A3-R01–A3-R05, then A.4.** [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -65,7 +65,8 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - A3-Q03 Permissions and data scope · confirmed (BR-481–BR-489) · **V1 + Enhance**
   - A3-Q04 Role assignment, revocation and conflicts · confirmed (BR-490–BR-497) · **V1 + Enhance**
   - A3-Q05 Default permission matrix · confirmed (BR-498–BR-507) · **V1 + Enhance**
-  - A3-Q06 Sensitive data access and step-up authentication · open
+  - A3-Q06 Sensitive data access and step-up authentication · confirmed (BR-508–BR-515) · **V1 + Enhance**
+  - [A.3 review](A3-review.md) · A3-R01–A3-R05 open
 - A.4 Data ownership and sharing
 - A.5 Configuration and inheritance
 - A.6 Branch operations

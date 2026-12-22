@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3054,6 +3054,76 @@ Chỉ lọc và xem tổng hợp được phép trên màn hình. Không mặc �
 
 Nghiệm thu đề xuất — Hà được xuất đối soát CN01 với vai trò Accountant. Report Viewer tại Brand A không mở rộng quyền xuất sang CN02.
 
+### BR-508 · A3-Q06.1
+Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm.
+
+> **V1** · Danh mục quyền nhạy cảm do nền tảng định nghĩa · **Enhance** · quy định nghiêm ngặt hơn theo doanh nghiệp
+
+Nghiệm thu đề xuất — Report Viewer chỉ xem số lượng tồn của một kho là thông thường. Report Viewer xem doanh thu toàn doanh nghiệp là nhạy cảm.
+
+### BR-509 · A3-Q06.2
+Giữ thông tin đã che. HR được ủy quyền theo BR-487 có thể dùng thao tác gửi lại lời mời có sẵn, hệ thống tự gửi mà không tiết lộ giá trị đầy đủ. Quyền gửi và quyền đọc được kiểm tra riêng. V1 không có chức năng gọi điện hoặc nhắn tin nội bộ.
+
+> **V1** · Che liên hệ và gửi lại lời mời · **Enhance** · xem đầy đủ theo mục đích có phê duyệt
+
+Nghiệm thu đề xuất — HR được ủy quyền tại CN01 gửi lại lời mời và vẫn chỉ thấy `******6789`.
+
+### BR-510 · A3-Q06.3
+Máy chủ chỉ trả giá trị người dùng được phép xem. Dùng bốn mức L1–L4 do nền tảng định nghĩa dưới đây. Áp dụng thống nhất cho web, ứng dụng di động, API, tìm kiếm, báo cáo, file xuất, thông báo và nhật ký. Kết quả tìm kiếm, bộ lọc và thông báo lỗi không được làm lộ trường bị ẩn. BR-427 vẫn áp dụng cho mọi thông tin người dùng lưu trữ, bất kể mức phân loại. Mật khẩu, PIN, OTP và bí mật xác thực theo A2-Q06.
+
+| Mức | Ý nghĩa | Ví dụ |
+|---|---|---|
+| L1 | Công khai | Tên thương hiệu, menu công khai, hình ảnh sản phẩm |
+| L2 | Nội bộ | Mã nhân viên, chức danh, lịch nội bộ, số lượng tồn |
+| L3 | Bảo mật | Điện thoại và email cá nhân, doanh thu, công nợ, giá nhập |
+| L4 | Hạn chế đặc biệt | CCCD, tài khoản ngân hàng cá nhân, bảng lương, giấy tờ định danh |
+
+| Trường | Hiển thị giới hạn |
+|---|---|
+| Điện thoại | `******6789` |
+| Email | `n***@example.com` |
+| CCCD, tài khoản ngân hàng, lương, địa chỉ nhà | Ẩn hoàn toàn |
+| Ngày sinh | Ẩn nếu nghiệp vụ không cần |
+
+> **V1** · Phân loại cố định và che tại máy chủ · **Enhance** · phân loại và quy tắc che tùy chỉnh
+
+Nghiệm thu đề xuất — Phản hồi API cho HR có quyền cơ bản không chứa trường CCCD hoặc ngân hàng. Tìm theo số CCCD không làm lộ kết quả trùng khớp.
+
+### BR-511 · A3-Q06.4
+Yêu cầu MFA và cho dùng lại tối đa 5 phút tính từ lúc xác minh thành công. Chỉ dùng lại khi cùng tài khoản, phiên, doanh nghiệp, phạm vi dữ liệu và nhóm nghiệp vụ, mức dữ liệu không tăng, không có thay đổi quyền hoặc sự kiện bảo mật liên quan. Xuất thêm file không gia hạn. Lần đăng nhập đầu phiên không được tính. Thao tác L4 nếu có sau này phải xác minh từng lần.
+
+> **V1**
+
+Nghiệm thu đề xuất — Xác thực MFA lúc 09:00, Accountant xuất file CN01 lúc 09:02 và 09:04. Lần xuất lúc 09:06 phải xác minh lại. Chuyển sang CN02 lúc 09:03 cũng phải kiểm tra quyền và xác minh lại.
+
+### BR-512 · A3-Q06.5
+Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450.
+
+> **V1** · Danh mục cố định · **Enhance** · chính sách theo doanh nghiệp, giá trị và rủi ro
+
+Nghiệm thu đề xuất — Lan xác minh việc bổ nhiệm Nam rồi đổi người được bổ nhiệm thành Hà. Kết quả xác minh trước đó bị từ chối.
+
+### BR-513 · A3-Q06.6
+Giữ mốc đăng nhập ban đầu, áp giới hạn nghiêm ngặt hơn theo BR-458 và yêu cầu xác thực lại để tạo phiên mới nếu đã quá hạn. Xác minh cho một giao dịch không đặt lại thời hạn tối đa. Khi chuyển sang phạm vi ít nhạy cảm hơn, kiểm tra lại quyền với dữ liệu đã mở ở phạm vi cũ.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam đăng nhập lúc 08:00 với quyền nhân viên và mở Organization Admin lúc 17:00. Phiên đã kéo dài 9 giờ so với giới hạn 8 giờ nên Nam phải xác thực lại.
+
+### BR-514 · A3-Q06.7
+Kiểm tra lại quyền hiện tại sau khi xác minh và trước khi thực thi. Từ chối nếu tư cách thành viên bị đình chỉ, phiên bị thu hồi, tài khoản bị khóa, phạm vi hoặc ủy quyền đã đổi, hoặc nội dung quan trọng của giao dịch đã đổi. Kiểm tra lại lần nữa trước khi cho tải file đã tạo.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà yêu cầu xuất file lúc 09:00:00, bị thu hồi vai trò Accountant lúc 09:00:10 và nhập đúng mã MFA lúc 09:00:15. Hệ thống từ chối xuất.
+
+### BR-515 · A3-Q06.8
+Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồm người thực hiện, doanh nghiệp, phạm vi, vai trò sử dụng, tài nguyên, hành động, mức dữ liệu, thời gian, kết quả xác minh, kết quả nghiệp vụ, lý do từ chối và mã yêu cầu. Không ghi mật khẩu, PIN, OTP, mã khôi phục, giá trị phiên có thể dùng lại, số CCCD hoặc tài khoản ngân hàng đầy đủ, nội dung bảng lương, nội dung file đã xuất hay thông tin cá nhân dạng rõ không cần thiết. Người đọc và hạn lưu nhật ký chốt tại A.8.
+
+> **V1** · Lịch sử truy cập không chứa giá trị nhạy cảm · **Enhance** · bảng giám sát và phát hiện bất thường
+
+Nghiệm thu đề xuất — Nhật ký cho biết trường CCCD được yêu cầu và bị từ chối mà không chứa số CCCD.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3063,5 +3133,5 @@ Nghiệm thu đề xuất — Hà được xuất đối soát CN01 với vai tr
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp.
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · Chưa chốt điều kiện xác thực tăng cường A3-Q06, phân loại vai trò nhạy cảm, ghi nhận sở hữu và quy tắc duyệt từng module.
+- [Rà soát A.3](A3-review.md) · Còn mở A3-R01–A3-R05: người giữ quyền duyệt, doanh nghiệp một người, điều chuyển nhân viên, tính độc lập của người duyệt và nơi áp dụng nhãn nhạy cảm. Cách ghi nhận sở hữu cũng chưa chốt.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

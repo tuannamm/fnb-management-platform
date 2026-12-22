@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q05 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -90,6 +90,7 @@ A café can combine counter service, table service, online orders and sales of f
 - [A3-Q02](modules/A-organization-management/03-roles-and-permissions.md) (BR-473–BR-480) · **V1** · Nine predefined organization roles, scoped delegation and limited employee self-service. Assign only usable roles. **Enhance** · Specialized roles.
 - [A3-Q03](modules/A-organization-management/03-roles-and-permissions.md) (BR-481–BR-489) · **V1** · Resource actions, scope, protected fields, delegation, scoped totals and transfers. **Enhance** · Custom rules and temporary delegation.
 - [A3-Q04](modules/A-organization-management/03-roles-and-permissions.md) · [A3-Q05](modules/A-organization-management/03-roles-and-permissions.md) (BR-490–BR-507) · **V1** · Controlled grants, scoped suspension and nine default role profiles. **Enhance** · Bulk previews, custom approvals and export templates.
+- [A3-Q06](modules/A-organization-management/03-roles-and-permissions.md) (BR-508–BR-515) · **V1** · Sensitive permissions, data classes L1–L4, server-side masking, step-up rules and access history. **Enhance** · Custom classes, approved full access and anomaly detection.
 
 ### M05. Audit and oversight
 

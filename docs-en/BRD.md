@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q05 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3054,6 +3054,76 @@ Filter and view permitted aggregates on screen only. No default file export or a
 
 Proposed acceptance scenario — Hà may export reconciliation at CN01 as Accountant. Brand A Report Viewer cannot extend that export to CN02.
 
+### BR-508 · A3-Q06.1
+Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment.
+
+> **V1** · Platform-defined sensitive permissions · **Enhance** · stricter organization rules
+
+Proposed acceptance scenario — A Report Viewer limited to stock quantities in one warehouse is ordinary. One covering organization-wide revenue is sensitive.
+
+### BR-509 · A3-Q06.2
+Keep the contact masked. An HR user delegated under BR-487 may use the built-in invitation resend, and the system delivers it without revealing the full value. Permission to send and permission to read are checked separately. V1 includes no internal calling or messaging feature.
+
+> **V1** · Masked contacts and invitation resend · **Enhance** · approved full access by purpose
+
+Proposed acceptance scenario — HR delegated at CN01 resends an invitation and still sees only `******6789`.
+
+### BR-510 · A3-Q06.3
+The server returns only values the user may see. Use the four platform-defined classes L1–L4 below. Apply the same rule to web, mobile, APIs, search, reports, exports, notifications and logs. Search results, filters and error messages must not reveal hidden fields. BR-427 encryption applies to all stored user information regardless of class. Passwords, PINs, OTPs and authentication secrets follow A2-Q06.
+
+| Class | Meaning | Examples |
+|---|---|---|
+| L1 | Public | Brand name, public menu, product images |
+| L2 | Internal | Employee code, job title, internal schedule, stock quantities |
+| L3 | Confidential | Personal phone and email, revenue, receivables and payables, purchase prices |
+| L4 | Restricted | Citizen ID, personal bank account, payroll, identity documents |
+
+| Field | Restricted display |
+|---|---|
+| Phone | `******6789` |
+| Email | `n***@example.com` |
+| Citizen ID, bank account, salary, home address | Hidden |
+| Date of birth | Hidden unless needed for the operation |
+
+> **V1** · Fixed classes and server-side masking · **Enhance** · custom classes and masking rules
+
+Proposed acceptance scenario — An API response for basic HR access contains no citizen ID or bank field. Searching by a citizen ID does not reveal a match.
+
+### BR-511 · A3-Q06.4
+Require MFA and allow reuse for at most 5 minutes from successful verification. Reuse requires the same account, session, organization, data scope and operation group, no higher data class and no related rights change or security event. Further exports do not extend the window. Sign-in at the start of the session does not count. Any future L4 operation requires verification each time.
+
+> **V1**
+
+Proposed acceptance scenario — After MFA at 09:00, an Accountant exports CN01 files at 09:02 and 09:04. The export at 09:06 requires verification again. Switching to CN02 at 09:03 also requires a permission check and new verification.
+
+### BR-512 · A3-Q06.5
+Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
+
+> **V1** · Fixed list · **Enhance** · policies by organization, value and risk
+
+Proposed acceptance scenario — Lan verifies the appointment of Nam and then changes the appointee to Hà. The earlier verification is rejected.
+
+### BR-513 · A3-Q06.6
+Keep the original sign-in time, apply the stricter limits in BR-458 and require reauthentication into a new session if they are exceeded. Verifying one transaction does not reset the absolute limit. When moving to a less sensitive scope, recheck access to data already opened under the previous scope.
+
+> **V1**
+
+Proposed acceptance scenario — Nam signs in at 08:00 as staff and opens Organization Admin at 17:00. The session is 9 hours old against an 8-hour limit, so Nam must reauthenticate.
+
+### BR-514 · A3-Q06.7
+Recheck current rights after verification and before execution. Refuse if membership is suspended, the session is revoked, the account is locked, the scope or delegation has changed or important transaction content has changed. Recheck again before downloading a generated file.
+
+> **V1**
+
+Proposed acceptance scenario — Hà requests an export at 09:00:00, loses the Accountant role at 09:00:10 and enters a correct MFA code at 09:00:15. The export is refused.
+
+### BR-515 · A3-Q06.8
+Record allowed, denied and failed-verification attempts. Include actor, organization, scope, role used, resource, action, data class, time, verification result, business result, refusal reason and request reference. Never record passwords, PINs, OTPs, recovery codes, reusable session values, full citizen ID or bank numbers, payroll content, exported file content or unnecessary plaintext personal data. A.8 decides who reads logs and how long they are kept.
+
+> **V1** · Access history without sensitive values · **Enhance** · access dashboard and anomaly detection
+
+Proposed acceptance scenario — A log entry shows that a citizen ID field was requested and refused without containing the number.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3063,5 +3133,5 @@ Proposed acceptance scenario — Hà may export reconciliation at CN01 as Accoun
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
-- [A.3](modules/A-organization-management/03-roles-and-permissions.md) · A3-Q06 step-up triggers, sensitive role classification, ownership recording and module-specific approvals remain open.
+- [A.3 review](A3-review.md) · A3-R01–A3-R05 remain open: approval holders, one-person organizations, staff transfers, reviewer independence and where the sensitive label applies. Ownership recording also remains open.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

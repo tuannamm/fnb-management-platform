@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -9,7 +9,7 @@
 - M01. Doanh nghiệp · **V1** · Doanh nghiệp, cách ly dữ liệu · **Enhance** · nhiều chủ thể pháp lý, góp vốn, chuyển nhượng và chia sẻ đối tác
 - M02. Thương hiệu · **V1** · Tạo thủ công, tên và logo · **Enhance** · mẫu, nhập dữ liệu và giao diện riêng
 - M03. Chi nhánh · **V1** · Chi nhánh thực, mỗi chi nhánh một địa điểm · **Enhance** · chi nhánh ảo, nhiều địa điểm và điều phối đơn
-- M04. Tài khoản và phân quyền · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md) · [A2-Q05](A-organization-management/02-users-and-identity.md) · [A2-Q06](A-organization-management/02-users-and-identity.md) · [A2-Q07](A-organization-management/02-users-and-identity.md) · [A3-Q01](A-organization-management/03-roles-and-permissions.md) · [A3-Q02](A-organization-management/03-roles-and-permissions.md) · [A3-Q03](A-organization-management/03-roles-and-permissions.md) · [A3-Q04](A-organization-management/03-roles-and-permissions.md) · [A3-Q05](A-organization-management/03-roles-and-permissions.md) · **V1** · Mời từng người, đăng nhập tập trung, giới hạn quyền, MFA bắt buộc và mã hóa · **Enhance** · nhập hàng loạt, SSO doanh nghiệp và PIN cá nhân
+- M04. Tài khoản và phân quyền · [A2-Q01](A-organization-management/02-users-and-identity.md) · [A2-Q02](A-organization-management/02-users-and-identity.md) · [A2-Q03](A-organization-management/02-users-and-identity.md) · [A2-Q04](A-organization-management/02-users-and-identity.md) · [A2-Q05](A-organization-management/02-users-and-identity.md) · [A2-Q06](A-organization-management/02-users-and-identity.md) · [A2-Q07](A-organization-management/02-users-and-identity.md) · [A3-Q01](A-organization-management/03-roles-and-permissions.md) · [A3-Q02](A-organization-management/03-roles-and-permissions.md) · [A3-Q03](A-organization-management/03-roles-and-permissions.md) · [A3-Q04](A-organization-management/03-roles-and-permissions.md) · [A3-Q05](A-organization-management/03-roles-and-permissions.md) · [A3-Q06](A-organization-management/03-roles-and-permissions.md) · **V1** · Mời từng người, đăng nhập tập trung, giới hạn quyền, MFA bắt buộc và mã hóa · **Enhance** · nhập hàng loạt, SSO doanh nghiệp và PIN cá nhân
 - M05. Nhật ký và kiểm soát
 
 ## B. Sản phẩm và thực đơn

@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q05 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q06 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -152,3 +152,7 @@ A **resource** is the object of an **action**. **Scope** limits records. **Field
 ## A3-Q04 · A3-Q05
 
 **Revocation** ends one grant. **Suspension** temporarily blocks all grants matching its target. **Effective access** is what remains after checking all sources and restrictions. **Self-assignment** grants a role to oneself. **Self-delegation** adds delegated authority to oneself and is prohibited. **Independent approval** requires another eligible actor. A **default permission matrix** describes each role before combining assignments. **Branch availability** controls local service independently of the shared product definition.
+
+## A3-Q06 — Sensitive data access
+
+**Data classes** L1–L4 rank information as public, internal, confidential or restricted. **Masking** shows part of a value. **Hiding** returns no value. **Encryption** protects stored data and does not decide who may view it. **Step-up authentication** requires stronger or fresher verification before one operation. A **step-up window** is the limited time such verification can be reused in the same context. Verification proves identity. It neither grants a permission nor replaces **independent approval**. A **sensitive permission** is one listed in BR-508. A role is sensitive when an assignment carries such a permission.

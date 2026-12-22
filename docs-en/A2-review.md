@@ -44,8 +44,8 @@ These are questions for the next reviews. They do not change approved requiremen
 | Priority | Decision needed | Failure to prevent |
 |---|---|---|
 | Platform governance · BR-464–BR-468 | Ownership and handover are settled. Who verifies authority during exceptional recovery and what evidence is required? | Unauthorized takeover of the organization. |
-| A3-Q06 · BR-490–BR-495 | Grant and suspension rules are settled. Which assignments are sensitive under BR-491? | Unreviewed self-assignment. |
-| A.3 · BR-444, BR-449, BR-458 | Which HR and finance permissions are sensitive? When switching to stricter privileges, how is elapsed session time counted? | A long-lived staff session bypasses the stricter limit. |
+| Resolved · BR-491, BR-508 | Sensitive permissions are listed in BR-508. A3-R04 covers reviewer independence. | Unreviewed self-assignment. |
+| Partly resolved · BR-444, BR-449, BR-458, BR-513 | Elapsed session time is settled in BR-513. A3-R05 asks whether BR-508 also drives MFA and session limits. | A long-lived staff session bypasses the stricter limit. |
 | Activation and recovery · BR-263, BR-322, BR-328, BR-451–BR-453 | Choose invitation lifetime, verification channel and accountable recovery process when phone and recovery codes are lost. | A reassigned number gives another person access. |
 | Data and audit · BR-309, BR-427, BR-463 | Define retention, audit readers and authorized decryption by purpose. | Logs expose protected data or are kept indefinitely. |
 | Transaction modules · BR-462 | Specify how each operation identifies an earlier submission and handles an unresolved result. | Duplicate stock requests or payments. |

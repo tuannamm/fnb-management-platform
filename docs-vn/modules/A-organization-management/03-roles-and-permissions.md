@@ -336,6 +336,72 @@ Hà · Mây Coffee
 
 Tự phục vụ theo BR-479 vẫn độc lập. Áp dụng BR-481–BR-489 cho từng yêu cầu. **Enhance** · Mẫu vai trò và trường tùy chỉnh, so sánh quyền, xem trước và phân công hàng loạt.
 
-## A3-Q06 — Truy cập dữ liệu nhạy cảm và xác thực tăng cường · Đang thảo luận
+## A3-Q06 — Truy cập dữ liệu nhạy cảm và xác thực tăng cường · **V1 + Enhance**
 
-Thao tác nào cần xác minh lại? Chốt cách che dữ liệu, đổi ngữ cảnh và hết hạn mà không mở rộng quyền.
+### A3-Q06.1 — Vai trò nào được xem là nhạy cảm khi tự gán?
+
+**B.** Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm.
+
+> **V1** · Danh mục quyền nhạy cảm do nền tảng định nghĩa · **Enhance** · quy định nghiêm ngặt hơn theo doanh nghiệp
+
+### A3-Q06.2 — HR liên hệ thế nào khi chỉ có thông tin cá nhân đã che?
+
+**B.** Giữ thông tin đã che. HR được ủy quyền theo BR-487 có thể dùng thao tác gửi lại lời mời có sẵn, hệ thống tự gửi mà không tiết lộ giá trị đầy đủ. Quyền gửi và quyền đọc được kiểm tra riêng. V1 không có chức năng gọi điện hoặc nhắn tin nội bộ.
+
+> **V1** · Che liên hệ và gửi lại lời mời · **Enhance** · xem đầy đủ theo mục đích có phê duyệt
+
+### A3-Q06.3 — Hệ thống che dữ liệu ở đâu?
+
+**A.** Máy chủ chỉ trả giá trị người dùng được phép xem. Dùng bốn mức L1–L4 do nền tảng định nghĩa dưới đây. Áp dụng thống nhất cho web, ứng dụng di động, API, tìm kiếm, báo cáo, file xuất, thông báo và nhật ký. Kết quả tìm kiếm, bộ lọc và thông báo lỗi không được làm lộ trường bị ẩn. BR-427 vẫn áp dụng cho mọi thông tin người dùng lưu trữ, bất kể mức phân loại. Mật khẩu, PIN, OTP và bí mật xác thực theo A2-Q06.
+
+| Mức | Ý nghĩa | Ví dụ |
+|---|---|---|
+| L1 | Công khai | Tên thương hiệu, menu công khai, hình ảnh sản phẩm |
+| L2 | Nội bộ | Mã nhân viên, chức danh, lịch nội bộ, số lượng tồn |
+| L3 | Bảo mật | Điện thoại và email cá nhân, doanh thu, công nợ, giá nhập |
+| L4 | Hạn chế đặc biệt | CCCD, tài khoản ngân hàng cá nhân, bảng lương, giấy tờ định danh |
+
+| Trường | Hiển thị giới hạn |
+|---|---|
+| Điện thoại | `******6789` |
+| Email | `n***@example.com` |
+| CCCD, tài khoản ngân hàng, lương, địa chỉ nhà | Ẩn hoàn toàn |
+| Ngày sinh | Ẩn nếu nghiệp vụ không cần |
+
+> **V1** · Phân loại cố định và che tại máy chủ · **Enhance** · phân loại và quy tắc che tùy chỉnh
+
+### A3-Q06.4 — Xác thực thế nào khi xuất file đối soát L3?
+
+**C.** Yêu cầu MFA và cho dùng lại tối đa 5 phút tính từ lúc xác minh thành công. Chỉ dùng lại khi cùng tài khoản, phiên, doanh nghiệp, phạm vi dữ liệu và nhóm nghiệp vụ, mức dữ liệu không tăng, không có thay đổi quyền hoặc sự kiện bảo mật liên quan. Xuất thêm file không gia hạn. Lần đăng nhập đầu phiên không được tính. Thao tác L4 nếu có sau này phải xác minh từng lần.
+
+> **V1**
+
+### A3-Q06.5 — Có dùng lại xác minh khi đổi quyền quản trị hoặc MFA không?
+
+**A.** Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450.
+
+> **V1** · Danh mục cố định · **Enhance** · chính sách theo doanh nghiệp, giá trị và rủi ro
+
+### A3-Q06.6 — Chuyển sang quyền có hạn phiên ngắn hơn thì sao?
+
+**B.** Giữ mốc đăng nhập ban đầu, áp giới hạn nghiêm ngặt hơn theo BR-458 và yêu cầu xác thực lại để tạo phiên mới nếu đã quá hạn. Xác minh cho một giao dịch không đặt lại thời hạn tối đa. Khi chuyển sang phạm vi ít nhạy cảm hơn, kiểm tra lại quyền với dữ liệu đã mở ở phạm vi cũ.
+
+> **V1**
+
+### A3-Q06.7 — Quyền bị thu hồi trong lúc đang xác minh thì sao?
+
+**B.** Kiểm tra lại quyền hiện tại sau khi xác minh và trước khi thực thi. Từ chối nếu tư cách thành viên bị đình chỉ, phiên bị thu hồi, tài khoản bị khóa, phạm vi hoặc ủy quyền đã đổi, hoặc nội dung quan trọng của giao dịch đã đổi. Kiểm tra lại lần nữa trước khi cho tải file đã tạo.
+
+> **V1**
+
+### A3-Q06.8 — Ghi nhật ký gì khi truy cập dữ liệu nhạy cảm?
+
+**B.** Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồm người thực hiện, doanh nghiệp, phạm vi, vai trò sử dụng, tài nguyên, hành động, mức dữ liệu, thời gian, kết quả xác minh, kết quả nghiệp vụ, lý do từ chối và mã yêu cầu. Không ghi mật khẩu, PIN, OTP, mã khôi phục, giá trị phiên có thể dùng lại, số CCCD hoặc tài khoản ngân hàng đầy đủ, nội dung bảng lương, nội dung file đã xuất hay thông tin cá nhân dạng rõ không cần thiết. Người đọc và hạn lưu nhật ký chốt tại A.8.
+
+> **V1** · Lịch sử truy cập không chứa giá trị nhạy cảm · **Enhance** · bảng giám sát và phát hiện bất thường
+
+**Enhance** · Xác thực thích ứng, cấp quyền tạm thời, duyệt nhiều cấp và ngăn thất thoát dữ liệu.
+
+## Rà soát A.3
+
+Đã ghi nhận đủ sáu chủ đề. Xem [rà soát A.3](../../A3-review.md) với năm tình huống còn mở, A3-R01–A3-R05.

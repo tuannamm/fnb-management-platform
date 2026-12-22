@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -152,3 +152,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A3-Q04 · A3-Q05
 
 **Thu hồi** kết thúc một nguồn quyền. **Đình chỉ** tạm chặn mọi nguồn đúng đối tượng bị đình chỉ. **Quyền thực tế** là phần còn lại sau khi xét nguồn và giới hạn. **Tự gán** là nhận vai trò cho chính mình. **Tự ủy quyền** là tự thêm thẩm quyền được ủy quyền và bị cấm. **Duyệt độc lập** cần người khác đủ điều kiện. **Ma trận mặc định** mô tả từng vai trò trước khi kết hợp phân công. **Trạng thái phục vụ tại chi nhánh** điều khiển bán tại quán độc lập với định nghĩa sản phẩm chung.
+
+## A3-Q06 — Truy cập dữ liệu nhạy cảm
+
+**Mức dữ liệu** L1–L4 xếp thông tin thành công khai, nội bộ, bảo mật hoặc hạn chế đặc biệt. **Che** chỉ hiện một phần giá trị. **Ẩn** không trả về giá trị. **Mã hóa** bảo vệ dữ liệu lưu trữ và không quyết định ai được xem. **Xác thực tăng cường** yêu cầu xác minh mạnh hơn hoặc mới hơn trước một thao tác. **Khoảng hiệu lực xác thực tăng cường** là thời gian giới hạn được dùng lại kết quả trong cùng ngữ cảnh. Xác minh chứng minh danh tính, không cấp quyền và không thay **duyệt độc lập**. **Quyền nhạy cảm** là quyền nằm trong danh mục tại BR-508. Vai trò là nhạy cảm khi lần gán có quyền như vậy.

@@ -336,6 +336,72 @@ Active → Revoked or Ended → New assignment required
 
 Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every request. **Enhance** · Custom role and field templates, permission comparison, previews and bulk assignment.
 
-## A3-Q06 — Sensitive data access and step-up authentication · Open
+## A3-Q06 — Sensitive data access and step-up authentication · **V1 + Enhance**
 
-Which actions require fresh verification? Define masking, context changes and expiry without widening access.
+### A3-Q06.1 — Which roles are sensitive when self-assigned?
+
+**B.** Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment.
+
+> **V1** · Platform-defined sensitive permissions · **Enhance** · stricter organization rules
+
+### A3-Q06.2 — How does HR reach an employee whose only contacts are masked?
+
+**B.** Keep the contact masked. An HR user delegated under BR-487 may use the built-in invitation resend, and the system delivers it without revealing the full value. Permission to send and permission to read are checked separately. V1 includes no internal calling or messaging feature.
+
+> **V1** · Masked contacts and invitation resend · **Enhance** · approved full access by purpose
+
+### A3-Q06.3 — Where is data masked?
+
+**A.** The server returns only values the user may see. Use the four platform-defined classes L1–L4 below. Apply the same rule to web, mobile, APIs, search, reports, exports, notifications and logs. Search results, filters and error messages must not reveal hidden fields. BR-427 encryption applies to all stored user information regardless of class. Passwords, PINs, OTPs and authentication secrets follow A2-Q06.
+
+| Class | Meaning | Examples |
+|---|---|---|
+| L1 | Public | Brand name, public menu, product images |
+| L2 | Internal | Employee code, job title, internal schedule, stock quantities |
+| L3 | Confidential | Personal phone and email, revenue, receivables and payables, purchase prices |
+| L4 | Restricted | Citizen ID, personal bank account, payroll, identity documents |
+
+| Field | Restricted display |
+|---|---|
+| Phone | `******6789` |
+| Email | `n***@example.com` |
+| Citizen ID, bank account, salary, home address | Hidden |
+| Date of birth | Hidden unless needed for the operation |
+
+> **V1** · Fixed classes and server-side masking · **Enhance** · custom classes and masking rules
+
+### A3-Q06.4 — How is an L3 reconciliation export verified?
+
+**C.** Require MFA and allow reuse for at most 5 minutes from successful verification. Reuse requires the same account, session, organization, data scope and operation group, no higher data class and no related rights change or security event. Further exports do not extend the window. Sign-in at the start of the session does not count. Any future L4 operation requires verification each time.
+
+> **V1**
+
+### A3-Q06.5 — Can verification be reused for administrative rights or MFA changes?
+
+**A.** Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
+
+> **V1** · Fixed list · **Enhance** · policies by organization, value and risk
+
+### A3-Q06.6 — What happens when switching to a privilege with a shorter session limit?
+
+**B.** Keep the original sign-in time, apply the stricter limits in BR-458 and require reauthentication into a new session if they are exceeded. Verifying one transaction does not reset the absolute limit. When moving to a less sensitive scope, recheck access to data already opened under the previous scope.
+
+> **V1**
+
+### A3-Q06.7 — What if a right is revoked during verification?
+
+**B.** Recheck current rights after verification and before execution. Refuse if membership is suspended, the session is revoked, the account is locked, the scope or delegation has changed or important transaction content has changed. Recheck again before downloading a generated file.
+
+> **V1**
+
+### A3-Q06.8 — What is logged for sensitive access?
+
+**B.** Record allowed, denied and failed-verification attempts. Include actor, organization, scope, role used, resource, action, data class, time, verification result, business result, refusal reason and request reference. Never record passwords, PINs, OTPs, recovery codes, reusable session values, full citizen ID or bank numbers, payroll content, exported file content or unnecessary plaintext personal data. A.8 decides who reads logs and how long they are kept.
+
+> **V1** · Access history without sensitive values · **Enhance** · access dashboard and anomaly detection
+
+**Enhance** · Adaptive authentication, temporary access, multi-level approval and data loss prevention.
+
+## A.3 review
+
+All six topics are recorded. See the [A.3 review](../../A3-review.md) for five open cases, A3-R01–A3-R05.
