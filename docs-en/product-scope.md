@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -238,6 +238,8 @@ Route shaking beef to the hot kitchen, salad to the cold kitchen, milk coffee to
 - Full and partial refunds and transaction reconciliation.
 
 ### M21. Invoices, taxes and surcharges
+
+- [E2-Q01](modules/E-payments-and-finance/02-taxes-and-invoices.md) (BR-707–BR-713) · **V1** · E-invoices through one provider at payment, buyer details on request, dated tax settings, waiting invoices and linked corrections. **Enhance** · Several providers, service charges, surcharges and tax declarations.
 
 - Sales and electronic invoices, guest invoice requests, adjustments and corrections.
 - Product taxes, inclusive or exclusive pricing, service charges, holiday and area surcharges, packaging, delivery fees and rounding rules.

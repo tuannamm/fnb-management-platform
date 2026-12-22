@@ -14,7 +14,7 @@ This work belongs to build stage 1, except the bulk change in BR-666, which belo
 
 ### B5-Q01.1 — Does the displayed price include tax?
 
-**B.** Yes. The price on the menu is the amount the guest pays. M21 separates the tax for invoices and reports and must verify rates, taxable items and invoice wording against current rules before launch.
+**B.** Yes. The price on the menu is the amount the guest pays. BR-707–BR-712 separate the tax for invoices and reports. Verify rates, taxable items and invoice wording against current rules before launch.
 
 > **V1**
 

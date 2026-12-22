@@ -14,7 +14,7 @@ Phần việc này thuộc đợt 1, trừ đổi giá hàng loạt tại BR-666
 
 ### B5-Q01.1 — Giá hiển thị đã gồm thuế chưa?
 
-**B.** Rồi. Giá trên menu là số tiền khách trả. M21 tách phần thuế cho hóa đơn và báo cáo, và phải kiểm tra thuế suất, đối tượng chịu thuế, cách ghi hóa đơn theo quy định hiện hành trước khi phát hành.
+**B.** Rồi. Giá trên menu là số tiền khách trả. BR-707–BR-712 tách phần thuế cho hóa đơn và báo cáo. Kiểm tra thuế suất, đối tượng chịu thuế, cách ghi hóa đơn theo quy định hiện hành trước khi phát hành.
 
 > **V1**
 

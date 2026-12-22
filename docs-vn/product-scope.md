@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -238,6 +238,8 @@ Ví dụ bò lúc lắc đến bếp nóng, salad đến bếp lạnh, cà phê 
 - Hoàn toàn bộ hoặc một phần và đối soát giao dịch.
 
 ### M21. Hóa đơn, thuế và phụ phí
+
+- [E2-Q01](modules/E-payments-and-finance/02-taxes-and-invoices.md) (BR-707–BR-713) · **V1** · Hóa đơn điện tử qua một nhà cung cấp khi thanh toán, thông tin người mua theo yêu cầu, cấu hình thuế theo ngày, hóa đơn chờ gửi và điều chỉnh có liên kết. **Enhance** · Nhiều nhà cung cấp, phí phục vụ, phụ thu và kê khai thuế.
 
 - Hóa đơn bán hàng, hóa đơn điện tử, yêu cầu xuất hóa đơn từ khách, điều chỉnh và xử lý sai sót.
 - Thuế theo sản phẩm, giá gồm hoặc chưa gồm thuế, phí phục vụ, phụ thu lễ và khu vực, phí đóng gói, giao hàng và quy tắc làm tròn.

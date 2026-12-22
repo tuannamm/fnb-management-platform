@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at E1-Q01. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md), [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at E2-Q01. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -20,7 +20,7 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 
 | Stage | Goal | Main content |
 |---|---|---|
-| 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, shifts, encryption, logs, backups |
+| 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, e-invoices, shifts, encryption, logs, backups |
 | 2 | A chain runs several branches | Warehouses, supply requests, several brands, combos, guest menu page, bulk price changes, delegation, transfers between branches, archiving |
 | 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page |
 
@@ -86,7 +86,8 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 | C3-R01–R03 · Group C review decisions | 3 | 0 | 0 | 0 |
 | D1-Q01 · Preparation and printing | 4 | 0 | 2 | 0 |
 | E1-Q01 · Payments | 4 | 0 | 4 | 0 |
-| Total | 283 | 242 | 170 | 11 |
+| E2-Q01 · Taxes and invoices | 3 | 0 | 4 | 0 |
+| Total | 286 | 242 | 174 | 11 |
 
 ## Removed decisions
 
@@ -158,3 +159,4 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | C3-R01–R03 | — | — |
 | D1-Q01 | — | BR-693, BR-697 |
 | E1-Q01 | — | BR-699–BR-700, BR-702–BR-703 |
+| E2-Q01 | — | BR-707, BR-709–BR-710, BR-713 |

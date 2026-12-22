@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -40,7 +40,7 @@
 - M20. Thanh toán · [E1-Q01](E-payments-and-finance/01-payments.md)
 - M21. Hóa đơn, thuế và phụ phí · [E2-Q01](E-payments-and-finance/02-taxes-and-invoices.md)
 - M22. Ca bán hàng
-- M23. Thu chi
+- M23. Thu chi · [E3-Q01](E-payments-and-finance/03-income-and-expenses.md)
 - M24. Công nợ và đối soát
 
 ## F. Kho và chuỗi cung ứng

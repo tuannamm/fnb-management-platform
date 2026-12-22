@@ -56,7 +56,7 @@ Nền tảng tạo doanh nghiệp → quản trị viên đăng nhập bằng MF
 | Rà soát pháp lý về hạn lưu, yêu cầu xóa, báo lộ dữ liệu và nghĩa vụ với dữ liệu cá nhân | BR-603, BR-606, BR-616, BR-632 |
 | Điều khoản dịch vụ về tạm ngưng, đóng, xuất và sử dụng dữ liệu | BR-540, BR-597, BR-600, BR-607, BR-612 |
 | Xác nhận kỹ thuật cho mục tiêu 15 phút và 4 giờ, kèm một lần khôi phục thử thành công | BR-628–BR-630 |
-| Kiểm tra quy định thuế và hóa đơn cho bán hàng V1 | M21 |
+| Tư vấn thuế và nhà cung cấp xác nhận quy định thuế, hóa đơn điện tử, gồm việc hệ thống trên trình duyệt có đủ điều kiện hay không | BR-707–BR-712 |
 
 ## Câu hỏi chuyển sang nhóm khác
 

@@ -6,7 +6,7 @@ E.2 thuộc M21. E.2 không mở lại giá đã gồm thuế (BR-663), biên nh
 
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
-| E2-Q01 | V1 lập hóa đơn hợp pháp và tách thuế thế nào? | Đang thảo luận |
+| E2-Q01 | V1 lập hóa đơn hợp pháp và tách thuế thế nào? | Đã chốt · BR-707–BR-713 |
 
 ## Các điểm pháp lý đã tra cứu ngày 2026-12-22
 
@@ -18,18 +18,53 @@ Luật sư hoặc tư vấn thuế phải xác nhận mọi điểm dưới đâ
 - Mức giảm thuế GTGT từ 10% xuống 8% được dẫn là hết hạn ngày 2026-12-31, chưa tìm thấy văn bản gia hạn ([Thư Viện Pháp Luật](https://thuvienphapluat.vn/ma-so-thue/bai-viet/nam-2027-co-con-ap-dung-muc-thue-suat-thue-gtgt-8-nua-khong-240170.html)).
 - Hộ kinh doanh ăn uống được dẫn là nộp 3% thuế GTGT và 1,5% thuế TNCN trên doanh thu, với mức miễn 1 tỷ đồng mỗi năm ([TAF](https://taf.vn/thue-ho-kinh-doanh-2026.html)). Nguồn cũ hơn ghi 500 triệu đồng.
 
-## E2-Q01 — Thuế và hóa đơn · Đang thảo luận
+## E2-Q01 — Thuế và hóa đơn · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đề xuất xếp phần việc này vào đợt 1, vì quán bắt buộc lập hóa đơn sẽ không dùng được V1 trọn ngày nếu thiếu.
+Phần việc này thuộc đợt 1.
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| E2-Q01.1 | V1 lập hóa đơn điện tử thế nào? | Không lập, quán nhập lại từng đơn ở phần mềm khác | Kết nối với một nhà cung cấp hóa đơn điện tử | Nền tảng tự trở thành nhà cung cấp |
-| E2-Q01.2 | Lập hóa đơn khi nào? | Gộp một lần vào cuối tháng | Tự động khi xác nhận thanh toán | Chỉ khi khách yêu cầu |
-| E2-Q01.3 | Xử lý thông tin người mua thế nào? | Luôn bắt buộc | Mặc định bán cho người tiêu dùng, nhập thông tin trước khi thanh toán nếu khách yêu cầu | Không bao giờ ghi |
-| E2-Q01.4 | Quản lý mức thuế thế nào? | Cố định trong phần mềm | Cấu hình theo chủ thể pháp lý gồm phương pháp, mức thuế, ngày áp dụng và nhóm thuế của từng món | Nhập cho từng đơn |
-| E2-Q01.5 | Nhà cung cấp bị gián đoạn thì sao? | Ngừng bán | Vẫn bán, hóa đơn chờ trên máy chủ và được gửi lại, có danh sách và cảnh báo | Bỏ qua hóa đơn |
-| E2-Q01.6 | Hóa đơn xử lý thế nào sau khi hoàn tiền hoặc sai sót? | Xóa | Lập hóa đơn điều chỉnh hoặc thay thế liên kết với hóa đơn gốc qua nhà cung cấp | Không làm gì |
-| E2-Q01.7 | V1 có phí phục vụ và phụ thu ngày lễ không? | Không | Cộng phần trăm vào hóa đơn | Quy tắc theo ngày và khu vực |
+### E2-Q01.1 — V1 lập hóa đơn điện tử thế nào?
 
-**Enhance** · Nhiều nhà cung cấp, phí phục vụ và phụ thu, tự động kê khai thuế và người mua tự nhập thông tin.
+**B.** Kết nối với một nhà cung cấp hóa đơn điện tử. Doanh nghiệp tự ký hợp đồng với nhà cung cấp và đăng ký chủ thể pháp lý của mình (BR-08–BR-09), nền tảng gửi dữ liệu bán hàng thay doanh nghiệp. Organization Admin bật chức năng cho từng chủ thể pháp lý sau khi xác định nghĩa vụ cùng tư vấn thuế. Khi tắt, hiện rõ là không lập hóa đơn. Trước khi phát hành, xác nhận với nhà cung cấp và tư vấn thuế rằng hệ thống chạy trên trình duyệt đáp ứng quy định hiện hành.
+
+> **V1** · Một nhà cung cấp · **Enhance** · nhiều nhà cung cấp
+
+### E2-Q01.2 — Lập hóa đơn khi nào?
+
+**B.** Tự động lập hóa đơn khi xác nhận thanh toán, một lần cho mỗi đơn đã trả tiền. Dùng món, giảm giá và số tiền đã ghi trên đơn. Biên nhận (BR-697) hiện thêm mã tra cứu hóa đơn khi có. Tư vấn thuế xác nhận thời điểm lập chính xác, nhất là khi khách trả tiền trước lúc được phục vụ.
+
+> **V1**
+
+### E2-Q01.3 — Xử lý thông tin người mua thế nào?
+
+**B.** Mặc định lập hóa đơn bán cho người tiêu dùng, ghi theo cách quy định yêu cầu. Khi khách cần hóa đơn công ty, thu ngân nhập mã số thuế, tên, địa chỉ và email trước khi xác nhận thanh toán. Chỉ thu thập các trường hóa đơn cần, không dùng cho việc khác và giữ cùng hóa đơn (BR-604).
+
+> **V1** · Thu ngân nhập · **Enhance** · người mua tự nhập thông tin
+
+### E2-Q01.4 — Quản lý mức thuế thế nào?
+
+**B.** Lưu cấu hình thuế cho từng chủ thể pháp lý gồm phương pháp tính, mức thuế của từng nhóm và ngày áp dụng. Gán mỗi món, tùy chọn và thành phần combo vào một nhóm thuế. Accountant đề xuất, người khác có tùy chọn duyệt tương ứng duyệt, trừ ngoại lệ tại BR-517. Mức mới áp dụng từ ngày bắt đầu và không đổi hóa đơn đã lập. Giá trên menu giữ nguyên khi mức thuế đổi, vì đã gồm thuế (BR-663).
+
+| Từ ngày | Nhóm "Đồ ăn uống" | Ghi chú |
+|---|---:|---|
+| 2025-07-01 | 8% | Ví dụ minh họa, cần kiểm tra |
+| 2027-01-01 | 10% | Nếu mức giảm không được gia hạn |
+
+> **V1** · Cấu hình thuế theo ngày · **Enhance** · tự động kê khai thuế
+
+### E2-Q01.5 — Nhà cung cấp bị gián đoạn thì sao?
+
+**B.** Vẫn bán hàng. Hóa đơn chờ trên máy chủ và được gửi lại tự động, không tạo trùng (BR-676). Accountant thấy danh sách hóa đơn đang chờ hoặc bị từ chối kèm lý do. Cảnh báo cho Accountant và Organization Admin khi hóa đơn gần đến hạn theo quy định. Hàng chờ này nằm trên máy chủ, không phải xử lý ngoại tuyến.
+
+> **V1**
+
+### E2-Q01.6 — Hóa đơn xử lý thế nào sau khi hoàn tiền hoặc sai sót?
+
+**B.** Không xóa hóa đơn đã lập. Lập hóa đơn điều chỉnh hoặc thay thế qua nhà cung cấp, liên kết với hóa đơn gốc và khoản hoàn tiền hoặc lý do. Khoản hoàn tiền đã duyệt tự chuẩn bị chứng từ này. Các sửa đổi khác do Accountant yêu cầu và người khác duyệt, trừ ngoại lệ tại BR-517. Tư vấn thuế xác nhận từng trường hợp cần loại chứng từ nào.
+
+> **V1**
+
+### E2-Q01.7 — V1 có phí phục vụ và phụ thu ngày lễ không?
+
+**A.** Không. Khách trả theo giá trên menu sau khi trừ giảm giá. Quán muốn thu thêm vào ngày lễ thì đổi giá trước, ví dụ theo BR-666.
+
+> **V1** · Chỉ theo giá menu · **Enhance** · phí phục vụ và phụ thu

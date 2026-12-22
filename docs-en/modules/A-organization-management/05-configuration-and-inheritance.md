@@ -94,7 +94,7 @@ A.5 decides how a value set once applies to many branches. It does not reopen th
 
 ### A5-Q02.4 — Which changes need approval?
 
-**B.** Only prices, the legal entity and receiving accounts (BR-702) need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
+**B.** Only prices, the legal entity, receiving accounts (BR-702) and tax settings (BR-710) need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
 
 > **V1** · Fixed list · **Enhance** · configurable approval
 
@@ -180,5 +180,6 @@ This decision came up while preparing the setup checklist. See also the [A.5 rev
 | Staff mark cash or bank transfer as received | Payment gateway, cards and wallets with automatic confirmation |
 | Order and item cancellation with a reason, sales shifts and cash counts | Delivery and partner channels |
 | Service Staff and Cashier roles with branch scope | Kitchen display, station routing and kitchen printing |
+| E-invoices through one provider (BR-707) | Several e-invoice providers |
 
 > **V1** · Browser orders and manual payment confirmation · **Enhance** · self-ordering, payment gateway and delivery

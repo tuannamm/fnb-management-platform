@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -261,6 +261,10 @@ A **preparation area** is where items are made, such as the bar or kitchen. A **
 
 A **payment method** is how the guest pays, such as cash or bank transfer. A **mixed payment** uses several methods for one order. **Change** is cash returned from the amount handed over and differs from a **refund**, which returns money for a sale. A **transfer QR code** fills in the account, amount and order code and does not prove that money arrived. A **payment gateway** confirms payment automatically and is Enhance (BR-564). A **receiving account** is the bank account that guests transfer to. An **uncollected** amount was confirmed but never arrived.
 
-## E2-Q01 — Taxes and invoices (open)
+## E2-Q01 — Taxes and invoices
 
-An **e-invoice** is the legal tax invoice in electronic form. A **cash-register e-invoice** is created at the point of sale and sent to the tax authority. An **e-invoice provider** is a company that issues and transmits them. A **receipt** (BR-697) only proves payment. An **adjustment invoice** corrects an earlier one. A **tax setting** states the method and rates used by one legal entity from a certain date. The rules are under discussion.
+An **e-invoice** is the legal tax invoice in electronic form. A **cash-register e-invoice** is created at the point of sale and sent to the tax authority. An **e-invoice provider** is a company that issues and transmits them. A **receipt** (BR-697) only proves payment. An **adjustment invoice** corrects an earlier one. A **tax setting** states the method and rates used by one legal entity from a certain date.
+
+## E3-Q01 — Income and expenses (open)
+
+A **fund** is a place where money is kept, such as the branch safe or a bank account. A **cash drawer** belongs to one shift (BR-572) and differs from the **branch safe**. An **expense document** records money spent. **Other income** is money received outside sales, such as selling scrap. A **fund transfer** moves money between funds and is neither income nor expense. A **reversal** cancels a document through an opposite entry. The rules are under discussion.

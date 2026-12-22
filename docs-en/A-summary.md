@@ -56,7 +56,7 @@ Platform creates an organization → administrator signs in with MFA → guided 
 | Legal review of retention periods, deletion requests, leak notices and personal data duties | BR-603, BR-606, BR-616, BR-632 |
 | Service terms covering suspension, closing, export and data use | BR-540, BR-597, BR-600, BR-607, BR-612 |
 | Technical confirmation of the 15-minute and 4-hour targets, with one successful test restore | BR-628–BR-630 |
-| Tax and invoice rules checked for V1 sales | M21 |
+| Tax and e-invoice rules confirmed by a tax adviser and the provider, including whether a browser-based system qualifies | BR-707–BR-712 |
 
 ## Questions passed to other groups
 

@@ -94,7 +94,7 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 ### A5-Q02.4 — Thay đổi nào cần duyệt?
 
-**B.** V1 chỉ cần duyệt giá bán, chủ thể pháp lý và tài khoản nhận tiền (BR-702). Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
+**B.** V1 chỉ cần duyệt giá bán, chủ thể pháp lý, tài khoản nhận tiền (BR-702) và cấu hình thuế (BR-710). Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
 
 > **V1** · Danh sách cố định · **Enhance** · tùy chỉnh cấp duyệt
 
@@ -180,5 +180,6 @@ Quyết định này phát sinh khi chuẩn bị danh sách thiết lập. Xem t
 | Nhân viên đánh dấu đã nhận tiền mặt hoặc chuyển khoản | Cổng thanh toán, thẻ và ví có xác nhận tự động |
 | Hủy đơn, hủy món kèm lý do, ca bán hàng và kiểm đếm tiền | Giao hàng và kênh đối tác |
 | Vai trò Phục vụ (Service Staff) và Thu ngân (Cashier) theo phạm vi chi nhánh | Màn hình bếp, chia trạm và in phiếu bếp |
+| Hóa đơn điện tử qua một nhà cung cấp (BR-707) | Nhiều nhà cung cấp hóa đơn điện tử |
 
 > **V1** · Ghi đơn trên trình duyệt và xác nhận thanh toán thủ công · **Enhance** · khách tự đặt, cổng thanh toán và giao hàng

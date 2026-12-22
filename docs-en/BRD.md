@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3409,7 +3409,7 @@ Items already added keep the price recorded when they were added. Items added la
 Proposed acceptance scenario — Table 4 orders two milk coffees at 30,000 VND and one more after the price becomes 35,000. The total is 95,000 VND.
 
 ### BR-553 · A5-Q02.4
-Only prices, the legal entity and receiving accounts (BR-702) need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
+Only prices, the legal entity, receiving accounts (BR-702) and tax settings (BR-710) need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
 
 > **V1** · Fixed list · **Enhance** · configurable approval
 
@@ -3500,6 +3500,7 @@ Yes. V1 records orders in a browser and staff confirm payment by hand, as listed
 | Staff mark cash or bank transfer as received | Payment gateway, cards and wallets with automatic confirmation |
 | Order and item cancellation with a reason, sales shifts and cash counts | Delivery and partner channels |
 | Service Staff and Cashier roles with branch scope | Kitchen display, station routing and kitchen printing |
+| E-invoices through one provider (BR-707) | Several e-invoice providers |
 
 > **V1** · Browser orders and manual payment confirmation · **Enhance** · self-ordering, payment gateway and delivery
 
@@ -4349,7 +4350,7 @@ Offer a read-only page for each branch, opened by a link or QR code without sign
 Proposed acceptance scenario — A price is approved at CN07. The CN07 page shows the new price and other branch pages do not change.
 
 ### BR-663 · B5-Q01.1
-Yes. The price on the menu is the amount the guest pays. M21 separates the tax for invoices and reports and must verify rates, taxable items and invoice wording against current rules before launch.
+Yes. The price on the menu is the amount the guest pays. BR-707–BR-712 separate the tax for invoices and reports. Verify rates, taxable items and invoice wording against current rules before launch.
 
 > **V1**
 
@@ -4688,6 +4689,60 @@ Refund chosen items or an amount, with the approval in BR-587. An item is refund
 
 Proposed acceptance scenario — One of five drinks was wrong and cost 27,000 VND after a discount. The refund is 27,000 VND, not the menu price of 30,000 VND.
 
+### BR-707 · E2-Q01.1
+Connect to one e-invoice provider. The organization signs its own contract with the provider and registers its legal entity (BR-08–BR-09), and the platform sends sales data on its behalf. Organization Admin turns the function on for each legal entity after checking the obligation with a tax adviser. When it is off, show clearly that no invoice is issued. Before launch, confirm with the provider and a tax adviser that a browser-based system qualifies under current rules.
+
+> **V1** · One provider · **Enhance** · several providers
+
+Proposed acceptance scenario — Mây Coffee turns invoices on for its company. Its sales go to the provider under that company's tax code.
+
+### BR-708 · E2-Q01.2
+Create the invoice automatically when payment is confirmed, once for each paid order. Use the items, discounts and amounts recorded on the order. The receipt (BR-697) then also shows the lookup code of the invoice when it is available. A tax adviser confirms the exact time of issue, especially for guests who pay before being served.
+
+> **V1**
+
+Proposed acceptance scenario — Nam confirms 65,000 VND for order 27. One invoice of 65,000 VND is created without any further action.
+
+### BR-709 · E2-Q01.3
+By default, issue the invoice as a sale to a consumer, with the wording the rules require. When a guest asks for a company invoice, the cashier enters the tax code, name, address and email before confirming payment. Collect only the fields the invoice needs, use them for nothing else and keep them with the invoice (BR-604).
+
+> **V1** · Entered by the cashier · **Enhance** · buyers enter their own details
+
+Proposed acceptance scenario — A guest asks for a company invoice after paying. Staff correct the invoice under BR-712 instead of issuing a second one.
+
+### BR-710 · E2-Q01.4
+Keep tax settings for each legal entity: the calculation method, the rate of each tax group and the start date. Assign each item, option and combo part to a tax group. Accountant proposes a setting and another person with the matching approval option approves it, except under BR-517. A new rate applies from its start date and never changes earlier invoices. The menu price stays the same when a rate changes, because it already includes tax (BR-663).
+
+| From | Group "Food and drink" | Note |
+|---|---:|---|
+| 2025-07-01 | 8% | Illustration, to be verified |
+| 2027-01-01 | 10% | If the reduction is not extended |
+
+> **V1** · Dated tax settings · **Enhance** · automatic tax declarations
+
+Proposed acceptance scenario — The rate changes on 2027-01-01. A guest still pays 30,000 VND, and the tax inside that amount is larger from that day.
+
+### BR-711 · E2-Q01.5
+Selling continues. Invoices wait on the server and are sent again automatically without creating duplicates (BR-676). Accountant sees a list of invoices that are waiting or refused, with the reason. Alert Accountant and Organization Admin when an invoice approaches the legal deadline. This queue is on the server and is not offline processing.
+
+> **V1**
+
+Proposed acceptance scenario — The provider is down for 40 minutes. CN01 keeps selling and its 30 waiting invoices are sent once the provider returns.
+
+### BR-712 · E2-Q01.6
+Never delete an issued invoice. Create an adjustment or replacement through the provider, linked to the original invoice and to the refund or reason. An approved refund prepares the document automatically. Other corrections are requested by Accountant and approved by another person, except under BR-517. A tax adviser confirms which document each case needs.
+
+> **V1**
+
+Proposed acceptance scenario — A refund of 27,000 VND is approved for order 27. An adjustment linked to its invoice is prepared.
+
+### BR-713 · E2-Q01.7
+No. The guest pays the menu prices minus any discount. A café that charges more on a holiday changes its prices in advance, for example with BR-666.
+
+> **V1** · Menu prices only · **Enhance** · service charges and surcharges
+
+Proposed acceptance scenario — Two items cost 65,000 VND on the menu. The bill is 65,000 VND on an ordinary day and on a holiday.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4704,7 +4759,8 @@ Proposed acceptance scenario — One of five drinks was wrong and cost 27,000 VN
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
-- [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · E2-Q01 is open: connection to an e-invoice provider, time of issue, buyer details, tax settings, provider outages, corrections and service charges. Decree 254/2026 lists food service among sellers that use cash-register e-invoices, so this affects the launch scope. Counsel or a tax adviser must confirm the reading.
+- Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
+- [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · E3-Q01 is open: funds, approval, categories, cash after a shift, supporting documents, corrections and recurring expenses.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

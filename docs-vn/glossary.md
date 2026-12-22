@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -261,6 +261,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Phương thức thanh toán** là cách khách trả tiền, ví dụ tiền mặt hoặc chuyển khoản. **Trả kết hợp** dùng nhiều phương thức cho một đơn. **Tiền thối** là phần tiền mặt trả lại từ số khách đưa, khác với **hoàn tiền** là trả lại tiền của một lần bán. **Mã QR chuyển khoản** điền sẵn tài khoản, số tiền và mã đơn, không chứng minh tiền đã đến. **Cổng thanh toán** tự xác nhận thanh toán và thuộc Enhance (BR-564). **Tài khoản nhận tiền** là tài khoản ngân hàng khách chuyển đến. **Khoản chưa thu** là khoản đã xác nhận nhưng tiền không đến.
 
-## E2-Q01 — Thuế và hóa đơn (đang mở)
+## E2-Q01 — Thuế và hóa đơn
 
-**Hóa đơn điện tử** là hóa đơn thuế hợp pháp ở dạng điện tử. **Hóa đơn điện tử từ máy tính tiền** được tạo tại nơi bán và gửi dữ liệu đến cơ quan thuế. **Nhà cung cấp hóa đơn điện tử** là đơn vị phát hành và truyền hóa đơn. **Biên nhận** (BR-697) chỉ chứng minh đã trả tiền. **Hóa đơn điều chỉnh** sửa một hóa đơn trước đó. **Cấu hình thuế** nêu phương pháp và mức thuế của một chủ thể pháp lý từ một ngày nhất định. Các quy tắc đang được thảo luận.
+**Hóa đơn điện tử** là hóa đơn thuế hợp pháp ở dạng điện tử. **Hóa đơn điện tử từ máy tính tiền** được tạo tại nơi bán và gửi dữ liệu đến cơ quan thuế. **Nhà cung cấp hóa đơn điện tử** là đơn vị phát hành và truyền hóa đơn. **Biên nhận** (BR-697) chỉ chứng minh đã trả tiền. **Hóa đơn điều chỉnh** sửa một hóa đơn trước đó. **Cấu hình thuế** nêu phương pháp và mức thuế của một chủ thể pháp lý từ một ngày nhất định.
+
+## E3-Q01 — Thu chi (đang mở)
+
+**Quỹ** là nơi giữ tiền, ví dụ két của quán hoặc tài khoản ngân hàng. **Ngăn tiền** thuộc một ca (BR-572), khác với **két của quán**. **Phiếu chi** ghi tiền đã chi. **Thu khác** là tiền nhận ngoài bán hàng, ví dụ bán phế liệu. **Chuyển quỹ** đưa tiền giữa các quỹ, không phải thu hoặc chi. **Bút toán đảo** hủy một chứng từ bằng bút toán ngược lại. Các quy tắc đang được thảo luận.

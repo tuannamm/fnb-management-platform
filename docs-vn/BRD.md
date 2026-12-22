@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3409,7 +3409,7 @@ Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. 
 Nghiệm thu đề xuất — Bàn 4 gọi hai cà phê sữa giá 30.000đ và thêm một ly sau khi giá lên 35.000đ. Tổng là 95.000đ.
 
 ### BR-553 · A5-Q02.4
-V1 chỉ cần duyệt giá bán, chủ thể pháp lý và tài khoản nhận tiền (BR-702). Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
+V1 chỉ cần duyệt giá bán, chủ thể pháp lý, tài khoản nhận tiền (BR-702) và cấu hình thuế (BR-710). Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
 
 > **V1** · Danh sách cố định · **Enhance** · tùy chỉnh cấp duyệt
 
@@ -3500,6 +3500,7 @@ Có. V1 ghi đơn trên trình duyệt và nhân viên xác nhận thanh toán t
 | Nhân viên đánh dấu đã nhận tiền mặt hoặc chuyển khoản | Cổng thanh toán, thẻ và ví có xác nhận tự động |
 | Hủy đơn, hủy món kèm lý do, ca bán hàng và kiểm đếm tiền | Giao hàng và kênh đối tác |
 | Vai trò Phục vụ (Service Staff) và Thu ngân (Cashier) theo phạm vi chi nhánh | Màn hình bếp, chia trạm và in phiếu bếp |
+| Hóa đơn điện tử qua một nhà cung cấp (BR-707) | Nhiều nhà cung cấp hóa đơn điện tử |
 
 > **V1** · Ghi đơn trên trình duyệt và xác nhận thanh toán thủ công · **Enhance** · khách tự đặt, cổng thanh toán và giao hàng
 
@@ -4349,7 +4350,7 @@ Có trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR
 Nghiệm thu đề xuất — Một giá riêng được duyệt tại CN07. Trang của CN07 hiện giá mới, trang của các quán khác không đổi.
 
 ### BR-663 · B5-Q01.1
-Rồi. Giá trên menu là số tiền khách trả. M21 tách phần thuế cho hóa đơn và báo cáo, và phải kiểm tra thuế suất, đối tượng chịu thuế, cách ghi hóa đơn theo quy định hiện hành trước khi phát hành.
+Rồi. Giá trên menu là số tiền khách trả. BR-707–BR-712 tách phần thuế cho hóa đơn và báo cáo. Kiểm tra thuế suất, đối tượng chịu thuế, cách ghi hóa đơn theo quy định hiện hành trước khi phát hành.
 
 > **V1**
 
@@ -4688,6 +4689,60 @@ Hoàn theo món đã chọn hoặc theo số tiền, có duyệt theo BR-587. M�
 
 Nghiệm thu đề xuất — Một trong năm ly bị sai và có giá 27.000đ sau giảm giá. Số tiền hoàn là 27.000đ, không phải giá menu 30.000đ.
 
+### BR-707 · E2-Q01.1
+Kết nối với một nhà cung cấp hóa đơn điện tử. Doanh nghiệp tự ký hợp đồng với nhà cung cấp và đăng ký chủ thể pháp lý của mình (BR-08–BR-09), nền tảng gửi dữ liệu bán hàng thay doanh nghiệp. Organization Admin bật chức năng cho từng chủ thể pháp lý sau khi xác định nghĩa vụ cùng tư vấn thuế. Khi tắt, hiện rõ là không lập hóa đơn. Trước khi phát hành, xác nhận với nhà cung cấp và tư vấn thuế rằng hệ thống chạy trên trình duyệt đáp ứng quy định hiện hành.
+
+> **V1** · Một nhà cung cấp · **Enhance** · nhiều nhà cung cấp
+
+Nghiệm thu đề xuất — Mây Coffee bật hóa đơn cho công ty của mình. Dữ liệu bán hàng được gửi đến nhà cung cấp theo mã số thuế của công ty đó.
+
+### BR-708 · E2-Q01.2
+Tự động lập hóa đơn khi xác nhận thanh toán, một lần cho mỗi đơn đã trả tiền. Dùng món, giảm giá và số tiền đã ghi trên đơn. Biên nhận (BR-697) hiện thêm mã tra cứu hóa đơn khi có. Tư vấn thuế xác nhận thời điểm lập chính xác, nhất là khi khách trả tiền trước lúc được phục vụ.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam xác nhận 65.000đ cho đơn 27. Một hóa đơn 65.000đ được lập mà không cần thao tác thêm.
+
+### BR-709 · E2-Q01.3
+Mặc định lập hóa đơn bán cho người tiêu dùng, ghi theo cách quy định yêu cầu. Khi khách cần hóa đơn công ty, thu ngân nhập mã số thuế, tên, địa chỉ và email trước khi xác nhận thanh toán. Chỉ thu thập các trường hóa đơn cần, không dùng cho việc khác và giữ cùng hóa đơn (BR-604).
+
+> **V1** · Thu ngân nhập · **Enhance** · người mua tự nhập thông tin
+
+Nghiệm thu đề xuất — Khách xin hóa đơn công ty sau khi đã trả tiền. Nhân viên xử lý theo BR-712, không lập thêm hóa đơn thứ hai.
+
+### BR-710 · E2-Q01.4
+Lưu cấu hình thuế cho từng chủ thể pháp lý gồm phương pháp tính, mức thuế của từng nhóm và ngày áp dụng. Gán mỗi món, tùy chọn và thành phần combo vào một nhóm thuế. Accountant đề xuất, người khác có tùy chọn duyệt tương ứng duyệt, trừ ngoại lệ tại BR-517. Mức mới áp dụng từ ngày bắt đầu và không đổi hóa đơn đã lập. Giá trên menu giữ nguyên khi mức thuế đổi, vì đã gồm thuế (BR-663).
+
+| Từ ngày | Nhóm "Đồ ăn uống" | Ghi chú |
+|---|---:|---|
+| 2025-07-01 | 8% | Ví dụ minh họa, cần kiểm tra |
+| 2027-01-01 | 10% | Nếu mức giảm không được gia hạn |
+
+> **V1** · Cấu hình thuế theo ngày · **Enhance** · tự động kê khai thuế
+
+Nghiệm thu đề xuất — Mức thuế đổi từ 2027-01-01. Khách vẫn trả 30.000đ và phần thuế bên trong lớn hơn từ ngày đó.
+
+### BR-711 · E2-Q01.5
+Vẫn bán hàng. Hóa đơn chờ trên máy chủ và được gửi lại tự động, không tạo trùng (BR-676). Accountant thấy danh sách hóa đơn đang chờ hoặc bị từ chối kèm lý do. Cảnh báo cho Accountant và Organization Admin khi hóa đơn gần đến hạn theo quy định. Hàng chờ này nằm trên máy chủ, không phải xử lý ngoại tuyến.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nhà cung cấp gián đoạn 40 phút. CN01 vẫn bán và 30 hóa đơn đang chờ được gửi khi dịch vụ trở lại.
+
+### BR-712 · E2-Q01.6
+Không xóa hóa đơn đã lập. Lập hóa đơn điều chỉnh hoặc thay thế qua nhà cung cấp, liên kết với hóa đơn gốc và khoản hoàn tiền hoặc lý do. Khoản hoàn tiền đã duyệt tự chuẩn bị chứng từ này. Các sửa đổi khác do Accountant yêu cầu và người khác duyệt, trừ ngoại lệ tại BR-517. Tư vấn thuế xác nhận từng trường hợp cần loại chứng từ nào.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khoản hoàn 27.000đ của đơn 27 được duyệt. Hệ thống chuẩn bị hóa đơn điều chỉnh liên kết với hóa đơn của đơn đó.
+
+### BR-713 · E2-Q01.7
+Không. Khách trả theo giá trên menu sau khi trừ giảm giá. Quán muốn thu thêm vào ngày lễ thì đổi giá trước, ví dụ theo BR-666.
+
+> **V1** · Chỉ theo giá menu · **Enhance** · phí phục vụ và phụ thu
+
+Nghiệm thu đề xuất — Hai món có giá 65.000đ trên menu. Hóa đơn là 65.000đ vào ngày thường và ngày lễ.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4704,7 +4759,8 @@ Nghiệm thu đề xuất — Một trong năm ly bị sai và có giá 27.000đ
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
-- [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · E2-Q01 đang mở: kết nối nhà cung cấp hóa đơn điện tử, thời điểm lập, thông tin người mua, cấu hình thuế, nhà cung cấp bị gián đoạn, điều chỉnh và phí phục vụ. Nghị định 254/2026 nêu ngành ăn uống trong nhóm dùng hóa đơn điện tử từ máy tính tiền nên chủ đề này ảnh hưởng đến phạm vi phát hành. Luật sư hoặc tư vấn thuế phải xác nhận cách hiểu này.
+- Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
+- [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · E3-Q01 đang mở: quỹ, phê duyệt, nhóm chi phí, tiền mặt sau ca, chứng từ kèm theo, sửa sai và chi phí định kỳ.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
