@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3125,7 +3125,7 @@ Record allowed, denied and failed-verification attempts. Include actor, organiza
 Proposed acceptance scenario — A log entry shows that a citizen ID field was requested and refused without containing the number.
 
 ### BR-516 · A3-R01
-Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
 
 > **V1**
 
@@ -3555,11 +3555,70 @@ Staff may remove an item before it is sent to preparation. After it is sent, can
 Proposed acceptance scenario — Nam asks to cancel a coffee already being made. It stays on the bill until Lan approves.
 
 ### BR-571 · A6-Q01.7
-Confirming payment for a sales order at the assigned branch is an ordinary permission. Cashier uses the regular staff limits of 30 minutes idle and 12 hours in total, and MFA is optional. Refunds, cancelling a paid order and receipts or expenses outside an order remain sensitive. This amends BR-508.
+Confirming payment for a sales order at the assigned branch is an ordinary permission. Cashier uses the regular staff limits of 30 minutes idle and 12 hours in total, and MFA is optional. Refunds, cancelling a paid order and receipts or expenses outside an order remain sensitive. BR-577 covers cash moved during a shift. This amends BR-508.
 
 > **V1**
 
 Proposed acceptance scenario — Nam is idle for 20 minutes and can still confirm a payment. A refund by Nam is refused without the matching permission and MFA.
+
+### BR-572 · A6-Q02.1
+A shift belongs to one cashier at one branch with one cash drawer. A cashier has at most one open shift at a time. Two cashiers working together have two shifts and keep their cash apart.
+
+> **V1** · One cashier per drawer · **Enhance** · shared drawers
+
+Proposed acceptance scenario — Nam and Hà both collect money at noon. A shortage in Nam's shift does not appear in Hà's.
+
+### BR-573 · A6-Q02.2
+A cashier must have an open shift before confirming any payment, including bank transfers. Opening requires the opening cash, which may be zero. Creating orders needs no shift. Every payment and refund records its shift.
+
+> **V1**
+
+Proposed acceptance scenario — Nam has not opened a shift. Nam can create an order but the payment confirmation is refused.
+
+### BR-574 · A6-Q02.3
+The cashier enters the counted cash before the system shows the expected cash and the difference. The submitted count cannot be edited. List bank transfers separately for comparison with the bank account. They are not part of the cash count. The table shows the calculation.
+
+| Entry | Example |
+|---|---:|
+| Opening cash | 500,000 VND |
+| Cash received for orders | + 2,000,000 VND |
+| Cash refunded | − 0 VND |
+| Cash added or taken out | − 50,000 VND |
+| Expected cash | 2,450,000 VND |
+| Counted cash | 2,400,000 VND |
+| Difference | − 50,000 VND |
+
+> **V1** · Count before comparison · **Enhance** · count by banknote, printed reports and bank matching
+
+Proposed acceptance scenario — Nam submits 2,400,000 VND and only then sees the expected 2,450,000 VND.
+
+### BR-575 · A6-Q02.4
+Record every surplus or shortage with a reason. The shift closes so the cashier can leave. A holder of the shift difference option under BR-516 reviews it later. Cashiers cannot review their own shift, except under BR-517. The system never deducts pay.
+
+> **V1** · Review every difference · **Enhance** · difference thresholds
+
+Proposed acceptance scenario — Nam closes with a 50,000 VND shortage and goes home. Lan reviews it the next morning.
+
+### BR-576 · A6-Q02.5
+Unpaid orders stay open at the branch and do not block closing. The payment counts in the shift of the cashier who collects it. Show the number of open orders when closing.
+
+> **V1**
+
+Proposed acceptance scenario — Table 4 stays after Nam closes at 15:00. Hà collects 95,000 VND at 15:30 in Hà's shift.
+
+### BR-577 · A6-Q02.6
+Yes. The cashier records the amount, direction and reason. It changes the expected cash at once and goes to a holder of the expense approval option for review, even after the shift closes. If refused, the amount becomes part of the shift difference. This record is a shift statement, not an expense document. Someone with the matching permission creates the expense after approval.
+
+> **V1**
+
+Proposed acceptance scenario — Nam takes 50,000 VND to buy ice. Lan refuses it because there is no receipt, and the shift shows a further 50,000 VND shortage.
+
+### BR-578 · A6-Q02.7
+The shift stays open. Remind the cashier and Branch Manager after the business-day cutoff. Branch Manager may count the cash and close it on the cashier's behalf, and the log names both people. A cashier cannot open a new shift while the old one is open. Revenue follows the payment time and the cutoff in BR-37, not the closing time.
+
+> **V1**
+
+Proposed acceptance scenario — Nam forgets to close on the 5th. Lan counts and closes it on the 6th. Sales stay on the 5th.
 
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
@@ -3573,5 +3632,5 @@ Proposed acceptance scenario — Nam is idle for 20 minutes and can still confir
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
-- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q02 is open: shift ownership, opening, counting, discrepancies, unpaid orders, cash taken from the drawer and forgotten shifts.
+- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q03 is open: operating status, opening hours, orders while closed, lost connection, notices, absent managers and the end-of-day summary.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

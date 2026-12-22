@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -101,6 +101,7 @@ A café can combine counter service, table service, online orders and sales of f
 - [A5-Q03](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-557–BR-563) · **V1** · Guided setup, minimum data, deliberate activation, draft branches and Vietnam defaults. **Enhance** · Templates, import and a practice environment.
 - [A5-R01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-564) · **V1** · Browser orders, manual payment confirmation, sales shifts, Service Staff and Cashier roles. **Enhance** · Self-ordering, payment gateway and delivery.
 - [A6-Q01](modules/A-organization-management/06-branch-operations.md) (BR-565–BR-571) · **V1** · Service Staff and Cashier rights, payment timing, a shared preparation list, a table list and approved cancellation. **Enhance** · Kitchen display, printing, floor plan and reservations.
+- [A6-Q02](modules/A-organization-management/06-branch-operations.md) (BR-572–BR-578) · **V1** · One shift per cashier and drawer, a count before comparison, reviewed differences, recorded cash movements and closing on behalf. **Enhance** · Shared drawers, thresholds, printed reports and bank matching.
 
 ### M05. Audit and oversight
 
@@ -213,7 +214,7 @@ Verify current Vietnamese requirements when specifying taxes and invoicing.
 
 ### M22. Register shifts
 
-> **V1** · Sales shifts and cash counts, details in A6-Q02 (BR-564)
+> **V1** · One shift per cashier with a cash count · **Enhance** · shared drawers, thresholds and printed reports (BR-572–BR-578)
 
 - Open, close and hand over shifts, track opening float and cash movements, count cash and reconcile sales.
 - Record overages and shortages, approve discrepancies, track unpaid orders, carry orders forward and print closing reports.

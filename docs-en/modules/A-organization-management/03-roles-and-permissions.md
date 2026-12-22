@@ -410,7 +410,7 @@ These five decisions close the gaps found in the [A.3 review](../../A3-review.md
 
 ### A3-R01 — Who holds approval rights in V1?
 
-**B.** Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+**B.** Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
 
 > **V1**
 

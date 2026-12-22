@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -188,3 +188,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A6-Q01 — Luồng phục vụ
 
 **Đơn đang mở** là đơn chưa trả tiền hoặc chưa hủy. **Gửi món** chuyển món vào **danh sách cần làm**, nơi hiện những món quán còn phải làm. **Bỏ món** diễn ra trước khi gửi. **Hủy món** diễn ra sau khi gửi và cần duyệt. **Hoàn tiền** là trả lại tiền đã nhận và là quyền nhạy cảm. **Danh sách bàn** ghi tên các bàn của quán và cho biết bàn trống hoặc đang dùng.
+
+## A6-Q02 — Ca bán hàng
+
+**Ca bán hàng** gồm các khoản thanh toán của một thu ngân với một ngăn tiền. Khác với **lịch làm việc** dùng để xếp giờ làm của nhân viên. **Tiền đầu ca** là tiền có sẵn trong ngăn kéo lúc mở ca. **Số phải có** được tính từ các khoản đã ghi. **Số đếm được** là tiền thu ngân đếm thực tế. **Chênh lệch** bằng số đếm được trừ số phải có. **Tiền ra vào ngăn kéo** là khai báo của ca, chưa phải **phiếu chi**.

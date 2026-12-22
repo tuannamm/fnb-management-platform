@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -188,3 +188,7 @@ The **setup checklist** lists required and optional data for opening. **Activati
 ## A6-Q01 — Service flow
 
 An **open order** is not yet paid or cancelled. **Sending** passes items to the **preparation list**, which shows what the branch still has to make. **Removing** an item happens before sending. **Cancelling** happens after sending and needs approval. A **refund** returns money already received and is a sensitive permission. The **table list** names a branch's tables and shows whether each is free or in use.
+
+## A6-Q02 — Sales shifts
+
+A **sales shift** covers one cashier's payments with one cash drawer. It differs from a **work schedule**, which plans when staff work. **Opening cash** is what the drawer holds at the start. **Expected cash** is calculated from recorded movements. **Counted cash** is what the cashier finds. The **difference** is counted cash minus expected cash. A **cash movement** states that money entered or left the drawer and is not yet an **expense document**.

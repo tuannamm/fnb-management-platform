@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3125,7 +3125,7 @@ Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồ
 Nghiệm thu đề xuất — Nhật ký cho biết trường CCCD được yêu cầu và bị từ chối mà không chứa số CCCD.
 
 ### BR-516 · A3-R01
-Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
+Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món và BR-575 bổ sung chênh lệch ca. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
 
 > **V1**
 
@@ -3555,11 +3555,70 @@ Nhân viên được bỏ món khi chưa gửi pha chế. Sau khi gửi, việc 
 Nghiệm thu đề xuất — Nam yêu cầu hủy ly cà phê đang làm. Món vẫn nằm trên hóa đơn cho đến khi Lan duyệt.
 
 ### BR-571 · A6-Q01.7
-Xác nhận nhận tiền cho đơn bán hàng tại chi nhánh được giao là quyền thông thường. Thu ngân dùng hạn phiên của nhân viên thông thường là 30 phút không hoạt động và tối đa 12 giờ, MFA là tùy chọn. Hoàn tiền, hủy đơn đã trả và phiếu thu chi ngoài đơn vẫn là quyền nhạy cảm. Quyết định này sửa BR-508.
+Xác nhận nhận tiền cho đơn bán hàng tại chi nhánh được giao là quyền thông thường. Thu ngân dùng hạn phiên của nhân viên thông thường là 30 phút không hoạt động và tối đa 12 giờ, MFA là tùy chọn. Hoàn tiền, hủy đơn đã trả và phiếu thu chi ngoài đơn vẫn là quyền nhạy cảm. BR-577 quy định tiền ra vào ngăn kéo trong ca. Quyết định này sửa BR-508.
 
 > **V1**
 
 Nghiệm thu đề xuất — Nam không thao tác 20 phút và vẫn xác nhận được thanh toán. Nam không hoàn tiền được nếu thiếu quyền tương ứng và MFA.
+
+### BR-572 · A6-Q02.1
+Một ca thuộc về một thu ngân tại một chi nhánh với một ngăn tiền. Mỗi thu ngân có tối đa một ca đang mở. Hai thu ngân làm cùng lúc có hai ca và giữ tiền riêng.
+
+> **V1** · Một thu ngân một ngăn tiền · **Enhance** · dùng chung ngăn tiền
+
+Nghiệm thu đề xuất — Nam và Hà cùng nhận tiền buổi trưa. Tiền thiếu trong ca của Nam không xuất hiện ở ca của Hà.
+
+### BR-573 · A6-Q02.2
+Thu ngân phải có ca đang mở trước khi xác nhận bất kỳ khoản thanh toán nào, kể cả chuyển khoản. Khi mở ca phải nhập tiền đầu ca, có thể là 0đ. Tạo đơn không cần mở ca. Mọi khoản thanh toán và hoàn tiền đều ghi ca tương ứng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam chưa mở ca. Nam tạo được đơn nhưng không xác nhận thanh toán được.
+
+### BR-574 · A6-Q02.3
+Thu ngân nhập số tiền đếm được trước khi hệ thống hiện số phải có và chênh lệch. Số đã gửi không sửa được. Liệt kê chuyển khoản riêng để đối chiếu với tài khoản ngân hàng, không tính vào tiền mặt. Bảng dưới minh họa cách tính.
+
+| Khoản | Ví dụ |
+|---|---:|
+| Tiền đầu ca | 500.000đ |
+| Tiền mặt nhận từ đơn | + 2.000.000đ |
+| Tiền mặt đã hoàn | − 0đ |
+| Tiền thêm vào hoặc lấy ra | − 50.000đ |
+| Số phải có | 2.450.000đ |
+| Số đếm được | 2.400.000đ |
+| Chênh lệch | − 50.000đ |
+
+> **V1** · Đếm trước khi đối chiếu · **Enhance** · đếm theo mệnh giá, in báo cáo và tự đối chiếu ngân hàng
+
+Nghiệm thu đề xuất — Nam gửi số 2.400.000đ rồi mới thấy số phải có là 2.450.000đ.
+
+### BR-575 · A6-Q02.4
+Ghi nhận mọi khoản thừa hoặc thiếu kèm lý do. Ca vẫn đóng để thu ngân ra về. Người có tùy chọn duyệt chênh lệch ca theo BR-516 xem xét sau. Thu ngân không được duyệt ca của mình, trừ ngoại lệ tại BR-517. Hệ thống không bao giờ tự trừ lương.
+
+> **V1** · Xem xét mọi chênh lệch · **Enhance** · ngưỡng chênh lệch
+
+Nghiệm thu đề xuất — Nam đóng ca thiếu 50.000đ rồi ra về. Lan xem xét vào sáng hôm sau.
+
+### BR-576 · A6-Q02.5
+Đơn chưa trả vẫn mở tại quán và không chặn việc đóng ca. Khoản thanh toán tính vào ca của thu ngân thu tiền. Khi đóng ca, hiện số đơn còn mở.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bàn 4 còn ngồi khi Nam đóng ca lúc 15:00. Hà thu 95.000đ lúc 15:30 và tính vào ca của Hà.
+
+### BR-577 · A6-Q02.6
+Được. Thu ngân ghi số tiền, thêm vào hay lấy ra và lý do. Khoản này tính ngay vào số phải có và được gửi cho người có tùy chọn duyệt phiếu chi xem xét, kể cả sau khi đóng ca. Nếu bị từ chối, số tiền trở thành một phần chênh lệch của ca. Đây là khai báo của ca, không phải phiếu chi. Người có quyền tương ứng tạo phiếu chi sau khi được duyệt.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam lấy 50.000đ mua đá. Lan từ chối vì không có hóa đơn và ca thiếu thêm 50.000đ.
+
+### BR-578 · A6-Q02.7
+Ca vẫn mở. Nhắc thu ngân và Branch Manager sau giờ chốt ngày. Branch Manager được kiểm đếm và đóng thay, nhật ký ghi tên cả hai người. Thu ngân không mở được ca mới khi ca cũ còn mở. Doanh thu tính theo thời điểm thanh toán và giờ chốt tại BR-37, không theo lúc đóng ca.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam quên đóng ca ngày 5. Lan kiểm đếm và đóng thay ngày 6. Doanh thu vẫn thuộc ngày 5.
 
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
@@ -3573,5 +3632,5 @@ Nghiệm thu đề xuất — Nam không thao tác 20 phút và vẫn xác nhậ
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
-- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q02 đang mở: ca thuộc về ai, mở ca, kiểm đếm, chênh lệch, đơn chưa trả, tiền lấy khỏi ngăn kéo và ca quên đóng.
+- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q03 đang mở: trạng thái vận hành, giờ hoạt động, đơn khi quán đóng, mất mạng, thông báo, quản lý vắng mặt và tổng kết cuối ngày.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.
