@@ -44,7 +44,7 @@ This work belongs to build stage 2.
 
 ### F1-Q01.4 — Does V1 track expiry dates?
 
-**B.** Staff may enter an expiry date on receipt. List goods close to expiry, by default 3 days ahead and adjustable for each good, so that staff check the shelf and mark the reminder as handled. The system does not know which carton was used, so this is a reminder and not a balance by date.
+**B.** Staff may enter an expiry date on receipt. List goods close to expiry, by default 3 days ahead and adjustable for each good, so that staff check the shelf and mark the reminder as handled. BR-756 records goods that are thrown away. The system does not know which carton was used, so this is a reminder and not a balance by date.
 
 > **V1** · Expiry reminders · **Enhance** · batch tracking and recalls
 

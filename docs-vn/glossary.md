@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -285,6 +285,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Phiếu nhập hàng** ghi những gì nhà cung cấp đã giao. **Đơn đặt mua** là yêu cầu gửi nhà cung cấp trước khi giao. **Yêu cầu cấp hàng** xin hàng từ kho khác trong cùng doanh nghiệp. **Điều chuyển** đưa hàng giữa hai kho và không phải nhập mua. **Đang chuyển** là đã gửi nhưng chưa nhận. **Trả hàng nhà cung cấp** là gửi hàng lại cho nhà cung cấp. **Giá vốn tạm tính** là giá vốn gần nhất đã biết, dùng đến khi có giá trên hóa đơn.
 
-## F4-Q01 — Kiểm kê và hao hụt (đang mở)
+## F4-Q01 — Kiểm kê và hao hụt
 
-**Kiểm kê** so hàng trên kệ với số ghi nhận. **Kiểm toàn bộ** gồm mọi loại hàng trong kho, **kiểm một phần** gồm các loại hàng được chọn. **Chênh lệch kho** là số đếm được trừ số ghi nhận. **Điều chỉnh tồn** đưa số ghi nhận về số đếm được. **Hao hụt đã ghi** có lý do rõ ràng, **chênh lệch chưa rõ nguyên nhân** thì không. Các quy tắc đang được thảo luận.
+**Kiểm kê** so hàng trên kệ với số ghi nhận. **Kiểm toàn bộ** gồm mọi loại hàng trong kho, **kiểm một phần** gồm các loại hàng được chọn. **Chênh lệch kho** là số đếm được trừ số ghi nhận. **Điều chỉnh tồn** đưa số ghi nhận về số đếm được. **Hao hụt đã ghi** có lý do rõ ràng, **chênh lệch chưa rõ nguyên nhân** thì không. Hàng **tính theo kiểm kê** không có công thức, mức dùng bình thường được biết khi kiểm.
+
+## G1-Q01 — Khách hàng và khuyến mãi (đang mở)
+
+**Hồ sơ khách hàng** nối nhiều đơn với một người, khác với thông tin liên hệ giữ trên một đơn (BR-532). **Điểm** là quyền lợi khách tích lũy và đổi. **Khuyến mãi** là mức giảm được duyệt trước, còn **giảm giá** tại BR-675 được duyệt cho từng đơn. **Voucher** là mã để nhận khuyến mãi. **Tiền trả trước** là tiền khách đã trả để dùng sau, chưa phải doanh thu. **Đồng ý nhận tin** là sự cho phép riêng để gửi ưu đãi. Các quy tắc đang được thảo luận.

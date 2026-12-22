@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -291,6 +291,7 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 > **V1** · Yêu cầu thủ công, xuất, nhận và đối chiếu chênh lệch · **Enhance** · nhiều nguồn, nhận từng phần, trả hàng và tự động hóa
 
 - [F3-Q01](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) (BR-748–BR-750) · **V1** · Yêu cầu cấp hàng trực tiếp, một lần xuất có hiện phần thiếu và xử lý chênh lệch điều chuyển. **Enhance** · Các bước duyệt và nhiều lần xuất.
+- [F4-Q01](modules/F-inventory-and-supply/04-counts-and-losses.md) (BR-752–BR-759) · **V1** · Kiểm toàn bộ và một phần, ẩn số trên hệ thống, duyệt chênh lệch, phiếu hao hụt có lý do, hàng tính theo kiểm kê và báo cáo sử dụng. **Enhance** · Lịch kiểm, mã vạch, duyệt theo giá trị và cảnh báo tự động.
 
 - [A1-Q07](modules/A-organization-management/01-business-structure.md) Quản lý tồn kho là tùy chọn theo chi nhánh. Doanh nghiệp quản lý kho tổng, kho chi nhánh và kho dùng chung. Mỗi kho vật lý thuộc một địa điểm và quản lý hàng của một chủ thể tại một thời điểm. · **V1 + Enhance**
 - Chi nhánh yêu cầu kho tổng cấp nguyên liệu qua điều chuyển. Theo dõi phê duyệt, xuất, nhận từng phần và chênh lệch. Mỗi món trừ từ một kho, mặc định theo chi nhánh thực hiện. Xem BR-59 đến BR-88.

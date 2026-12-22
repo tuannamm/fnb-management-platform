@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -291,6 +291,7 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 > **V1** · Manual requests, dispatch, receipt and discrepancy checks · **Enhance** · multiple sources, partial receipt, returns and automation
 
 - [F3-Q01](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) (BR-748–BR-750) · **V1** · Direct supply requests, one dispatch with a visible shortage and settled transfer differences. **Enhance** · Approval steps and several dispatches.
+- [F4-Q01](modules/F-inventory-and-supply/04-counts-and-losses.md) (BR-752–BR-759) · **V1** · Full and partial counts, hidden system quantities, approved differences, loss records with reasons, goods used by count and the usage report. **Enhance** · Schedules, barcodes, approval by value and automatic alerts.
 
 - [A1-Q07](modules/A-organization-management/01-business-structure.md) Inventory tracking is optional per branch. The organization manages central, branch and shared warehouses. Each physical warehouse uses one location and manages goods for one legal entity at a time. · **V1 + Enhance**
 - Branches request supplies from central warehouses via transfers. Track approvals, dispatch, partial receipts and discrepancies. Use one source warehouse per dish, defaulting to the fulfillment branch. See BR-59 through BR-88.

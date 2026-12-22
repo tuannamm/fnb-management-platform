@@ -306,7 +306,7 @@ Active → Revoked or Ended → New assignment required
 
 ### A3-Q05.8 — What can Inventory Staff look up?
 
-**B.** Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access. BR-741 shows sales deductions as daily totals.
+**B.** Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access. BR-741 shows sales deductions as daily totals. BR-753 hides quantities from a person during a count.
 
 > **V1**
 

@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3038,7 +3038,7 @@ Allow receipts, issues and counts at assigned warehouses without also assigning 
 > **V1**
 
 ### BR-505 · A3-Q05.8
-Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access. BR-741 shows sales deductions as daily totals.
+Allow stock quantities and movement history within assigned warehouses. Exclude cost and purchase prices. Quantity visibility does not grant inventory valuation access. BR-741 shows sales deductions as daily totals. BR-753 hides quantities from a person during a count.
 
 > **V1**
 
@@ -4858,7 +4858,7 @@ Accountant records a settlement for a payment method and period with the total, 
 Proposed acceptance scenario — Sales stay at 10,000,000 VND, the expense is 150,000 VND and the account rises by 9,850,000 VND.
 
 ### BR-726 · E4-Q01.6
-Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared, invoices not issued and goods receipts without a price (BR-745). A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
+Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared, invoices not issued, goods receipts without a price (BR-745) and losses not reviewed (BR-757). A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
 
 > **V1**
 
@@ -4933,7 +4933,7 @@ Use the average cost of each good in each warehouse and recalculate it on every 
 Proposed acceptance scenario — After the receipt, one liter of milk used at K01 costs 31,600 VND.
 
 ### BR-733 · F1-Q01.4
-Staff may enter an expiry date on receipt. List goods close to expiry, by default 3 days ahead and adjustable for each good, so that staff check the shelf and mark the reminder as handled. The system does not know which carton was used, so this is a reminder and not a balance by date.
+Staff may enter an expiry date on receipt. List goods close to expiry, by default 3 days ahead and adjustable for each good, so that staff check the shelf and mark the reminder as handled. BR-756 records goods that are thrown away. The system does not know which carton was used, so this is a reminder and not a balance by date.
 
 > **V1** · Expiry reminders · **Enhance** · batch tracking and recalls
 
@@ -5096,6 +5096,80 @@ Create a linked document with a reason, approved by a holder of the stock discre
 
 Proposed acceptance scenario — 2 spoiled cartons at 32,000 VND go back. After approval, stock falls by 2 cartons and the debt falls by 64,000 VND.
 
+### BR-752 · F4-Q01.1
+Inventory Staff or Warehouse Manager starts a count of all goods or selected goods in one warehouse at any time. Suggest goods that are negative, below their minimum or not counted for a long time, and show the date of the last count.
+
+> **V1** · Full and partial counts · **Enhance** · schedules, barcode scanning and counting by storage area
+
+Proposed acceptance scenario — Hà counts coffee and milk every Monday and napkins once a month.
+
+### BR-753 · F4-Q01.2
+Only after submitting. While a person has an open count, hide the quantities of the goods being counted from that person on every screen. A submitted count cannot be edited. Counting again creates a new count, and both stay in the history.
+
+> **V1**
+
+Proposed acceptance scenario — Hà enters 20 L of milk. Only after submitting does the screen show the recorded 23 L and the difference of −3 L.
+
+### BR-754 · F4-Q01.3
+Yes. Compare each good with its recorded balance at the moment its counted quantity is entered. Later sales and receipts do not affect that comparison. Goods kept in several places are entered as one total.
+
+> **V1**
+
+Proposed acceptance scenario — Milk is counted at 9:10 and a coffee is sent at 9:15. The coffee does not change the difference of the count.
+
+### BR-755 · F4-Q01.4
+After a holder of the stock discrepancy approval option approves it. The person who counted cannot approve, except under BR-517. The approver may accept, or refuse and ask for a new count, for each good. Approval adds or subtracts the difference and never overwrites sales or receipts recorded after the count. A refused difference changes nothing. The value of the difference is shown only with cost visibility.
+
+> **V1** · Approval for every difference · **Enhance** · approval by value
+
+Proposed acceptance scenario — The count shows −3 L. 1 L is sold before approval, so stock goes from 22 L to 19 L.
+
+### BR-756 · F4-Q01.5
+Inventory Staff, Warehouse Manager or Branch Manager creates a loss record with the good, quantity and one reason from the list below. A note and photo are optional. An expiry reminder (BR-733) can open a loss record directly. Losses from cancelled items follow BR-739 and need no second record.
+
+| Reason | Example |
+|---|---|
+| Expired | 3 cartons of milk past their date |
+| Damaged or broken | 2 broken bottles of syrup |
+| Spilled or made wrongly | A spilled jug of coffee |
+| Tasting or training | A new employee practices 5 cups |
+| Internal use | Drinks for staff |
+
+> **V1**
+
+Proposed acceptance scenario — 3 cartons of milk pass their date. Hà opens the reminder and records them as expired.
+
+### BR-757 · F4-Q01.6
+Stock falls at once, and a holder of the stock discrepancy approval option reviews the record later. The creator cannot review it, except under BR-517. If it is refused, stock stays lowered and the quantity counts as an unexplained difference. The creator may withdraw a mistaken record before the review, and the stock returns. A loss may make stock negative, because the goods are already gone. Show the number of unreviewed losses to approvers and before a month is closed.
+
+> **V1**
+
+Proposed acceptance scenario — Hà records 2 L of spilled milk. Stock falls at once. Lan refuses the reason, and the 2 L move to unexplained differences.
+
+### BR-758 · F4-Q01.7
+Product Manager with organization scope may mark a good as "used by count". A lower count of such a good is normal use and not an unexplained loss. It still needs the approval in BR-755. A good used in a recipe cannot carry this mark.
+
+> **V1**
+
+Proposed acceptance scenario — Napkins go from 20 to 8 packs in a month. The report shows 12 packs used and no missing goods.
+
+### BR-759 · F4-Q01.8
+For each good and warehouse, show the figures below between two counts, with the unexplained difference as a quantity and as a share of the use by recipes. Show values only with cost visibility. Show the number of items without a recipe (BR-737) and receipts without a price (BR-745) next to the report. The system shows the difference and never names a cause or a person.
+
+| Fresh milk at CN01, 1st to 8th | Quantity |
+|---|---:|
+| Counted on the 1st | 20 L |
+| Received | + 60 L |
+| Used by recipes | − 55 L |
+| Recorded losses | − 2 L |
+| Expected | 23 L |
+| Counted on the 8th | 20 L |
+| Unexplained | − 3 L |
+
+> **V1** · Report between two counts · **Enhance** · automatic alerts for unusual losses
+
+Proposed acceptance scenario — The report shows 3 L unexplained, about 5% of the 55 L used by recipes.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5114,7 +5188,8 @@ Proposed acceptance scenario — 2 spoiled cartons at 32,000 VND go back. After 
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
-- [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md) · F4-Q01 is open: what to count and when, hiding system quantities, sales during a count, approval of differences, daily losses, review of losses, goods without a recipe and the usage report.
+- [Group F review](F-review.md) · F4-R01 opening stock, F4-R02 transfers between legal entities and F4-R03 documents entered after a count remain open.
+- [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md) · G1-Q01 is open: which parts of group G belong to V1, covering customer profiles, points, promotions, prepaid cards, marketing messages and reviews.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

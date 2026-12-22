@@ -6,21 +6,78 @@ F.4 thuộc phần kiểm kê của M27. F.4 không mở lại người được
 
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
-| F4-Q01 | Quán phát hiện và giải thích hàng bị thiếu thế nào? | Đang thảo luận |
+| F4-Q01 | Quán phát hiện và giải thích hàng bị thiếu thế nào? | Đã chốt · BR-752–BR-759 |
 
-## F4-Q01 — Kiểm kê và hao hụt · Đang thảo luận
+## F4-Q01 — Kiểm kê và hao hụt · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đề xuất xếp phần việc này vào đợt 2.
+Phần việc này thuộc đợt 2.
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| F4-Q01.1 | Kiểm kê hàng nào và khi nào? | Toàn bộ, mỗi tháng một lần | Toàn bộ hoặc hàng được chọn, lúc nào cũng được, có gợi ý | Lịch tự động tạo phiếu kiểm |
-| F4-Q01.2 | Người kiểm có thấy số trên hệ thống không? | Có, trong lúc kiểm | Chỉ sau khi gửi số đếm | Từng kho tự chọn |
-| F4-Q01.3 | Có bán hàng trong lúc kiểm được không? | Không, phải ngừng bán | Có, mỗi loại hàng so với số ghi nhận tại lúc đếm | Chỉ kiểm sau giờ đóng cửa |
-| F4-Q01.4 | Khi nào chênh lệch làm thay đổi tồn? | Ngay lập tức, không cần duyệt | Sau khi người khác duyệt | Dưới mức thì ngay, trên mức thì cần duyệt |
-| F4-Q01.5 | Hàng hỏng hoặc đổ ghi thế nào? | Chỉ phát hiện khi kiểm kê | Phiếu hao hụt có lý do từ danh sách cố định | Không ghi |
-| F4-Q01.6 | Phiếu hao hụt có cần duyệt không? | Có, trước khi đổi tồn | Tồn giảm ngay, người duyệt xem xét sau | Không cần xem xét |
-| F4-Q01.7 | Hàng không có công thức như khăn giấy tính mức dùng thế nào? | Phiếu xuất cho mỗi lần dùng | Hàng được đánh dấu thì chênh lệch khi kiểm là mức dùng bình thường | Không theo dõi |
-| F4-Q01.8 | Báo cáo sử dụng hiện những gì? | Chỉ số tồn hiện tại | Số phải còn và số đếm được giữa hai lần kiểm, kèm phần chưa rõ nguyên nhân | Tự động tìm nguyên nhân từng chênh lệch |
+### F4-Q01.1 — Kiểm kê hàng nào và khi nào?
 
-**Enhance** · Lịch kiểm kê, duyệt theo giá trị, quét mã vạch, kiểm theo khu vực trong kho và tự cảnh báo hao hụt bất thường.
+**B.** Inventory Staff hoặc Warehouse Manager bắt đầu kiểm toàn bộ hoặc một số loại hàng trong một kho vào bất kỳ lúc nào. Gợi ý hàng tồn âm, hàng dưới mức tối thiểu và hàng lâu chưa kiểm, kèm ngày kiểm gần nhất.
+
+> **V1** · Kiểm toàn bộ và một phần · **Enhance** · lịch kiểm, quét mã vạch và kiểm theo khu vực trong kho
+
+### F4-Q01.2 — Người kiểm có thấy số trên hệ thống không?
+
+**B.** Chỉ sau khi gửi. Khi một người đang có phiếu kiểm mở, ẩn số lượng của các loại hàng đang kiểm với người đó trên mọi màn hình. Phiếu đã gửi không sửa được. Đếm lại thì tạo phiếu mới, và cả hai phiếu nằm trong lịch sử.
+
+> **V1**
+
+### F4-Q01.3 — Có bán hàng trong lúc kiểm được không?
+
+**B.** Có. Mỗi loại hàng được so với số ghi nhận tại lúc nhập số đếm của hàng đó. Lần bán và phiếu nhập sau đó không ảnh hưởng đến kết quả so sánh. Hàng để ở nhiều nơi được nhập thành một số tổng.
+
+> **V1**
+
+### F4-Q01.4 — Khi nào chênh lệch làm thay đổi tồn?
+
+**B.** Sau khi người có tùy chọn duyệt chênh lệch kho duyệt. Người kiểm không được tự duyệt, trừ ngoại lệ tại BR-517. Với từng loại hàng, người duyệt chấp nhận, hoặc từ chối và yêu cầu đếm lại. Việc duyệt cộng hoặc trừ phần chênh lệch, không ghi đè lần bán hay phiếu nhập phát sinh sau khi đếm. Chênh lệch bị từ chối không làm đổi tồn. Giá trị của chênh lệch chỉ hiện cho người có quyền xem giá vốn.
+
+> **V1** · Duyệt mọi chênh lệch · **Enhance** · duyệt theo giá trị
+
+### F4-Q01.5 — Hàng hỏng hoặc đổ ghi thế nào?
+
+**B.** Inventory Staff, Warehouse Manager hoặc Branch Manager lập phiếu hao hụt gồm loại hàng, số lượng và một lý do trong danh sách dưới. Ghi chú và ảnh là tùy chọn. Lời nhắc hạn dùng (BR-733) mở được phiếu hao hụt trực tiếp. Hao hụt từ món đã hủy theo BR-739 và không cần lập thêm phiếu.
+
+| Lý do | Ví dụ |
+|---|---|
+| Hết hạn | 3 hộp sữa quá ngày |
+| Hỏng, vỡ | Vỡ 2 chai si rô |
+| Đổ, làm sai | Đổ một bình cà phê |
+| Pha thử, đào tạo | Nhân viên mới tập pha 5 ly |
+| Dùng nội bộ | Nước uống cho nhân viên |
+
+> **V1**
+
+### F4-Q01.6 — Phiếu hao hụt có cần duyệt không?
+
+**B.** Tồn giảm ngay, và người có tùy chọn duyệt chênh lệch kho xem xét sau. Người lập không được tự xem xét, trừ ngoại lệ tại BR-517. Nếu bị từ chối, tồn vẫn giảm và số lượng đó được tính là chênh lệch chưa rõ nguyên nhân. Người lập rút được phiếu ghi nhầm trước khi xem xét, và tồn được trả lại. Hao hụt có thể làm tồn âm vì hàng đã mất thật. Hiện số phiếu chưa xem xét cho người duyệt và trước khi khóa sổ tháng.
+
+> **V1**
+
+### F4-Q01.7 — Hàng không có công thức như khăn giấy tính mức dùng thế nào?
+
+**B.** Product Manager có phạm vi toàn doanh nghiệp được đánh dấu một loại hàng là "tính theo kiểm kê". Khi đếm thấy ít hơn, phần giảm là mức dùng bình thường, không phải hàng mất chưa rõ nguyên nhân. Phần giảm vẫn cần duyệt theo BR-755. Hàng đang nằm trong công thức không được đánh dấu như vậy.
+
+> **V1**
+
+### F4-Q01.8 — Báo cáo sử dụng hiện những gì?
+
+**B.** Với từng loại hàng và kho, hiện các số dưới đây giữa hai lần kiểm, kèm phần chưa rõ nguyên nhân theo số lượng và tỷ lệ trên mức dùng theo công thức. Giá trị tiền chỉ hiện cho người có quyền xem giá vốn. Hiện số món chưa có công thức (BR-737) và số phiếu nhập chưa có giá (BR-745) bên cạnh báo cáo. Hệ thống chỉ nêu chênh lệch, không kết luận nguyên nhân hay người gây ra.
+
+| Sữa tươi tại CN01, ngày 1 đến ngày 8 | Số lượng |
+|---|---:|
+| Đếm được ngày 1 | 20 lít |
+| Nhận thêm | + 60 lít |
+| Dùng theo công thức | − 55 lít |
+| Hao hụt đã ghi | − 2 lít |
+| Số phải còn | 23 lít |
+| Đếm được ngày 8 | 20 lít |
+| Chưa rõ nguyên nhân | − 3 lít |
+
+> **V1** · Báo cáo giữa hai lần kiểm · **Enhance** · tự cảnh báo hao hụt bất thường
+
+## Rà soát nhóm F
+
+Đã ghi nhận đủ các phần. Xem [rà soát nhóm F](../../F-review.md) với ba tình huống còn mở, F4-R01–F4-R03.

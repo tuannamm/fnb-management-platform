@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -53,12 +53,12 @@
 
 ## G. Khách hàng và marketing
 
-- M30. CRM
-- M31. Thành viên và khách hàng thân thiết
-- M32. Khuyến mãi và voucher
-- M33. Thẻ quà tặng và trả trước
-- M34. Tự động hóa marketing
-- M35. Đánh giá và chăm sóc khách hàng
+- M30. CRM · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M31. Thành viên và khách hàng thân thiết · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M32. Khuyến mãi và voucher · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M33. Thẻ quà tặng và trả trước · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M34. Tự động hóa marketing · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M35. Đánh giá và chăm sóc khách hàng · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
 
 ## H. Kênh bán hàng số và White-label
 

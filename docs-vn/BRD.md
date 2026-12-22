@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3038,7 +3038,7 @@ Nghiệm thu đề xuất — Dừng bán cà phê sữa ở CN01 không ảnh h
 > **V1**
 
 ### BR-505 · A3-Q05.8
-Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho. BR-741 hiện phần trừ do bán hàng theo tổng mỗi ngày.
+Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho. BR-741 hiện phần trừ do bán hàng theo tổng mỗi ngày. BR-753 ẩn số lượng với người đang kiểm kê.
 
 > **V1**
 
@@ -4858,7 +4858,7 @@ Accountant ghi khoản kết toán cho một phương thức và khoảng thời
 Nghiệm thu đề xuất — Doanh thu vẫn là 10.000.000đ, chi phí 150.000đ và tài khoản tăng 9.850.000đ.
 
 ### BR-726 · E4-Q01.6
-Accountant có phạm vi bao gồm chủ thể pháp lý được khóa sổ tháng cho chủ thể đó. Trước khi khóa, liệt kê ca chưa đóng, chứng từ chờ duyệt, khoản chuyển chưa đối chiếu, hóa đơn chưa lập được và phiếu nhập hàng chưa có giá (BR-745). Chỉ khóa được sau khi hết thời gian nhập bù tại BR-582. Sau đó không lập, sửa hoặc đảo chứng từ mang ngày của tháng đã khóa, việc sửa sai mang ngày hiện tại. Mở khóa cần lý do và người khác duyệt, trừ ngoại lệ tại BR-517. Khóa sổ không bao giờ chặn bán hàng.
+Accountant có phạm vi bao gồm chủ thể pháp lý được khóa sổ tháng cho chủ thể đó. Trước khi khóa, liệt kê ca chưa đóng, chứng từ chờ duyệt, khoản chuyển chưa đối chiếu, hóa đơn chưa lập được, phiếu nhập hàng chưa có giá (BR-745) và phiếu hao hụt chưa xem xét (BR-757). Chỉ khóa được sau khi hết thời gian nhập bù tại BR-582. Sau đó không lập, sửa hoặc đảo chứng từ mang ngày của tháng đã khóa, việc sửa sai mang ngày hiện tại. Mở khóa cần lý do và người khác duyệt, trừ ngoại lệ tại BR-517. Khóa sổ không bao giờ chặn bán hàng.
 
 > **V1**
 
@@ -4933,7 +4933,7 @@ Dùng giá vốn bình quân của từng loại hàng tại từng kho và tín
 Nghiệm thu đề xuất — Sau khi nhận hàng, mỗi lít sữa xuất tại K01 có giá vốn 31.600đ.
 
 ### BR-733 · F1-Q01.4
-Nhân viên nhập được ngày hết hạn khi nhận hàng. Liệt kê hàng sắp hết hạn, mặc định trước 3 ngày và chỉnh được theo từng loại hàng, để nhân viên kiểm tra kệ và đánh dấu đã xử lý. Hệ thống không biết hộp nào đã dùng, nên đây là lời nhắc, không phải số tồn theo hạn.
+Nhân viên nhập được ngày hết hạn khi nhận hàng. Liệt kê hàng sắp hết hạn, mặc định trước 3 ngày và chỉnh được theo từng loại hàng, để nhân viên kiểm tra kệ và đánh dấu đã xử lý. BR-756 ghi nhận hàng phải bỏ. Hệ thống không biết hộp nào đã dùng, nên đây là lời nhắc, không phải số tồn theo hạn.
 
 > **V1** · Nhắc hạn dùng · **Enhance** · theo dõi và thu hồi theo lô
 
@@ -5096,6 +5096,80 @@ Lập chứng từ liên kết có lý do và được người có tùy chọn 
 
 Nghiệm thu đề xuất — Trả 2 hộp sữa hỏng giá 32.000đ mỗi hộp. Sau khi duyệt, tồn giảm 2 hộp và nợ giảm 64.000đ.
 
+### BR-752 · F4-Q01.1
+Inventory Staff hoặc Warehouse Manager bắt đầu kiểm toàn bộ hoặc một số loại hàng trong một kho vào bất kỳ lúc nào. Gợi ý hàng tồn âm, hàng dưới mức tối thiểu và hàng lâu chưa kiểm, kèm ngày kiểm gần nhất.
+
+> **V1** · Kiểm toàn bộ và một phần · **Enhance** · lịch kiểm, quét mã vạch và kiểm theo khu vực trong kho
+
+Nghiệm thu đề xuất — Hà kiểm cà phê và sữa mỗi thứ Hai, kiểm khăn giấy mỗi tháng một lần.
+
+### BR-753 · F4-Q01.2
+Chỉ sau khi gửi. Khi một người đang có phiếu kiểm mở, ẩn số lượng của các loại hàng đang kiểm với người đó trên mọi màn hình. Phiếu đã gửi không sửa được. Đếm lại thì tạo phiếu mới, và cả hai phiếu nằm trong lịch sử.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà nhập 20 lít sữa. Chỉ sau khi gửi, màn hình mới hiện số ghi nhận 23 lít và chênh lệch −3 lít.
+
+### BR-754 · F4-Q01.3
+Có. Mỗi loại hàng được so với số ghi nhận tại lúc nhập số đếm của hàng đó. Lần bán và phiếu nhập sau đó không ảnh hưởng đến kết quả so sánh. Hàng để ở nhiều nơi được nhập thành một số tổng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Sữa được đếm lúc 9:10 và một ly cà phê được gửi lúc 9:15. Ly cà phê không làm đổi chênh lệch của phiếu kiểm.
+
+### BR-755 · F4-Q01.4
+Sau khi người có tùy chọn duyệt chênh lệch kho duyệt. Người kiểm không được tự duyệt, trừ ngoại lệ tại BR-517. Với từng loại hàng, người duyệt chấp nhận, hoặc từ chối và yêu cầu đếm lại. Việc duyệt cộng hoặc trừ phần chênh lệch, không ghi đè lần bán hay phiếu nhập phát sinh sau khi đếm. Chênh lệch bị từ chối không làm đổi tồn. Giá trị của chênh lệch chỉ hiện cho người có quyền xem giá vốn.
+
+> **V1** · Duyệt mọi chênh lệch · **Enhance** · duyệt theo giá trị
+
+Nghiệm thu đề xuất — Phiếu kiểm cho thấy −3 lít. 1 lít được bán trước khi duyệt, nên tồn đi từ 22 lít xuống 19 lít.
+
+### BR-756 · F4-Q01.5
+Inventory Staff, Warehouse Manager hoặc Branch Manager lập phiếu hao hụt gồm loại hàng, số lượng và một lý do trong danh sách dưới. Ghi chú và ảnh là tùy chọn. Lời nhắc hạn dùng (BR-733) mở được phiếu hao hụt trực tiếp. Hao hụt từ món đã hủy theo BR-739 và không cần lập thêm phiếu.
+
+| Lý do | Ví dụ |
+|---|---|
+| Hết hạn | 3 hộp sữa quá ngày |
+| Hỏng, vỡ | Vỡ 2 chai si rô |
+| Đổ, làm sai | Đổ một bình cà phê |
+| Pha thử, đào tạo | Nhân viên mới tập pha 5 ly |
+| Dùng nội bộ | Nước uống cho nhân viên |
+
+> **V1**
+
+Nghiệm thu đề xuất — 3 hộp sữa quá ngày. Hà mở lời nhắc và ghi 3 hộp là hết hạn.
+
+### BR-757 · F4-Q01.6
+Tồn giảm ngay, và người có tùy chọn duyệt chênh lệch kho xem xét sau. Người lập không được tự xem xét, trừ ngoại lệ tại BR-517. Nếu bị từ chối, tồn vẫn giảm và số lượng đó được tính là chênh lệch chưa rõ nguyên nhân. Người lập rút được phiếu ghi nhầm trước khi xem xét, và tồn được trả lại. Hao hụt có thể làm tồn âm vì hàng đã mất thật. Hiện số phiếu chưa xem xét cho người duyệt và trước khi khóa sổ tháng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà ghi đổ 2 lít sữa. Tồn giảm ngay. Lan từ chối lý do, và 2 lít chuyển sang chênh lệch chưa rõ nguyên nhân.
+
+### BR-758 · F4-Q01.7
+Product Manager có phạm vi toàn doanh nghiệp được đánh dấu một loại hàng là "tính theo kiểm kê". Khi đếm thấy ít hơn, phần giảm là mức dùng bình thường, không phải hàng mất chưa rõ nguyên nhân. Phần giảm vẫn cần duyệt theo BR-755. Hàng đang nằm trong công thức không được đánh dấu như vậy.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khăn giấy giảm từ 20 xuống 8 gói trong một tháng. Báo cáo ghi đã dùng 12 gói và không có hàng thiếu.
+
+### BR-759 · F4-Q01.8
+Với từng loại hàng và kho, hiện các số dưới đây giữa hai lần kiểm, kèm phần chưa rõ nguyên nhân theo số lượng và tỷ lệ trên mức dùng theo công thức. Giá trị tiền chỉ hiện cho người có quyền xem giá vốn. Hiện số món chưa có công thức (BR-737) và số phiếu nhập chưa có giá (BR-745) bên cạnh báo cáo. Hệ thống chỉ nêu chênh lệch, không kết luận nguyên nhân hay người gây ra.
+
+| Sữa tươi tại CN01, ngày 1 đến ngày 8 | Số lượng |
+|---|---:|
+| Đếm được ngày 1 | 20 lít |
+| Nhận thêm | + 60 lít |
+| Dùng theo công thức | − 55 lít |
+| Hao hụt đã ghi | − 2 lít |
+| Số phải còn | 23 lít |
+| Đếm được ngày 8 | 20 lít |
+| Chưa rõ nguyên nhân | − 3 lít |
+
+> **V1** · Báo cáo giữa hai lần kiểm · **Enhance** · tự cảnh báo hao hụt bất thường
+
+Nghiệm thu đề xuất — Báo cáo ghi 3 lít chưa rõ nguyên nhân, khoảng 5% của 55 lít dùng theo công thức.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5114,7 +5188,8 @@ Nghiệm thu đề xuất — Trả 2 hộp sữa hỏng giá 32.000đ mỗi h�
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
 - Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
-- [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md) · F4-Q01 đang mở: kiểm kê hàng nào và khi nào, ẩn số trên hệ thống, bán hàng trong lúc kiểm, duyệt chênh lệch, hao hụt hằng ngày, xem xét hao hụt, hàng không có công thức và báo cáo sử dụng.
+- [Rà soát nhóm F](F-review.md) · Còn mở F4-R01 tồn đầu kỳ, F4-R02 điều chuyển khác chủ thể pháp lý và F4-R03 chứng từ nhập sau kiểm kê.
+- [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md) · G1-Q01 đang mở: phần nào của nhóm G thuộc V1, gồm hồ sơ khách, tích điểm, khuyến mãi, thẻ trả trước, tin marketing và đánh giá.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

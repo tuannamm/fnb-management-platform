@@ -1,6 +1,6 @@
 # A.2 — Users and identity
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A2-Q01 — Account and identity model · **V1 + Enhance**
 

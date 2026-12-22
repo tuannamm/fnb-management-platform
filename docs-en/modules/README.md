@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -53,12 +53,12 @@
 
 ## G. Customers and marketing
 
-- M30. CRM
-- M31. Membership and loyalty
-- M32. Promotions and vouchers
-- M33. Gift cards and prepayment
-- M34. Marketing automation
-- M35. Reviews and customer care
+- M30. CRM · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M31. Membership and loyalty · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M32. Promotions and vouchers · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M33. Gift cards and prepayment · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M34. Marketing automation · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
+- M35. Reviews and customer care · [G1-Q01](G-customers-and-marketing/01-customers-and-promotions.md)
 
 ## H. Digital sales and white-label
 

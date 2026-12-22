@@ -306,7 +306,7 @@ Hà · Mây Coffee
 
 ### A3-Q05.8 — Inventory Staff được tra cứu gì?
 
-**B.** Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho. BR-741 hiện phần trừ do bán hàng theo tổng mỗi ngày.
+**B.** Được xem tồn và lịch sử số lượng nhập xuất tại kho được giao. Không xem giá vốn hoặc giá nhập. Xem số lượng không cấp quyền xem giá trị tồn kho. BR-741 hiện phần trừ do bán hàng theo tổng mỗi ngày. BR-753 ẩn số lượng với người đang kiểm kê.
 
 > **V1**
 

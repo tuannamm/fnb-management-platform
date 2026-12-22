@@ -44,7 +44,7 @@ Phần việc này thuộc đợt 2.
 
 ### F1-Q01.4 — V1 có theo dõi hạn dùng không?
 
-**B.** Nhân viên nhập được ngày hết hạn khi nhận hàng. Liệt kê hàng sắp hết hạn, mặc định trước 3 ngày và chỉnh được theo từng loại hàng, để nhân viên kiểm tra kệ và đánh dấu đã xử lý. Hệ thống không biết hộp nào đã dùng, nên đây là lời nhắc, không phải số tồn theo hạn.
+**B.** Nhân viên nhập được ngày hết hạn khi nhận hàng. Liệt kê hàng sắp hết hạn, mặc định trước 3 ngày và chỉnh được theo từng loại hàng, để nhân viên kiểm tra kệ và đánh dấu đã xử lý. BR-756 ghi nhận hàng phải bỏ. Hệ thống không biết hộp nào đã dùng, nên đây là lời nhắc, không phải số tồn theo hạn.
 
 > **V1** · Nhắc hạn dùng · **Enhance** · theo dõi và thu hồi theo lô
 

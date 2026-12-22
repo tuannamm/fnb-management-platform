@@ -56,7 +56,7 @@ This work belongs to build stage 2.
 
 ### E4-Q01.6 — Can a month be closed?
 
-**B.** Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared, invoices not issued and goods receipts without a price (BR-745). A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
+**B.** Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared, invoices not issued, goods receipts without a price (BR-745) and losses not reviewed (BR-757). A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
 
 > **V1**
 
