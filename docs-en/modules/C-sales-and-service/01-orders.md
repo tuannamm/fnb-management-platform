@@ -50,7 +50,7 @@ This work belongs to build stage 1.
 
 ### C1-Q01.5 — How are discounts and free items handled?
 
-**B.** Reduce an order by an amount or percentage, or give an item away. Choose a reason from a fixed list, such as slow service, faulty item, regular guest or staff. A holder of the discount option under BR-516 approves it, and requesters cannot approve their own request except under BR-517. For reports, divide an order discount between its items in proportion to their amounts. The table shows the other rules. Log every discount.
+**B.** Reduce an order by an amount or percentage, or give an item away. Choose a reason from a fixed list, such as slow service, faulty item, regular guest or staff. A holder of the discount option under BR-516 approves it, and requesters cannot approve their own request except under BR-517. For reports, divide an order discount between its items in proportion to their amounts. The table shows the other rules. Log every discount. BR-765 covers promotions approved in advance.
 
 | Rule | Content |
 |---|---|

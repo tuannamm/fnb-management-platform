@@ -1,6 +1,6 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through G1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 
@@ -565,7 +565,7 @@ The earlier two-warehouse example for one drink was rejected under A1-Q07.13. So
 
 **C.** Allow transfers among authorized warehouses within an organization, including peers, with separate controls across legal entities.
 
-> **V1** · Central to branch transfers, and stock leaving a branch that closes (BR-590) · **Enhance** · other routes
+> **V1** · Central to branch transfers, and stock leaving a branch that closes (BR-590), inside one legal entity (BR-761) · **Enhance** · other routes
 
 ### A1-Q07.18 — How are transfers controlled?
 

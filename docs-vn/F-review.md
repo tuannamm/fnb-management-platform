@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](README.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md) · [Rà soát nhóm D và E](E-review.md)
 
-Đã ghi nhận đủ các phần của nhóm F. Cả 30 quyết định đều có phần cần thực hiện cho V1. Ba tình huống F4-R01–F4-R03 cần quyết định. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ các phần của nhóm F. Bản rà soát phát hiện ba khoảng trống F4-R01–F4-R03. Tất cả đã chốt theo phương án B tại BR-760–BR-762. Cả 33 quyết định đều có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Phần | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
@@ -10,7 +10,8 @@
 | [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) · Công thức và trừ tồn | BR-736–BR-743 | 5 | 0 | 3 | 0 | 8 |
 | [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) · Nhập mua và cấp hàng | BR-744–BR-751 | 5 | 0 | 3 | 0 | 8 |
 | [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md) · Kiểm kê và hao hụt | BR-752–BR-759 | 5 | 0 | 3 | 0 | 8 |
-| Tổng | BR-730–BR-759 | 17 | 0 | 13 | 0 | 30 |
+| F4-R01–R03 · Quyết định từ rà soát | BR-760–BR-762 | 2 | 0 | 1 | 0 | 3 |
+| Tổng | BR-730–BR-762 | 19 | 0 | 14 | 0 | 33 |
 
 M29, sản xuất và bếp trung tâm, vẫn thuộc Enhance (A1-Q08, BR-89–BR-110). Toàn bộ phần V1 của nhóm F thuộc đợt 2.
 
@@ -48,9 +49,9 @@ Kiểm thấy nhiều hơn ────┘            ├── Trả hàng nhà
 | BR-732, BR-740, BR-745 | Nhất quán. Dùng giá vốn gần nhất đã biết đến khi có giá hoặc tồn dương. |
 | BR-739, BR-757 | Nhất quán. Hao hụt từ món đã hủy đã được duyệt và không xem xét lần hai. |
 
-## Cần quyết định
+## Quyết định đã chốt từ rà soát
 
-Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầu đã chốt.
+Mỗi tình huống giữ lại các phương án đã cân nhắc. Quy tắc chính xác nằm trong BRD.
 
 ### F4-R01 · Kho có số tồn đầu tiên bằng cách nào? (BR-65, BR-740, BR-752)
 
@@ -60,7 +61,7 @@ CN01 đã bán ba tháng mà không theo dõi tồn. Khi bật theo dõi, mọi 
 - **B.** Lần kiểm kê đầu tiên đặt tồn đầu kỳ. Người có quyền xem giá vốn nhập giá vốn đầu kỳ. Việc này không tạo hàng mua, không tạo nợ và không tạo chênh lệch chưa rõ nguyên nhân. Hệ thống bắt đầu trừ tồn khi phiếu kiểm đó được duyệt.
 - **C.** Nhập tồn đầu kỳ từ file.
 
-Khuyến nghị: **B**. Phương án A tạo hàng mua và nợ nhà cung cấp không có thật.
+Đã chốt: **B** (BR-760). Phương án A tạo hàng mua và nợ nhà cung cấp không có thật.
 
 ### F4-R02 · Có được chuyển hàng giữa hai kho khác chủ thể pháp lý không? (BR-67, BR-75, BR-590)
 
@@ -70,7 +71,7 @@ K01 thuộc công ty A và CN03 thuộc công ty B, cùng một doanh nghiệp t
 - **B.** V1 từ chối và giải thích lý do, kể cả khi liên kết kho cấp và khi đóng chi nhánh. Công ty B ghi hàng từ công ty A như hàng mua từ nhà cung cấp. Bán nội bộ có hóa đơn riêng thuộc Enhance.
 - **C.** Làm bán nội bộ có hóa đơn ngay trong V1.
 
-Khuyến nghị: **B**. Hàng đi từ công ty này sang công ty khác thường là một lần bán cần hóa đơn, và tư vấn thuế nên xác nhận điều này.
+Đã chốt: **B** (BR-761). Hàng đi từ công ty này sang công ty khác thường là một lần bán cần hóa đơn, và tư vấn thuế nên xác nhận điều này.
 
 ### F4-R03 · Chứng từ được nhập sau khi kiểm kê thì sao? (BR-744, BR-755)
 
@@ -80,7 +81,7 @@ Khuyến nghị: **B**. Hàng đi từ công ty này sang công ty khác thườ
 - **B.** Cảnh báo và hỏi hàng đã có trên kệ lúc kiểm chưa. Nếu có, chứng từ giữ nợ và giá, và giải thích cho chênh lệch trước đó thay vì đổi tồn lần nữa. Nếu chưa, tồn thay đổi như thường.
 - **C.** Từ chối chứng từ mang ngày trước lần kiểm gần nhất.
 
-Khuyến nghị: **B**. Phương án C khiến nợ nhà cung cấp không được ghi.
+Đã chốt: **B** (BR-762). Phương án C khiến nợ nhà cung cấp không được ghi.
 
 ## Cần kiểm tra thêm trước khi phát hành
 

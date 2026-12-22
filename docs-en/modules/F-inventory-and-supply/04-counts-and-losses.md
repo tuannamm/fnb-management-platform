@@ -38,7 +38,7 @@ This work belongs to build stage 2.
 
 ### F4-Q01.5 — How are spoiled or spilled goods recorded?
 
-**B.** Inventory Staff, Warehouse Manager or Branch Manager creates a loss record with the good, quantity and one reason from the list below. A note and photo are optional. An expiry reminder (BR-733) can open a loss record directly. Losses from cancelled items follow BR-739 and need no second record.
+**B.** Inventory Staff, Warehouse Manager or Branch Manager creates a loss record with the good, quantity and one reason from the list below. A note and photo are optional. An expiry reminder (BR-733) can open a loss record directly. Losses from cancelled items follow BR-739 and need no second record. BR-761 adds a reason for goods that go to another company.
 
 | Reason | Example |
 |---|---|
@@ -78,6 +78,24 @@ This work belongs to build stage 2.
 
 > **V1** · Report between two counts · **Enhance** · automatic alerts for unusual losses
 
-## Group F review
+## Group F review decisions · **V1 + Enhance**
 
-All parts are recorded. See the [group F review](../../F-review.md) for three open cases, F4-R01–F4-R03.
+These decisions close the cases found in the [group F review](../../F-review.md).
+
+### F4-R01 — How does a warehouse get its first balance?
+
+**B.** The first count of a warehouse sets its opening balance. A person with cost visibility enters the opening cost, and a missing cost is marked as incomplete (BR-742). This count creates no purchase, no debt and no unexplained difference, and goods left out of it start at zero. Deduction starts when the count is approved under BR-755. Sales between counting and approval are not deducted, so advise counting after closing and approving before the next opening. This work belongs to build stage 2.
+
+> **V1**
+
+### F4-R02 — Can goods move between warehouses of different legal entities?
+
+**B.** Not as a transfer in V1. Refuse it with an explanation, also when linking a supplying warehouse and when closing a branch. The receiving company records a goods receipt with the other company as supplier (BR-744). The sending company records the goods leaving under a separate reason that names the receiving company, reviewed under BR-757, and issues its invoice outside the system. This amends BR-75 and BR-590. A tax adviser confirms the documents before launch. This work belongs to build stage 2.
+
+> **V1** · Transfers inside one legal entity · **Enhance** · internal sales with their own invoice
+
+### F4-R03 — What if a document is entered after a count?
+
+**B.** When a stock document carries a time before the last approved count of the same good and warehouse, warn and ask whether that count already reflects the movement. If yes, keep the document with its debt and price, leave stock unchanged and correct the expected quantity and unexplained difference of that count. If no, change stock as usual. Record the answer and the person. This work belongs to build stage 2.
+
+> **V1**

@@ -50,7 +50,7 @@ Phần việc này thuộc đợt 1.
 
 ### C1-Q01.5 — Giảm giá và tặng món thế nào?
 
-**B.** Giảm đơn theo số tiền hoặc phần trăm, hoặc tặng món. Chọn lý do từ danh sách cố định như phục vụ chậm, món lỗi, khách quen hoặc nhân viên. Người có tùy chọn duyệt giảm giá theo BR-516 duyệt, người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Khi lập báo cáo, chia mức giảm của đơn cho các món theo tỷ lệ số tiền. Bảng dưới nêu các quy tắc khác. Ghi nhật ký mọi lần giảm giá.
+**B.** Giảm đơn theo số tiền hoặc phần trăm, hoặc tặng món. Chọn lý do từ danh sách cố định như phục vụ chậm, món lỗi, khách quen hoặc nhân viên. Người có tùy chọn duyệt giảm giá theo BR-516 duyệt, người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Khi lập báo cáo, chia mức giảm của đơn cho các món theo tỷ lệ số tiền. Bảng dưới nêu các quy tắc khác. Ghi nhật ký mọi lần giảm giá. BR-765 quy định khuyến mãi được duyệt trước.
 
 | Quy tắc | Nội dung |
 |---|---|

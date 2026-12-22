@@ -2,7 +2,7 @@
 
 [Reading map](README.md) · [BRD](BRD.md) · [Release scope](release-scope.md) · [Groups D and E review](E-review.md)
 
-All parts of group F are recorded. All 30 decisions include V1 work. Three cases, F4-R01–F4-R03, need a decision. This is a specification review. No software tests have run.
+All parts of group F are recorded. The review found three gaps, F4-R01–F4-R03. All are confirmed as option B in BR-760–BR-762. All 33 decisions include V1 work. This is a specification review. No software tests have run.
 
 | Part | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
@@ -10,7 +10,8 @@ All parts of group F are recorded. All 30 decisions include V1 work. Three cases
 | [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md) · Recipes and stock deduction | BR-736–BR-743 | 5 | 0 | 3 | 0 | 8 |
 | [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) · Purchases and replenishment | BR-744–BR-751 | 5 | 0 | 3 | 0 | 8 |
 | [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md) · Counts and losses | BR-752–BR-759 | 5 | 0 | 3 | 0 | 8 |
-| Total | BR-730–BR-759 | 17 | 0 | 13 | 0 | 30 |
+| F4-R01–R03 · Review decisions | BR-760–BR-762 | 2 | 0 | 1 | 0 | 3 |
+| Total | BR-730–BR-762 | 19 | 0 | 14 | 0 | 33 |
 
 M29, production and central kitchens, stays Enhance (A1-Q08, BR-89–BR-110). All V1 work of group F belongs to build stage 2.
 
@@ -48,9 +49,9 @@ Count, more than record ┘            ├── Supplier return
 | BR-732, BR-740, BR-745 | Consistent. The last known cost is used until a price or a positive balance exists. |
 | BR-739, BR-757 | Consistent. A loss from a cancelled item was already approved and is not reviewed twice. |
 
-## Decisions needed
+## Confirmed review decisions
 
-Recommendations below are proposals. They do not change confirmed requirements.
+Each case keeps the options that were considered. The exact rules are in the BRD.
 
 ### F4-R01 · How does a warehouse get its first balance? (BR-65, BR-740, BR-752)
 
@@ -60,7 +61,7 @@ CN01 has sold for three months without tracking stock. When tracking is turned o
 - **B.** A first count sets the opening balance. A person with cost visibility enters the opening cost. It creates no purchase, no debt and no unexplained difference. Deduction starts when that count is approved.
 - **C.** Import the opening balance from a file.
 
-Recommendation: **B**. Option A creates false purchases and false supplier debts.
+Confirmed: **B** (BR-760). Option A creates false purchases and false supplier debts.
 
 ### F4-R02 · Can goods move between warehouses of different legal entities? (BR-67, BR-75, BR-590)
 
@@ -70,7 +71,7 @@ K01 belongs to company A and CN03 to company B. Both are in the same organizatio
 - **B.** V1 refuses it, also when linking a supplying warehouse and when closing a branch, and explains why. Company B records goods from company A as a purchase from a supplier. An internal sale with its own invoice is Enhance.
 - **C.** Build the internal sale with an invoice in V1.
 
-Recommendation: **B**. Goods passing from one company to another are normally a sale that needs an invoice, and a tax adviser should confirm this.
+Confirmed: **B** (BR-761). Goods passing from one company to another are normally a sale that needs an invoice, and a tax adviser should confirm this.
 
 ### F4-R03 · What if a document is entered after a count? (BR-744, BR-755)
 
@@ -80,7 +81,7 @@ Recommendation: **B**. Goods passing from one company to another are normally a 
 - **B.** Warn and ask whether the goods were on the shelf at the count. If yes, the document keeps its debt and price, and it explains the earlier difference instead of changing stock again. If no, stock changes as usual.
 - **C.** Refuse documents dated before the last count.
 
-Recommendation: **B**. Option C leaves the supplier debt unrecorded.
+Confirmed: **B** (BR-762). Option C leaves the supplier debt unrecorded.
 
 ## Checks to add before launch
 

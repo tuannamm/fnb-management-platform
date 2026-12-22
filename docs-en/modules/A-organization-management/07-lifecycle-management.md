@@ -20,7 +20,7 @@ A.7 decides how units, organizations and data end or come back. It does not reop
 
 ### A7-Q01.2 — What must be settled before a branch is archived?
 
-**B.** Block archiving until the work below is settled, and show each remaining entry with its responsible role. For closing only, V1 allows the branch to transfer stock out to the warehouse that supplies it, or to another warehouse of the same organization when none does. This amends BR-75. Archive the branch's own warehouse under BR-78 once it is empty.
+**B.** Block archiving until the work below is settled, and show each remaining entry with its responsible role. For closing only, V1 allows the branch to transfer stock out to the warehouse that supplies it, or to another warehouse of the same organization when none does. This amends BR-75. BR-761 limits it to warehouses of the same legal entity. Archive the branch's own warehouse under BR-78 once it is empty.
 
 | Remaining work | How it is settled |
 |---|---|

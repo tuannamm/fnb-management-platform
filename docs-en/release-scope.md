@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md), [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md), [E.3](modules/E-payments-and-finance/03-income-and-expenses.md), [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md), [F.1](modules/F-inventory-and-supply/01-materials.md), [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md), [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md), [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at F4-Q01. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md), [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md), [E.3](modules/E-payments-and-finance/03-income-and-expenses.md), [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md), [F.1](modules/F-inventory-and-supply/01-materials.md), [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md), [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md), [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md), [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at G1-Q01. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -94,7 +94,9 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 | F2-Q01 · Recipes and stock deduction | 5 | 0 | 3 | 0 |
 | F3-Q01 · Purchases and replenishment | 5 | 0 | 3 | 0 |
 | F4-Q01 · Counts and losses | 5 | 0 | 3 | 0 |
-| Total | 309 | 242 | 197 | 11 |
+| F4-R01–R03 · Group F review decisions | 2 | 0 | 1 | 0 |
+| G1-Q01 · Group G in V1 | 0 | 4 | 2 | 0 |
+| Total | 311 | 246 | 200 | 11 |
 
 ## Removed decisions
 
@@ -174,3 +176,5 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | F2-Q01 | — | BR-736, BR-741–BR-742 |
 | F3-Q01 | — | BR-744, BR-748–BR-749 |
 | F4-Q01 | — | BR-752, BR-755, BR-759 |
+| F4-R01–R03 | — | BR-761 |
+| G1-Q01 | BR-763–BR-764, BR-766–BR-767 | BR-765, BR-768 |

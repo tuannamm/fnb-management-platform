@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through G1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -289,6 +289,10 @@ A **goods receipt** records what arrived from a supplier. A **purchase order** i
 
 A **stock count** compares the goods on the shelf with the records. A **full count** covers every good in a warehouse, and a **partial count** covers selected goods. A **stock difference** is the counted quantity minus the recorded quantity. A **stock adjustment** changes the record to the counted quantity. A **recorded loss** has a known reason, and an **unexplained difference** has none. A good **used by count** has no recipe, and its normal use is found by counting.
 
-## G1-Q01 — Customers and promotions (open)
+## G1-Q01 — Customers and promotions
 
-A **customer profile** links several orders to one person and is different from a contact kept on one order (BR-532). **Points** are a benefit that a guest collects and exchanges. A **promotion** is a price reduction approved in advance, while a **discount** under BR-675 is approved for one order. A **voucher** is a code that gives a promotion. **Prepaid money** was paid by a guest for later use and is not sales yet. **Marketing consent** is a separate permission to receive offers. The rules are under discussion.
+A **customer profile** links several orders to one person and is different from a contact kept on one order (BR-532). **Points** are a benefit that a guest collects and exchanges. A **promotion** is a price reduction approved in advance, while a **discount** under BR-675 is approved for one order. A **voucher** is a code that gives a promotion. **Prepaid money** was paid by a guest for later use and is not sales yet. **Marketing consent** is a separate permission to receive offers. The **opening balance** (BR-760) is the first counted stock of a warehouse.
+
+## H1-Q01 — Digital channels (open)
+
+A **sales channel** is where an order comes from, such as staff at the café or a delivery platform. A **delivery platform** is another company's app that takes orders and money from guests, such as GrabFood. **QR ordering** lets a guest send an order from a phone, while the guest menu page (BR-662) can only be read. A **platform fee** is what the delivery platform keeps. The rules are under discussion.

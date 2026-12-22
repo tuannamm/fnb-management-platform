@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến G1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -47,7 +47,7 @@
 
 - M25. Nguyên vật liệu · [F1-Q01](F-inventory-and-supply/01-materials.md)
 - M26. Công thức và định lượng · [F2-Q01](F-inventory-and-supply/02-recipes-and-stock-deduction.md)
-- M27. Tồn kho · **V1** · Yêu cầu thủ công, xuất, nhận và đối chiếu chênh lệch · **Enhance** · nhiều nguồn, nhận từng phần, trả hàng và tự động hóa · [F3-Q01](F-inventory-and-supply/03-purchases-and-replenishment.md) · [F4-Q01](F-inventory-and-supply/04-counts-and-losses.md)
+- M27. Tồn kho · **V1** · Yêu cầu thủ công, xuất, nhận và đối chiếu chênh lệch · **Enhance** · nhiều nguồn, nhận từng phần, trả hàng và tự động hóa · [F3-Q01](F-inventory-and-supply/03-purchases-and-replenishment.md) · [F4-Q01](F-inventory-and-supply/04-counts-and-losses.md) · [F4-R01–R03](F-inventory-and-supply/04-counts-and-losses.md)
 - M28. Mua hàng và nhà cung cấp · **V1** · Ghi nhận nhập mua · **Enhance** · quy tắc nguồn mua theo nguyên liệu (BR-81) · [F3-Q01](F-inventory-and-supply/03-purchases-and-replenishment.md)
 - M29. Sản xuất và bếp trung tâm · **Enhance** · Đơn vị sản xuất và bếp trung tâm (A1-Q08)
 
@@ -62,11 +62,11 @@
 
 ## H. Kênh bán hàng số và White-label
 
-- M36. QR Menu và QR Order
-- M37. Website thương hiệu
-- M38. Đặt hàng online và giao hàng
-- M39. Ứng dụng khách hàng
-- M40. Quản lý White-label · **V1** · Tên và logo thương hiệu · **Enhance** · giao diện riêng theo ứng dụng (BR-23)
+- M36. QR Menu và QR Order · [H1-Q01](H-digital-sales/01-digital-channels.md)
+- M37. Website thương hiệu · [H1-Q01](H-digital-sales/01-digital-channels.md)
+- M38. Đặt hàng online và giao hàng · [H1-Q01](H-digital-sales/01-digital-channels.md)
+- M39. Ứng dụng khách hàng · [H1-Q01](H-digital-sales/01-digital-channels.md)
+- M40. Quản lý White-label · **V1** · Tên và logo thương hiệu · **Enhance** · giao diện riêng theo ứng dụng (BR-23) · [H1-Q01](H-digital-sales/01-digital-channels.md)
 
 ## I. Nhân sự và quản lý chuỗi
 

@@ -6,19 +6,53 @@ G.1 covers M30–M35. It does not reopen guest contacts kept for one order only 
 
 | Topic | Question | Status |
 |---|---|---|
-| G1-Q01 | Which parts of group G does the first release need? | Open |
+| G1-Q01 | Which parts of group G does the first release need? | Confirmed · BR-763–BR-768 |
 
-## G1-Q01 — Group G in V1 · Open
+## G1-Q01 — Group G in V1 · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. The proposal adds one simple promotion to build stage 2 and leaves the rest of the group for Enhance.
+The V1 promotion belongs to build stage 2. The rest of the group is Enhance, starting with customer profiles.
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| G1-Q01.1 | Does V1 store customer profiles? | Yes, with full purchase history | No, contacts stay on one order, and profiles come first in Enhance | A phone number and a name only |
-| G1-Q01.2 | Does V1 have points or stamps? | Yes, points for every guest | No, they follow customer profiles in Enhance | They are removed from the product |
-| G1-Q01.3 | How are promotions such as happy hour handled? | Approve a discount for every order | Approve a simple promotion once, then staff apply it | Voucher codes, combined offers and budgets |
-| G1-Q01.4 | Does V1 have gift cards or prepaid money? | Yes | No, Enhance after legal and accounting review | They are removed from the product |
-| G1-Q01.5 | Does V1 send marketing messages? | Yes, by SMS and Zalo | No, Enhance and only with separate consent | They are removed from the product |
-| G1-Q01.6 | How are reviews and complaints handled? | Public reviews in the app | V1 uses cancellations, refunds and their reasons, and surveys are Enhance | A full support center |
+### G1-Q01.1 — Does V1 store customer profiles?
 
-**Enhance** · Customer profiles first, then points, vouchers, messages, surveys and prepaid cards.
+**B.** No. A guest's name and phone number stay on one order (BR-532) and are removed under BR-603. V1 does not link orders of the same guest. Customer profiles come first in Enhance, together with consent, access and deletion for the guest.
+
+> **Enhance**
+
+### G1-Q01.2 — Does V1 have points or stamps?
+
+**B.** No. Points and stamps follow customer profiles in Enhance. Until then a café may use paper stamp cards and record the free cup under BR-675 with the reason "regular guest".
+
+> **Enhance**
+
+### G1-Q01.3 — How are promotions such as happy hour handled?
+
+**B.** Product Manager prepares a simple promotion with the parts below, and a holder of the price approval option approves it once (BR-516, BR-553). Staff then apply it to an order without further approval, and only while it is valid at that branch. Changing a promotion needs a new approval, and stopping it does not. An item takes at most one promotion. The reduction applies to the item or size price, not to option surcharges, and must leave an amount above zero. A discount under BR-675 may follow on the remaining amount with its own approval. Orders, invoices and reports show the original price and the reduction. This work belongs to build stage 2.
+
+| Part | Example |
+|---|---|
+| Name | Milk tea happy hour |
+| Reduction | 20%, or a fixed amount |
+| Items | Milk tea category |
+| Branches | CN01, CN02 |
+| Time | 1 to 31 March, 14:00–16:00 |
+| Result | A 40,000 VND milk tea costs 32,000 VND |
+
+> **V1** · Simple promotions approved once · **Enhance** · voucher codes, automatic and combined offers, budgets
+
+### G1-Q01.4 — Does V1 have gift cards or prepaid money?
+
+**B.** No. Gift cards and prepaid money are Enhance and need a legal and accounting review first. Money paid in advance is owed to the guest and is not sales until it is used.
+
+> **Enhance**
+
+### G1-Q01.5 — Does V1 send marketing messages?
+
+**B.** No. Marketing messages are Enhance and require separate consent and a way to opt out. A phone number on an order is never used for them (BR-532).
+
+> **Enhance**
+
+### G1-Q01.6 — How are reviews and complaints handled?
+
+**B.** V1 handles a complaint with the existing actions: cancel or remake an item (BR-570, BR-739), give something away (BR-675) or refund (BR-587), each with its reason in the order history. The reasons can be counted by branch and item. V1 publishes no reviews.
+
+> **V1** · Reasons on existing actions · **Enhance** · surveys, reviews and complaint tracking

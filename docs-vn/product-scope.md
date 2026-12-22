@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến G1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -292,6 +292,7 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 - [F3-Q01](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) (BR-748–BR-750) · **V1** · Yêu cầu cấp hàng trực tiếp, một lần xuất có hiện phần thiếu và xử lý chênh lệch điều chuyển. **Enhance** · Các bước duyệt và nhiều lần xuất.
 - [F4-Q01](modules/F-inventory-and-supply/04-counts-and-losses.md) (BR-752–BR-759) · **V1** · Kiểm toàn bộ và một phần, ẩn số trên hệ thống, duyệt chênh lệch, phiếu hao hụt có lý do, hàng tính theo kiểm kê và báo cáo sử dụng. **Enhance** · Lịch kiểm, mã vạch, duyệt theo giá trị và cảnh báo tự động.
+- [F4-R01–R03](modules/F-inventory-and-supply/04-counts-and-losses.md) (BR-760–BR-762) · **V1** · Tồn đầu kỳ, hàng giữa hai chủ thể pháp lý và chứng từ nhập sau kiểm kê. **Enhance** · Bán nội bộ có hóa đơn.
 
 - [A1-Q07](modules/A-organization-management/01-business-structure.md) Quản lý tồn kho là tùy chọn theo chi nhánh. Doanh nghiệp quản lý kho tổng, kho chi nhánh và kho dùng chung. Mỗi kho vật lý thuộc một địa điểm và quản lý hàng của một chủ thể tại một thời điểm. · **V1 + Enhance**
 - Chi nhánh yêu cầu kho tổng cấp nguyên liệu qua điều chuyển. Theo dõi phê duyệt, xuất, nhận từng phần và chênh lệch. Mỗi món trừ từ một kho, mặc định theo chi nhánh thực hiện. Xem BR-59 đến BR-88.
@@ -325,6 +326,8 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 ### M30. CRM
 
+- [G1-Q01](modules/G-customers-and-marketing/01-customers-and-promotions.md) (BR-763–BR-768) · **V1** · Thông tin khách chỉ nằm trên từng đơn, khiếu nại dùng lý do trên các thao tác đã có. **Enhance** · Hồ sơ, tích điểm, voucher, thẻ trả trước, tin nhắn và khảo sát.
+
 - Hồ sơ, lịch sử mua, sở thích, ngày sinh, ghi chú, phân nhóm, tổng chi tiêu, tần suất quay lại và chi nhánh thường đến.
 - Gộp hồ sơ trùng, quản lý đồng ý nhận tin và yêu cầu về dữ liệu cá nhân.
 
@@ -334,6 +337,8 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 - Hạng, nâng hạ hạng, quyền lợi, quà sinh nhật, tem điện tử, mua 10 tặng 1 và chính sách liên chi nhánh.
 
 ### M32. Khuyến mãi và voucher
+
+- [G1-Q01](modules/G-customers-and-marketing/01-customers-and-promotions.md) (BR-765) · **V1** · Khuyến mãi đơn giản duyệt một lần. **Enhance** · Mã voucher, kết hợp ưu đãi và ngân sách.
 
 - Giảm phần trăm, số tiền cố định, mua X tặng Y, giảm theo tổng đơn hoặc sản phẩm và happy hour.
 - Voucher cá nhân hoặc dùng chung, mã khuyến mãi, giới hạn lượt dùng, điều kiện tối thiểu, chi nhánh, kết hợp chương trình, thứ tự ưu tiên và ngân sách.

@@ -20,7 +20,7 @@ A.7 quyết định đơn vị, doanh nghiệp và dữ liệu kết thúc hoặ
 
 ### A7-Q01.2 — Phải xử lý gì trước khi lưu trữ chi nhánh?
 
-**B.** Chặn lưu trữ cho đến khi xong các việc dưới đây, hiện từng việc còn lại và vai trò phụ trách. Riêng khi đóng quán, V1 cho phép chuyển tồn về kho đang cấp hàng cho quán, hoặc kho khác cùng doanh nghiệp nếu không có kho cấp. Quyết định này sửa BR-75. Lưu trữ kho riêng của quán theo BR-78 khi kho đã trống.
+**B.** Chặn lưu trữ cho đến khi xong các việc dưới đây, hiện từng việc còn lại và vai trò phụ trách. Riêng khi đóng quán, V1 cho phép chuyển tồn về kho đang cấp hàng cho quán, hoặc kho khác cùng doanh nghiệp nếu không có kho cấp. Quyết định này sửa BR-75. BR-761 giới hạn trong các kho cùng chủ thể pháp lý. Lưu trữ kho riêng của quán theo BR-78 khi kho đã trống.
 
 | Việc còn lại | Cách xử lý |
 |---|---|

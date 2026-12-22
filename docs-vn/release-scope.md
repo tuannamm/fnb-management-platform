@@ -6,7 +6,7 @@
 
 ## Cách đọc bản rà soát
 
-Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md), [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md), [E.3](modules/E-payments-and-finance/03-income-and-expenses.md), [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md), [F.1](modules/F-inventory-and-supply/01-materials.md), [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md), [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md), [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến F4-Q01. Phần danh mục còn lại vẫn mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md), [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md), [E.3](modules/E-payments-and-finance/03-income-and-expenses.md), [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md), [F.1](modules/F-inventory-and-supply/01-materials.md), [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md), [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md), [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md), [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến G1-Q01. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
@@ -94,7 +94,9 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | F2-Q01 · Công thức và trừ tồn | 5 | 0 | 3 | 0 |
 | F3-Q01 · Nhập mua và cấp hàng | 5 | 0 | 3 | 0 |
 | F4-Q01 · Kiểm kê và hao hụt | 5 | 0 | 3 | 0 |
-| Tổng | 309 | 242 | 197 | 11 |
+| F4-R01–R03 · Quyết định từ rà soát nhóm F | 2 | 0 | 1 | 0 |
+| G1-Q01 · Nhóm G trong V1 | 0 | 4 | 2 | 0 |
+| Tổng | 311 | 246 | 200 | 11 |
 
 ## Quyết định đã loại
 
@@ -174,3 +176,5 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | F2-Q01 | — | BR-736, BR-741–BR-742 |
 | F3-Q01 | — | BR-744, BR-748–BR-749 |
 | F4-Q01 | — | BR-752, BR-755, BR-759 |
+| F4-R01–R03 | — | BR-761 |
+| G1-Q01 | BR-763–BR-764, BR-766–BR-767 | BR-765, BR-768 |

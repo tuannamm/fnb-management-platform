@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến F4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến G1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -522,7 +522,7 @@ Nghiệm thu đề xuất — Giữ hàng cho đơn bánh hẹn trước và ki�
 ### BR-75 · A1-Q07.17
 Cho phép điều chuyển giữa các kho được cấp quyền cùng doanh nghiệp, kể cả kho ngang cấp. Áp dụng kiểm soát riêng khi khác chủ thể.
 
-> **V1** · Chuyển từ kho tổng về chi nhánh và chuyển tồn khỏi chi nhánh khi đóng quán (BR-590) · **Enhance** · tuyến khác
+> **V1** · Chuyển từ kho tổng về chi nhánh và chuyển tồn khỏi chi nhánh khi đóng quán (BR-590), trong cùng chủ thể pháp lý (BR-761) · **Enhance** · tuyến khác
 
 Nghiệm thu đề xuất — Kiểm tra trả hàng về kho tổng và chuyển ngang giữa hai kho chi nhánh.
 
@@ -3712,7 +3712,7 @@ Dùng tạm dừng dài ngày kèm ngày dự kiến mở lại. Nhân viên, va
 Nghiệm thu đề xuất — CN02 đóng hai tháng để sửa và mở lại với cùng mã, nhân viên và báo cáo.
 
 ### BR-590 · A7-Q01.2
-Chặn lưu trữ cho đến khi xong các việc dưới đây, hiện từng việc còn lại và vai trò phụ trách. Riêng khi đóng quán, V1 cho phép chuyển tồn về kho đang cấp hàng cho quán, hoặc kho khác cùng doanh nghiệp nếu không có kho cấp. Quyết định này sửa BR-75. Lưu trữ kho riêng của quán theo BR-78 khi kho đã trống.
+Chặn lưu trữ cho đến khi xong các việc dưới đây, hiện từng việc còn lại và vai trò phụ trách. Riêng khi đóng quán, V1 cho phép chuyển tồn về kho đang cấp hàng cho quán, hoặc kho khác cùng doanh nghiệp nếu không có kho cấp. Quyết định này sửa BR-75. BR-761 giới hạn trong các kho cùng chủ thể pháp lý. Lưu trữ kho riêng của quán theo BR-78 khi kho đã trống.
 
 | Việc còn lại | Cách xử lý |
 |---|---|
@@ -4452,7 +4452,7 @@ Xét theo rủi ro như bảng dưới. Người có tùy chọn duyệt hủy m
 Nghiệm thu đề xuất — Hà đổi một ly từ M sang L khi chưa làm. Không cần duyệt. Đổi từ L sang M phải chờ Lan duyệt.
 
 ### BR-675 · C1-Q01.5
-Giảm đơn theo số tiền hoặc phần trăm, hoặc tặng món. Chọn lý do từ danh sách cố định như phục vụ chậm, món lỗi, khách quen hoặc nhân viên. Người có tùy chọn duyệt giảm giá theo BR-516 duyệt, người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Khi lập báo cáo, chia mức giảm của đơn cho các món theo tỷ lệ số tiền. Bảng dưới nêu các quy tắc khác. Ghi nhật ký mọi lần giảm giá.
+Giảm đơn theo số tiền hoặc phần trăm, hoặc tặng món. Chọn lý do từ danh sách cố định như phục vụ chậm, món lỗi, khách quen hoặc nhân viên. Người có tùy chọn duyệt giảm giá theo BR-516 duyệt, người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Khi lập báo cáo, chia mức giảm của đơn cho các món theo tỷ lệ số tiền. Bảng dưới nêu các quy tắc khác. Ghi nhật ký mọi lần giảm giá. BR-765 quy định khuyến mãi được duyệt trước.
 
 | Quy tắc | Nội dung |
 |---|---|
@@ -5125,7 +5125,7 @@ Sau khi người có tùy chọn duyệt chênh lệch kho duyệt. Người ki�
 Nghiệm thu đề xuất — Phiếu kiểm cho thấy −3 lít. 1 lít được bán trước khi duyệt, nên tồn đi từ 22 lít xuống 19 lít.
 
 ### BR-756 · F4-Q01.5
-Inventory Staff, Warehouse Manager hoặc Branch Manager lập phiếu hao hụt gồm loại hàng, số lượng và một lý do trong danh sách dưới. Ghi chú và ảnh là tùy chọn. Lời nhắc hạn dùng (BR-733) mở được phiếu hao hụt trực tiếp. Hao hụt từ món đã hủy theo BR-739 và không cần lập thêm phiếu.
+Inventory Staff, Warehouse Manager hoặc Branch Manager lập phiếu hao hụt gồm loại hàng, số lượng và một lý do trong danh sách dưới. Ghi chú và ảnh là tùy chọn. Lời nhắc hạn dùng (BR-733) mở được phiếu hao hụt trực tiếp. Hao hụt từ món đã hủy theo BR-739 và không cần lập thêm phiếu. BR-761 thêm một lý do cho hàng chuyển sang công ty khác.
 
 | Lý do | Ví dụ |
 |---|---|
@@ -5170,6 +5170,78 @@ Với từng loại hàng và kho, hiện các số dưới đây giữa hai l�
 
 Nghiệm thu đề xuất — Báo cáo ghi 3 lít chưa rõ nguyên nhân, khoảng 5% của 55 lít dùng theo công thức.
 
+### BR-760 · F4-R01
+Lần kiểm kê đầu tiên của kho đặt tồn đầu kỳ. Người có quyền xem giá vốn nhập giá vốn đầu kỳ, và giá còn thiếu được đánh dấu là chưa đầy đủ (BR-742). Lần kiểm này không tạo hàng mua, không tạo nợ và không tạo chênh lệch chưa rõ nguyên nhân. Hàng không có trong phiếu bắt đầu từ 0. Hệ thống bắt đầu trừ tồn khi phiếu được duyệt theo BR-755. Lần bán giữa lúc đếm và lúc duyệt không được trừ, nên hệ thống khuyên đếm sau giờ đóng cửa và duyệt trước giờ mở cửa kế tiếp. Phần việc này thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 đếm được 20 lít sữa sau giờ đóng cửa và phiếu được duyệt. Tồn bắt đầu từ 20 lít, và nợ nhà cung cấp không đổi.
+
+### BR-761 · F4-R02
+Trong V1 thì không, dưới dạng điều chuyển. Hệ thống từ chối và giải thích lý do, kể cả khi liên kết kho cấp và khi đóng chi nhánh. Công ty nhận lập phiếu nhập hàng với công ty kia là nhà cung cấp (BR-744). Công ty gửi ghi hàng rời kho với một lý do riêng nêu tên công ty nhận, được xem xét theo BR-757, và lập hóa đơn ngoài hệ thống. Quyết định này sửa BR-75 và BR-590. Tư vấn thuế xác nhận chứng từ trước khi phát hành. Phần việc này thuộc đợt 2.
+
+> **V1** · Điều chuyển trong cùng chủ thể pháp lý · **Enhance** · bán nội bộ có hóa đơn riêng
+
+Nghiệm thu đề xuất — K01 thuộc công ty A và CN03 thuộc công ty B. Điều chuyển giữa hai kho bị từ chối, và màn hình hướng dẫn cách ghi nhận hàng.
+
+### BR-762 · F4-R03
+Khi một chứng từ kho mang thời điểm trước lần kiểm đã duyệt gần nhất của cùng loại hàng và kho, cảnh báo và hỏi lần kiểm đó đã phản ánh biến động này chưa. Nếu rồi, giữ chứng từ cùng nợ và giá, không đổi tồn, và sửa lại số phải còn cùng chênh lệch chưa rõ nguyên nhân của lần kiểm. Nếu chưa, đổi tồn như thường. Ghi lại câu trả lời và người trả lời. Phần việc này thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — 24 lít nhận ngày 7 được nhập ngày 9, sau lần kiểm ngày 8. Hà trả lời đã phản ánh. Nợ được ghi, tồn giữ nguyên và phần thừa 24 lít được giải thích.
+
+### BR-763 · G1-Q01.1
+Không. Tên và số điện thoại của khách chỉ nằm trên một đơn (BR-532) và được xóa theo BR-603. V1 không nối các đơn của cùng một khách. Hồ sơ khách hàng là phần đầu tiên của Enhance, đi cùng việc xin đồng ý, cho khách xem và xóa dữ liệu.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Cùng một số điện thoại có trên hai đơn. Không màn hình nào trong V1 hiện hai đơn đó là của một khách.
+
+### BR-764 · G1-Q01.2
+Không. Tích điểm và tem làm sau hồ sơ khách hàng trong Enhance. Trong lúc chờ, quán dùng thẻ tem giấy và ghi ly tặng theo BR-675 với lý do "khách quen".
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Khách đưa thẻ giấy đủ tem. Ly cà phê tặng được duyệt và báo cáo ghi là tặng khách quen.
+
+### BR-765 · G1-Q01.3
+Product Manager lập khuyến mãi đơn giản gồm các thành phần dưới đây, và người có tùy chọn duyệt giá duyệt một lần (BR-516, BR-553). Sau đó nhân viên áp dụng vào đơn mà không cần duyệt thêm, chỉ khi khuyến mãi còn hiệu lực tại chi nhánh đó. Sửa khuyến mãi cần duyệt lại, dừng khuyến mãi thì không. Mỗi món nhận tối đa một khuyến mãi. Mức giảm tính trên giá món hoặc size, không tính trên phụ thu tùy chọn, và số còn lại phải lớn hơn 0. Có thể giảm giá tiếp theo BR-675 trên số tiền còn lại và phải duyệt riêng. Đơn, hóa đơn và báo cáo hiện giá gốc và phần giảm. Phần việc này thuộc đợt 2.
+
+| Thành phần | Ví dụ |
+|---|---|
+| Tên | Giờ vàng trà sữa |
+| Mức giảm | 20%, hoặc một số tiền cố định |
+| Món áp dụng | Danh mục trà sữa |
+| Chi nhánh | CN01, CN02 |
+| Thời gian | 1/3 đến 31/3, 14:00–16:00 |
+| Kết quả | Ly trà sữa 40.000đ còn 32.000đ |
+
+> **V1** · Khuyến mãi đơn giản duyệt một lần · **Enhance** · mã voucher, ưu đãi tự động và kết hợp, ngân sách
+
+Nghiệm thu đề xuất — Lúc 15:00 Nam áp dụng khuyến mãi cho ly trà sữa và giá còn 32.000đ. Lúc 16:05 máy chủ từ chối áp dụng cho món mới.
+
+### BR-766 · G1-Q01.4
+Không. Thẻ quà tặng và tiền trả trước thuộc Enhance và cần kiểm tra pháp lý, kế toán trước. Tiền khách trả trước là khoản quán còn nợ khách, chưa phải doanh thu cho đến khi được dùng.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — V1 không có màn hình nhận tiền khi chưa có đơn.
+
+### BR-767 · G1-Q01.5
+Không. Tin marketing thuộc Enhance, cần khách đồng ý riêng và có cách từ chối nhận tin. Số điện thoại trên đơn không bao giờ được dùng cho việc này (BR-532).
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Không file hay danh sách nào trong V1 xuất số điện thoại của khách để quảng cáo.
+
+### BR-768 · G1-Q01.6
+V1 xử lý khiếu nại bằng các thao tác đã có: hủy hoặc làm lại món (BR-570, BR-739), tặng món (BR-675) hoặc hoàn tiền (BR-587), mỗi thao tác có lý do trong lịch sử đơn. Đếm được các lý do theo chi nhánh và món. V1 không đăng đánh giá.
+
+> **V1** · Lý do trên các thao tác đã có · **Enhance** · khảo sát, đánh giá và theo dõi khiếu nại
+
+Nghiệm thu đề xuất — CN01 hoàn tiền 6 lần trong một tuần, 4 lần vì pha sai. Lịch sử đơn cho biết cả hai con số.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5188,8 +5260,8 @@ Nghiệm thu đề xuất — Báo cáo ghi 3 lít chưa rõ nguyên nhân, kho�
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
 - Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
-- [Rà soát nhóm F](F-review.md) · Còn mở F4-R01 tồn đầu kỳ, F4-R02 điều chuyển khác chủ thể pháp lý và F4-R03 chứng từ nhập sau kiểm kê.
-- [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md) · G1-Q01 đang mở: phần nào của nhóm G thuộc V1, gồm hồ sơ khách, tích điểm, khuyến mãi, thẻ trả trước, tin marketing và đánh giá.
+- [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
+- [H.1](modules/H-digital-sales/01-digital-channels.md) · H1-Q01 đang mở: đặt món bằng mã QR, đơn từ nền tảng giao hàng, tự giao hàng, website thương hiệu, ứng dụng khách và giao diện thương hiệu.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

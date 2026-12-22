@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through G1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -522,7 +522,7 @@ Proposed acceptance scenario — Reserve goods for a future bakery order and ver
 ### BR-75 · A1-Q07.17
 Allow transfers among authorized warehouses within an organization, including peers, with separate controls across legal entities.
 
-> **V1** · Central to branch transfers, and stock leaving a branch that closes (BR-590) · **Enhance** · other routes
+> **V1** · Central to branch transfers, and stock leaving a branch that closes (BR-590), inside one legal entity (BR-761) · **Enhance** · other routes
 
 Proposed acceptance scenario — Check both branch-to-hub returns and branch-to-branch transfers.
 
@@ -3712,7 +3712,7 @@ Use a long pause with an expected reopening date. Staff, roles, settings and sto
 Proposed acceptance scenario — CN02 closes for two months of renovation and reopens with the same code, staff and reports.
 
 ### BR-590 · A7-Q01.2
-Block archiving until the work below is settled, and show each remaining entry with its responsible role. For closing only, V1 allows the branch to transfer stock out to the warehouse that supplies it, or to another warehouse of the same organization when none does. This amends BR-75. Archive the branch's own warehouse under BR-78 once it is empty.
+Block archiving until the work below is settled, and show each remaining entry with its responsible role. For closing only, V1 allows the branch to transfer stock out to the warehouse that supplies it, or to another warehouse of the same organization when none does. This amends BR-75. BR-761 limits it to warehouses of the same legal entity. Archive the branch's own warehouse under BR-78 once it is empty.
 
 | Remaining work | How it is settled |
 |---|---|
@@ -4452,7 +4452,7 @@ Decide by risk, as shown below. Approval comes from a holder of the item cancell
 Proposed acceptance scenario — Hà changes a cup from M to L before it is made. No approval is needed. Changing L to M waits for Lan.
 
 ### BR-675 · C1-Q01.5
-Reduce an order by an amount or percentage, or give an item away. Choose a reason from a fixed list, such as slow service, faulty item, regular guest or staff. A holder of the discount option under BR-516 approves it, and requesters cannot approve their own request except under BR-517. For reports, divide an order discount between its items in proportion to their amounts. The table shows the other rules. Log every discount.
+Reduce an order by an amount or percentage, or give an item away. Choose a reason from a fixed list, such as slow service, faulty item, regular guest or staff. A holder of the discount option under BR-516 approves it, and requesters cannot approve their own request except under BR-517. For reports, divide an order discount between its items in proportion to their amounts. The table shows the other rules. Log every discount. BR-765 covers promotions approved in advance.
 
 | Rule | Content |
 |---|---|
@@ -5125,7 +5125,7 @@ After a holder of the stock discrepancy approval option approves it. The person 
 Proposed acceptance scenario — The count shows −3 L. 1 L is sold before approval, so stock goes from 22 L to 19 L.
 
 ### BR-756 · F4-Q01.5
-Inventory Staff, Warehouse Manager or Branch Manager creates a loss record with the good, quantity and one reason from the list below. A note and photo are optional. An expiry reminder (BR-733) can open a loss record directly. Losses from cancelled items follow BR-739 and need no second record.
+Inventory Staff, Warehouse Manager or Branch Manager creates a loss record with the good, quantity and one reason from the list below. A note and photo are optional. An expiry reminder (BR-733) can open a loss record directly. Losses from cancelled items follow BR-739 and need no second record. BR-761 adds a reason for goods that go to another company.
 
 | Reason | Example |
 |---|---|
@@ -5170,6 +5170,78 @@ For each good and warehouse, show the figures below between two counts, with the
 
 Proposed acceptance scenario — The report shows 3 L unexplained, about 5% of the 55 L used by recipes.
 
+### BR-760 · F4-R01
+The first count of a warehouse sets its opening balance. A person with cost visibility enters the opening cost, and a missing cost is marked as incomplete (BR-742). This count creates no purchase, no debt and no unexplained difference, and goods left out of it start at zero. Deduction starts when the count is approved under BR-755. Sales between counting and approval are not deducted, so advise counting after closing and approving before the next opening. This work belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 counts 20 L of milk after closing and the count is approved. Stock starts at 20 L, and supplier debts do not change.
+
+### BR-761 · F4-R02
+Not as a transfer in V1. Refuse it with an explanation, also when linking a supplying warehouse and when closing a branch. The receiving company records a goods receipt with the other company as supplier (BR-744). The sending company records the goods leaving under a separate reason that names the receiving company, reviewed under BR-757, and issues its invoice outside the system. This amends BR-75 and BR-590. A tax adviser confirms the documents before launch. This work belongs to build stage 2.
+
+> **V1** · Transfers inside one legal entity · **Enhance** · internal sales with their own invoice
+
+Proposed acceptance scenario — K01 belongs to company A and CN03 to company B. A transfer between them is refused, and the screen explains how to record the goods.
+
+### BR-762 · F4-R03
+When a stock document carries a time before the last approved count of the same good and warehouse, warn and ask whether that count already reflects the movement. If yes, keep the document with its debt and price, leave stock unchanged and correct the expected quantity and unexplained difference of that count. If no, change stock as usual. Record the answer and the person. This work belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — 24 L received on the 7th are entered on the 9th, after the count on the 8th. Hà answers yes. The debt is recorded, stock stays the same and the surplus of 24 L is explained.
+
+### BR-763 · G1-Q01.1
+No. A guest's name and phone number stay on one order (BR-532) and are removed under BR-603. V1 does not link orders of the same guest. Customer profiles come first in Enhance, together with consent, access and deletion for the guest.
+
+> **Enhance**
+
+Proposed acceptance scenario — The same phone number appears on two orders. No screen in V1 shows them as one guest.
+
+### BR-764 · G1-Q01.2
+No. Points and stamps follow customer profiles in Enhance. Until then a café may use paper stamp cards and record the free cup under BR-675 with the reason "regular guest".
+
+> **Enhance**
+
+Proposed acceptance scenario — A guest hands in a full paper card. The free coffee is approved and reported as given away to a regular guest.
+
+### BR-765 · G1-Q01.3
+Product Manager prepares a simple promotion with the parts below, and a holder of the price approval option approves it once (BR-516, BR-553). Staff then apply it to an order without further approval, and only while it is valid at that branch. Changing a promotion needs a new approval, and stopping it does not. An item takes at most one promotion. The reduction applies to the item or size price, not to option surcharges, and must leave an amount above zero. A discount under BR-675 may follow on the remaining amount with its own approval. Orders, invoices and reports show the original price and the reduction. This work belongs to build stage 2.
+
+| Part | Example |
+|---|---|
+| Name | Milk tea happy hour |
+| Reduction | 20%, or a fixed amount |
+| Items | Milk tea category |
+| Branches | CN01, CN02 |
+| Time | 1 to 31 March, 14:00–16:00 |
+| Result | A 40,000 VND milk tea costs 32,000 VND |
+
+> **V1** · Simple promotions approved once · **Enhance** · voucher codes, automatic and combined offers, budgets
+
+Proposed acceptance scenario — At 15:00 Nam applies the promotion to a milk tea and the price becomes 32,000 VND. At 16:05 the server refuses it for a new item.
+
+### BR-766 · G1-Q01.4
+No. Gift cards and prepaid money are Enhance and need a legal and accounting review first. Money paid in advance is owed to the guest and is not sales until it is used.
+
+> **Enhance**
+
+Proposed acceptance scenario — V1 has no screen that takes money without an order.
+
+### BR-767 · G1-Q01.5
+No. Marketing messages are Enhance and require separate consent and a way to opt out. A phone number on an order is never used for them (BR-532).
+
+> **Enhance**
+
+Proposed acceptance scenario — No file or list in V1 exports the phone numbers of guests for advertising.
+
+### BR-768 · G1-Q01.6
+V1 handles a complaint with the existing actions: cancel or remake an item (BR-570, BR-739), give something away (BR-675) or refund (BR-587), each with its reason in the order history. The reasons can be counted by branch and item. V1 publishes no reviews.
+
+> **V1** · Reasons on existing actions · **Enhance** · surveys, reviews and complaint tracking
+
+Proposed acceptance scenario — CN01 made 6 refunds in a week, 4 of them for wrongly made drinks. The order history gives both numbers.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5188,8 +5260,8 @@ Proposed acceptance scenario — The report shows 3 L unexplained, about 5% of t
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
-- [Group F review](F-review.md) · F4-R01 opening stock, F4-R02 transfers between legal entities and F4-R03 documents entered after a count remain open.
-- [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md) · G1-Q01 is open: which parts of group G belong to V1, covering customer profiles, points, promotions, prepaid cards, marketing messages and reviews.
+- [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
+- [H.1](modules/H-digital-sales/01-digital-channels.md) · H1-Q01 is open: ordering by QR code, orders from delivery platforms, own delivery, brand website, customer app and brand appearance.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

@@ -38,7 +38,7 @@ Phần việc này thuộc đợt 2.
 
 ### F4-Q01.5 — Hàng hỏng hoặc đổ ghi thế nào?
 
-**B.** Inventory Staff, Warehouse Manager hoặc Branch Manager lập phiếu hao hụt gồm loại hàng, số lượng và một lý do trong danh sách dưới. Ghi chú và ảnh là tùy chọn. Lời nhắc hạn dùng (BR-733) mở được phiếu hao hụt trực tiếp. Hao hụt từ món đã hủy theo BR-739 và không cần lập thêm phiếu.
+**B.** Inventory Staff, Warehouse Manager hoặc Branch Manager lập phiếu hao hụt gồm loại hàng, số lượng và một lý do trong danh sách dưới. Ghi chú và ảnh là tùy chọn. Lời nhắc hạn dùng (BR-733) mở được phiếu hao hụt trực tiếp. Hao hụt từ món đã hủy theo BR-739 và không cần lập thêm phiếu. BR-761 thêm một lý do cho hàng chuyển sang công ty khác.
 
 | Lý do | Ví dụ |
 |---|---|
@@ -78,6 +78,24 @@ Phần việc này thuộc đợt 2.
 
 > **V1** · Báo cáo giữa hai lần kiểm · **Enhance** · tự cảnh báo hao hụt bất thường
 
-## Rà soát nhóm F
+## Quyết định từ rà soát nhóm F · **V1 + Enhance**
 
-Đã ghi nhận đủ các phần. Xem [rà soát nhóm F](../../F-review.md) với ba tình huống còn mở, F4-R01–F4-R03.
+Các quyết định này khép những tình huống trong [rà soát nhóm F](../../F-review.md).
+
+### F4-R01 — Kho có số tồn đầu tiên bằng cách nào?
+
+**B.** Lần kiểm kê đầu tiên của kho đặt tồn đầu kỳ. Người có quyền xem giá vốn nhập giá vốn đầu kỳ, và giá còn thiếu được đánh dấu là chưa đầy đủ (BR-742). Lần kiểm này không tạo hàng mua, không tạo nợ và không tạo chênh lệch chưa rõ nguyên nhân. Hàng không có trong phiếu bắt đầu từ 0. Hệ thống bắt đầu trừ tồn khi phiếu được duyệt theo BR-755. Lần bán giữa lúc đếm và lúc duyệt không được trừ, nên hệ thống khuyên đếm sau giờ đóng cửa và duyệt trước giờ mở cửa kế tiếp. Phần việc này thuộc đợt 2.
+
+> **V1**
+
+### F4-R02 — Có được chuyển hàng giữa hai kho khác chủ thể pháp lý không?
+
+**B.** Trong V1 thì không, dưới dạng điều chuyển. Hệ thống từ chối và giải thích lý do, kể cả khi liên kết kho cấp và khi đóng chi nhánh. Công ty nhận lập phiếu nhập hàng với công ty kia là nhà cung cấp (BR-744). Công ty gửi ghi hàng rời kho với một lý do riêng nêu tên công ty nhận, được xem xét theo BR-757, và lập hóa đơn ngoài hệ thống. Quyết định này sửa BR-75 và BR-590. Tư vấn thuế xác nhận chứng từ trước khi phát hành. Phần việc này thuộc đợt 2.
+
+> **V1** · Điều chuyển trong cùng chủ thể pháp lý · **Enhance** · bán nội bộ có hóa đơn riêng
+
+### F4-R03 — Chứng từ được nhập sau khi kiểm kê thì sao?
+
+**B.** Khi một chứng từ kho mang thời điểm trước lần kiểm đã duyệt gần nhất của cùng loại hàng và kho, cảnh báo và hỏi lần kiểm đó đã phản ánh biến động này chưa. Nếu rồi, giữ chứng từ cùng nợ và giá, không đổi tồn, và sửa lại số phải còn cùng chênh lệch chưa rõ nguyên nhân của lần kiểm. Nếu chưa, đổi tồn như thường. Ghi lại câu trả lời và người trả lời. Phần việc này thuộc đợt 2.
+
+> **V1**
