@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through G1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through H1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -293,6 +293,10 @@ A **stock count** compares the goods on the shelf with the records. A **full cou
 
 A **customer profile** links several orders to one person and is different from a contact kept on one order (BR-532). **Points** are a benefit that a guest collects and exchanges. A **promotion** is a price reduction approved in advance, while a **discount** under BR-675 is approved for one order. A **voucher** is a code that gives a promotion. **Prepaid money** was paid by a guest for later use and is not sales yet. **Marketing consent** is a separate permission to receive offers. The **opening balance** (BR-760) is the first counted stock of a warehouse.
 
-## H1-Q01 — Digital channels (open)
+## H1-Q01 — Digital channels
 
-A **sales channel** is where an order comes from, such as staff at the café or a delivery platform. A **delivery platform** is another company's app that takes orders and money from guests, such as GrabFood. **QR ordering** lets a guest send an order from a phone, while the guest menu page (BR-662) can only be read. A **platform fee** is what the delivery platform keeps. The rules are under discussion.
+A **sales channel** is where an order comes from, such as staff at the café or a delivery platform. A **delivery platform** is another company's app that takes orders and money from guests, such as GrabFood. **QR ordering** lets a guest send an order from a phone, while the guest menu page (BR-662) can only be read. A **platform fee** is what the delivery platform keeps. The **platform price difference** is the total on the platform minus the café's own prices.
+
+## I1-Q01 — Workforce and chain operations (open)
+
+A **work schedule** says who should work and when. **Attendance** records when a person actually worked. Both differ from a **sales shift** (BR-572), which records the money of one cashier. **Payroll** calculates what each person is paid. The **pending work list** collects everything that waits for one person's decision. The rules are under discussion.

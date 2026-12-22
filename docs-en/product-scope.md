@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through G1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through H1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -362,6 +362,8 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 
 ### M36. QR menus and ordering
 
+- [H1-Q01](modules/H-digital-sales/01-digital-channels.md) (BR-769–BR-774) · **V1** · Branch details on the read-only menu page, and the brand name and logo. **Enhance** · QR ordering first, then website, customer app and themes.
+
 - Table, branch and takeaway QR codes, browser menus and guest checkout.
 - Multiple guests per table, private or shared carts, additional rounds, item tracking, staff calls, bill requests, online payments and bill viewing.
 - Manage table sessions and prevent unauthorized orders from stale or copied QR codes.
@@ -372,6 +374,8 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 - Content management, SEO, custom domains and multilingual interfaces.
 
 ### M38. Online orders and delivery
+
+- [H1-Q01](modules/H-digital-sales/01-digital-channels.md) (BR-770–BR-771) · **V1** · Platform orders entered by hand. **Enhance** · Connected platforms and own delivery.
 
 - Branch selection, guest location, delivery coverage, fees, immediate or scheduled delivery and pickup preorders.
 - Addresses, tracking, in-house driver assignment, courier integrations, delivery confirmation and failure handling.

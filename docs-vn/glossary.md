@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến G1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -293,6 +293,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Hồ sơ khách hàng** nối nhiều đơn với một người, khác với thông tin liên hệ giữ trên một đơn (BR-532). **Điểm** là quyền lợi khách tích lũy và đổi. **Khuyến mãi** là mức giảm được duyệt trước, còn **giảm giá** tại BR-675 được duyệt cho từng đơn. **Voucher** là mã để nhận khuyến mãi. **Tiền trả trước** là tiền khách đã trả để dùng sau, chưa phải doanh thu. **Đồng ý nhận tin** là sự cho phép riêng để gửi ưu đãi. **Tồn đầu kỳ** (BR-760) là số hàng đếm được lần đầu của một kho.
 
-## H1-Q01 — Kênh bán hàng số (đang mở)
+## H1-Q01 — Kênh bán hàng số
 
-**Kênh bán** là nơi phát sinh đơn, ví dụ nhân viên tại quán hoặc nền tảng giao hàng. **Nền tảng giao hàng** là ứng dụng của công ty khác nhận đơn và thu tiền của khách, ví dụ GrabFood. **Đặt món bằng QR** cho khách gửi đơn từ điện thoại, còn trang menu cho khách (BR-662) chỉ để xem. **Phí nền tảng** là phần nền tảng giao hàng giữ lại. Các quy tắc đang được thảo luận.
+**Kênh bán** là nơi phát sinh đơn, ví dụ nhân viên tại quán hoặc nền tảng giao hàng. **Nền tảng giao hàng** là ứng dụng của công ty khác nhận đơn và thu tiền của khách, ví dụ GrabFood. **Đặt món bằng QR** cho khách gửi đơn từ điện thoại, còn trang menu cho khách (BR-662) chỉ để xem. **Phí nền tảng** là phần nền tảng giao hàng giữ lại. **Chênh lệch giá trên nền tảng** là tổng tiền trên nền tảng trừ giá tại quán.
+
+## I1-Q01 — Nhân sự và vận hành chuỗi (đang mở)
+
+**Lịch làm việc** cho biết ai cần làm và khi nào. **Chấm công** ghi thời gian một người thực sự làm việc. Cả hai khác với **ca bán hàng** (BR-572), là nơi ghi tiền của một thu ngân. **Tính lương** xác định số tiền trả cho từng người. **Danh sách việc cần xử lý** gom mọi việc đang chờ một người quyết định. Các quy tắc đang được thảo luận.

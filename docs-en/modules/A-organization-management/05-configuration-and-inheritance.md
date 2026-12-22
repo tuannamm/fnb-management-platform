@@ -178,7 +178,7 @@ This decision came up while preparing the setup checklist. See also the [A.5 rev
 |---|---|
 | Staff create orders in a browser for dine-in and takeaway | Customers order by QR, website or app |
 | Staff mark cash or bank transfer as received | Payment gateway, cards and wallets with automatic confirmation |
-| Order and item cancellation with a reason, sales shifts and cash counts | Delivery and partner channels |
+| Order and item cancellation with a reason, sales shifts and cash counts | Delivery and connected partner channels. BR-770 covers platform orders typed in by staff |
 | Service Staff and Cashier roles with branch scope | Kitchen display, station routing and kitchen printing |
 | E-invoices through one provider (BR-707) | Several e-invoice providers |
 

@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến G1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -362,6 +362,8 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 
 ### M36. QR Menu và QR Order
 
+- [H1-Q01](modules/H-digital-sales/01-digital-channels.md) (BR-769–BR-774) · **V1** · Thông tin chi nhánh trên trang menu chỉ để xem, tên và logo thương hiệu. **Enhance** · Đặt món bằng QR trước, sau đó website, ứng dụng khách và giao diện.
+
 - QR theo bàn, chi nhánh hoặc mang đi, menu trên trình duyệt và gọi món không cần tài khoản.
 - Nhiều khách cùng bàn, giỏ riêng hoặc chung, gọi thêm, theo dõi món, gọi nhân viên, yêu cầu thanh toán, trả online và xem hóa đơn.
 - Quản lý phiên sử dụng bàn và ngăn đặt trái phép từ QR cũ hoặc bị sao chép.
@@ -372,6 +374,8 @@ Cà phê sữa M/L lần lượt dùng 25/35 g cà phê, 30/45 ml sữa đặc v
 - Quản lý nội dung, SEO, tên miền riêng và giao diện đa ngôn ngữ.
 
 ### M38. Đặt hàng online và giao hàng
+
+- [H1-Q01](modules/H-digital-sales/01-digital-channels.md) (BR-770–BR-771) · **V1** · Nhập tay đơn từ nền tảng. **Enhance** · Kết nối nền tảng và tự giao hàng.
 
 - Chọn chi nhánh, định vị khách, kiểm tra vùng giao, tính phí, giao ngay hoặc hẹn giờ và đặt trước đến lấy.
 - Quản lý địa chỉ, theo dõi đơn, phân công tài xế nội bộ, tích hợp vận chuyển, xác nhận giao và xử lý giao thất bại.

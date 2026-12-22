@@ -52,7 +52,7 @@ Phần việc này thuộc đợt 2.
 | Phí ngân hàng, ghi là chi phí | − 150.000đ |
 | Thực nhận vào tài khoản | 9.850.000đ |
 
-> **V1** · Kết toán thủ công · **Enhance** · kết toán với nền tảng giao hàng
+> **V1** · Kết toán thủ công, gồm cả nền tảng giao hàng (BR-770) · **Enhance** · nhập kết toán tự động từ nền tảng
 
 ### E4-Q01.6 — Có khóa sổ tháng không?
 

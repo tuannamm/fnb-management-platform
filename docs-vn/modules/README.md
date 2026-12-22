@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến G1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -70,11 +70,11 @@
 
 ## I. Nhân sự và quản lý chuỗi
 
-- M41. Nhân viên
-- M42. Xếp ca và chấm công
-- M43. Lương và hiệu suất
-- M44. Chuỗi và nhượng quyền · **V1** · Quản lý nhiều chi nhánh tự vận hành · **Enhance** · hợp đồng và phí nhượng quyền (A1-Q09)
-- M45. Quy trình vận hành và tài sản
+- M41. Nhân viên · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M42. Xếp ca và chấm công · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M43. Lương và hiệu suất · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M44. Chuỗi và nhượng quyền · **V1** · Quản lý nhiều chi nhánh tự vận hành · **Enhance** · hợp đồng và phí nhượng quyền (A1-Q09) · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M45. Quy trình vận hành và tài sản · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
 
 ## J. Báo cáo, tích hợp và nền tảng
 

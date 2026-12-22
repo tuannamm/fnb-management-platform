@@ -50,7 +50,7 @@ Phần việc này thuộc đợt 1, trừ đổi giá hàng loạt tại BR-666
 
 ### B5-Q01.6 — V1 có hỗ trợ món thời giá không?
 
-**A.** Không. Khi giá nhập thay đổi, chi nhánh dùng giá riêng theo BR-548 và chờ duyệt. Không ai được nhập giá khi đang ghi đơn.
+**A.** Không. Khi giá nhập thay đổi, chi nhánh dùng giá riêng theo BR-548 và chờ duyệt. Không ai được nhập giá khi đang ghi đơn. BR-770 cho phép nhập tổng tiền của đơn nền tảng.
 
 > **V1** · Chỉ dùng giá đã duyệt · **Enhance** · thời giá đi cùng bán theo cân
 

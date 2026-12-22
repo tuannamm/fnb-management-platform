@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through G1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through H1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3498,7 +3498,7 @@ Yes. V1 records orders in a browser and staff confirm payment by hand, as listed
 |---|---|
 | Staff create orders in a browser for dine-in and takeaway | Customers order by QR, website or app |
 | Staff mark cash or bank transfer as received | Payment gateway, cards and wallets with automatic confirmation |
-| Order and item cancellation with a reason, sales shifts and cash counts | Delivery and partner channels |
+| Order and item cancellation with a reason, sales shifts and cash counts | Delivery and connected partner channels. BR-770 covers platform orders typed in by staff |
 | Service Staff and Cashier roles with branch scope | Kitchen display, station routing and kitchen printing |
 | E-invoices through one provider (BR-707) | Several e-invoice providers |
 
@@ -4343,7 +4343,7 @@ By default an item or combo is sold at every branch of its brand, including bran
 Proposed acceptance scenario — Croissants are not sold at CN02. A new CN05 sells them from the start.
 
 ### BR-662 · B4-Q01.6
-Offer a read-only page for each branch, opened by a link or QR code without sign-in. It shows names, photos, descriptions, prices at that branch, paused items and declared allergens. It takes no orders and contains only L1 data (BR-510). The page is off until Product Manager turns it on for a branch. This work belongs to build stage 2.
+Offer a read-only page for each branch, opened by a link or QR code without sign-in. It shows names, photos, descriptions, prices at that branch, paused items and declared allergens. BR-772 adds branch details. It takes no orders and contains only L1 data (BR-510). The page is off until Product Manager turns it on for a branch. This work belongs to build stage 2.
 
 > **V1** · Read-only branch menu · **Enhance** · menus by channel or area, several languages, printed designs and self-ordering
 
@@ -4391,7 +4391,7 @@ V1 uses one price for both service modes. A café that charges for packaging may
 Proposed acceptance scenario — Milk coffee costs 30,000 VND at a table and to take away.
 
 ### BR-668 · B5-Q01.6
-No. When a cost changes, the branch uses its own price under BR-548 and waits for approval. Nobody types a price while taking an order.
+No. When a cost changes, the branch uses its own price under BR-548 and waits for approval. Nobody types a price while taking an order. BR-770 allows the total of a platform order.
 
 > **V1** · Approved prices only · **Enhance** · market prices with sale by weight
 
@@ -4853,7 +4853,7 @@ Accountant records a settlement for a payment method and period with the total, 
 | Bank fee, recorded as an expense | − 150,000 VND |
 | Received in the account | 9,850,000 VND |
 
-> **V1** · Settlements by hand · **Enhance** · settlements with delivery platforms
+> **V1** · Settlements by hand, also for delivery platforms (BR-770) · **Enhance** · settlements imported from platforms
 
 Proposed acceptance scenario — Sales stay at 10,000,000 VND, the expense is 150,000 VND and the account rises by 9,850,000 VND.
 
@@ -5242,6 +5242,56 @@ V1 handles a complaint with the existing actions: cancel or remake an item (BR-5
 
 Proposed acceptance scenario — CN01 made 6 refunds in a week, 4 of them for wrongly made drinks. The order history gives both numbers.
 
+### BR-769 · H1-Q01.1
+Not in V1. Guests scan a code to read the menu (BR-662) and staff enter the order. QR ordering is the first part of group H in Enhance. Its design must stop orders from guests who have left the table.
+
+> **Enhance**
+
+Proposed acceptance scenario — A guest scans the code at table 5. The page shows the menu and has no order button.
+
+### BR-770 · H1-Q01.2
+Cashier enters the order as takeaway with the platform, its order code and the total the platform shows. Item prices stay as approved, and the rest is one price difference, which may be negative. This is the only amount typed by hand on an order (BR-668). The order counts as paid with the platform as payment method, goes to preparation at once and never counts in the drawer (BR-699). Refuse a platform code already used at that branch on the same business day. Accountant records the fee and the amount received by period (BR-725). Keep no guest contact from the platform. A tax adviser confirms who issues the invoice and for which amount before launch, so invoices for these orders stay off until then. This amends BR-564 and belongs to build stage 2.
+
+| GrabFood order | Amount |
+|---|---:|
+| Price at the café | 40,000 VND |
+| Price difference on the platform | + 10,000 VND |
+| Total paid by the guest | 50,000 VND |
+| Platform fee, recorded at settlement | − 12,500 VND |
+| Received by the café | 37,500 VND |
+
+> **V1** · Entered by hand · **Enhance** · automatic connection with each platform
+
+Proposed acceptance scenario — Nam enters GrabFood order GF-123 with 50,000 VND. Sales are 50,000 VND, the drawer does not change, and entering GF-123 again that day is refused.
+
+### BR-771 · H1-Q01.3
+No. Staff enter a phone order as takeaway with a name and phone number (BR-532). The café arranges the delivery itself, and V1 stores no address, area, fee or driver.
+
+> **Enhance**
+
+Proposed acceptance scenario — A phone order is entered as takeaway. No field in V1 asks for an address.
+
+### BR-772 · H1-Q01.4
+No. The guest menu page (BR-662) also shows the branch address, work phone, opening hours and whether it is open now. Its link can be shared on social pages and maps. This work belongs to build stage 2.
+
+> **V1** · Branch details on the menu page · **Enhance** · website with pages, content management and own domain
+
+Proposed acceptance scenario — CN01 is paused. Its page shows "Temporarily closed" with the normal opening hours.
+
+### BR-773 · H1-Q01.5
+No. A customer app follows customer profiles (BR-763) in Enhance and starts in the browser, so guests install nothing.
+
+> **Enhance**
+
+Proposed acceptance scenario — V1 has no guest sign-in on any screen.
+
+### BR-774 · H1-Q01.6
+Show the brand name and logo on the guest menu page and on receipts. When a brand has no logo, show its name. Staff screens share one readable design for every brand and show which brand and branch is in use.
+
+> **V1** · Name and logo · **Enhance** · colors, fonts, layouts and own domains (BR-23)
+
+Proposed acceptance scenario — Two brands use the same ordering screen. Their receipts carry different names and logos.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5261,7 +5311,8 @@ Proposed acceptance scenario — CN01 made 6 refunds in a week, 4 of them for wr
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
-- [H.1](modules/H-digital-sales/01-digital-channels.md) · H1-Q01 is open: ordering by QR code, orders from delivery platforms, own delivery, brand website, customer app and brand appearance.
+- Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
+- [I.1](modules/I-workforce-and-chains/01-workforce-and-chain-operations.md) · I1-Q01 is open: schedules, attendance, payroll, staff results, one list of pending work, checklists and equipment.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

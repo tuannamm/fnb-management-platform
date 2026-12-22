@@ -52,6 +52,6 @@ Phần việc này thuộc đợt 1, trừ trang cho khách tại BR-662 thuộc
 
 ### B4-Q01.6 — Khách có xem được menu trong V1 không?
 
-**B.** Có trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR, không cần đăng nhập. Trang hiện tên, ảnh, mô tả, giá tại quán đó, món tạm dừng và thông tin dị ứng đã khai báo. Trang không nhận đơn và chỉ chứa dữ liệu L1 (BR-510). Trang tắt cho đến khi Product Manager bật cho chi nhánh. Phần việc này thuộc đợt 2.
+**B.** Có trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR, không cần đăng nhập. Trang hiện tên, ảnh, mô tả, giá tại quán đó, món tạm dừng và thông tin dị ứng đã khai báo. BR-772 bổ sung thông tin chi nhánh. Trang không nhận đơn và chỉ chứa dữ liệu L1 (BR-510). Trang tắt cho đến khi Product Manager bật cho chi nhánh. Phần việc này thuộc đợt 2.
 
 > **V1** · Menu chỉ xem theo chi nhánh · **Enhance** · menu theo kênh hoặc khu vực, nhiều ngôn ngữ, thiết kế menu in và khách tự đặt món

@@ -52,7 +52,7 @@ This work belongs to build stage 2.
 | Bank fee, recorded as an expense | − 150,000 VND |
 | Received in the account | 9,850,000 VND |
 
-> **V1** · Settlements by hand · **Enhance** · settlements with delivery platforms
+> **V1** · Settlements by hand, also for delivery platforms (BR-770) · **Enhance** · settlements imported from platforms
 
 ### E4-Q01.6 — Can a month be closed?
 

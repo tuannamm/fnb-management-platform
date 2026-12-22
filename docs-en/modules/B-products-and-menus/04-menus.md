@@ -52,6 +52,6 @@ This work belongs to build stage 1, except the guest page in BR-662, which belon
 
 ### B4-Q01.6 — Do guests see a menu in V1?
 
-**B.** Offer a read-only page for each branch, opened by a link or QR code without sign-in. It shows names, photos, descriptions, prices at that branch, paused items and declared allergens. It takes no orders and contains only L1 data (BR-510). The page is off until Product Manager turns it on for a branch. This work belongs to build stage 2.
+**B.** Offer a read-only page for each branch, opened by a link or QR code without sign-in. It shows names, photos, descriptions, prices at that branch, paused items and declared allergens. BR-772 adds branch details. It takes no orders and contains only L1 data (BR-510). The page is off until Product Manager turns it on for a branch. This work belongs to build stage 2.
 
 > **V1** · Read-only branch menu · **Enhance** · menus by channel or area, several languages, printed designs and self-ordering

@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through G1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through H1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -70,11 +70,11 @@
 
 ## I. Workforce and chain management
 
-- M41. Employees
-- M42. Scheduling and attendance
-- M43. Payroll and performance
-- M44. Chains and franchises · **V1** · Manage multiple owned branches · **Enhance** · franchise agreements and fees (A1-Q09)
-- M45. Operations and assets
+- M41. Employees · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M42. Scheduling and attendance · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M43. Payroll and performance · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M44. Chains and franchises · **V1** · Manage multiple owned branches · **Enhance** · franchise agreements and fees (A1-Q09) · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
+- M45. Operations and assets · [I1-Q01](I-workforce-and-chains/01-workforce-and-chain-operations.md)
 
 ## J. Reporting, integrations and platform
 

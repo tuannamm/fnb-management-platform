@@ -104,4 +104,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [F4-Q01](F4-Q01.md) · Đã chốt
 - [F4-R01–R03](F4-R01-R03.md) · Đã chốt
 - [G1-Q01](G1-Q01.md) · Đã chốt
-- [H1-Q01](H1-Q01.md) · Đang thảo luận
+- [H1-Q01](H1-Q01.md) · Đã chốt
+- [I1-Q01](I1-Q01.md) · Đang thảo luận

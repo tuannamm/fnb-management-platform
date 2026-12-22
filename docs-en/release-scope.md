@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md), [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md), [E.3](modules/E-payments-and-finance/03-income-and-expenses.md), [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md), [F.1](modules/F-inventory-and-supply/01-materials.md), [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md), [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md), [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md), [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at G1-Q01. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md), [B.5](modules/B-products-and-menus/05-prices.md), [C.1](modules/C-sales-and-service/01-orders.md), [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md), [C.3](modules/C-sales-and-service/03-reservations-and-specialized-sales.md), [D.1](modules/D-kitchen-and-printing/01-preparation-and-printing.md), [E.1](modules/E-payments-and-finance/01-payments.md), [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md), [E.3](modules/E-payments-and-finance/03-income-and-expenses.md), [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md), [F.1](modules/F-inventory-and-supply/01-materials.md), [F.2](modules/F-inventory-and-supply/02-recipes-and-stock-deduction.md), [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md), [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md), [G.1](modules/G-customers-and-marketing/01-customers-and-promotions.md), [H.1](modules/H-digital-sales/01-digital-channels.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at H1-Q01. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -23,6 +23,8 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 | 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, e-invoices, shifts, encryption, logs, backups |
 | 2 | A chain runs several branches | Warehouses, supply requests, several brands, combos, guest menu page, bulk price changes, income and expenses, supplier debts, reconciliation, delegation, transfers between branches, archiving |
 | 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page |
+
+Stage 1 adds the brand name and available logo to receipts (BR-774). Stage 2 adds branch details and branding to the read-only menu (BR-772, BR-774), manual entry of platform orders and manual settlement (BR-770). Automatic platform connections remain in Enhance.
 
 ## Decision counts
 
@@ -96,7 +98,8 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 | F4-Q01 · Counts and losses | 5 | 0 | 3 | 0 |
 | F4-R01–R03 · Group F review decisions | 2 | 0 | 1 | 0 |
 | G1-Q01 · Group G in V1 | 0 | 4 | 2 | 0 |
-| Total | 311 | 246 | 200 | 11 |
+| H1-Q01 · Group H in V1 | 0 | 3 | 3 | 0 |
+| Total | 311 | 249 | 203 | 11 |
 
 ## Removed decisions
 
@@ -178,3 +181,4 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | F4-Q01 | — | BR-752, BR-755, BR-759 |
 | F4-R01–R03 | — | BR-761 |
 | G1-Q01 | BR-763–BR-764, BR-766–BR-767 | BR-765, BR-768 |
+| H1-Q01 | BR-769, BR-771, BR-773 | BR-770, BR-772, BR-774 |

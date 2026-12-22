@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến G1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3498,7 +3498,7 @@ Có. V1 ghi đơn trên trình duyệt và nhân viên xác nhận thanh toán t
 |---|---|
 | Nhân viên tạo đơn trên trình duyệt cho tại chỗ và mang đi | Khách tự đặt qua QR, website hoặc ứng dụng |
 | Nhân viên đánh dấu đã nhận tiền mặt hoặc chuyển khoản | Cổng thanh toán, thẻ và ví có xác nhận tự động |
-| Hủy đơn, hủy món kèm lý do, ca bán hàng và kiểm đếm tiền | Giao hàng và kênh đối tác |
+| Hủy đơn, hủy món kèm lý do, ca bán hàng và kiểm đếm tiền | Giao hàng và kênh đối tác có kết nối. BR-770 quy định đơn nền tảng do nhân viên nhập tay |
 | Vai trò Phục vụ (Service Staff) và Thu ngân (Cashier) theo phạm vi chi nhánh | Màn hình bếp, chia trạm và in phiếu bếp |
 | Hóa đơn điện tử qua một nhà cung cấp (BR-707) | Nhiều nhà cung cấp hóa đơn điện tử |
 
@@ -4343,7 +4343,7 @@ Mặc định món hoặc combo được bán tại mọi chi nhánh của thư�
 Nghiệm thu đề xuất — Bánh sừng bò không bán tại CN02. Chi nhánh mới CN05 bán ngay từ đầu.
 
 ### BR-662 · B4-Q01.6
-Có trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR, không cần đăng nhập. Trang hiện tên, ảnh, mô tả, giá tại quán đó, món tạm dừng và thông tin dị ứng đã khai báo. Trang không nhận đơn và chỉ chứa dữ liệu L1 (BR-510). Trang tắt cho đến khi Product Manager bật cho chi nhánh. Phần việc này thuộc đợt 2.
+Có trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR, không cần đăng nhập. Trang hiện tên, ảnh, mô tả, giá tại quán đó, món tạm dừng và thông tin dị ứng đã khai báo. BR-772 bổ sung thông tin chi nhánh. Trang không nhận đơn và chỉ chứa dữ liệu L1 (BR-510). Trang tắt cho đến khi Product Manager bật cho chi nhánh. Phần việc này thuộc đợt 2.
 
 > **V1** · Menu chỉ xem theo chi nhánh · **Enhance** · menu theo kênh hoặc khu vực, nhiều ngôn ngữ, thiết kế menu in và khách tự đặt món
 
@@ -4391,7 +4391,7 @@ V1 dùng chung một giá cho cả hai hình thức phục vụ. Quán thu phí 
 Nghiệm thu đề xuất — Cà phê sữa giá 30.000đ khi uống tại bàn và khi mang đi.
 
 ### BR-668 · B5-Q01.6
-Không. Khi giá nhập thay đổi, chi nhánh dùng giá riêng theo BR-548 và chờ duyệt. Không ai được nhập giá khi đang ghi đơn.
+Không. Khi giá nhập thay đổi, chi nhánh dùng giá riêng theo BR-548 và chờ duyệt. Không ai được nhập giá khi đang ghi đơn. BR-770 cho phép nhập tổng tiền của đơn nền tảng.
 
 > **V1** · Chỉ dùng giá đã duyệt · **Enhance** · thời giá đi cùng bán theo cân
 
@@ -4853,7 +4853,7 @@ Accountant ghi khoản kết toán cho một phương thức và khoảng thời
 | Phí ngân hàng, ghi là chi phí | − 150.000đ |
 | Thực nhận vào tài khoản | 9.850.000đ |
 
-> **V1** · Kết toán thủ công · **Enhance** · kết toán với nền tảng giao hàng
+> **V1** · Kết toán thủ công, gồm cả nền tảng giao hàng (BR-770) · **Enhance** · nhập kết toán tự động từ nền tảng
 
 Nghiệm thu đề xuất — Doanh thu vẫn là 10.000.000đ, chi phí 150.000đ và tài khoản tăng 9.850.000đ.
 
@@ -5242,6 +5242,56 @@ V1 xử lý khiếu nại bằng các thao tác đã có: hủy hoặc làm lạ
 
 Nghiệm thu đề xuất — CN01 hoàn tiền 6 lần trong một tuần, 4 lần vì pha sai. Lịch sử đơn cho biết cả hai con số.
 
+### BR-769 · H1-Q01.1
+Chưa có trong V1. Khách quét mã để xem menu (BR-662) và nhân viên ghi đơn. Đặt món bằng QR là phần đầu tiên của nhóm H trong Enhance. Thiết kế phải ngăn được đơn từ khách đã rời bàn.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Khách quét mã ở bàn 5. Trang hiện menu và không có nút đặt món.
+
+### BR-770 · H1-Q01.2
+Cashier nhập đơn là mang đi, kèm tên nền tảng, mã đơn của nền tảng và tổng tiền nền tảng hiển thị. Giá món giữ như đã duyệt, phần còn lại là một khoản chênh lệch giá, có thể âm. Đây là số tiền duy nhất được nhập tay trên đơn (BR-668). Đơn được tính là đã trả với phương thức là nền tảng đó, vào danh sách pha chế ngay và không tính vào ngăn kéo (BR-699). Từ chối mã đơn nền tảng đã dùng tại chi nhánh đó trong cùng ngày kinh doanh. Accountant ghi phí và số thực nhận theo kỳ (BR-725). Không lưu thông tin liên hệ của khách từ nền tảng. Tư vấn thuế xác nhận ai lập hóa đơn và theo số tiền nào trước khi phát hành, nên đến lúc đó chưa bật hóa đơn cho các đơn này. Quyết định này sửa BR-564 và thuộc đợt 2.
+
+| Đơn GrabFood | Số tiền |
+|---|---:|
+| Giá tại quán | 40.000đ |
+| Chênh lệch giá trên nền tảng | + 10.000đ |
+| Tổng khách trả | 50.000đ |
+| Phí nền tảng, ghi khi kết toán | − 12.500đ |
+| Quán thực nhận | 37.500đ |
+
+> **V1** · Nhập tay · **Enhance** · kết nối tự động với từng nền tảng
+
+Nghiệm thu đề xuất — Nam nhập đơn GrabFood GF-123 với 50.000đ. Doanh thu là 50.000đ, ngăn kéo không đổi, và nhập lại GF-123 trong ngày bị từ chối.
+
+### BR-771 · H1-Q01.3
+Không. Nhân viên nhập đơn gọi điện là mang đi kèm tên và số điện thoại (BR-532). Quán tự sắp xếp việc giao, và V1 không lưu địa chỉ, vùng giao, phí giao hay tài xế.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Đơn gọi điện được nhập là mang đi. Không trường nào trong V1 hỏi địa chỉ.
+
+### BR-772 · H1-Q01.4
+Không. Trang menu cho khách (BR-662) hiện thêm địa chỉ chi nhánh, số điện thoại của quán, giờ mở cửa và quán có đang mở không. Đường dẫn của trang chia sẻ được trên mạng xã hội và bản đồ. Phần việc này thuộc đợt 2.
+
+> **V1** · Thông tin chi nhánh trên trang menu · **Enhance** · website có nhiều trang, quản lý nội dung và tên miền riêng
+
+Nghiệm thu đề xuất — CN01 đang tạm ngừng. Trang của quán hiện "Tạm đóng cửa" kèm giờ mở cửa thường ngày.
+
+### BR-773 · H1-Q01.5
+Không. Ứng dụng cho khách làm sau hồ sơ khách hàng (BR-763) trong Enhance và bắt đầu trên trình duyệt, để khách không phải cài đặt.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Không màn hình nào của V1 cho khách đăng nhập.
+
+### BR-774 · H1-Q01.6
+Hiện tên và logo thương hiệu trên trang menu cho khách và trên biên nhận. Khi thương hiệu chưa có logo, hiện tên. Màn hình nhân viên dùng chung một giao diện dễ đọc cho mọi thương hiệu và cho biết đang ở thương hiệu, chi nhánh nào.
+
+> **V1** · Tên và logo · **Enhance** · màu, phông chữ, bố cục và tên miền riêng (BR-23)
+
+Nghiệm thu đề xuất — Hai thương hiệu dùng cùng một màn hình ghi đơn. Biên nhận của mỗi bên mang tên và logo riêng.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5261,7 +5311,8 @@ Nghiệm thu đề xuất — CN01 hoàn tiền 6 lần trong một tuần, 4 l�
 - Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
-- [H.1](modules/H-digital-sales/01-digital-channels.md) · H1-Q01 đang mở: đặt món bằng mã QR, đơn từ nền tảng giao hàng, tự giao hàng, website thương hiệu, ứng dụng khách và giao diện thương hiệu.
+- Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
+- [I.1](modules/I-workforce-and-chains/01-workforce-and-chain-operations.md) · I1-Q01 đang mở: xếp ca, chấm công, lương, kết quả nhân viên, một danh sách việc cần xử lý, checklist và thiết bị.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

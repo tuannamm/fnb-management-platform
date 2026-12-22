@@ -50,7 +50,7 @@ This work belongs to build stage 1, except the bulk change in BR-666, which belo
 
 ### B5-Q01.6 — Does V1 support market prices?
 
-**A.** No. When a cost changes, the branch uses its own price under BR-548 and waits for approval. Nobody types a price while taking an order.
+**A.** No. When a cost changes, the branch uses its own price under BR-548 and waits for approval. Nobody types a price while taking an order. BR-770 allows the total of a platform order.
 
 > **V1** · Approved prices only · **Enhance** · market prices with sale by weight
 
