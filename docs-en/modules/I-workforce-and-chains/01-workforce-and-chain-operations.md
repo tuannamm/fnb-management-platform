@@ -6,20 +6,48 @@ I.1 covers M41–M45. It does not reopen employee records and assignments (BR-47
 
 | Topic | Question | Status |
 |---|---|---|
-| I1-Q01 | Which parts of group I does the first release need? | Open |
+| I1-Q01 | Which parts of group I does the first release need? | Confirmed · BR-775–BR-781 |
 
-## I1-Q01 — Group I in V1 · Open
+## I1-Q01 — Group I in V1 · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. The proposal adds one list of pending work and leaves the rest for Enhance.
+### I1-Q01.1 — Does V1 have work schedules?
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| I1-Q01.1 | Does V1 have work schedules? | Yes, with sign-up and swaps | No, the café keeps its own schedule, and schedules come first in Enhance | A simple weekly table without approval |
-| I1-Q01.2 | Does V1 record attendance? | Yes, by location or device | No, and a sales shift is never used as attendance | A clock-in button without proof |
-| I1-Q01.3 | Does V1 calculate wages? | Yes | No, only the monthly total is recorded as an expense | Removed from the product |
-| I1-Q01.4 | Does V1 show results for each employee? | A ranking by sales | No ranking, and names appear only in the history of each action | Commission by sales |
-| I1-Q01.5 | How does a manager of several branches see what needs a decision? | Opens each branch and each module | One list of pending work across every branch in scope | A separate app for the head office |
-| I1-Q01.6 | Does V1 have opening and closing checklists? | Yes, with photos | No, the daily summary shows what is left open | A fixed list without photos |
-| I1-Q01.7 | Does V1 manage equipment and repairs? | Yes, with maintenance schedules | No, repairs are recorded as expenses | Removed from the product |
+**B.** The café keeps its own schedule. Scheduling is the first workforce feature in Enhance.
 
-**Enhance** · Schedules first, then attendance, payroll, checklists, staff results and equipment.
+> **Enhance**
+
+### I1-Q01.2 — Does V1 record attendance?
+
+**B.** V1 does not record attendance. Never use a sales shift (BR-572) to calculate hours worked.
+
+> **Enhance** · Attendance
+
+### I1-Q01.3 — Does V1 calculate wages?
+
+**B.** Accountant records only the monthly wage total as an expense (BR-716). Individual payroll follows in Enhance.
+
+> **V1** · Total wage expense · **Enhance** · individual payroll
+
+### I1-Q01.4 — Does V1 show results for each employee?
+
+**B.** Keep the actor in each action’s history. V1 has no sales rankings or commissions.
+
+> **V1** · Action history · **Enhance** · performance and commissions
+
+### I1-Q01.5 — How does a manager of several branches see what needs a decision?
+
+**B.** In stage 2, show one pending work list across branches. Include only branches and actions the user is authorized to handle. Put items keeping guests waiting first. Open the original transaction directly and retain its approval, MFA and audit rules.
+
+> **V1** · Stage 2
+
+### I1-Q01.6 — Does V1 have opening and closing checklists?
+
+**B.** Use the daily summary (BR-585) for open shifts, unpaid orders and shift differences awaiting review. Opening, closing, cleaning and equipment checklists can wait.
+
+> **V1** · Daily summary · **Enhance** · detailed checklists
+
+### I1-Q01.7 — Does V1 manage equipment and repairs?
+
+**B.** Record repairs as expenses (BR-716). Equipment records and maintenance schedules follow in Enhance.
+
+> **V1** · Repair expenses · **Enhance** · equipment and maintenance

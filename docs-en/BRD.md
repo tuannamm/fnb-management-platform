@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through H1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through I1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -5292,6 +5292,55 @@ Show the brand name and logo on the guest menu page and on receipts. When a bran
 
 Proposed acceptance scenario — Two brands use the same ordering screen. Their receipts carry different names and logos.
 
+### BR-775 · I1-Q01.1
+The café keeps its own schedule. Scheduling is the first workforce feature in Enhance.
+
+> **Enhance**
+
+Proposed acceptance scenario — A café uses a spreadsheet without having to enter shifts again.
+
+### BR-776 · I1-Q01.2
+V1 does not record attendance. Never use a sales shift (BR-572) to calculate hours worked.
+
+> **Enhance** · Attendance
+
+Proposed acceptance scenario — Closing a drawer late adds no working hours. Kitchen staff can work without opening a sales shift.
+
+### BR-777 · I1-Q01.3
+Accountant records only the monthly wage total as an expense (BR-716). Individual payroll follows in Enhance.
+
+> **V1** · Total wage expense · **Enhance** · individual payroll
+
+Proposed acceptance scenario — CN01 records 45,000,000 VND for March without entering individual wages.
+
+### BR-778 · I1-Q01.4
+Keep the actor in each action’s history. V1 has no sales rankings or commissions.
+
+> **V1** · Action history · **Enhance** · performance and commissions
+
+Proposed acceptance scenario — A manager can trace a cancellation without ranking staff by sales.
+
+### BR-779 · I1-Q01.5
+In stage 2, show one pending work list across branches. Include only branches and actions the user is authorized to handle. Put items keeping guests waiting first. Open the original transaction directly and retain its approval, MFA and audit rules.
+
+> **V1** · Stage 2
+
+Proposed acceptance scenario — Lan sees a cancellation holding up a guest at CN01 before yesterday’s 50,000 VND shortage at CN02. She sees nothing from CN03 outside her scope.
+
+### BR-780 · I1-Q01.6
+Use the daily summary (BR-585) for open shifts, unpaid orders and shift differences awaiting review. Opening, closing, cleaning and equipment checklists can wait.
+
+> **V1** · Daily summary · **Enhance** · detailed checklists
+
+Proposed acceptance scenario — The manager sees an unpaid order without completing a cleaning checklist.
+
+### BR-781 · I1-Q01.7
+Record repairs as expenses (BR-716). Equipment records and maintenance schedules follow in Enhance.
+
+> **V1** · Repair expenses · **Enhance** · equipment and maintenance
+
+Proposed acceptance scenario — Record a coffee machine repair without registering the machine.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5312,7 +5361,7 @@ Proposed acceptance scenario — Two brands use the same ordering screen. Their 
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
 - Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [I.1](modules/I-workforce-and-chains/01-workforce-and-chain-operations.md) · I1-Q01 is open: schedules, attendance, payroll, staff results, one list of pending work, checklists and equipment.
+- [J.1](modules/J-reporting-integrations-and-platform/01-reporting.md) · J1-Q01 · Operational reporting (M46) · Open
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

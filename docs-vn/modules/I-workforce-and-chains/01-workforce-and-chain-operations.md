@@ -6,20 +6,48 @@ I.1 thuộc M41–M45. I.1 không mở lại hồ sơ và phân công nhân viê
 
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
-| I1-Q01 | Bản đầu tiên cần phần nào của nhóm I? | Đang thảo luận |
+| I1-Q01 | Bản đầu tiên cần phần nào của nhóm I? | Đã chốt · BR-775–BR-781 |
 
-## I1-Q01 — Nhóm I trong V1 · Đang thảo luận
+## I1-Q01 — Nhóm I trong V1 · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đề xuất thêm một danh sách việc cần xử lý và để phần còn lại cho Enhance.
+### I1-Q01.1 — V1 có lịch làm việc không?
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| I1-Q01.1 | V1 có lịch làm việc không? | Có, gồm đăng ký và đổi ca | Không, quán tự giữ lịch, và lịch làm việc là phần đầu tiên của Enhance | Bảng tuần đơn giản, không cần duyệt |
-| I1-Q01.2 | V1 có chấm công không? | Có, theo vị trí hoặc thiết bị | Không, và không dùng ca bán hàng làm chấm công | Nút vào ca, không có bằng chứng |
-| I1-Q01.3 | V1 có tính lương không? | Có | Không, chỉ ghi tổng lương tháng là chi phí | Loại khỏi sản phẩm |
-| I1-Q01.4 | V1 có hiện kết quả của từng nhân viên không? | Xếp hạng theo doanh thu | Không xếp hạng, tên chỉ có trong lịch sử từng thao tác | Hoa hồng theo doanh thu |
-| I1-Q01.5 | Người quản lý nhiều chi nhánh thấy việc cần quyết định bằng cách nào? | Mở từng chi nhánh và từng module | Một danh sách việc cần xử lý cho mọi chi nhánh trong phạm vi | Ứng dụng riêng cho trụ sở |
-| I1-Q01.6 | V1 có checklist mở và đóng quán không? | Có, kèm ảnh | Không, tổng kết ngày cho biết việc còn dở | Danh sách cố định, không có ảnh |
-| I1-Q01.7 | V1 có quản lý thiết bị và sửa chữa không? | Có, kèm lịch bảo trì | Không, sửa chữa được ghi là chi phí | Loại khỏi sản phẩm |
+**B.** Quán tiếp tục tự xếp lịch. Lịch làm việc là tính năng nhân sự đầu tiên trong Enhance.
 
-**Enhance** · Lịch làm việc trước, sau đó chấm công, lương, checklist, kết quả nhân viên và thiết bị.
+> **Enhance**
+
+### I1-Q01.2 — V1 có chấm công không?
+
+**B.** V1 chưa chấm công. Không dùng ca bán hàng (BR-572) để tính giờ công.
+
+> **Enhance** · Chấm công
+
+### I1-Q01.3 — V1 có tính lương không?
+
+**B.** Kế toán chỉ ghi tổng lương tháng vào chi phí (BR-716). Tính lương từng người thuộc Enhance.
+
+> **V1** · Tổng chi phí lương · **Enhance** · tính lương từng người
+
+### I1-Q01.4 — V1 có hiện kết quả của từng nhân viên không?
+
+**B.** Lưu người thực hiện trong lịch sử từng thao tác. V1 không xếp hạng doanh thu hay tính hoa hồng.
+
+> **V1** · Lịch sử thao tác · **Enhance** · đánh giá và hoa hồng
+
+### I1-Q01.5 — Người quản lý nhiều chi nhánh thấy việc cần quyết định bằng cách nào?
+
+**B.** Trong đợt 2, gom việc cần xử lý của các chi nhánh vào một danh sách. Chỉ hiện việc thuộc chi nhánh và quyền xử lý của người dùng. Ưu tiên việc đang khiến khách phải chờ. Cho phép mở trực tiếp giao dịch gốc và giữ nguyên quy trình phê duyệt, MFA và lịch sử của từng phân hệ.
+
+> **V1** · Đợt 2
+
+### I1-Q01.6 — V1 có checklist mở và đóng quán không?
+
+**B.** Dùng tổng kết ngày (BR-585) để xem ca chưa đóng, đơn chưa thanh toán và chênh lệch ca chờ duyệt. Checklist mở quán, đóng quán, vệ sinh và kiểm tra thiết bị có thể làm sau.
+
+> **V1** · Tổng kết ngày · **Enhance** · checklist chi tiết
+
+### I1-Q01.7 — V1 có quản lý thiết bị và sửa chữa không?
+
+**B.** Ghi chi phí sửa chữa theo BR-716. Quản lý thiết bị và lịch bảo trì thuộc Enhance.
+
+> **V1** · Chi phí sửa chữa · **Enhance** · thiết bị và bảo trì

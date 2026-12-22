@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến I1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -297,6 +297,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Kênh bán** là nơi phát sinh đơn, ví dụ nhân viên tại quán hoặc nền tảng giao hàng. **Nền tảng giao hàng** là ứng dụng của công ty khác nhận đơn và thu tiền của khách, ví dụ GrabFood. **Đặt món bằng QR** cho khách gửi đơn từ điện thoại, còn trang menu cho khách (BR-662) chỉ để xem. **Phí nền tảng** là phần nền tảng giao hàng giữ lại. **Chênh lệch giá trên nền tảng** là tổng tiền trên nền tảng trừ giá tại quán.
 
-## I1-Q01 — Nhân sự và vận hành chuỗi (đang mở)
+## I1-Q01 — Nhân sự và vận hành chuỗi
 
-**Lịch làm việc** cho biết ai cần làm và khi nào. **Chấm công** ghi thời gian một người thực sự làm việc. Cả hai khác với **ca bán hàng** (BR-572), là nơi ghi tiền của một thu ngân. **Tính lương** xác định số tiền trả cho từng người. **Danh sách việc cần xử lý** gom mọi việc đang chờ một người quyết định. Các quy tắc đang được thảo luận.
+**Lịch làm việc** cho biết giờ dự kiến. **Chấm công** ghi giờ làm thực tế. **Ca bán hàng** theo dõi tiền của một thu ngân (BR-572). **Tính lương** xác định tiền trả cho từng người. **Danh sách việc cần xử lý** chỉ hiện việc người dùng có quyền xử lý tại các chi nhánh được phép (BR-779).
+
+## J1-Q01 — Báo cáo vận hành (đang thảo luận)
+
+Theo đề xuất, **tiền bán sau hoàn** bằng tiền bán đã thanh toán sau giảm giá trừ tiền hoàn ghi nhận trong ngày. **Tiền thực nhận khi đối soát** là số nền tảng chuyển sau khi trừ phí. Quy tắc báo cáo chưa chốt.

@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến I1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -397,6 +397,8 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 ## I. Nhân sự và quản lý chuỗi
 
 ### M41. Nhân viên
+
+- [I1-Q01](modules/I-workforce-and-chains/01-workforce-and-chain-operations.md) (BR-775–BR-781) · **V1** · Lịch sử thao tác, chi phí lương và sửa chữa, tổng kết ngày và danh sách việc cần xử lý ở đợt 2. **Enhance** · Lịch làm việc trước, sau đó chấm công, tính lương, đánh giá nhân viên, checklist và thiết bị.
 
 - Hồ sơ, chức vụ, bộ phận, một hoặc nhiều chi nhánh làm việc, trạng thái, hợp đồng và tài liệu.
 - Quá trình làm việc, điều chuyển, nghỉ việc và thu hồi quyền truy cập.

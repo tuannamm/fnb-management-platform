@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến I1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -78,7 +78,7 @@
 
 ## J. Báo cáo, tích hợp và nền tảng
 
-- M46. Dashboard và báo cáo
+- M46. Dashboard và báo cáo · [J1-Q01](J-reporting-integrations-and-platform/01-reporting.md)
 - M47. Thông báo và tự động hóa
 - M48. Tích hợp bên thứ ba
 - M49. Thiết bị và đồng bộ

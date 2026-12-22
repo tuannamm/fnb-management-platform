@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến H1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến I1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -5292,6 +5292,55 @@ Hiện tên và logo thương hiệu trên trang menu cho khách và trên biên
 
 Nghiệm thu đề xuất — Hai thương hiệu dùng cùng một màn hình ghi đơn. Biên nhận của mỗi bên mang tên và logo riêng.
 
+### BR-775 · I1-Q01.1
+Quán tiếp tục tự xếp lịch. Lịch làm việc là tính năng nhân sự đầu tiên trong Enhance.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Quán dùng bảng tính mà không cần nhập lại lịch làm việc.
+
+### BR-776 · I1-Q01.2
+V1 chưa chấm công. Không dùng ca bán hàng (BR-572) để tính giờ công.
+
+> **Enhance** · Chấm công
+
+Nghiệm thu đề xuất — Đóng ca bán hàng muộn không làm tăng giờ công. Nhân viên bếp có thể làm việc mà không mở ca bán hàng.
+
+### BR-777 · I1-Q01.3
+Kế toán chỉ ghi tổng lương tháng vào chi phí (BR-716). Tính lương từng người thuộc Enhance.
+
+> **V1** · Tổng chi phí lương · **Enhance** · tính lương từng người
+
+Nghiệm thu đề xuất — CN01 ghi 45.000.000đ cho tháng 3 mà không nhập lương từng người.
+
+### BR-778 · I1-Q01.4
+Lưu người thực hiện trong lịch sử từng thao tác. V1 không xếp hạng doanh thu hay tính hoa hồng.
+
+> **V1** · Lịch sử thao tác · **Enhance** · đánh giá và hoa hồng
+
+Nghiệm thu đề xuất — Quản lý tra được ai hủy món mà không xếp hạng nhân viên theo doanh thu.
+
+### BR-779 · I1-Q01.5
+Trong đợt 2, gom việc cần xử lý của các chi nhánh vào một danh sách. Chỉ hiện việc thuộc chi nhánh và quyền xử lý của người dùng. Ưu tiên việc đang khiến khách phải chờ. Cho phép mở trực tiếp giao dịch gốc và giữ nguyên quy trình phê duyệt, MFA và lịch sử của từng phân hệ.
+
+> **V1** · Đợt 2
+
+Nghiệm thu đề xuất — Lan thấy yêu cầu hủy món khiến khách tại CN01 phải chờ trước khoản thiếu 50.000đ hôm qua tại CN02. Lan không thấy việc của CN03 ngoài phạm vi.
+
+### BR-780 · I1-Q01.6
+Dùng tổng kết ngày (BR-585) để xem ca chưa đóng, đơn chưa thanh toán và chênh lệch ca chờ duyệt. Checklist mở quán, đóng quán, vệ sinh và kiểm tra thiết bị có thể làm sau.
+
+> **V1** · Tổng kết ngày · **Enhance** · checklist chi tiết
+
+Nghiệm thu đề xuất — Quản lý thấy đơn chưa thanh toán mà không cần hoàn thành checklist vệ sinh.
+
+### BR-781 · I1-Q01.7
+Ghi chi phí sửa chữa theo BR-716. Quản lý thiết bị và lịch bảo trì thuộc Enhance.
+
+> **V1** · Chi phí sửa chữa · **Enhance** · thiết bị và bảo trì
+
+Nghiệm thu đề xuất — Ghi chi phí sửa máy pha cà phê mà không cần đăng ký máy.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5312,7 +5361,7 @@ Nghiệm thu đề xuất — Hai thương hiệu dùng cùng một màn hình g
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
 - Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [I.1](modules/I-workforce-and-chains/01-workforce-and-chain-operations.md) · I1-Q01 đang mở: xếp ca, chấm công, lương, kết quả nhân viên, một danh sách việc cần xử lý, checklist và thiết bị.
+- [J.1](modules/J-reporting-integrations-and-platform/01-reporting.md) · J1-Q01 · Báo cáo vận hành (M46) · Đang thảo luận
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

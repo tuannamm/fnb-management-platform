@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through H1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through I1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -397,6 +397,8 @@ Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
 ## I. Workforce and chain management
 
 ### M41. Employees
+
+- [I1-Q01](modules/I-workforce-and-chains/01-workforce-and-chain-operations.md) (BR-775–BR-781) · **V1** · Action history, wage and repair expenses, daily summary and one pending work list in stage 2. **Enhance** · Schedules first, then attendance, payroll, staff performance, checklists and equipment.
 
 - Profiles, positions, departments, single or multiple branch assignments, status, contracts and documents.
 - Employment history, transfers, offboarding and access revocation.
