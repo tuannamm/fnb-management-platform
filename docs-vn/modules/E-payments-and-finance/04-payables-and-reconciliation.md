@@ -14,7 +14,7 @@ Phần việc này thuộc đợt 2.
 
 ### E4-Q01.1 — V1 có theo dõi nợ nhà cung cấp không?
 
-**B.** Có. Ghi khoản nợ khi nhận hàng hoặc nhập hóa đơn mà chưa trả đủ, gồm nhà cung cấp, số tiền và hạn thanh toán. Liệt kê theo ngày đến hạn và hiện rõ khoản quá hạn. Số tiền và giá nhập là trường được bảo vệ (BR-524), nên người chỉ có vai trò kho không thấy.
+**B.** Có. Ghi khoản nợ khi nhận hàng hoặc nhập hóa đơn mà chưa trả đủ, gồm nhà cung cấp, số tiền và hạn thanh toán. Liệt kê theo ngày đến hạn và hiện rõ khoản quá hạn. Số tiền và giá nhập là trường được bảo vệ (BR-524), nên người chỉ có vai trò kho không thấy. BR-746 quy định số tiền khi hóa đơn lệch với hàng.
 
 > **V1** · Nợ kèm hạn thanh toán · **Enhance** · hạn mức nợ và nhắc tự động
 
@@ -56,7 +56,7 @@ Phần việc này thuộc đợt 2.
 
 ### E4-Q01.6 — Có khóa sổ tháng không?
 
-**B.** Accountant có phạm vi bao gồm chủ thể pháp lý được khóa sổ tháng cho chủ thể đó. Trước khi khóa, liệt kê ca chưa đóng, chứng từ chờ duyệt, khoản chuyển chưa đối chiếu và hóa đơn chưa lập được. Chỉ khóa được sau khi hết thời gian nhập bù tại BR-582. Sau đó không lập, sửa hoặc đảo chứng từ mang ngày của tháng đã khóa, việc sửa sai mang ngày hiện tại. Mở khóa cần lý do và người khác duyệt, trừ ngoại lệ tại BR-517. Khóa sổ không bao giờ chặn bán hàng.
+**B.** Accountant có phạm vi bao gồm chủ thể pháp lý được khóa sổ tháng cho chủ thể đó. Trước khi khóa, liệt kê ca chưa đóng, chứng từ chờ duyệt, khoản chuyển chưa đối chiếu, hóa đơn chưa lập được và phiếu nhập hàng chưa có giá (BR-745). Chỉ khóa được sau khi hết thời gian nhập bù tại BR-582. Sau đó không lập, sửa hoặc đảo chứng từ mang ngày của tháng đã khóa, việc sửa sai mang ngày hiện tại. Mở khóa cần lý do và người khác duyệt, trừ ngoại lệ tại BR-517. Khóa sổ không bao giờ chặn bán hàng.
 
 > **V1**
 

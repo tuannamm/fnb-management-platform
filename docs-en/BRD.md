@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4811,7 +4811,7 @@ No. Accountant enters each expense and may copy an earlier document as a new dra
 Proposed acceptance scenario — The Accountant copies the May rent and changes the date to June. Nothing is paid or approved automatically.
 
 ### BR-721 · E4-Q01.1
-Yes. Record a debt when goods are received or a bill is entered without full payment, with the supplier, amount and due date. List debts by due date and show overdue ones clearly. Amounts and purchase prices are protected fields (BR-524), so a person with only a warehouse role does not see them.
+Yes. Record a debt when goods are received or a bill is entered without full payment, with the supplier, amount and due date. List debts by due date and show overdue ones clearly. Amounts and purchase prices are protected fields (BR-524), so a person with only a warehouse role does not see them. BR-746 sets the amount when a bill differs from the goods.
 
 > **V1** · Debts with due dates · **Enhance** · credit limits and automatic reminders
 
@@ -4858,7 +4858,7 @@ Accountant records a settlement for a payment method and period with the total, 
 Proposed acceptance scenario — Sales stay at 10,000,000 VND, the expense is 150,000 VND and the account rises by 9,850,000 VND.
 
 ### BR-726 · E4-Q01.6
-Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared and invoices not issued. A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
+Accountant with a scope that covers the legal entity closes a month for that entity. Before closing, list open shifts, documents awaiting approval, transfers not compared, invoices not issued and goods receipts without a price (BR-745). A month can close only after the late-entry period in BR-582 has passed. Afterwards nothing dated in that month can be created, changed or reversed, and corrections take a current date. Reopening needs a reason and approval by another person, except under BR-517. Closing never stops selling.
 
 > **V1**
 
@@ -4920,7 +4920,7 @@ Each good has one base unit and may have conversions, such as 1 case = 12 carton
 Proposed acceptance scenario — Hà enters 2 cases of milk and sees 24 L before saving.
 
 ### BR-732 · F1-Q01.3
-Use the average cost of each good in each warehouse and recalculate it on every receipt, as in the example. Goods transferred between warehouses carry the cost of the sending warehouse. An issued quantity keeps the cost in force at that moment. When a warehouse has no positive balance, the next receipt sets the cost. Only people with cost visibility see these figures (BR-505, BR-516). An accountant confirms that the method suits the organization's books.
+Use the average cost of each good in each warehouse and recalculate it on every receipt, as in the example. Goods transferred between warehouses carry the cost of the sending warehouse. An issued quantity keeps the cost in force at that moment. When a warehouse has no positive balance, the next receipt sets the cost. BR-745 covers a price that is entered later. Only people with cost visibility see these figures (BR-505, BR-516). An accountant confirms that the method suits the organization's books.
 
 | | Quantity | Cost per liter | Value |
 |---|---:|---:|---:|
@@ -5028,6 +5028,74 @@ Each recipe line applies to dine-in, takeaway or both, with both as the default.
 
 Proposed acceptance scenario — The same coffee deducts a paper cup, lid and straw for takeaway and none of them for dine-in.
 
+### BR-744 · F3-Q01.1
+Inventory Staff or Warehouse Manager records a goods receipt when goods arrive, with the supplier, goods, quantities, warehouse and date. No prior order is needed. Expiry dates (BR-733) and photos of the bill (BR-718) are optional. Stock rises when the receipt is confirmed, and a confirmed receipt cannot be edited (BR-751). A market purchase needs no named supplier.
+
+> **V1** · Goods receipts · **Enhance** · purchase orders with approval, price lists, supplier ratings and delivery schedules
+
+Proposed acceptance scenario — Hà confirms a receipt of 2 cases of milk at K01. Stock rises by 24 L without any purchase order.
+
+### BR-745 · F3-Q01.2
+Warehouse roles enter quantities, and stock rises at once. Accountant, or another person with cost visibility (BR-516), enters the prices from the bill later. A person who holds both rights enters everything in one step. Until then, use the last known cost and mark it as provisional. When the price is entered, recalculate the average for the quantity still in stock and show the effect on the quantity already used as a separate price difference. Earlier sales do not change. List receipts without a price, also before a month is closed.
+
+| Time | Work | Milk in stock | Cost per liter |
+|---|---|---:|---:|
+| Before | 6 L in the warehouse | 6 L | 30,000 VND |
+| 8:00 | 24 L received, no price yet | 30 L | 30,000 VND, provisional |
+| 17:00 | Price of 32,000 VND entered, nothing used yet | 30 L | 31,600 VND |
+
+> **V1**
+
+Proposed acceptance scenario — Hà records 24 L without seeing any price. Accountant enters 32,000 VND at 17:00 and the average becomes 31,600 VND.
+
+### BR-746 · F3-Q01.3
+Stock and debt follow the quantity actually accepted. The person who enters the bill records its quantity, and the difference goes to a list for that supplier. It is settled when the supplier delivers the rest, which is a new receipt, or corrects the bill. The same rule applies when more goods arrive than billed. Unordered or damaged goods that staff refuse are not recorded as received.
+
+> **V1**
+
+Proposed acceptance scenario — The bill shows 10 cartons and 9 arrive. Stock and debt cover 9 cartons, and 1 carton waits on the supplier's list.
+
+### BR-747 · F3-Q01.4
+Mark a receipt as already paid with its amount and fund. The system creates one linked expense that waits for approval (BR-715). Only a person who may create expenses can mark a receipt as paid. When the money came from an open drawer, link the cashier's record (BR-577) instead of counting it again. Goods enter stock at once, and money leaves the fund only after approval. If the expense is refused, the goods stay in stock and the receipt returns to unpaid.
+
+> **V1**
+
+Proposed acceptance scenario — 10 kg of oranges cost 300,000 VND from the safe. Stock rises by 10 kg now, and the safe falls by 300,000 VND once after approval.
+
+### BR-748 · F3-Q01.5
+No. Branch Manager, or Warehouse Manager of the branch warehouse, sends the request directly. Warehouse Manager of the supplying warehouse decides how much to send and may refuse with a reason. The branch may withdraw a request until goods are dispatched.
+
+> **V1** · Decision by the supplying warehouse · **Enhance** · approval steps set by each organization
+
+Proposed acceptance scenario — CN01 requests 10 kg of coffee at 21:00. K01 sees it at once, without waiting for anyone at CN01.
+
+### BR-749 · F3-Q01.6
+Send what is available in one dispatch, show the shortage for each good and close the request. The branch sees the shortage and may start a new request from it with one action. The warehouse never promises the rest.
+
+> **V1** · One dispatch, visible shortage · **Enhance** · several dispatches and other warehouses (BR-84)
+
+Proposed acceptance scenario — CN01 requests 10 kg and K01 sends 6 kg. The closed request shows 4 kg short.
+
+### BR-750 · F3-Q01.7
+Add only the counted quantity to the branch. The rest stays in transit until a holder of the stock discrepancy approval option chooses a conclusion, as in the example of 6 kg sent and 5 kg counted. Neither the sender nor the receiver of that transfer may conclude it, except under BR-517. When more arrives than was sent, add the sent quantity and let the approver settle the excess.
+
+| Conclusion | Stock |
+|---|---|
+| The sender sent too little | 1 kg returns to the sending warehouse |
+| Lost or damaged on the way | 1 kg is recorded as a loss of the sending warehouse |
+| The receiver counted wrongly | 1 kg is added at the receiving warehouse |
+
+> **V1**
+
+Proposed acceptance scenario — CN01 counts 5 kg of the 6 kg sent. CN01 gains 5 kg and 1 kg stays in transit until it is concluded.
+
+### BR-751 · F3-Q01.8
+Create a linked document with a reason, approved by a holder of the stock discrepancy approval option. The original receipt stays unchanged. Stock and debt fall at the price of that receipt. When the debt is already paid, the amount becomes a credit for later bills or a supplier refund (BR-716). A return needs enough stock. A correction of a wrong receipt may make stock negative and then follows the list in BR-740. In a closed month, the document takes a current date (BR-726).
+
+> **V1**
+
+Proposed acceptance scenario — 2 spoiled cartons at 32,000 VND go back. After approval, stock falls by 2 cartons and the debt falls by 64,000 VND.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5046,7 +5114,7 @@ Proposed acceptance scenario — The same coffee deducts a paper cup, lid and st
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
-- [F.3](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) · F3-Q01 is open: recording purchases, who enters prices, bills that differ from the goods, market purchases in cash, supply requests, shortages at the central warehouse, transfer differences, returns and corrections.
+- [F.4](modules/F-inventory-and-supply/04-counts-and-losses.md) · F4-Q01 is open: what to count and when, hiding system quantities, sales during a count, approval of differences, daily losses, review of losses, goods without a recipe and the usage report.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

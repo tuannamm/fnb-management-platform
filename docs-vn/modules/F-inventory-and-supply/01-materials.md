@@ -32,7 +32,7 @@ Phần việc này thuộc đợt 2.
 
 ### F1-Q01.3 — Tính giá vốn thế nào?
 
-**B.** Dùng giá vốn bình quân của từng loại hàng tại từng kho và tính lại mỗi lần nhận hàng, như ví dụ dưới. Hàng điều chuyển mang theo giá vốn của kho gửi. Số lượng đã xuất giữ giá vốn tại thời điểm đó. Khi kho không còn tồn dương, lần nhận kế tiếp quyết định giá vốn. Chỉ người có quyền xem giá vốn thấy các số này (BR-505, BR-516). Kế toán xác nhận phương pháp phù hợp với sổ sách của doanh nghiệp.
+**B.** Dùng giá vốn bình quân của từng loại hàng tại từng kho và tính lại mỗi lần nhận hàng, như ví dụ dưới. Hàng điều chuyển mang theo giá vốn của kho gửi. Số lượng đã xuất giữ giá vốn tại thời điểm đó. Khi kho không còn tồn dương, lần nhận kế tiếp quyết định giá vốn. BR-745 quy định trường hợp nhập giá sau. Chỉ người có quyền xem giá vốn thấy các số này (BR-505, BR-516). Kế toán xác nhận phương pháp phù hợp với sổ sách của doanh nghiệp.
 
 | | Số lượng | Giá mỗi lít | Giá trị |
 |---|---:|---:|---:|

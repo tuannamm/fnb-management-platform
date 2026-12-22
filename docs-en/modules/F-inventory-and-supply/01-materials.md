@@ -32,7 +32,7 @@ This work belongs to build stage 2.
 
 ### F1-Q01.3 — How is cost calculated?
 
-**B.** Use the average cost of each good in each warehouse and recalculate it on every receipt, as in the example. Goods transferred between warehouses carry the cost of the sending warehouse. An issued quantity keeps the cost in force at that moment. When a warehouse has no positive balance, the next receipt sets the cost. Only people with cost visibility see these figures (BR-505, BR-516). An accountant confirms that the method suits the organization's books.
+**B.** Use the average cost of each good in each warehouse and recalculate it on every receipt, as in the example. Goods transferred between warehouses carry the cost of the sending warehouse. An issued quantity keeps the cost in force at that moment. When a warehouse has no positive balance, the next receipt sets the cost. BR-745 covers a price that is entered later. Only people with cost visibility see these figures (BR-505, BR-516). An accountant confirms that the method suits the organization's books.
 
 | | Quantity | Cost per liter | Value |
 |---|---:|---:|---:|

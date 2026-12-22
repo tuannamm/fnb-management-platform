@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through F3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -290,6 +290,8 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 
 > **V1** · Manual requests, dispatch, receipt and discrepancy checks · **Enhance** · multiple sources, partial receipt, returns and automation
 
+- [F3-Q01](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) (BR-748–BR-750) · **V1** · Direct supply requests, one dispatch with a visible shortage and settled transfer differences. **Enhance** · Approval steps and several dispatches.
+
 - [A1-Q07](modules/A-organization-management/01-business-structure.md) Inventory tracking is optional per branch. The organization manages central, branch and shared warehouses. Each physical warehouse uses one location and manages goods for one legal entity at a time. · **V1 + Enhance**
 - Branches request supplies from central warehouses via transfers. Track approvals, dispatch, partial receipts and discrepancies. Use one source warehouse per dish, defaulting to the fulfillment branch. See BR-59 through BR-88.
 - Warehouses are peers. Each can enable multiple independent capabilities and act as a central warehouse through supply relationships.
@@ -301,6 +303,8 @@ Milk coffee M/L uses 25/35 g coffee, 30/45 ml condensed milk and 150/200 g ice r
 ### M28. Purchasing and suppliers
 
 > **V1** · Record purchases · **Enhance** · sourcing rules by ingredient (BR-81)
+
+- [F3-Q01](modules/F-inventory-and-supply/03-purchases-and-replenishment.md) (BR-744–BR-747, BR-751) · **V1** · Goods receipts, prices entered later, bill differences, linked cash purchases, supplier returns and corrections. **Enhance** · Purchase orders, price lists and delivery schedules.
 
 - Configure direct purchasing by branch and ingredient. (BR-81)
 
