@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -441,6 +441,8 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 - Dashboard tùy chỉnh, lọc nâng cao, so sánh kỳ trước, xem chi tiết từ tổng hợp, xuất Excel/PDF/CSV, hẹn gửi và theo dõi thời gian thực.
 
 ### M47. Thông báo và tự động hóa
+
+- [J2-Q01](modules/J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md) (BR-789–BR-793, gồm M47–M49) · **V1** · Danh sách thông báo trong ứng dụng với các việc cố định, kết nối hóa đơn điện tử và mọi thiết bị có trình duyệt được hỗ trợ. **Enhance** · Thông báo đẩy qua trình duyệt, SMS và Zalo, quy tắc tùy chỉnh, kết nối thanh toán, giao hàng và kế toán, API công khai và quản lý thiết bị.
 
 - Trung tâm thông báo, tin trong ứng dụng, email, SMS, Zalo và thông báo đẩy.
 - Cảnh báo tồn kho, doanh thu bất thường, hủy đơn, chênh lệch tiền, món chậm và nhắc đặt bàn. Cấu hình điều kiện, hành động và xem lịch sử gửi.

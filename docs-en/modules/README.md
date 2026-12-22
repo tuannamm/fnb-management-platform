@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -82,4 +82,4 @@
 - M47. Notifications and automation · [J2-Q01](J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md)
 - M48. Third-party integrations · [J2-Q01](J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md)
 - M49. Devices and synchronization · [J2-Q01](J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md)
-- M50. Platform administration · [A8-Q02](A-organization-management/08-audit-security-and-platform.md) · [A8-Q03](A-organization-management/08-audit-security-and-platform.md) · [A8-R01–R03](A-organization-management/08-audit-security-and-platform.md)
+- M50. Platform administration · [A8-Q02](A-organization-management/08-audit-security-and-platform.md) · [A8-Q03](A-organization-management/08-audit-security-and-platform.md) · [A8-R01–R03](A-organization-management/08-audit-security-and-platform.md) · [J3-Q01](J-reporting-integrations-and-platform/03-service-plans-and-fees.md)

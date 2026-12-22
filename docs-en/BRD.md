@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -5400,6 +5400,49 @@ Show sales after refunds and approved expenses (BR-715) as two separate figures 
 
 Proposed acceptance scenario — The owner sees sales of 150,000,000 VND and approved expenses of 60,000,000 VND. No screen shows 90,000,000 VND as profit.
 
+### BR-789 · J2-Q01.1
+Show business notifications in one list inside the application, limited to the user's rights and scope. Opening a notification leads to the original transaction and grants no extra right. Account, security and service messages keep the channels already confirmed, such as BR-541, BR-619 and BR-631. V1 sends no business notification by email, SMS, Zalo or push.
+
+> **V1** · List inside the application · **Enhance** · browser push first, then SMS and Zalo
+
+Proposed acceptance scenario — Nam requests a refund. Lan sees it in the list and opens the order, and no email or SMS is sent.
+
+### BR-790 · J2-Q01.2
+Send the fixed notifications below only to people who can act on the event at that branch. Notices already set by other rules stay. Remove the notification from the pending ones when somebody has handled the event.
+
+| Event | Recipient |
+|---|---|
+| A cancellation, discount or refund waits for approval | Holders of that approval option at the branch (BR-516) |
+| The kitchen cannot make an item (BR-696) | Sales staff at the branch |
+| The branch is still paused after the expected reopening time (BR-583) | Branch Manager |
+| A shift is still open after the business-day cutoff | Cashier of the shift and Branch Manager |
+| A shift difference waits for review (BR-575) | Holders of the shift difference option at the branch |
+
+> **V1** · Fixed list · **Enhance** · events and recipients chosen by the organization
+
+Proposed acceptance scenario — Lan and Hà may both approve refunds at CN01. Lan approves one, and it no longer waits in Hà's list. Nobody at CN02 is notified.
+
+### BR-791 · J2-Q01.3
+Connect to the e-invoice provider only (BR-707). Payments, delivery platforms and accounting stay manual or use CSV files (BR-699, BR-770, BR-727).
+
+> **V1** · E-invoice provider · **Enhance** · payment, delivery and accounting connections
+
+Proposed acceptance scenario — A bank or delivery platform is unavailable. Orders, manual payment confirmation and shifts in the system keep working.
+
+### BR-792 · J2-Q01.4
+No. V1 offers no public API or webhook. Other software uses the CSV files in BR-727.
+
+> **Enhance**
+
+Proposed acceptance scenario — An Accountant exports the May sales file and imports it into the accounting software. No screen issues an API key.
+
+### BR-793 · J2-Q01.5
+No. Any device with a supported browser works after sign-in, with the session rules in A2-Q07. V1 keeps no device list and does not monitor printers. Technical design lists the supported browsers.
+
+> **V1** · Any supported browser · **Enhance** · device registration and monitoring
+
+Proposed acceptance scenario — A tablet breaks during the day. Nam signs in on another one and continues without registering it.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5420,7 +5463,7 @@ Proposed acceptance scenario — The owner sees sales of 150,000,000 VND and app
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
 - Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [J.2](modules/J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md) · J2-Q01 · Notifications, integrations and devices (M47–M49) · Open
+- [J.3](modules/J-reporting-integrations-and-platform/03-service-plans-and-fees.md) · J3-Q01 · Service plans and fees (M50) · Open
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

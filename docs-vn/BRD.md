@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -5400,6 +5400,49 @@ Hiện tiền bán sau hoàn và chi phí đã duyệt (BR-715) thành hai số 
 
 Nghiệm thu đề xuất — Chủ quán thấy tiền bán 150.000.000đ và chi phí đã duyệt 60.000.000đ. Không màn hình nào ghi 90.000.000đ là lợi nhuận.
 
+### BR-789 · J2-Q01.1
+Hiện thông báo nghiệp vụ trong một danh sách của ứng dụng, giới hạn theo quyền và phạm vi của người dùng. Mở thông báo sẽ đến giao dịch gốc và không cấp thêm quyền. Tin về tài khoản, bảo mật và dịch vụ giữ các kênh đã chốt, như BR-541, BR-619 và BR-631. V1 không gửi thông báo nghiệp vụ qua email, SMS, Zalo hay thông báo đẩy.
+
+> **V1** · Danh sách trong ứng dụng · **Enhance** · thông báo đẩy qua trình duyệt trước, sau đó SMS và Zalo
+
+Nghiệm thu đề xuất — Nam yêu cầu hoàn tiền. Lan thấy yêu cầu trong danh sách và mở đơn, không có email hay SMS nào được gửi.
+
+### BR-790 · J2-Q01.2
+Chỉ gửi các thông báo cố định dưới đây cho người xử lý được việc đó tại chi nhánh. Các thông báo đã quy định ở quy tắc khác vẫn giữ nguyên. Khi đã có người xử lý, thông báo không còn nằm trong phần đang chờ.
+
+| Việc xảy ra | Người nhận |
+|---|---|
+| Có yêu cầu hủy món, giảm giá hoặc hoàn tiền chờ duyệt | Người có quyền duyệt việc đó tại chi nhánh (BR-516) |
+| Bếp không làm được món (BR-696) | Nhân viên bán hàng tại chi nhánh |
+| Quá giờ dự kiến mở lại mà chi nhánh vẫn tạm dừng (BR-583) | Branch Manager |
+| Qua giờ chốt ngày mà ca chưa đóng | Thu ngân của ca và Branch Manager |
+| Có chênh lệch ca chờ duyệt (BR-575) | Người có quyền duyệt chênh lệch ca tại chi nhánh |
+
+> **V1** · Danh sách cố định · **Enhance** · doanh nghiệp tự chọn việc và người nhận
+
+Nghiệm thu đề xuất — Lan và Hà đều duyệt được hoàn tiền tại CN01. Lan duyệt một yêu cầu và yêu cầu đó không còn chờ trong danh sách của Hà. Không ai ở CN02 nhận thông báo.
+
+### BR-791 · J2-Q01.3
+Chỉ kết nối với nhà cung cấp hóa đơn điện tử (BR-707). Thanh toán, nền tảng giao hàng và kế toán vẫn làm tay hoặc dùng file CSV (BR-699, BR-770, BR-727).
+
+> **V1** · Nhà cung cấp hóa đơn điện tử · **Enhance** · kết nối thanh toán, giao hàng và kế toán
+
+Nghiệm thu đề xuất — Ngân hàng hoặc nền tảng giao hàng gặp sự cố. Đơn hàng, xác nhận thanh toán bằng tay và ca trong hệ thống vẫn hoạt động.
+
+### BR-792 · J2-Q01.4
+Không. V1 không có API công khai hay webhook. Phần mềm khác dùng các file CSV trong BR-727.
+
+> **Enhance**
+
+Nghiệm thu đề xuất — Kế toán xuất file bán hàng tháng 5 rồi nhập vào phần mềm kế toán. Không màn hình nào cấp khóa API.
+
+### BR-793 · J2-Q01.5
+Không. Mọi thiết bị có trình duyệt được hỗ trợ đều dùng được sau khi đăng nhập, theo quy tắc phiên trong A2-Q07. V1 không lưu danh sách thiết bị và không giám sát máy in. Thiết kế kỹ thuật liệt kê các trình duyệt được hỗ trợ.
+
+> **V1** · Mọi trình duyệt được hỗ trợ · **Enhance** · đăng ký và giám sát thiết bị
+
+Nghiệm thu đề xuất — Máy tính bảng hỏng giữa ngày. Nam đăng nhập trên máy khác và làm tiếp mà không cần đăng ký máy.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5420,7 +5463,7 @@ Nghiệm thu đề xuất — Chủ quán thấy tiền bán 150.000.000đ và c
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
 - Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [J.2](modules/J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md) · J2-Q01 · Thông báo, tích hợp và thiết bị (M47–M49) · Đang thảo luận
+- [J.3](modules/J-reporting-integrations-and-platform/03-service-plans-and-fees.md) · J3-Q01 · Gói dịch vụ và phí (M50) · Đang thảo luận
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

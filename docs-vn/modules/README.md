@@ -1,6 +1,6 @@
 # Mục lục module F&B PRO
 
-> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Phạm vi sản phẩm](../product-scope.md) gồm 49 module còn lại trong 10 nhóm.
 
@@ -82,4 +82,4 @@
 - M47. Thông báo và tự động hóa · [J2-Q01](J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md)
 - M48. Tích hợp bên thứ ba · [J2-Q01](J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md)
 - M49. Thiết bị và đồng bộ · [J2-Q01](J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md)
-- M50. Quản trị nền tảng · [A8-Q02](A-organization-management/08-audit-security-and-platform.md) · [A8-Q03](A-organization-management/08-audit-security-and-platform.md) · [A8-R01–R03](A-organization-management/08-audit-security-and-platform.md)
+- M50. Quản trị nền tảng · [A8-Q02](A-organization-management/08-audit-security-and-platform.md) · [A8-Q03](A-organization-management/08-audit-security-and-platform.md) · [A8-R01–R03](A-organization-management/08-audit-security-and-platform.md) · [J3-Q01](J-reporting-integrations-and-platform/03-service-plans-and-fees.md)

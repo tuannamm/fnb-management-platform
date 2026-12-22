@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -441,6 +441,8 @@ Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
 - Custom dashboards, advanced filters, prior-period comparisons, drill-downs, Excel/PDF/CSV exports, scheduled delivery and live monitoring.
 
 ### M47. Notifications and automation
+
+- [J2-Q01](modules/J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md) (BR-789–BR-793, covers M47–M49) · **V1** · A notification list inside the application with fixed events, the e-invoice connection and any device with a supported browser. **Enhance** · Browser push, SMS and Zalo, custom rules, payment, delivery and accounting connections, a public API and device management.
 
 - Notification center, in-app messages, email, SMS, Zalo and push.
 - Stock, unusual revenue, cancellation, cash discrepancy and slow preparation alerts and booking reminders. Configure triggers and actions and review delivery history.
