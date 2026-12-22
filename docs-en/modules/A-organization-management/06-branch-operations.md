@@ -184,7 +184,7 @@ These decisions close the cases found in the [A.6 review](../../A6-review.md).
 
 ### A6-R02 — Who refunds an order already paid?
 
-**B.** The cashier requests a refund with a reason. A holder of the refund approval option under BR-516 approves it. The requester cannot approve it, except under BR-517. A cash refund leaves the requester's open shift. Keep the original payment and link the refund to it. M20 defines partial refunds and refunds by bank transfer.
+**B.** The cashier requests a refund with a reason. A holder of the refund approval option under BR-516 approves it. The requester cannot approve it, except under BR-517. A cash refund leaves the requester's open shift. Keep the original payment and link the refund to it. BR-706 defines partial refunds and refunds by bank transfer.
 
 > **V1**
 

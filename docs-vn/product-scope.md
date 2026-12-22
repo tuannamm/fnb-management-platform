@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến D1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -228,6 +228,8 @@ Ví dụ bò lúc lắc đến bếp nóng, salad đến bếp lạnh, cà phê 
 ## E. Thanh toán và tài chính
 
 ### M20. Thanh toán
+
+- [E1-Q01](modules/E-payments-and-finance/01-payments.md) (BR-699–BR-706) · **V1** · Phương thức tự đặt tên xác nhận thủ công, trả kết hợp, tiền thối, mã QR chuyển khoản, bảo vệ tài khoản nhận tiền, sửa có duyệt, khoản chưa nhận được và hoàn một phần. **Enhance** · Cổng thanh toán, tự đối chiếu, tách hóa đơn và đặt cọc.
 
 > **V1** · Xác nhận thủ công tiền mặt và chuyển khoản · **Enhance** · cổng thanh toán, thẻ và ví (BR-564)
 

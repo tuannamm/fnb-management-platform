@@ -94,7 +94,7 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 ### A5-Q02.4 — Thay đổi nào cần duyệt?
 
-**B.** V1 chỉ cần duyệt giá bán và chủ thể pháp lý. Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
+**B.** V1 chỉ cần duyệt giá bán, chủ thể pháp lý và tài khoản nhận tiền (BR-702). Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
 
 > **V1** · Danh sách cố định · **Enhance** · tùy chỉnh cấp duyệt
 

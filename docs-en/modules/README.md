@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -38,7 +38,7 @@
 ## E. Payments and finance
 
 - M20. Payments · [E1-Q01](E-payments-and-finance/01-payments.md)
-- M21. Invoices, taxes and surcharges
+- M21. Invoices, taxes and surcharges · [E2-Q01](E-payments-and-finance/02-taxes-and-invoices.md)
 - M22. Register shifts
 - M23. Cash management
 - M24. Receivables, payables and reconciliation

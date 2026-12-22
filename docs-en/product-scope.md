@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -228,6 +228,8 @@ Route shaking beef to the hot kitchen, salad to the cold kitchen, milk coffee to
 ## E. Payments and finance
 
 ### M20. Payments
+
+- [E1-Q01](modules/E-payments-and-finance/01-payments.md) (BR-699–BR-706) · **V1** · Named methods confirmed by hand, mixed payment, change, transfer QR codes, protected receiving accounts, approved corrections, uncollected transfers and partial refunds. **Enhance** · Gateways, automatic matching, bill splitting and deposits.
 
 > **V1** · Manual confirmation of cash and transfers · **Enhance** · gateways, cards and wallets (BR-564)
 

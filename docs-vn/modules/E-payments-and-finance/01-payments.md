@@ -6,21 +6,56 @@ E.1 thuộc M20 trong phạm vi bán hàng V1 (BR-564). E.1 không mở lại ng
 
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
-| E1-Q01 | Khách trả tiền thế nào và sửa sai sót thanh toán ra sao? | Đang thảo luận |
+| E1-Q01 | Khách trả tiền thế nào và sửa sai sót thanh toán ra sao? | Đã chốt · BR-699–BR-706 |
 
-## E1-Q01 — Thanh toán · Đang thảo luận
+## E1-Q01 — Thanh toán · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Mọi phần việc V1 của chủ đề này thuộc đợt 1.
+Phần việc này thuộc đợt 1.
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| E1-Q01.1 | V1 ghi nhận những phương thức nào? | Chỉ tiền mặt | Tiền mặt, chuyển khoản và phương thức khác do doanh nghiệp đặt tên, đều xác nhận thủ công | Cổng thanh toán |
-| E1-Q01.2 | Một đơn trả bằng nhiều phương thức được không? | Không | Được, khi các phần cộng lại đúng bằng tổng | Mỗi khách trả món của mình |
-| E1-Q01.3 | Hệ thống có hỗ trợ tính tiền thối không? | Không | Thu ngân nhập số khách đưa nếu cần và thấy tiền thối | Luôn bắt buộc nhập |
-| E1-Q01.4 | V1 có hiện mã QR chuyển khoản không? | Mã in sẵn không có số tiền | Mã trên màn hình có số tiền và mã đơn, vẫn xác nhận thủ công | Mã tự động xác nhận |
-| E1-Q01.5 | Kiểm tra chuyển khoản thế nào? | Ảnh chụp màn hình của khách là đủ | Thu ngân kiểm tra tài khoản của quán trước khi xác nhận | Không kiểm tra đến cuối tháng |
-| E1-Q01.6 | Chọn sai phương thức thì sửa thế nào? | Sửa tự do | Sửa kèm lý do và người duyệt, tính lại ca | Không bao giờ |
-| E1-Q01.7 | Chuyển khoản đã xác nhận nhưng không nhận được tiền thì sao? | Không ghi gì | Đánh dấu chưa nhận được, báo cáo là khoản chưa thu và gắn với ca | Xóa đơn |
-| E1-Q01.8 | Hoàn một phần thế nào? | Chỉ hoàn toàn bộ | Theo món hoặc số tiền, không vượt số đã trả, có ghi phương thức | Số tiền bất kỳ do thu ngân chọn |
+### E1-Q01.1 — V1 ghi nhận những phương thức nào?
 
-**Enhance** · Cổng thanh toán, tự đối chiếu với ngân hàng, tách hóa đơn theo khách, tiền tip, đặt cọc, điểm và thẻ quà tặng.
+**B.** Ghi nhận tiền mặt, chuyển khoản và các phương thức do doanh nghiệp đặt tên, ví dụ máy cà thẻ của ngân hàng hoặc ví điện tử. Thu ngân xác nhận thủ công mọi phương thức. Chỉ tiền mặt được tính vào ngăn kéo, các phương thức khác được liệt kê riêng trong ca (BR-574). V1 không kết nối với máy cà thẻ hoặc ví.
+
+> **V1** · Phương thức xác nhận thủ công · **Enhance** · cổng thanh toán, điểm và thẻ quà tặng
+
+### E1-Q01.2 — Một đơn trả bằng nhiều phương thức được không?
+
+**B.** Được, trong cùng một lần xác nhận. Các phần phải cộng đúng bằng tổng đơn, và đơn chỉ có thể đã trả đủ hoặc chưa trả.
+
+> **V1** · Nhiều phương thức trong một lần xác nhận · **Enhance** · tách hóa đơn theo khách và đặt cọc
+
+### E1-Q01.3 — Hệ thống có hỗ trợ tính tiền thối không?
+
+**B.** Thu ngân được nhập số khách đưa hoặc chọn mệnh giá phổ biến và thấy tiền thối. Không bắt buộc nhập. Chỉ số tiền giữ lại được tính vào ngăn kéo. Từ chối khi số khách đưa ít hơn số phải trả bằng tiền mặt.
+
+> **V1**
+
+### E1-Q01.4 — V1 có hiện mã QR chuyển khoản không?
+
+**B.** Hiện mã QR trên màn hình có tài khoản nhận, đúng số tiền và mã đơn. Mã này không xác nhận đã trả tiền. Thêm hoặc đổi tài khoản nhận tiền cần xác minh riêng (BR-512), một Organization Admin khác duyệt trừ ngoại lệ tại BR-517, và báo cho mọi quản trị viên. Tài khoản cũ vẫn dùng cho đến khi được duyệt. Tài khoản nhận tiền thuộc doanh nghiệp và đặt được theo từng chi nhánh. Thiết kế kỹ thuật xác nhận chuẩn mã QR và ngân hàng hỗ trợ.
+
+> **V1** · QR có số tiền, xác nhận thủ công · **Enhance** · tự động xác nhận
+
+### E1-Q01.5 — Kiểm tra chuyển khoản thế nào?
+
+**B.** Thu ngân chỉ xác nhận chuyển khoản sau khi thấy tiền trong tài khoản hoặc thông báo ngân hàng của quán. Màn hình xác nhận nhắc điều này và không xem ảnh chụp của khách là bằng chứng. Doanh nghiệp tự chuẩn bị cách xem tiền vào mà không kèm quyền chuyển tiền. Tổng kết ngày liệt kê các khoản chuyển khoản theo số tiền và mã đơn để đối chiếu sau.
+
+> **V1** · Thu ngân kiểm tra · **Enhance** · tự đối chiếu với ngân hàng
+
+### E1-Q01.6 — Chọn sai phương thức thì sửa thế nào?
+
+**B.** Thu ngân yêu cầu sửa kèm lý do, người có tùy chọn duyệt chênh lệch ca duyệt (BR-575). Tính lại số tiền mặt phải có của ca. Nếu ca đã đóng, gửi chênh lệch xem xét lại như tại BR-586. Giữ cả hai phương thức trong lịch sử. Không sửa được số tiền và thời gian đã ghi.
+
+> **V1**
+
+### E1-Q01.7 — Đã xác nhận nhưng không nhận được tiền thì sao?
+
+**B.** Accountant hoặc Branch Manager đánh dấu khoản thanh toán chưa nhận được, kèm lý do. Đơn vẫn đóng, số tiền chuyển sang nhóm chưa thu, gắn với ca và thu ngân. Khi tiền đến sau, đánh dấu đã nhận. Hệ thống không bao giờ tự trừ lương. Quy tắc áp dụng cho mọi phương thức ngoài tiền mặt.
+
+> **V1**
+
+### E1-Q01.8 — Hoàn một phần thế nào?
+
+**B.** Hoàn theo món đã chọn hoặc theo số tiền, có duyệt theo BR-587. Món được hoàn theo số tiền thực trả sau giảm giá. Tổng các lần hoàn của một đơn không vượt số đã trả, đơn hiện đã hoàn một phần hoặc toàn bộ. Ghi phương thức hoàn. Tiền mặt trừ vào ca đang mở của người yêu cầu. Với chuyển khoản, người có quyền chuyển thực hiện tại ngân hàng và ghi mã giao dịch.
+
+> **V1**

@@ -380,7 +380,7 @@ Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every reque
 
 ### A3-Q06.5 — Can verification be reused for administrative rights or MFA changes?
 
-**A.** Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, granting a sensitive role or option to anyone (BR-520), security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
+**A.** Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, granting a sensitive role or option to anyone (BR-520), security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450. BR-702 covers accounts that receive guest transfers.
 
 > **V1** · Fixed list · **Enhance** · policies by organization, value and risk
 

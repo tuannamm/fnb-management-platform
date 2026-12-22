@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến D1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -257,6 +257,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Khu chế biến** là nơi làm món, ví dụ quầy pha chế hoặc bếp. **Trạm** trong màn hình bếp thuộc Enhance, có thêm điều phối và nhiều công đoạn. **Phiếu bếp** là tờ in cho bếp. **Biên nhận** chứng minh đơn đã trả tiền, không phải **hóa đơn** thuế (M21). **In lại** là in thêm bản của cùng một biên nhận.
 
-## E1-Q01 — Thanh toán (đang mở)
+## E1-Q01 — Thanh toán
 
-**Phương thức thanh toán** là cách khách trả tiền, ví dụ tiền mặt hoặc chuyển khoản. **Trả kết hợp** dùng nhiều phương thức cho một đơn. **Tiền thối** là phần tiền mặt trả lại từ số khách đưa, khác với **hoàn tiền** là trả lại tiền của một lần bán. **Mã QR chuyển khoản** điền sẵn tài khoản, số tiền và mã đơn, không chứng minh tiền đã đến. **Cổng thanh toán** tự xác nhận thanh toán và thuộc Enhance (BR-564). Các quy tắc đang được thảo luận.
+**Phương thức thanh toán** là cách khách trả tiền, ví dụ tiền mặt hoặc chuyển khoản. **Trả kết hợp** dùng nhiều phương thức cho một đơn. **Tiền thối** là phần tiền mặt trả lại từ số khách đưa, khác với **hoàn tiền** là trả lại tiền của một lần bán. **Mã QR chuyển khoản** điền sẵn tài khoản, số tiền và mã đơn, không chứng minh tiền đã đến. **Cổng thanh toán** tự xác nhận thanh toán và thuộc Enhance (BR-564). **Tài khoản nhận tiền** là tài khoản ngân hàng khách chuyển đến. **Khoản chưa thu** là khoản đã xác nhận nhưng tiền không đến.
+
+## E2-Q01 — Thuế và hóa đơn (đang mở)
+
+**Hóa đơn điện tử** là hóa đơn thuế hợp pháp ở dạng điện tử. **Hóa đơn điện tử từ máy tính tiền** được tạo tại nơi bán và gửi dữ liệu đến cơ quan thuế. **Nhà cung cấp hóa đơn điện tử** là đơn vị phát hành và truyền hóa đơn. **Biên nhận** (BR-697) chỉ chứng minh đã trả tiền. **Hóa đơn điều chỉnh** sửa một hóa đơn trước đó. **Cấu hình thuế** nêu phương pháp và mức thuế của một chủ thể pháp lý từ một ngày nhất định. Các quy tắc đang được thảo luận.

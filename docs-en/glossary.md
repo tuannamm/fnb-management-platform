@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -257,6 +257,10 @@ A **reservation** holds a table for a future time. A **waitlist** queues guests 
 
 A **preparation area** is where items are made, such as the bar or kitchen. A **station** in a kitchen display is Enhance and adds routing and several steps. A **preparation ticket** is a printed note for the kitchen. A **receipt** proves that an order was paid and is not a tax **invoice** (M21). A **reprint** is a further copy of the same receipt.
 
-## E1-Q01 — Payments (open)
+## E1-Q01 — Payments
 
-A **payment method** is how the guest pays, such as cash or bank transfer. A **mixed payment** uses several methods for one order. **Change** is cash returned from the amount handed over and differs from a **refund**, which returns money for a sale. A **transfer QR code** fills in the account, amount and order code and does not prove that money arrived. A **payment gateway** confirms payment automatically and is Enhance (BR-564). The rules are under discussion.
+A **payment method** is how the guest pays, such as cash or bank transfer. A **mixed payment** uses several methods for one order. **Change** is cash returned from the amount handed over and differs from a **refund**, which returns money for a sale. A **transfer QR code** fills in the account, amount and order code and does not prove that money arrived. A **payment gateway** confirms payment automatically and is Enhance (BR-564). A **receiving account** is the bank account that guests transfer to. An **uncollected** amount was confirmed but never arrived.
+
+## E2-Q01 — Taxes and invoices (open)
+
+An **e-invoice** is the legal tax invoice in electronic form. A **cash-register e-invoice** is created at the point of sale and sent to the tax authority. An **e-invoice provider** is a company that issues and transmits them. A **receipt** (BR-697) only proves payment. An **adjustment invoice** corrects an earlier one. A **tax setting** states the method and rates used by one legal entity from a certain date. The rules are under discussion.

@@ -184,7 +184,7 @@ Các quyết định này khép những tình huống trong [rà soát A.6](../.
 
 ### A6-R02 — Ai hoàn tiền cho đơn đã trả?
 
-**B.** Thu ngân yêu cầu hoàn tiền kèm lý do. Người có tùy chọn duyệt hoàn tiền theo BR-516 duyệt. Người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Tiền mặt hoàn lại trừ vào ca đang mở của người yêu cầu. Giữ khoản thanh toán gốc và liên kết khoản hoàn với khoản đó. M20 quy định hoàn một phần và hoàn bằng chuyển khoản.
+**B.** Thu ngân yêu cầu hoàn tiền kèm lý do. Người có tùy chọn duyệt hoàn tiền theo BR-516 duyệt. Người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Tiền mặt hoàn lại trừ vào ca đang mở của người yêu cầu. Giữ khoản thanh toán gốc và liên kết khoản hoàn với khoản đó. BR-706 quy định hoàn một phần và hoàn bằng chuyển khoản.
 
 > **V1**
 

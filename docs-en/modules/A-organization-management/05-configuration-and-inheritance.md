@@ -94,7 +94,7 @@ A.5 decides how a value set once applies to many branches. It does not reopen th
 
 ### A5-Q02.4 — Which changes need approval?
 
-**B.** Only prices and the legal entity need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
+**B.** Only prices, the legal entity and receiving accounts (BR-702) need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
 
 > **V1** · Fixed list · **Enhance** · configurable approval
 

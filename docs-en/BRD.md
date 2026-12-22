@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through D1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3097,7 +3097,7 @@ Require MFA and allow reuse for at most 5 minutes from successful verification. 
 Proposed acceptance scenario — After MFA at 09:00, an Accountant exports CN01 files at 09:02 and 09:04. The export at 09:06 requires verification again. Switching to CN02 at 09:03 also requires a permission check and new verification.
 
 ### BR-512 · A3-Q06.5
-Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, granting a sensitive role or option to anyone (BR-520), security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
+Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, granting a sensitive role or option to anyone (BR-520), security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450. BR-702 covers accounts that receive guest transfers.
 
 > **V1** · Fixed list · **Enhance** · policies by organization, value and risk
 
@@ -3409,7 +3409,7 @@ Items already added keep the price recorded when they were added. Items added la
 Proposed acceptance scenario — Table 4 orders two milk coffees at 30,000 VND and one more after the price becomes 35,000. The total is 95,000 VND.
 
 ### BR-553 · A5-Q02.4
-Only prices and the legal entity need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
+Only prices, the legal entity and receiving accounts (BR-702) need approval in V1. A holder of the price approval option approves prices and another Organization Admin approves the legal entity. The requester cannot approve their own change, except under BR-517. The old value stays in force until approval. Other changes are logged without approval.
 
 > **V1** · Fixed list · **Enhance** · configurable approval
 
@@ -3690,7 +3690,7 @@ A late entry names the cashier who took the money and counts in that person's sh
 Proposed acceptance scenario — Hà enters an order for which Nam took 60,000 VND. It counts in Nam's shift and Hà's shift does not change.
 
 ### BR-587 · A6-R02
-The cashier requests a refund with a reason. A holder of the refund approval option under BR-516 approves it. The requester cannot approve it, except under BR-517. A cash refund leaves the requester's open shift. Keep the original payment and link the refund to it. M20 defines partial refunds and refunds by bank transfer.
+The cashier requests a refund with a reason. A holder of the refund approval option under BR-516 approves it. The requester cannot approve it, except under BR-517. A cash refund leaves the requester's open shift. Keep the original payment and link the refund to it. BR-706 defines partial refunds and refunds by bank transfer.
 
 > **V1**
 
@@ -4416,7 +4416,7 @@ Track the order, its payment and each item separately, as listed below. A ready-
 | Aspect | Values |
 |---|---|
 | Order | Open, closed, cancelled |
-| Payment | Unpaid, paid, refunded |
+| Payment | Unpaid, paid, partly refunded, fully refunded |
 | Each item | Waiting to be sent, in preparation, done, cancelled |
 
 > **V1** · Three separate states · **Enhance** · scheduled preparation
@@ -4632,6 +4632,62 @@ Mark every further print as a copy with its print time, and log who printed it. 
 
 Proposed acceptance scenario — The printer jams and Nam prints again. The second paper says that it is a copy.
 
+### BR-699 · E1-Q01.1
+Record cash, bank transfer and further methods that the organization names, such as a bank card terminal or an e-wallet. The cashier confirms every method by hand. Only cash counts in the drawer, and the shift lists the other methods separately (BR-574). V1 is not connected to card terminals or wallets.
+
+> **V1** · Methods confirmed by hand · **Enhance** · payment gateways, points and gift cards
+
+Proposed acceptance scenario — A guest pays 185,000 VND on the bank's card terminal. Nam records "Card terminal" and the drawer amount does not change.
+
+### BR-700 · E1-Q01.2
+Yes, in one confirmation. The parts must add up exactly to the order total, and the order is either fully paid or unpaid.
+
+> **V1** · Several methods in one confirmation · **Enhance** · splitting bills by guest and deposits
+
+Proposed acceptance scenario — An order of 185,000 VND is paid with 100,000 in cash and 80,000 by transfer. The confirmation is refused because 5,000 VND is missing.
+
+### BR-701 · E1-Q01.3
+The cashier may enter the cash received, or choose a common amount, and sees the change. The entry is optional. Only the amount kept counts in the drawer. Refuse an amount below the cash due.
+
+> **V1**
+
+Proposed acceptance scenario — A guest hands over 200,000 VND for 65,000 VND. The screen shows 135,000 VND change and the drawer rises by 65,000 VND.
+
+### BR-702 · E1-Q01.4
+Show a QR code on screen with the receiving account, exact amount and order code. The code does not confirm payment. Adding or changing a receiving account needs separate verification (BR-512), approval by another Organization Admin except under BR-517, and a notice to all administrators. The previous account stays in use until approval. A receiving account belongs to the organization and may be set for each branch. Technical design confirms the QR standard and bank support.
+
+> **V1** · QR with amount, confirmed by hand · **Enhance** · automatic confirmation
+
+Proposed acceptance scenario — Someone uses a stolen administrator account to change the receiving account. The old account stays in use and the other administrators are notified.
+
+### BR-703 · E1-Q01.5
+The cashier confirms a transfer only after seeing it in the café's own bank account or bank notice. The confirmation screen says so and never treats a guest's screenshot as proof. The organization arranges a way to view incoming transfers without the right to send money. The daily summary lists transfers by amount and order code for later comparison.
+
+> **V1** · Checked by the cashier · **Enhance** · automatic matching with the bank
+
+Proposed acceptance scenario — A guest shows a successful transfer screen. No money has arrived, so Nam does not confirm.
+
+### BR-704 · E1-Q01.6
+The cashier requests a correction with a reason, and a holder of the shift difference option approves it (BR-575). Recalculate the expected cash of the shift. For a closed shift, send the difference for review again as in BR-586. Keep both methods in the history. The amount and the recorded time cannot be changed.
+
+> **V1**
+
+Proposed acceptance scenario — Nam records 65,000 VND as cash instead of a transfer. After approval, the expected cash falls by 65,000 VND.
+
+### BR-705 · E1-Q01.7
+Accountant or Branch Manager marks the payment as not received, with a reason. The order stays closed, and the amount appears as uncollected with its shift and cashier. If the money arrives later, mark it as received. The system never deducts pay. This applies to every method other than cash.
+
+> **V1**
+
+Proposed acceptance scenario — The bank statement has no 65,000 VND for order 27. The report shows 65,000 VND uncollected instead of received.
+
+### BR-706 · E1-Q01.8
+Refund chosen items or an amount, with the approval in BR-587. An item is refunded at the amount actually paid for it after discounts. All refunds of one order together never exceed what was paid, and the order shows as partly or fully refunded. Record the refund method. Cash leaves the open shift of the requester. For a transfer, someone with the right to send money does so at the bank and records the bank reference.
+
+> **V1**
+
+Proposed acceptance scenario — One of five drinks was wrong and cost 27,000 VND after a discount. The refund is 27,000 VND, not the menu price of 30,000 VND.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4648,7 +4704,7 @@ Proposed acceptance scenario — The printer jams and Nam prints again. The seco
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
-- [E.1](modules/E-payments-and-finance/01-payments.md) · E1-Q01 is open: payment methods, mixed payment, change, transfer QR codes, checking transfers, correcting a method, transfers not received and partial refunds.
+- [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · E2-Q01 is open: connection to an e-invoice provider, time of issue, buyer details, tax settings, provider outages, corrections and service charges. Decree 254/2026 lists food service among sellers that use cash-register e-invoices, so this affects the launch scope. Counsel or a tax adviser must confirm the reading.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

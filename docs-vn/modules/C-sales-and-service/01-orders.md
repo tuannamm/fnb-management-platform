@@ -19,7 +19,7 @@ Phần việc này thuộc đợt 1.
 | Mặt | Giá trị |
 |---|---|
 | Đơn | Mở, đã đóng, đã hủy |
-| Thanh toán | Chưa trả, đã trả, đã hoàn |
+| Thanh toán | Chưa trả, đã trả, đã hoàn một phần, đã hoàn toàn bộ |
 | Từng món | Chờ gửi, đang làm, đã xong, đã hủy |
 
 > **V1** · Ba mặt trạng thái riêng · **Enhance** · hẹn giờ chế biến

@@ -380,7 +380,7 @@ Tự phục vụ theo BR-479 vẫn độc lập. Áp dụng BR-481–BR-489 cho 
 
 ### A3-Q06.5 — Có dùng lại xác minh khi đổi quyền quản trị hoặc MFA không?
 
-**A.** Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai (BR-520), đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450.
+**A.** Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai (BR-520), đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450. BR-702 quy định tài khoản nhận chuyển khoản của khách.
 
 > **V1** · Danh mục cố định · **Enhance** · chính sách theo doanh nghiệp, giá trị và rủi ro
 

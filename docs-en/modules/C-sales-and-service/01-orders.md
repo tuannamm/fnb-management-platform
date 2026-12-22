@@ -19,7 +19,7 @@ This work belongs to build stage 1.
 | Aspect | Values |
 |---|---|
 | Order | Open, closed, cancelled |
-| Payment | Unpaid, paid, refunded |
+| Payment | Unpaid, paid, partly refunded, fully refunded |
 | Each item | Waiting to be sent, in preparation, done, cancelled |
 
 > **V1** · Three separate states · **Enhance** · scheduled preparation

@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến D1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3097,7 +3097,7 @@ Yêu cầu MFA và cho dùng lại tối đa 5 phút tính từ lúc xác minh t
 Nghiệm thu đề xuất — Xác thực MFA lúc 09:00, Accountant xuất file CN01 lúc 09:02 và 09:04. Lần xuất lúc 09:06 phải xác minh lại. Chuyển sang CN02 lúc 09:03 cũng phải kiểm tra quyền và xác minh lại.
 
 ### BR-512 · A3-Q06.5
-Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai (BR-520), đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450.
+Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai (BR-520), đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450. BR-702 quy định tài khoản nhận chuyển khoản của khách.
 
 > **V1** · Danh mục cố định · **Enhance** · chính sách theo doanh nghiệp, giá trị và rủi ro
 
@@ -3409,7 +3409,7 @@ Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. 
 Nghiệm thu đề xuất — Bàn 4 gọi hai cà phê sữa giá 30.000đ và thêm một ly sau khi giá lên 35.000đ. Tổng là 95.000đ.
 
 ### BR-553 · A5-Q02.4
-V1 chỉ cần duyệt giá bán và chủ thể pháp lý. Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
+V1 chỉ cần duyệt giá bán, chủ thể pháp lý và tài khoản nhận tiền (BR-702). Người có tùy chọn duyệt giá duyệt giá bán, một Organization Admin khác duyệt chủ thể pháp lý. Người đề xuất không được tự duyệt, trừ ngoại lệ tại BR-517. Giá trị cũ vẫn có hiệu lực cho đến khi được duyệt. Thay đổi khác chỉ ghi nhật ký, không cần duyệt.
 
 > **V1** · Danh sách cố định · **Enhance** · tùy chỉnh cấp duyệt
 
@@ -3690,7 +3690,7 @@ Nghiệm thu đề xuất — Lan nghỉ ốm. CN01 vẫn mở cửa sáng hôm 
 Nghiệm thu đề xuất — Hà nhập đơn mà Nam đã nhận 60.000đ. Khoản này tính vào ca của Nam, ca của Hà không đổi.
 
 ### BR-587 · A6-R02
-Thu ngân yêu cầu hoàn tiền kèm lý do. Người có tùy chọn duyệt hoàn tiền theo BR-516 duyệt. Người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Tiền mặt hoàn lại trừ vào ca đang mở của người yêu cầu. Giữ khoản thanh toán gốc và liên kết khoản hoàn với khoản đó. M20 quy định hoàn một phần và hoàn bằng chuyển khoản.
+Thu ngân yêu cầu hoàn tiền kèm lý do. Người có tùy chọn duyệt hoàn tiền theo BR-516 duyệt. Người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Tiền mặt hoàn lại trừ vào ca đang mở của người yêu cầu. Giữ khoản thanh toán gốc và liên kết khoản hoàn với khoản đó. BR-706 quy định hoàn một phần và hoàn bằng chuyển khoản.
 
 > **V1**
 
@@ -4416,7 +4416,7 @@ Theo dõi riêng đơn, thanh toán và từng món, theo bảng dưới. Hàng 
 | Mặt | Giá trị |
 |---|---|
 | Đơn | Mở, đã đóng, đã hủy |
-| Thanh toán | Chưa trả, đã trả, đã hoàn |
+| Thanh toán | Chưa trả, đã trả, đã hoàn một phần, đã hoàn toàn bộ |
 | Từng món | Chờ gửi, đang làm, đã xong, đã hủy |
 
 > **V1** · Ba mặt trạng thái riêng · **Enhance** · hẹn giờ chế biến
@@ -4632,6 +4632,62 @@ Mọi lần in sau đều ghi "Bản in lại" kèm thời gian in và lưu nh�
 
 Nghiệm thu đề xuất — Máy in kẹt giấy và Nam in lại. Tờ thứ hai có chữ "Bản in lại".
 
+### BR-699 · E1-Q01.1
+Ghi nhận tiền mặt, chuyển khoản và các phương thức do doanh nghiệp đặt tên, ví dụ máy cà thẻ của ngân hàng hoặc ví điện tử. Thu ngân xác nhận thủ công mọi phương thức. Chỉ tiền mặt được tính vào ngăn kéo, các phương thức khác được liệt kê riêng trong ca (BR-574). V1 không kết nối với máy cà thẻ hoặc ví.
+
+> **V1** · Phương thức xác nhận thủ công · **Enhance** · cổng thanh toán, điểm và thẻ quà tặng
+
+Nghiệm thu đề xuất — Khách trả 185.000đ bằng máy cà thẻ của ngân hàng. Nam ghi "Máy cà thẻ" và số tiền trong ngăn kéo không đổi.
+
+### BR-700 · E1-Q01.2
+Được, trong cùng một lần xác nhận. Các phần phải cộng đúng bằng tổng đơn, và đơn chỉ có thể đã trả đủ hoặc chưa trả.
+
+> **V1** · Nhiều phương thức trong một lần xác nhận · **Enhance** · tách hóa đơn theo khách và đặt cọc
+
+Nghiệm thu đề xuất — Đơn 185.000đ được trả 100.000đ tiền mặt và 80.000đ chuyển khoản. Hệ thống từ chối xác nhận vì thiếu 5.000đ.
+
+### BR-701 · E1-Q01.3
+Thu ngân được nhập số khách đưa hoặc chọn mệnh giá phổ biến và thấy tiền thối. Không bắt buộc nhập. Chỉ số tiền giữ lại được tính vào ngăn kéo. Từ chối khi số khách đưa ít hơn số phải trả bằng tiền mặt.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khách đưa 200.000đ cho đơn 65.000đ. Màn hình hiện thối 135.000đ và ngăn kéo tăng 65.000đ.
+
+### BR-702 · E1-Q01.4
+Hiện mã QR trên màn hình có tài khoản nhận, đúng số tiền và mã đơn. Mã này không xác nhận đã trả tiền. Thêm hoặc đổi tài khoản nhận tiền cần xác minh riêng (BR-512), một Organization Admin khác duyệt trừ ngoại lệ tại BR-517, và báo cho mọi quản trị viên. Tài khoản cũ vẫn dùng cho đến khi được duyệt. Tài khoản nhận tiền thuộc doanh nghiệp và đặt được theo từng chi nhánh. Thiết kế kỹ thuật xác nhận chuẩn mã QR và ngân hàng hỗ trợ.
+
+> **V1** · QR có số tiền, xác nhận thủ công · **Enhance** · tự động xác nhận
+
+Nghiệm thu đề xuất — Kẻ gian dùng tài khoản quản trị bị chiếm để đổi tài khoản nhận tiền. Tài khoản cũ vẫn được dùng và các quản trị viên khác nhận thông báo.
+
+### BR-703 · E1-Q01.5
+Thu ngân chỉ xác nhận chuyển khoản sau khi thấy tiền trong tài khoản hoặc thông báo ngân hàng của quán. Màn hình xác nhận nhắc điều này và không xem ảnh chụp của khách là bằng chứng. Doanh nghiệp tự chuẩn bị cách xem tiền vào mà không kèm quyền chuyển tiền. Tổng kết ngày liệt kê các khoản chuyển khoản theo số tiền và mã đơn để đối chiếu sau.
+
+> **V1** · Thu ngân kiểm tra · **Enhance** · tự đối chiếu với ngân hàng
+
+Nghiệm thu đề xuất — Khách đưa màn hình chuyển khoản thành công. Tiền chưa đến nên Nam không xác nhận.
+
+### BR-704 · E1-Q01.6
+Thu ngân yêu cầu sửa kèm lý do, người có tùy chọn duyệt chênh lệch ca duyệt (BR-575). Tính lại số tiền mặt phải có của ca. Nếu ca đã đóng, gửi chênh lệch xem xét lại như tại BR-586. Giữ cả hai phương thức trong lịch sử. Không sửa được số tiền và thời gian đã ghi.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam ghi nhầm 65.000đ chuyển khoản thành tiền mặt. Sau khi được duyệt, số tiền mặt phải có giảm 65.000đ.
+
+### BR-705 · E1-Q01.7
+Accountant hoặc Branch Manager đánh dấu khoản thanh toán chưa nhận được, kèm lý do. Đơn vẫn đóng, số tiền chuyển sang nhóm chưa thu, gắn với ca và thu ngân. Khi tiền đến sau, đánh dấu đã nhận. Hệ thống không bao giờ tự trừ lương. Quy tắc áp dụng cho mọi phương thức ngoài tiền mặt.
+
+> **V1**
+
+Nghiệm thu đề xuất — Sao kê không có 65.000đ của đơn 27. Báo cáo hiện 65.000đ chưa thu thay vì đã nhận.
+
+### BR-706 · E1-Q01.8
+Hoàn theo món đã chọn hoặc theo số tiền, có duyệt theo BR-587. Món được hoàn theo số tiền thực trả sau giảm giá. Tổng các lần hoàn của một đơn không vượt số đã trả, đơn hiện đã hoàn một phần hoặc toàn bộ. Ghi phương thức hoàn. Tiền mặt trừ vào ca đang mở của người yêu cầu. Với chuyển khoản, người có quyền chuyển thực hiện tại ngân hàng và ghi mã giao dịch.
+
+> **V1**
+
+Nghiệm thu đề xuất — Một trong năm ly bị sai và có giá 27.000đ sau giảm giá. Số tiền hoàn là 27.000đ, không phải giá menu 30.000đ.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4648,7 +4704,7 @@ Nghiệm thu đề xuất — Máy in kẹt giấy và Nam in lại. Tờ thứ 
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
-- [E.1](modules/E-payments-and-finance/01-payments.md) · E1-Q01 đang mở: phương thức thanh toán, trả kết hợp, tiền thối, mã QR chuyển khoản, kiểm tra chuyển khoản, sửa phương thức, chuyển khoản không nhận được và hoàn một phần.
+- [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md) · E2-Q01 đang mở: kết nối nhà cung cấp hóa đơn điện tử, thời điểm lập, thông tin người mua, cấu hình thuế, nhà cung cấp bị gián đoạn, điều chỉnh và phí phục vụ. Nghị định 254/2026 nêu ngành ăn uống trong nhóm dùng hóa đơn điện tử từ máy tính tiền nên chủ đề này ảnh hưởng đến phạm vi phát hành. Luật sư hoặc tư vấn thuế phải xác nhận cách hiểu này.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.
