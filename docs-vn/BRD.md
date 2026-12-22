@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3373,7 +3373,7 @@ Nghiệm thu đề xuất — Tạo CN11 thì thấy ngay giá của thương hi
 Nghiệm thu đề xuất — Người chỉ có quyền duyệt giá tại CN07 duyệt được giá riêng của quán nhưng không duyệt được giá thương hiệu.
 
 ### BR-549 · A5-Q01.7
-Mỗi thương hiệu dùng một menu. Product Manager chọn chi nhánh được bán từng món trong phạm vi của mình. Branch Manager chỉ tạm dừng và mở bán lại món mà quán có bán (BR-502). Phân biệt "không bán tại quán" với "tạm dừng".
+Mỗi thương hiệu dùng một menu. Product Manager chọn chi nhánh được bán từng món trong phạm vi của mình. BR-661 quy định mặc định. Branch Manager chỉ tạm dừng và mở bán lại món mà quán có bán (BR-502). Phân biệt "không bán tại quán" với "tạm dừng".
 
 > **V1**
 
@@ -4298,6 +4298,56 @@ Mỗi thành phần là một dòng riêng có ghi thuộc combo nào. Món ch�
 
 Nghiệm thu đề xuất — Hết bánh mì sau khi gửi và không có món thay. Lan duyệt và hóa đơn giảm 20.455đ.
 
+### BR-657 · B4-Q01.1
+Nhân viên xem theo danh mục hoặc tìm theo tên, mã món. Tìm kiếm không phân biệt dấu và chữ hoa, chữ thường. Kết quả gồm món và combo bán tại quán, kể cả đang tạm dừng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam gõ "ca phe sua" và tìm thấy "Cà phê sữa".
+
+### BR-658 · B4-Q01.2
+Product Manager có phạm vi thương hiệu đặt thứ tự danh mục và món một lần cho cả thương hiệu. Mọi chi nhánh hiện cùng thứ tự. Món mới nằm cuối danh mục cho đến khi có người chuyển.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà chuyển từ CN01 sang CN02 và thấy cà phê sữa ở cùng vị trí.
+
+### BR-659 · B4-Q01.3
+V1 chưa có giờ bán cho từng món. Branch Manager tạm dừng và mở lại bằng tay theo BR-502. Món đang tạm dừng vẫn giữ trạng thái đó cho đến khi có người mở lại, kể cả sang ngày hôm sau.
+
+> **V1** · Tạm dừng bằng tay · **Enhance** · giờ bán theo tuần cho từng món
+
+Nghiệm thu đề xuất — Lan tạm dừng bánh mì lúc 10:00. Đến 07:00 hôm sau món vẫn tạm dừng cho đến khi Lan mở lại.
+
+### BR-660 · B4-Q01.4
+Hiện hoặc ẩn món theo bảng dưới. Branch Manager được ghi lý do ngắn khi tạm dừng. Máy chủ áp dụng cùng quy tắc khi gửi đơn, nên món vừa bị tạm dừng sẽ bị từ chối kèm tên món.
+
+| Tình trạng | Màn hình ghi đơn |
+|---|---|
+| Gọi được | Bình thường |
+| Tạm dừng tại quán | Mờ, kèm lý do nếu có |
+| Chưa có giá đã duyệt | Ẩn với nhân viên và báo cho Product Manager |
+| Không bán tại quán | Ẩn |
+| Bản nháp hoặc ngừng kinh doanh | Ẩn |
+
+> **V1**
+
+Nghiệm thu đề xuất — Cà phê trứng tạm dừng với lý do "hết trứng". Nhân viên thấy món mờ và giải thích được cho khách.
+
+### BR-661 · B4-Q01.5
+Mặc định món hoặc combo được bán tại mọi chi nhánh của thương hiệu, kể cả chi nhánh tạo sau. Product Manager ghi những chi nhánh không bán. Thay đổi danh sách này áp dụng ngay theo BR-551. Cách này theo quy tắc giá trị chung tại BR-547.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bánh sừng bò không bán tại CN02. Chi nhánh mới CN05 bán ngay từ đầu.
+
+### BR-662 · B4-Q01.6
+Có trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR, không cần đăng nhập. Trang hiện tên, ảnh, mô tả, giá tại quán đó, món tạm dừng và thông tin dị ứng đã khai báo. Trang không nhận đơn và chỉ chứa dữ liệu L1 (BR-510). Trang tắt cho đến khi Product Manager bật cho chi nhánh. Phần việc này thuộc đợt 2.
+
+> **V1** · Menu chỉ xem theo chi nhánh · **Enhance** · menu theo kênh hoặc khu vực, nhiều ngôn ngữ, thiết kế menu in và khách tự đặt món
+
+Nghiệm thu đề xuất — Một giá riêng được duyệt tại CN07. Trang của CN07 hiện giá mới, trang của các quán khác không đổi.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4312,7 +4362,7 @@ Nghiệm thu đề xuất — Hết bánh mì sau khi gửi và không có món 
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [B.4](modules/B-products-and-menus/04-menus.md) · B4-Q01 đang mở: tìm món, thứ tự hiển thị, giờ bán món, món không gọi được, chi nhánh bán món mới và trang menu cho khách.
+- [B.5](modules/B-products-and-menus/05-prices.md) · B5-Q01 đang mở: thuế trong giá hiển thị, số tiền hợp lệ, thay đổi bất thường, đổi giá hàng loạt, giá tại chỗ và mang đi, món thời giá.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

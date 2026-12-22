@@ -6,7 +6,7 @@
 
 ## Cách đọc bản rà soát
 
-Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến B3-Q01. Phần danh mục còn lại vẫn mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md), [B.4](modules/B-products-and-menus/04-menus.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến B4-Q01. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
@@ -21,7 +21,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | Đợt | Mục tiêu | Nội dung chính |
 |---|---|---|
 | 1 | Một quán bán được trọn ngày | Thiết lập, tài khoản, MFA, vai trò, menu, giá, đơn hàng, thanh toán, ca, mã hóa, nhật ký, sao lưu |
-| 2 | Một chuỗi vận hành nhiều quán | Kho, yêu cầu cấp hàng, nhiều thương hiệu, combo, ủy quyền, điều chuyển giữa các quán, lưu trữ chi nhánh |
+| 2 | Một chuỗi vận hành nhiều quán | Kho, yêu cầu cấp hàng, nhiều thương hiệu, combo, trang menu cho khách, ủy quyền, điều chuyển giữa các quán, lưu trữ chi nhánh |
 | 3 | Nền tảng phục vụ nhiều doanh nghiệp | Quyền hỗ trợ, xuất toàn bộ, tạm ngưng, đóng doanh nghiệp, xóa tự động theo hạn, trang trạng thái |
 
 ## Thống kê quyết định
@@ -77,7 +77,8 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | B1-Q01 · Món và danh mục | 4 | 0 | 3 | 0 |
 | B2-Q01 · Size và tùy chọn | 4 | 0 | 3 | 0 |
 | B3-Q01 · Combo | 4 | 0 | 2 | 0 |
-| Tổng | 256 | 237 | 152 | 11 |
+| B4-Q01 · Hiển thị thực đơn | 4 | 0 | 2 | 0 |
+| Tổng | 260 | 237 | 154 | 11 |
 
 ## Quyết định đã loại
 
@@ -140,3 +141,4 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | B1-Q01 | — | BR-637–BR-639 |
 | B2-Q01 | — | BR-645–BR-647 |
 | B3-Q01 | — | BR-651–BR-652 |
+| B4-Q01 | — | BR-659, BR-662 |

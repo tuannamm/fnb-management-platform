@@ -6,19 +6,52 @@ B.4 covers M09. It does not reopen one menu per brand and items chosen by branch
 
 | Topic | Question | Status |
 |---|---|---|
-| B4-Q01 | How do staff and guests see and use the menu? | Open |
+| B4-Q01 | How do staff and guests see and use the menu? | Confirmed · BR-657–BR-662 |
 
-## B4-Q01 — Showing the menu · Open
+## B4-Q01 — Showing the menu · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. The proposal places B4-Q01.1–B4-Q01.5 in build stage 1 and the guest page in B4-Q01.6 in stage 2.
+This work belongs to build stage 1, except the guest page in BR-662, which belongs to stage 2.
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| B4-Q01.1 | How do staff find an item? | One long list | By category and by search without accents or by code | A layout each employee builds |
-| B4-Q01.2 | Who decides the display order? | Alphabetical | Product Manager, once for the brand | Best sellers first, changing by itself |
-| B4-Q01.3 | Can an item be limited to certain hours? | Not in V1, branches pause it by hand | Weekly selling hours for each item | A separate menu for each part of the day |
-| B4-Q01.4 | How are items that cannot be ordered shown? | Hidden | Paused items are greyed with the reason, and items not sold here are hidden | Shown as normal and refused when sent |
-| B4-Q01.5 | Which branches sell a new item? | None until chosen | All by default, including later branches, with exceptions chosen by Product Manager | Asked every time |
-| B4-Q01.6 | Do guests see a menu in V1? | No | A read-only page for each branch, opened by link or QR code | Guests order from it |
+### B4-Q01.1 — How do staff find an item?
 
-**Enhance** · Selling hours for each item, menus by channel or area, several languages, a printed menu designer and self-ordering.
+**B.** Staff browse by category or search by name or code. Search ignores accents and letter case. It covers items and combos sold at the branch, including paused ones.
+
+> **V1**
+
+### B4-Q01.2 — Who decides the display order?
+
+**B.** Product Manager with brand scope sets the order of categories and items once for the brand. Every branch shows the same order. A new item appears last in its category until somebody moves it.
+
+> **V1**
+
+### B4-Q01.3 — Can an item be limited to certain hours?
+
+**A.** V1 has no selling hours for items. Branch Manager pauses and resumes an item by hand under BR-502. A paused item stays paused until somebody resumes it, including on the next day.
+
+> **V1** · Pausing by hand · **Enhance** · weekly selling hours for each item
+
+### B4-Q01.4 — How are items that cannot be ordered shown?
+
+**B.** Show or hide each item as listed below. Branch Manager may give a short reason when pausing. The server applies the same rule when an order is sent, so an item paused in the meantime is refused with its name.
+
+| Situation | Ordering screen |
+|---|---|
+| Can be ordered | Normal |
+| Paused at the branch | Greyed, with the reason if given |
+| No approved price | Hidden from staff and reported to Product Manager |
+| Not sold at the branch | Hidden |
+| Draft or discontinued | Hidden |
+
+> **V1**
+
+### B4-Q01.5 — Which branches sell a new item?
+
+**B.** By default an item or combo is sold at every branch of its brand, including branches created later. Product Manager records the branches that do not sell it. Changing this list applies at once under BR-551. This follows the shared-value rule in BR-547.
+
+> **V1**
+
+### B4-Q01.6 — Do guests see a menu in V1?
+
+**B.** Offer a read-only page for each branch, opened by a link or QR code without sign-in. It shows names, photos, descriptions, prices at that branch, paused items and declared allergens. It takes no orders and contains only L1 data (BR-510). The page is off until Product Manager turns it on for a branch. This work belongs to build stage 2.
+
+> **V1** · Read-only branch menu · **Enhance** · menus by channel or area, several languages, printed designs and self-ordering

@@ -60,7 +60,7 @@ A.5 decides how a value set once applies to many branches. It does not reopen th
 
 ### A5-Q01.7 — How are items on sale chosen by branch?
 
-**B.** Use one menu per brand. Product Manager chooses which branches sell each item within their scope. Branch Manager may only pause and resume an item its branch sells (BR-502). Show "not sold here" separately from "paused".
+**B.** Use one menu per brand. Product Manager chooses which branches sell each item within their scope. BR-661 sets the default. Branch Manager may only pause and resume an item its branch sells (BR-502). Show "not sold here" separately from "paused".
 
 > **V1**
 

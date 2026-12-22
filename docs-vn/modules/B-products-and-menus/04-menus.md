@@ -6,19 +6,52 @@ B.4 thuộc M09. B.4 không mở lại việc mỗi thương hiệu một menu v
 
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
-| B4-Q01 | Nhân viên và khách xem, sử dụng thực đơn thế nào? | Đang thảo luận |
+| B4-Q01 | Nhân viên và khách xem, sử dụng thực đơn thế nào? | Đã chốt · BR-657–BR-662 |
 
-## B4-Q01 — Hiển thị thực đơn · Đang thảo luận
+## B4-Q01 — Hiển thị thực đơn · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đề xuất xếp B4-Q01.1–B4-Q01.5 vào đợt 1 và trang cho khách tại B4-Q01.6 vào đợt 2.
+Phần việc này thuộc đợt 1, trừ trang cho khách tại BR-662 thuộc đợt 2.
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| B4-Q01.1 | Nhân viên tìm món thế nào? | Một danh sách dài | Theo danh mục và tìm không dấu hoặc theo mã | Mỗi nhân viên tự xếp màn hình |
-| B4-Q01.2 | Ai quyết định thứ tự hiển thị? | Theo bảng chữ cái | Product Manager, đặt một lần cho thương hiệu | Món bán chạy lên đầu, tự thay đổi |
-| B4-Q01.3 | Có giới hạn giờ bán của món không? | Chưa có trong V1, quán tạm dừng bằng tay | Giờ bán theo tuần cho từng món | Mỗi buổi một menu riêng |
-| B4-Q01.4 | Món không gọi được hiển thị ra sao? | Ẩn đi | Món tạm dừng hiện mờ kèm lý do, món không bán tại quán thì ẩn | Hiện bình thường và từ chối khi gửi |
-| B4-Q01.5 | Món mới bán ở chi nhánh nào? | Không nơi nào cho đến khi chọn | Mặc định mọi chi nhánh, kể cả chi nhánh mở sau, Product Manager chọn ngoại lệ | Hỏi mỗi lần |
-| B4-Q01.6 | Khách có xem được menu trong V1 không? | Không | Trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR | Khách đặt món ngay trên đó |
+### B4-Q01.1 — Nhân viên tìm món thế nào?
 
-**Enhance** · Giờ bán cho từng món, menu theo kênh hoặc khu vực, nhiều ngôn ngữ, công cụ thiết kế menu in và khách tự đặt món.
+**B.** Nhân viên xem theo danh mục hoặc tìm theo tên, mã món. Tìm kiếm không phân biệt dấu và chữ hoa, chữ thường. Kết quả gồm món và combo bán tại quán, kể cả đang tạm dừng.
+
+> **V1**
+
+### B4-Q01.2 — Ai quyết định thứ tự hiển thị?
+
+**B.** Product Manager có phạm vi thương hiệu đặt thứ tự danh mục và món một lần cho cả thương hiệu. Mọi chi nhánh hiện cùng thứ tự. Món mới nằm cuối danh mục cho đến khi có người chuyển.
+
+> **V1**
+
+### B4-Q01.3 — Có giới hạn giờ bán của món không?
+
+**A.** V1 chưa có giờ bán cho từng món. Branch Manager tạm dừng và mở lại bằng tay theo BR-502. Món đang tạm dừng vẫn giữ trạng thái đó cho đến khi có người mở lại, kể cả sang ngày hôm sau.
+
+> **V1** · Tạm dừng bằng tay · **Enhance** · giờ bán theo tuần cho từng món
+
+### B4-Q01.4 — Món không gọi được hiển thị ra sao?
+
+**B.** Hiện hoặc ẩn món theo bảng dưới. Branch Manager được ghi lý do ngắn khi tạm dừng. Máy chủ áp dụng cùng quy tắc khi gửi đơn, nên món vừa bị tạm dừng sẽ bị từ chối kèm tên món.
+
+| Tình trạng | Màn hình ghi đơn |
+|---|---|
+| Gọi được | Bình thường |
+| Tạm dừng tại quán | Mờ, kèm lý do nếu có |
+| Chưa có giá đã duyệt | Ẩn với nhân viên và báo cho Product Manager |
+| Không bán tại quán | Ẩn |
+| Bản nháp hoặc ngừng kinh doanh | Ẩn |
+
+> **V1**
+
+### B4-Q01.5 — Món mới bán ở chi nhánh nào?
+
+**B.** Mặc định món hoặc combo được bán tại mọi chi nhánh của thương hiệu, kể cả chi nhánh tạo sau. Product Manager ghi những chi nhánh không bán. Thay đổi danh sách này áp dụng ngay theo BR-551. Cách này theo quy tắc giá trị chung tại BR-547.
+
+> **V1**
+
+### B4-Q01.6 — Khách có xem được menu trong V1 không?
+
+**B.** Có trang chỉ xem cho từng chi nhánh, mở bằng liên kết hoặc mã QR, không cần đăng nhập. Trang hiện tên, ảnh, mô tả, giá tại quán đó, món tạm dừng và thông tin dị ứng đã khai báo. Trang không nhận đơn và chỉ chứa dữ liệu L1 (BR-510). Trang tắt cho đến khi Product Manager bật cho chi nhánh. Phần việc này thuộc đợt 2.
+
+> **V1** · Menu chỉ xem theo chi nhánh · **Enhance** · menu theo kênh hoặc khu vực, nhiều ngôn ngữ, thiết kế menu in và khách tự đặt món

@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -142,6 +142,8 @@ Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đư
 - Nâng size, đổi món có phụ thu, giới hạn lựa chọn và phân bổ giá trị cho báo cáo và hoàn tiền.
 
 ### M09. Thực đơn
+
+- [B4-Q01](modules/B-products-and-menus/04-menus.md) (BR-657–BR-662) · **V1** · Tìm không dấu, một thứ tự hiển thị theo thương hiệu, hiện lý do tạm dừng, món mới mặc định bán ở mọi quán và trang chỉ xem cho khách. **Enhance** · Giờ bán món, menu theo kênh hoặc khu vực, nhiều ngôn ngữ và thiết kế menu in.
 
 - Nhiều menu theo chi nhánh, thời gian, bữa sáng, trưa, tối, kênh bán và khu vực.
 - Đa ngôn ngữ, sắp xếp hiển thị, lên lịch xuất bản, sao chép và quản lý phiên bản.

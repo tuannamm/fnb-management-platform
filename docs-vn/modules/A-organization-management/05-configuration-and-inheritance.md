@@ -60,7 +60,7 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 ### A5-Q01.7 — Chọn món bán theo chi nhánh thế nào?
 
-**B.** Mỗi thương hiệu dùng một menu. Product Manager chọn chi nhánh được bán từng món trong phạm vi của mình. Branch Manager chỉ tạm dừng và mở bán lại món mà quán có bán (BR-502). Phân biệt "không bán tại quán" với "tạm dừng".
+**B.** Mỗi thương hiệu dùng một menu. Product Manager chọn chi nhánh được bán từng món trong phạm vi của mình. BR-661 quy định mặc định. Branch Manager chỉ tạm dừng và mở bán lại món mà quán có bán (BR-502). Phân biệt "không bán tại quán" với "tạm dừng".
 
 > **V1**
 

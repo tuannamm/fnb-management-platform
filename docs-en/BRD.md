@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3373,7 +3373,7 @@ Set a brand price and allow an own branch price where needed. Creating, changing
 Proposed acceptance scenario — A user with price approval only for CN07 can approve its own price but not the brand price.
 
 ### BR-549 · A5-Q01.7
-Use one menu per brand. Product Manager chooses which branches sell each item within their scope. Branch Manager may only pause and resume an item its branch sells (BR-502). Show "not sold here" separately from "paused".
+Use one menu per brand. Product Manager chooses which branches sell each item within their scope. BR-661 sets the default. Branch Manager may only pause and resume an item its branch sells (BR-502). Show "not sold here" separately from "paused".
 
 > **V1**
 
@@ -4298,6 +4298,56 @@ Each component is a separate line that names its combo. Prepared items go to the
 
 Proposed acceptance scenario — The sandwich runs out after sending and nothing can replace it. Lan approves, and 20,455 VND is taken off the bill.
 
+### BR-657 · B4-Q01.1
+Staff browse by category or search by name or code. Search ignores accents and letter case. It covers items and combos sold at the branch, including paused ones.
+
+> **V1**
+
+Proposed acceptance scenario — Nam types "ca phe sua" and finds "Cà phê sữa".
+
+### BR-658 · B4-Q01.2
+Product Manager with brand scope sets the order of categories and items once for the brand. Every branch shows the same order. A new item appears last in its category until somebody moves it.
+
+> **V1**
+
+Proposed acceptance scenario — Hà moves from CN01 to CN02 and finds milk coffee in the same position.
+
+### BR-659 · B4-Q01.3
+V1 has no selling hours for items. Branch Manager pauses and resumes an item by hand under BR-502. A paused item stays paused until somebody resumes it, including on the next day.
+
+> **V1** · Pausing by hand · **Enhance** · weekly selling hours for each item
+
+Proposed acceptance scenario — Lan pauses the sandwich at 10:00. It is still paused at 07:00 the next day until Lan resumes it.
+
+### BR-660 · B4-Q01.4
+Show or hide each item as listed below. Branch Manager may give a short reason when pausing. The server applies the same rule when an order is sent, so an item paused in the meantime is refused with its name.
+
+| Situation | Ordering screen |
+|---|---|
+| Can be ordered | Normal |
+| Paused at the branch | Greyed, with the reason if given |
+| No approved price | Hidden from staff and reported to Product Manager |
+| Not sold at the branch | Hidden |
+| Draft or discontinued | Hidden |
+
+> **V1**
+
+Proposed acceptance scenario — Egg coffee is paused with the reason "no eggs". Staff see it greyed and can tell the guest why.
+
+### BR-661 · B4-Q01.5
+By default an item or combo is sold at every branch of its brand, including branches created later. Product Manager records the branches that do not sell it. Changing this list applies at once under BR-551. This follows the shared-value rule in BR-547.
+
+> **V1**
+
+Proposed acceptance scenario — Croissants are not sold at CN02. A new CN05 sells them from the start.
+
+### BR-662 · B4-Q01.6
+Offer a read-only page for each branch, opened by a link or QR code without sign-in. It shows names, photos, descriptions, prices at that branch, paused items and declared allergens. It takes no orders and contains only L1 data (BR-510). The page is off until Product Manager turns it on for a branch. This work belongs to build stage 2.
+
+> **V1** · Read-only branch menu · **Enhance** · menus by channel or area, several languages, printed designs and self-ordering
+
+Proposed acceptance scenario — A price is approved at CN07. The CN07 page shows the new price and other branch pages do not change.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4312,7 +4362,7 @@ Proposed acceptance scenario — The sandwich runs out after sending and nothing
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [B.4](modules/B-products-and-menus/04-menus.md) · B4-Q01 is open: finding items, display order, selling hours, unavailable items, branches for new items and a guest menu page.
+- [B.5](modules/B-products-and-menus/05-prices.md) · B5-Q01 is open: tax in displayed prices, valid amounts, unusual changes, bulk changes, dine-in and takeaway prices and market prices.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

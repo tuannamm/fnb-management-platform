@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -233,6 +233,10 @@ A **build stage** orders work inside V1 (BR-636). **Enhance** is optional work a
 
 A **combo** sells several items together at one price. A **slot** is one place in a combo, such as the drink, with the items a guest may choose. A **component** is the item chosen for a slot. **Revenue allocation** divides the combo price between its components for reports and refunds. A combo differs from an **option group**, which changes one item.
 
-## B4-Q01 — Showing the menu (open)
+## B4-Q01 — Showing the menu
 
-A **menu** is everything a brand sells, arranged by category. The **ordering screen** is what staff use to take orders. A **guest menu page** lets guests read the menu and does not take orders. It differs from **self-ordering**, which is Enhance (BR-564). **Selling hours** limit when one item can be ordered and differ from a branch's **opening hours**. The rules are under discussion.
+A **menu** is everything a brand sells, arranged by category. The **ordering screen** is what staff use to take orders. A **guest menu page** lets guests read the menu and does not take orders. It differs from **self-ordering**, which is Enhance (BR-564). **Selling hours** limit when one item can be ordered and differ from a branch's **opening hours**. They are Enhance (BR-659).
+
+## B5-Q01 — Prices (open)
+
+The **displayed price** is what guests see on the menu. The **recorded price** is stored on an order (BR-552). A **market price** changes often with supply, such as seafood. A **bulk change** proposes new prices for many items together. A **discount** lowers the amount on one order and does not change the price. It belongs to M13 and M32. The rules are under discussion.

@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại B4-Q01 — Hiển thị thực đơn.** [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Tổng kết nhóm A](A-summary.md) · [Rà soát A.8](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [Rà soát A.7](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [Rà soát A.6](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại B5-Q01 — Quy tắc giá bán.** [B.5](modules/B-products-and-menus/05-prices.md) · [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Tổng kết nhóm A](A-summary.md) · [Rà soát A.8](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [Rà soát A.7](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [Rà soát A.6](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -102,7 +102,8 @@ mindmap
 - [B.3](modules/B-products-and-menus/03-combos.md) Combo và set menu (M08)
   - B3-Q01 Combo · đã chốt (BR-651–BR-656) · **V1 + Enhance**
 - [B.4](modules/B-products-and-menus/04-menus.md) Thực đơn (M09)
-  - B4-Q01 Hiển thị thực đơn · đang thảo luận
-- B.5 Giá bán (M10) · dự kiến
+  - B4-Q01 Hiển thị thực đơn · đã chốt (BR-657–BR-662) · **V1 + Enhance**
+- [B.5](modules/B-products-and-menus/05-prices.md) Giá bán (M10)
+  - B5-Q01 Quy tắc giá bán · đang thảo luận
 
 [Thảo luận riêng · Phân chia ứng dụng](product-architecture.md)
