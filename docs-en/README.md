@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at C1-Q01 — Orders.** [C.1](modules/C-sales-and-service/01-orders.md) · [Group B review](B-review.md) · [B.5](modules/B-products-and-menus/05-prices.md) · [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Group A summary](A-summary.md) · [A.8 review](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [A.7 review](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [A.6 review](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at C2-Q01 — Tables and floor service.** [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · [C.1](modules/C-sales-and-service/01-orders.md) · [Group B review](B-review.md) · [B.5](modules/B-products-and-menus/05-prices.md) · [B.4](modules/B-products-and-menus/04-menus.md) · [B.3](modules/B-products-and-menus/03-combos.md) · [B.2](modules/B-products-and-menus/02-variants-and-options.md) · [B.1](modules/B-products-and-menus/01-products.md) · [Group A summary](A-summary.md) · [A.8 review](A8-review.md) · [A.8](modules/A-organization-management/08-audit-security-and-platform.md) · [A.7 review](A7-review.md) · [A.7](modules/A-organization-management/07-lifecycle-management.md) · [A.6 review](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -105,12 +105,13 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
   - B4-Q01 Showing the menu · confirmed (BR-657–BR-662) · **V1 + Enhance**
 - [B.5](modules/B-products-and-menus/05-prices.md) Prices (M10)
   - B5-Q01 Price rules · confirmed (BR-663–BR-668) · **V1 + Enhance**
-- [Group B review](B-review.md) · B5-R01–B5-R02 open
+- [Group B review](B-review.md) · B5-R01–B5-R02 confirmed (BR-669–BR-670) · **V1**
 
 ## Discussion path for group C
 - [C.1](modules/C-sales-and-service/01-orders.md) Orders (M13)
-  - C1-Q01 Order lifecycle · open
-- C.2 Tables and floor service (M12, M15) · planned
+  - C1-Q01 Order lifecycle · confirmed (BR-671–BR-677) · **V1 + Enhance**
+- [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) Tables and floor service (M12, M15)
+  - C2-Q01 Tables and floor service · open
 - C.3 Reservations and specialized sales (M14, M16) · planned
 
 [Optional discussion · App boundaries](product-architecture.md)

@@ -20,13 +20,13 @@ Phần việc này thuộc đợt 1, trừ đổi giá hàng loạt tại BR-666
 
 ### B5-Q01.2 — Số tiền nào hợp lệ?
 
-**B.** Giá món, size và combo là số nguyên đồng lớn hơn 0. Phụ thu tùy chọn và số tiền cộng thêm trong combo được phép bằng 0đ. Cảnh báo khi số tiền không tròn 500đ và vẫn cho lưu. Không dùng giá 0đ để tặng món. M13 quy định cách tặng món.
+**B.** Giá món, size và combo là số nguyên đồng lớn hơn 0. Phụ thu tùy chọn và số tiền cộng thêm trong combo được phép bằng 0đ. Cảnh báo khi số tiền không tròn 500đ và vẫn cho lưu. Không dùng giá 0đ để tặng món. BR-675 quy định cách tặng món.
 
 > **V1**
 
 ### B5-Q01.3 — Phát hiện thay đổi bất thường thế nào?
 
-**B.** Khi giá mới chênh quá 50% so với giá hiện tại, cảnh báo cho cả người đề xuất và người duyệt kèm giá cũ, giá mới và phần trăm. Người duyệt phải xác nhận riêng cảnh báo đó. Quy tắc áp dụng cho món, size, phụ thu, combo và giá riêng tại chi nhánh.
+**B.** Khi giá mới chênh quá 50% so với giá hiện tại, cảnh báo cho cả người đề xuất và người duyệt kèm giá cũ, giá mới và phần trăm. Người duyệt phải xác nhận riêng cảnh báo đó. Quy tắc áp dụng cho món, size, phụ thu, combo và giá riêng tại chi nhánh. BR-669 áp dụng cho giá đặt lần đầu.
 
 > **V1**
 
@@ -54,6 +54,18 @@ Phần việc này thuộc đợt 1, trừ đổi giá hàng loạt tại BR-666
 
 > **V1** · Chỉ dùng giá đã duyệt · **Enhance** · thời giá đi cùng bán theo cân
 
-## Rà soát nhóm B
+## Quyết định từ rà soát nhóm B · **V1**
 
-Đã ghi nhận đủ năm phần. Xem [rà soát nhóm B](../../B-review.md) với hai tình huống còn mở, B5-R01–B5-R02.
+Các quyết định này khép những tình huống trong [rà soát nhóm B](../../B-review.md).
+
+### B5-R01 — Phát hiện giá nhập sai lần đầu thế nào?
+
+**B.** Với giá đặt lần đầu, hiện giá thấp nhất và cao nhất trong cùng danh mục. Khi giá mới thấp hơn một nửa giá thấp nhất hoặc cao hơn gấp đôi giá cao nhất, cảnh báo cho người đề xuất và người duyệt, người duyệt phải xác nhận riêng như tại BR-665. Khi danh mục chưa có giá nào khác, ghi rõ là không có gì để so sánh.
+
+> **V1**
+
+### B5-R02 — Phát hiện giá combo lỗi thời thế nào?
+
+**B.** Khi giá một thành phần đổi, liệt kê các combo bị ảnh hưởng và báo cho Product Manager. Cảnh báo khi combo bằng hoặc đắt hơn tổng các thành phần rẻ nhất được phép khi mua lẻ tại quán đó. Không tự đổi giá combo. Phần việc này thuộc đợt 2.
+
+> **V1**

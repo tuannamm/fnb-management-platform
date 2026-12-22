@@ -1,6 +1,6 @@
 # A.2 — Users and identity
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A2-Q01 — Account and identity model · **V1 + Enhance**
 
@@ -1389,7 +1389,7 @@ Nam · Platform account
 
 ### A2-Q07.7 — What if the connection drops?
 
-**B.** Show connection loss and block server-dependent actions. On reconnect check the session, permissions and server outcome before retrying an uncertain submission. Display the existing record if created. Allow safe retry only after confirming it was not created. Do not queue offline work.
+**B.** Show connection loss and block server-dependent actions. On reconnect check the session, permissions and server outcome before retrying an uncertain submission. Display the existing record if created. Allow safe retry only after confirming it was not created. Do not queue offline work. BR-676 applies this to sales.
 
 > **V1**
 

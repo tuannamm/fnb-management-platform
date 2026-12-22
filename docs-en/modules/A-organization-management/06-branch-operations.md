@@ -47,7 +47,7 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 
 **B.** Branch Manager keeps a simple table list for the branch. Each table has at most one open order and shows as free or in use. A dine-in order must have a table when the branch has a table list. A branch without tables needs no list.
 
-> **V1** · Table list · **Enhance** · floor plan, reservations, moving and merging tables
+> **V1** · Table list, moving to a free table (BR-673) · **Enhance** · floor plan, reservations and merging tables
 
 ### A6-Q01.6 — Who may cancel an item?
 

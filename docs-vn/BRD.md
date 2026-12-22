@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2761,7 +2761,7 @@ Thu hồi ngay quyền bị ảnh hưởng trên mọi phiên. Máy chủ từ c
 Nghiệm thu đề xuất — Nghỉ việc tại Mây Coffee làm mất quyền phát sinh từ việc làm ở đó. Quyền độc lập tại Lá Tea vẫn còn.
 
 ### BR-462 · A2-Q07.7
-Thông báo mất kết nối và chặn thao tác cần máy chủ. Khi có mạng, kiểm tra phiên, quyền và kết quả trên máy chủ trước khi thử lại yêu cầu chưa rõ trạng thái. Hiển thị bản ghi đã tạo. Chỉ cho gửi lại an toàn sau khi xác nhận chưa tạo. Không xếp hàng giao dịch ngoại tuyến.
+Thông báo mất kết nối và chặn thao tác cần máy chủ. Khi có mạng, kiểm tra phiên, quyền và kết quả trên máy chủ trước khi thử lại yêu cầu chưa rõ trạng thái. Hiển thị bản ghi đã tạo. Chỉ cho gửi lại an toàn sau khi xác nhận chưa tạo. Không xếp hàng giao dịch ngoại tuyến. BR-676 áp dụng quy tắc này cho bán hàng.
 
 > **V1**
 
@@ -3125,7 +3125,7 @@ Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồ
 Nghiệm thu đề xuất — Nhật ký cho biết trường CCCD được yêu cầu và bị từ chối mà không chứa số CCCD.
 
 ### BR-516 · A3-R01
-Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món và BR-575 bổ sung chênh lệch ca. BR-587 bổ sung hoàn tiền và BR-588 gợi ý tùy chọn cho Branch Manager. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
+Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món và BR-575 bổ sung chênh lệch ca. BR-587 bổ sung hoàn tiền và BR-588 gợi ý tùy chọn cho Branch Manager. BR-675 bổ sung giảm giá. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
 
 > **V1**
 
@@ -3402,7 +3402,7 @@ Nghiệm thu đề xuất — Quản lý CN01 đổi được giờ hoạt độ
 Nghiệm thu đề xuất — Giá được duyệt lúc 22:30 sau giờ đóng cửa là giá áp dụng khi CN01 mở cửa sáng hôm sau.
 
 ### BR-552 · A5-Q02.3
-Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. Không tính lại đơn đã đóng. M13 quy định việc sửa và hủy đơn.
+Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. Không tính lại đơn đã đóng. BR-674 quy định việc đổi món và BR-570 quy định việc hủy.
 
 > **V1**
 
@@ -3543,7 +3543,7 @@ Nghiệm thu đề xuất — Hai cà phê sữa của bàn 4 xuất hiện mộ
 ### BR-569 · A6-Q01.5
 Branch Manager quản lý danh sách bàn đơn giản của quán. Mỗi bàn có tối đa một đơn đang mở và hiện trống hoặc đang dùng. Đơn tại chỗ phải chọn bàn khi quán có danh sách bàn. Quán không có bàn thì không cần danh sách.
 
-> **V1** · Danh sách bàn · **Enhance** · sơ đồ, đặt chỗ, chuyển và gộp bàn
+> **V1** · Danh sách bàn, chuyển sang bàn trống (BR-673) · **Enhance** · sơ đồ, đặt chỗ và gộp bàn
 
 Nghiệm thu đề xuất — Bàn 4 đang có đơn mở. Hệ thống từ chối tạo đơn thứ hai và mở đơn hiện có.
 
@@ -4251,7 +4251,7 @@ Mỗi ô liệt kê các món được phép kèm size, món mặc định nếu
 Nghiệm thu đề xuất — Ô đồ uống cho phép cà phê sữa M, trà đào M và trà sữa M cộng thêm 5.000đ. Hệ thống từ chối size L.
 
 ### BR-653 · B3-Q01.3
-Combo có một giá, cộng thêm số tiền của món đã chọn và phụ thu của tùy chọn đã chọn. Giá combo và số tiền cộng thêm cần duyệt và được có giá trị riêng tại chi nhánh như các giá khác (BR-548, BR-553). Đổi giá lẻ của một thành phần không làm đổi giá combo.
+Combo có một giá, cộng thêm số tiền của món đã chọn và phụ thu của tùy chọn đã chọn. Giá combo và số tiền cộng thêm cần duyệt và được có giá trị riêng tại chi nhánh như các giá khác (BR-548, BR-553). Đổi giá lẻ của một thành phần không làm đổi giá combo. BR-670 phát hiện combo có giá lỗi thời.
 
 | Khách chọn | Tính tiền |
 |---|---:|
@@ -4356,14 +4356,14 @@ Rồi. Giá trên menu là số tiền khách trả. M21 tách phần thuế cho
 Nghiệm thu đề xuất — Cà phê sữa ghi 30.000đ. Khách trả 30.000đ dù áp dụng mức thuế nào.
 
 ### BR-664 · B5-Q01.2
-Giá món, size và combo là số nguyên đồng lớn hơn 0. Phụ thu tùy chọn và số tiền cộng thêm trong combo được phép bằng 0đ. Cảnh báo khi số tiền không tròn 500đ và vẫn cho lưu. Không dùng giá 0đ để tặng món. M13 quy định cách tặng món.
+Giá món, size và combo là số nguyên đồng lớn hơn 0. Phụ thu tùy chọn và số tiền cộng thêm trong combo được phép bằng 0đ. Cảnh báo khi số tiền không tròn 500đ và vẫn cho lưu. Không dùng giá 0đ để tặng món. BR-675 quy định cách tặng món.
 
 > **V1**
 
 Nghiệm thu đề xuất — Giá 30.300đ hiện cảnh báo và vẫn lưu được. Giá 0đ bị từ chối.
 
 ### BR-665 · B5-Q01.3
-Khi giá mới chênh quá 50% so với giá hiện tại, cảnh báo cho cả người đề xuất và người duyệt kèm giá cũ, giá mới và phần trăm. Người duyệt phải xác nhận riêng cảnh báo đó. Quy tắc áp dụng cho món, size, phụ thu, combo và giá riêng tại chi nhánh.
+Khi giá mới chênh quá 50% so với giá hiện tại, cảnh báo cho cả người đề xuất và người duyệt kèm giá cũ, giá mới và phần trăm. Người duyệt phải xác nhận riêng cảnh báo đó. Quy tắc áp dụng cho món, size, phụ thu, combo và giá riêng tại chi nhánh. BR-669 áp dụng cho giá đặt lần đầu.
 
 > **V1**
 
@@ -4396,6 +4396,88 @@ Không. Khi giá nhập thay đổi, chi nhánh dùng giá riêng theo BR-548 v�
 
 Nghiệm thu đề xuất — Nam gửi đơn qua API kèm giá 20.000đ. Máy chủ bỏ qua và dùng giá đã duyệt.
 
+### BR-669 · B5-R01
+Với giá đặt lần đầu, hiện giá thấp nhất và cao nhất trong cùng danh mục. Khi giá mới thấp hơn một nửa giá thấp nhất hoặc cao hơn gấp đôi giá cao nhất, cảnh báo cho người đề xuất và người duyệt, người duyệt phải xác nhận riêng như tại BR-665. Khi danh mục chưa có giá nào khác, ghi rõ là không có gì để so sánh.
+
+> **V1**
+
+Nghiệm thu đề xuất — Giá các món cà phê từ 25.000đ đến 45.000đ. Món cà phê mới giá 3.500đ hiện cảnh báo.
+
+### BR-670 · B5-R02
+Khi giá một thành phần đổi, liệt kê các combo bị ảnh hưởng và báo cho Product Manager. Cảnh báo khi combo bằng hoặc đắt hơn tổng các thành phần rẻ nhất được phép khi mua lẻ tại quán đó. Không tự đổi giá combo. Phần việc này thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — Giá mua lẻ giảm còn tổng 44.000đ trong khi combo vẫn 45.000đ. Product Manager nhận được cảnh báo.
+
+### BR-671 · C1-Q01.1
+Theo dõi riêng đơn, thanh toán và từng món, theo bảng dưới. Hàng bán sẵn được tính là đã xong ngay khi gửi. Đơn đóng khi đã trả tiền và mọi món đã xong hoặc đã hủy. Đơn đã đóng không mở lại, sai sót sau đó được xử lý bằng hoàn tiền (BR-587).
+
+| Mặt | Giá trị |
+|---|---|
+| Đơn | Mở, đã đóng, đã hủy |
+| Thanh toán | Chưa trả, đã trả, đã hoàn |
+| Từng món | Chờ gửi, đang làm, đã xong, đã hủy |
+
+> **V1** · Ba mặt trạng thái riêng · **Enhance** · hẹn giờ chế biến
+
+Nghiệm thu đề xuất — Đơn mang đi đã trả tiền khi còn một ly đang làm. Đơn vẫn mở cho đến khi làm xong ly đó.
+
+### BR-672 · C1-Q01.2
+Mỗi đơn có số ngắn đếm lại từ 1 vào mỗi ngày kinh doanh tại từng chi nhánh, dùng để gọi khách. Kèm một mã cố định, duy nhất trong doanh nghiệp để tra cứu. Số của đơn đã hủy không dùng lại trong ngày.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 gọi đơn 27 hôm nay và hôm qua cũng có đơn 27. Hai mã cố định khác nhau.
+
+### BR-673 · C1-Q01.3
+Được. Phục vụ hoặc Thu ngân chuyển đơn đang mở sang một bàn trống trong cùng chi nhánh. Món, trạng thái và lịch sử giữ nguyên, danh sách cần làm hiện bàn mới. Quyết định này sửa BR-569.
+
+> **V1** · Chuyển sang bàn trống · **Enhance** · gộp bàn, tách hóa đơn và chuyển món giữa các đơn
+
+Nghiệm thu đề xuất — Đơn 27 chuyển từ bàn 4 sang bàn 9. Bàn 4 trống và nhân viên mang cà phê ra bàn 9.
+
+### BR-674 · C1-Q01.4
+Xét theo rủi ro như bảng dưới. Người có tùy chọn duyệt hủy món (BR-570) duyệt. Đánh dấu rõ món vừa đổi trong danh sách cần làm và giữ cả hai phiên bản trong lịch sử. Không đổi được món trên đơn đã trả tiền, trừ thay thành phần combo theo BR-656.
+
+| Thay đổi | Món chưa xong | Món đã xong |
+|---|---|---|
+| Số tiền tăng hoặc giữ nguyên | Nhân viên đổi được | Cần duyệt |
+| Số tiền giảm | Cần duyệt | Cần duyệt |
+| Chỉ đổi ghi chú, ví dụ ít đá | Nhân viên đổi được | Không đổi được, gọi món mới |
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà đổi một ly từ M sang L khi chưa làm. Không cần duyệt. Đổi từ L sang M phải chờ Lan duyệt.
+
+### BR-675 · C1-Q01.5
+Giảm đơn theo số tiền hoặc phần trăm, hoặc tặng món. Chọn lý do từ danh sách cố định như phục vụ chậm, món lỗi, khách quen hoặc nhân viên. Người có tùy chọn duyệt giảm giá theo BR-516 duyệt, người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Khi lập báo cáo, chia mức giảm của đơn cho các món theo tỷ lệ số tiền. Bảng dưới nêu các quy tắc khác. Ghi nhật ký mọi lần giảm giá.
+
+| Quy tắc | Nội dung |
+|---|---|
+| Giá gốc | Vẫn ghi trên đơn, báo cáo tách riêng số đã giảm |
+| Số lần | Mỗi đơn tối đa một mức giảm, có thể tặng thêm từng món |
+| Giới hạn | Không giảm quá tổng đơn, giảm toàn bộ được xem là tặng cả đơn |
+| Sau khi trả tiền | Không giảm nữa, dùng hoàn tiền (BR-587) |
+
+> **V1** · Giảm giá có lý do và duyệt · **Enhance** · mã khuyến mãi và khuyến mãi tự động
+
+Nghiệm thu đề xuất — Lan tặng bàn 9 một đĩa bánh 25.000đ vì phục vụ chậm. Hóa đơn không tăng và báo cáo ghi 25.000đ đã tặng.
+
+### BR-676 · C1-Q01.6
+Mỗi lần gửi có một mã riêng. Khi nhận lại cùng mã, máy chủ trả về kết quả trước đó và không tạo thêm gì. Áp dụng cho đơn mới, món gọi thêm, thanh toán, giảm giá và hoàn tiền. Đây là cách phần bán hàng đáp ứng BR-462.
+
+> **V1**
+
+Nghiệm thu đề xuất — Mạng chậm và Nam bấm gửi hai lần. Chỉ có một đơn và quầy làm hai ly, không phải bốn.
+
+### BR-677 · C1-Q01.7
+Hủy đơn chưa trả với lý do "khách bỏ đi" và người duyệt theo BR-570. Món đã làm được tính là thất thoát, không tính doanh thu. Tổng kết ngày hiện số lần và giá trị khách bỏ đi, kèm nhân viên phục vụ và người yêu cầu.
+
+> **V1**
+
+Nghiệm thu đề xuất — Bàn 9 bỏ đi khi hóa đơn 65.000đ. Lan duyệt hủy, bàn trống trở lại và tổng kết ngày ghi một lần khách bỏ đi.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4410,8 +4492,8 @@ Nghiệm thu đề xuất — Nam gửi đơn qua API kèm giá 20.000đ. Máy c
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [Rà soát nhóm B](B-review.md) · Còn mở B5-R01 kiểm tra giá đặt lần đầu và B5-R02 giá combo lỗi thời.
-- [C.1](modules/C-sales-and-service/01-orders.md) · C1-Q01 đang mở: trạng thái đơn, số đơn, chuyển bàn, đổi món sau khi gửi, giảm giá và tặng món, gửi trùng và khách bỏ đi.
+- [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
+- [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · C2-Q01 đang mở: thông tin bàn, thời gian chờ, xác nhận mang món, phân công bàn, ngồi chung bàn, bỏ bàn và tạm tính.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

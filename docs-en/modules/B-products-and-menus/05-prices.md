@@ -20,13 +20,13 @@ This work belongs to build stage 1, except the bulk change in BR-666, which belo
 
 ### B5-Q01.2 — Which amounts are valid?
 
-**B.** Prices of items, sizes and combos are whole dong above zero. Option surcharges and extra amounts in combos may be zero. Warn when an amount is not a multiple of 500 VND and still allow saving. Never use a zero price to give an item away. M13 defines free items.
+**B.** Prices of items, sizes and combos are whole dong above zero. Option surcharges and extra amounts in combos may be zero. Warn when an amount is not a multiple of 500 VND and still allow saving. Never use a zero price to give an item away. BR-675 defines free items.
 
 > **V1**
 
 ### B5-Q01.3 — How are unusual changes caught?
 
-**B.** When a new price differs from the current one by more than 50%, warn both the proposer and the approver with the old price, new price and percentage. The approver must confirm that warning separately. The rule covers items, sizes, surcharges, combos and own prices at a branch.
+**B.** When a new price differs from the current one by more than 50%, warn both the proposer and the approver with the old price, new price and percentage. The approver must confirm that warning separately. The rule covers items, sizes, surcharges, combos and own prices at a branch. BR-669 covers first prices.
 
 > **V1**
 
@@ -54,6 +54,18 @@ This work belongs to build stage 1, except the bulk change in BR-666, which belo
 
 > **V1** · Approved prices only · **Enhance** · market prices with sale by weight
 
-## Group B review
+## Group B review decisions · **V1**
 
-All five parts are recorded. See the [group B review](../../B-review.md) for two open cases, B5-R01–B5-R02.
+These decisions close the cases found in the [group B review](../../B-review.md).
+
+### B5-R01 — How is a wrong first price caught?
+
+**B.** For a first price, show the lowest and highest prices in the same category. When the new price is below half the lowest or above twice the highest, warn the proposer and the approver, who must confirm the warning separately as in BR-665. When the category has no other price, state that there is nothing to compare.
+
+> **V1**
+
+### B5-R02 — How are outdated combo prices found?
+
+**B.** When the price of a component changes, list the affected combos and notify Product Manager. Warn when a combo costs the same as or more than its cheapest allowed components bought singly at that branch. Never change a combo price automatically. This work belongs to build stage 2.
+
+> **V1**

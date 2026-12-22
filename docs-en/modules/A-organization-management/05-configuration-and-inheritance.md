@@ -88,7 +88,7 @@ A.5 decides how a value set once applies to many branches. It does not reopen th
 
 ### A5-Q02.3 — What happens to an open order when a price changes?
 
-**B.** Items already added keep the price recorded when they were added. Items added later use the new price. Never recalculate closed orders. M13 defines order edits and cancellations.
+**B.** Items already added keep the price recorded when they were added. Items added later use the new price. Never recalculate closed orders. BR-674 defines order edits and BR-570 cancellations.
 
 > **V1**
 

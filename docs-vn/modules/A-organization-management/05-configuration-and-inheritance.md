@@ -88,7 +88,7 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 ### A5-Q02.3 — Đơn đang mở xử lý thế nào khi giá đổi?
 
-**B.** Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. Không tính lại đơn đã đóng. M13 quy định việc sửa và hủy đơn.
+**B.** Món đã gọi giữ giá đã ghi lúc gọi. Món gọi sau theo giá mới. Không tính lại đơn đã đóng. BR-674 quy định việc đổi món và BR-570 quy định việc hủy.
 
 > **V1**
 

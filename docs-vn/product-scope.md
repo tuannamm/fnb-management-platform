@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -151,6 +151,7 @@ Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đư
 ### M10. Giá bán
 
 - [B5-Q01](modules/B-products-and-menus/05-prices.md) (BR-663–BR-668) · **V1** · Giá đã gồm thuế, số nguyên đồng, cảnh báo khi đổi quá 50%, đổi hàng loạt có xem trước và một giá cho cả hai hình thức phục vụ. **Enhance** · Giá theo hình thức phục vụ, thời giá, nhập file và lên lịch.
+- [B5-R01–R02](modules/B-products-and-menus/05-prices.md) (BR-669–BR-670) · **V1** · Kiểm tra giá đặt lần đầu và cảnh báo giá combo lỗi thời.
 
 - Bảng giá mặc định, theo chi nhánh, khung giờ, kênh bán, nhóm khách và ngày lễ.
 - Giá mở cho hải sản và món thời giá, lịch sử giá và lịch áp dụng.
@@ -161,7 +162,7 @@ Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đư
 
 ### M12. Khu vực và bàn
 
-> **V1** · Danh sách bàn đơn giản · **Enhance** · sơ đồ, chuyển và gộp bàn (BR-569)
+> **V1** · Danh sách bàn đơn giản, chuyển sang bàn trống · **Enhance** · sơ đồ và gộp bàn (BR-569, BR-673)
 
 - Tầng, phòng, khu vực, sơ đồ kéo thả, hình dạng, sức chứa và trạng thái bàn theo thời gian thực.
 - Mở, chuyển, gộp, tách bàn, ghép bàn cho nhóm, đánh dấu cần dọn và phục vụ nhiều nhóm tại một bàn.
@@ -169,6 +170,8 @@ Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đư
 Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. Các nhãn dự kiến gồm trống (Available), đặt trước (Reserved), có khách (Occupied), gọi món (Ordering), dùng bữa (Dining), yêu cầu thanh toán (Payment Requested), chờ dọn (Cleaning) và ngưng dùng (Disabled).
 
 ### M13. Đơn hàng
+
+- [C1-Q01](modules/C-sales-and-service/01-orders.md) (BR-671–BR-677) · **V1** · Tách trạng thái đơn, thanh toán và món, số đơn theo ngày, chuyển sang bàn trống, đổi món theo rủi ro, giảm giá có duyệt, không gửi trùng và ghi nhận khách bỏ đi. **Enhance** · Gộp bàn, tách hóa đơn, hẹn giờ chế biến và khuyến mãi.
 
 > **V1** · Nhân viên tạo đơn tại chỗ và mang đi · **Enhance** · kênh đặt khác (BR-564)
 

@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2761,7 +2761,7 @@ Immediately revoke affected rights across sessions. Reject the next unauthorized
 Proposed acceptance scenario — Leaving Mây Coffee removes employment-based access there. Independently granted access at Lá Tea remains.
 
 ### BR-462 · A2-Q07.7
-Show connection loss and block server-dependent actions. On reconnect check the session, permissions and server outcome before retrying an uncertain submission. Display the existing record if created. Allow safe retry only after confirming it was not created. Do not queue offline work.
+Show connection loss and block server-dependent actions. On reconnect check the session, permissions and server outcome before retrying an uncertain submission. Display the existing record if created. Allow safe retry only after confirming it was not created. Do not queue offline work. BR-676 applies this to sales.
 
 > **V1**
 
@@ -3125,7 +3125,7 @@ Record allowed, denied and failed-verification attempts. Include actor, organiza
 Proposed acceptance scenario — A log entry shows that a citizen ID field was requested and refused without containing the number.
 
 ### BR-516 · A3-R01
-Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. BR-587 adds refunds and BR-588 suggests options for Branch Manager. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. BR-587 adds refunds and BR-588 suggests options for Branch Manager. BR-675 adds discounts. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
 
 > **V1**
 
@@ -3402,7 +3402,7 @@ Apply a change as soon as it is saved, or as soon as it is approved when approva
 Proposed acceptance scenario — A price approved at 22:30 after closing is the price used when CN01 opens the next morning.
 
 ### BR-552 · A5-Q02.3
-Items already added keep the price recorded when they were added. Items added later use the new price. Never recalculate closed orders. M13 defines order edits and cancellations.
+Items already added keep the price recorded when they were added. Items added later use the new price. Never recalculate closed orders. BR-674 defines order edits and BR-570 cancellations.
 
 > **V1**
 
@@ -3543,7 +3543,7 @@ Proposed acceptance scenario — Two milk coffees for table 4 appear once on the
 ### BR-569 · A6-Q01.5
 Branch Manager keeps a simple table list for the branch. Each table has at most one open order and shows as free or in use. A dine-in order must have a table when the branch has a table list. A branch without tables needs no list.
 
-> **V1** · Table list · **Enhance** · floor plan, reservations, moving and merging tables
+> **V1** · Table list, moving to a free table (BR-673) · **Enhance** · floor plan, reservations and merging tables
 
 Proposed acceptance scenario — Table 4 has an open order. A second order for table 4 is refused and the open one is offered instead.
 
@@ -4251,7 +4251,7 @@ Each slot lists the allowed items with their size, an optional default and an op
 Proposed acceptance scenario — The drink slot allows milk coffee M, peach tea M and milk tea M with 5,000 VND extra. Size L is refused.
 
 ### BR-653 · B3-Q01.3
-A combo has one price, plus the extra amounts of chosen items and the surcharges of chosen options. The combo price and extra amounts need approval and may have an own value at a branch, like other prices (BR-548, BR-553). Changing the single price of a component does not change the combo price.
+A combo has one price, plus the extra amounts of chosen items and the surcharges of chosen options. The combo price and extra amounts need approval and may have an own value at a branch, like other prices (BR-548, BR-553). Changing the single price of a component does not change the combo price. BR-670 finds outdated combos.
 
 | Choice | Amount |
 |---|---:|
@@ -4356,14 +4356,14 @@ Yes. The price on the menu is the amount the guest pays. M21 separates the tax f
 Proposed acceptance scenario — Milk coffee shows 30,000 VND. The guest pays 30,000 VND whatever tax applies.
 
 ### BR-664 · B5-Q01.2
-Prices of items, sizes and combos are whole dong above zero. Option surcharges and extra amounts in combos may be zero. Warn when an amount is not a multiple of 500 VND and still allow saving. Never use a zero price to give an item away. M13 defines free items.
+Prices of items, sizes and combos are whole dong above zero. Option surcharges and extra amounts in combos may be zero. Warn when an amount is not a multiple of 500 VND and still allow saving. Never use a zero price to give an item away. BR-675 defines free items.
 
 > **V1**
 
 Proposed acceptance scenario — A price of 30,300 VND shows a warning and can be saved. A price of 0 VND is refused.
 
 ### BR-665 · B5-Q01.3
-When a new price differs from the current one by more than 50%, warn both the proposer and the approver with the old price, new price and percentage. The approver must confirm that warning separately. The rule covers items, sizes, surcharges, combos and own prices at a branch.
+When a new price differs from the current one by more than 50%, warn both the proposer and the approver with the old price, new price and percentage. The approver must confirm that warning separately. The rule covers items, sizes, surcharges, combos and own prices at a branch. BR-669 covers first prices.
 
 > **V1**
 
@@ -4396,6 +4396,88 @@ No. When a cost changes, the branch uses its own price under BR-548 and waits fo
 
 Proposed acceptance scenario — Nam sends an order with a price of 20,000 VND through the API. The server ignores it and uses the approved price.
 
+### BR-669 · B5-R01
+For a first price, show the lowest and highest prices in the same category. When the new price is below half the lowest or above twice the highest, warn the proposer and the approver, who must confirm the warning separately as in BR-665. When the category has no other price, state that there is nothing to compare.
+
+> **V1**
+
+Proposed acceptance scenario — Coffee prices run from 25,000 to 45,000 VND. A new coffee at 3,500 VND shows a warning.
+
+### BR-670 · B5-R02
+When the price of a component changes, list the affected combos and notify Product Manager. Warn when a combo costs the same as or more than its cheapest allowed components bought singly at that branch. Never change a combo price automatically. This work belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — Single prices fall to a total of 44,000 VND while the combo stays at 45,000 VND. Product Manager is warned.
+
+### BR-671 · C1-Q01.1
+Track the order, its payment and each item separately, as listed below. A ready-made item counts as done when it is sent. An order closes when it is paid and every item is done or cancelled. A closed order never reopens, and later mistakes are handled by refund (BR-587).
+
+| Aspect | Values |
+|---|---|
+| Order | Open, closed, cancelled |
+| Payment | Unpaid, paid, refunded |
+| Each item | Waiting to be sent, in preparation, done, cancelled |
+
+> **V1** · Three separate states · **Enhance** · scheduled preparation
+
+Proposed acceptance scenario — A takeaway order is paid while one drink is still being made. It stays open until the drink is done.
+
+### BR-672 · C1-Q01.2
+Give each order a short number that restarts at 1 every business day at each branch, for calling guests. Also give it a permanent code that is unique in the organization, for lookup. Numbers of cancelled orders are not reused that day.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 calls order 27 today and had another order 27 yesterday. Their permanent codes differ.
+
+### BR-673 · C1-Q01.3
+Yes. Service Staff or Cashier moves an open order to a free table at the same branch. Items, states and history stay, and the preparation list shows the new table. This amends BR-569.
+
+> **V1** · Move to a free table · **Enhance** · merging tables, splitting bills and moving items between orders
+
+Proposed acceptance scenario — Order 27 moves from table 4 to table 9. Table 4 becomes free and staff bring the coffee to table 9.
+
+### BR-674 · C1-Q01.4
+Decide by risk, as shown below. Approval comes from a holder of the item cancellation option (BR-570). Mark a changed item clearly on the preparation list and keep both versions in the history. An item on a paid order cannot be changed, except for a combo replacement under BR-656.
+
+| Change | Item not done | Item done |
+|---|---|---|
+| Amount rises or stays the same | Staff may change it | Approval needed |
+| Amount falls | Approval needed | Approval needed |
+| Note only, such as less ice | Staff may change it | Not possible, order a new item |
+
+> **V1**
+
+Proposed acceptance scenario — Hà changes a cup from M to L before it is made. No approval is needed. Changing L to M waits for Lan.
+
+### BR-675 · C1-Q01.5
+Reduce an order by an amount or percentage, or give an item away. Choose a reason from a fixed list, such as slow service, faulty item, regular guest or staff. A holder of the discount option under BR-516 approves it, and requesters cannot approve their own request except under BR-517. For reports, divide an order discount between its items in proportion to their amounts. The table shows the other rules. Log every discount.
+
+| Rule | Content |
+|---|---|
+| Original price | Stays on the order, and reports show the reduction separately |
+| Number | At most one discount per order, plus free single items |
+| Limit | Never more than the order total, and a full reduction counts as a free order |
+| After payment | No discount, use a refund (BR-587) |
+
+> **V1** · Approved discounts by reason · **Enhance** · promotion codes and automatic promotions
+
+Proposed acceptance scenario — Lan gives table 9 a cake worth 25,000 VND for slow service. The bill does not rise and the report shows 25,000 VND given away.
+
+### BR-676 · C1-Q01.6
+Every submission carries its own identifier. When the server receives the same one again, it returns the earlier result and creates nothing new. Apply this to new orders, added items, payments, discounts and refunds. This is how sales meet BR-462.
+
+> **V1**
+
+Proposed acceptance scenario — The network is slow and Nam presses send twice. One order exists and two cups are made, not four.
+
+### BR-677 · C1-Q01.7
+Cancel the unpaid order with the reason "guest left" and the approval in BR-570. Items already made count as a loss and not as revenue. The daily summary shows the number and value of walkouts, with the staff who served and requested them.
+
+> **V1**
+
+Proposed acceptance scenario — Table 9 leaves a 65,000 VND bill. Lan approves the cancellation, the table becomes free and the summary shows one walkout.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4410,8 +4492,8 @@ Proposed acceptance scenario — Nam sends an order with a price of 20,000 VND t
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [Group B review](B-review.md) · B5-R01 checks on first prices and B5-R02 outdated combo prices remain open.
-- [C.1](modules/C-sales-and-service/01-orders.md) · C1-Q01 is open: order states, numbers, moving tables, changes after sending, discounts and free items, repeated submissions and guests who leave.
+- [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
+- [C.2](modules/C-sales-and-service/02-tables-and-floor-service.md) · C2-Q01 is open: table details, waiting time, delivery to guests, table assignment, shared tables, removing tables and provisional bills.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

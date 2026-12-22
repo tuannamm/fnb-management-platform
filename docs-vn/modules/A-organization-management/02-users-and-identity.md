@@ -1,6 +1,6 @@
 # A.2 — Người dùng và định danh
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A2-Q01 — Mô hình tài khoản và định danh người dùng · **V1 + Enhance**
 
@@ -1389,7 +1389,7 @@ Nam · Tài khoản Platform
 
 ### A2-Q07.7 — Khi mất kết nối Internet thì sao?
 
-**B.** Thông báo mất kết nối và chặn thao tác cần máy chủ. Khi có mạng, kiểm tra phiên, quyền và kết quả trên máy chủ trước khi thử lại yêu cầu chưa rõ trạng thái. Hiển thị bản ghi đã tạo. Chỉ cho gửi lại an toàn sau khi xác nhận chưa tạo. Không xếp hàng giao dịch ngoại tuyến.
+**B.** Thông báo mất kết nối và chặn thao tác cần máy chủ. Khi có mạng, kiểm tra phiên, quyền và kết quả trên máy chủ trước khi thử lại yêu cầu chưa rõ trạng thái. Hiển thị bản ghi đã tạo. Chỉ cho gửi lại an toàn sau khi xác nhận chưa tạo. Không xếp hàng giao dịch ngoại tuyến. BR-676 áp dụng quy tắc này cho bán hàng.
 
 > **V1**
 

@@ -2,7 +2,7 @@
 
 [Reading map](README.md) · [BRD](BRD.md) · [Release scope](release-scope.md) · [Group A summary](A-summary.md)
 
-All five parts are recorded. All 32 decisions include V1 work. Two cases, B5-R01 and B5-R02, need a decision. This is a specification review. No software tests have run.
+All five parts are recorded. The review found two gaps, B5-R01 and B5-R02. Both are confirmed as option B in BR-669–BR-670. All 34 decisions include V1 work. This is a specification review. No software tests have run.
 
 | Part | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
@@ -11,14 +11,15 @@ All five parts are recorded. All 32 decisions include V1 work. Two cases, B5-R01
 | [B.3](modules/B-products-and-menus/03-combos.md) · Combos | BR-651–BR-656 | 4 | 0 | 2 | 0 | 6 |
 | [B.4](modules/B-products-and-menus/04-menus.md) · Showing the menu | BR-657–BR-662 | 4 | 0 | 2 | 0 | 6 |
 | [B.5](modules/B-products-and-menus/05-prices.md) · Price rules | BR-663–BR-668 | 3 | 0 | 3 | 0 | 6 |
-| Total | BR-637–BR-668 | 19 | 0 | 13 | 0 | 32 |
+| B5-R01–R02 · Review decisions | BR-669–BR-670 | 2 | 0 | 0 | 0 | 2 |
+| Total | BR-637–BR-670 | 21 | 0 | 13 | 0 | 34 |
 
 ## Build stages
 
 | Stage | Group B work |
 |---|---|
 | 1 | Items, categories, sizes, options, allergens, ordering screen, prices and warnings |
-| 2 | Stock link for ready-made items (BR-643), combos (BR-651–BR-656), guest menu page (BR-662), bulk price changes (BR-666) |
+| 2 | Stock link for ready-made items (BR-643), combos (BR-651–BR-656), guest menu page (BR-662), bulk price changes (BR-666), outdated combo warnings (BR-670) |
 | 3 | None |
 
 ## Consistency checks
@@ -32,9 +33,9 @@ All five parts are recorded. All 32 decisions include V1 work. Two cases, B5-R01
 | BR-587, BR-656 | Consistent. A missing combo part is refunded at its recorded share. |
 | BR-510, BR-642, BR-662 | Consistent. The guest page holds public data only and shows "not declared" for unknown allergens. |
 
-## Decisions needed
+## Confirmed review decisions
 
-Recommendations below are proposals. They do not change confirmed requirements.
+Each case keeps the options that were considered. The exact rules are in the BRD.
 
 ### B5-R01 · How is a wrong first price caught? (BR-638, BR-665)
 
@@ -44,7 +45,7 @@ BR-665 compares a new price with the current one. A new item has no current pric
 - **B.** For a first price, show the lowest and highest prices in the same category. Warn when the new price is below half the lowest or above twice the highest, with the same separate confirmation.
 - **C.** Require a second approver for every first price.
 
-Recommendation: **B**. When the category has no other price, show that there is nothing to compare.
+Confirmed: **B** (BR-669). When the category has no other price, show that there is nothing to compare.
 
 ### B5-R02 · How are outdated combo prices found? (BR-653, BR-666)
 
@@ -54,7 +55,7 @@ Raising milk coffee does not change the breakfast combo. Lowering single prices 
 - **B.** When a component price changes, list the affected combos and notify Product Manager. Warn when a combo costs the same as or more than its cheapest allowed parts bought singly.
 - **C.** Change combo prices automatically.
 
-Recommendation: **B**. This belongs to build stage 2 together with combos.
+Confirmed: **B** (BR-670). This belongs to build stage 2 together with combos.
 
 ## Carry forward to later topics
 

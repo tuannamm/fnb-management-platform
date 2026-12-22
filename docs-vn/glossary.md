@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B5-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến C1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -241,6 +241,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Giá hiển thị** là giá khách thấy trên menu. **Giá đã ghi** được lưu trên đơn (BR-552). **Thời giá** thay đổi thường xuyên theo nguồn hàng, ví dụ hải sản. **Đổi giá hàng loạt** đề xuất giá mới cho nhiều món cùng lúc. **Giảm giá** làm giảm số tiền trên một đơn, không đổi giá món, và thuộc M13, M32.
 
-## C1-Q01 — Đơn hàng (đang mở)
+## C1-Q01 — Đơn hàng
 
-**Đơn đang soạn** chỉ có trên màn hình của người ghi. **Đơn đang mở** đã được gửi và chưa xong. **Đã đóng** nghĩa là đã trả tiền và hoàn tất. **Đã hủy** nghĩa là kết thúc mà không bán hàng. **Số đơn** ngắn, dùng để gọi khách. **Mã đơn** cố định và duy nhất. **Món tặng** được cho khách kèm lý do, có duyệt và vẫn ghi giá gốc. **Khách bỏ đi** là khách rời quán mà không trả tiền. Các quy tắc đang được thảo luận.
+**Đơn đang soạn** chỉ có trên màn hình của người ghi. **Đơn đang mở** đã được gửi và chưa xong. **Đã đóng** nghĩa là đã trả tiền và hoàn tất. **Đã hủy** nghĩa là kết thúc mà không bán hàng. **Số đơn** ngắn, dùng để gọi khách. **Mã đơn** cố định và duy nhất. **Món tặng** được cho khách kèm lý do, có duyệt và vẫn ghi giá gốc. **Khách bỏ đi** là khách rời quán mà không trả tiền.
+
+## C2-Q01 — Bàn và phục vụ (đang mở)
+
+**Khu vực** nhóm các bàn, ví dụ tầng một hoặc sân vườn. **Thời gian chờ** tính từ lúc gửi món. **Đã mang ra** nghĩa là món đã đến tay khách, khác với **đã xong** nghĩa là đã làm xong. **Tạm tính** hiện tổng tiền hiện tại trước khi thanh toán. Đây không phải **biên nhận** chứng minh đã trả tiền, cũng không phải **hóa đơn** thuế. Các quy tắc đang được thảo luận.

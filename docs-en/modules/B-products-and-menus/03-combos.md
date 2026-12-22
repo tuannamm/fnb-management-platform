@@ -26,7 +26,7 @@ This work belongs to build stage 2.
 
 ### B3-Q01.3 — How is a combo priced?
 
-**B.** A combo has one price, plus the extra amounts of chosen items and the surcharges of chosen options. The combo price and extra amounts need approval and may have an own value at a branch, like other prices (BR-548, BR-553). Changing the single price of a component does not change the combo price.
+**B.** A combo has one price, plus the extra amounts of chosen items and the surcharges of chosen options. The combo price and extra amounts need approval and may have an own value at a branch, like other prices (BR-548, BR-553). Changing the single price of a component does not change the combo price. BR-670 finds outdated combos.
 
 | Choice | Amount |
 |---|---:|

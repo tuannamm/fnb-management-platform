@@ -6,20 +6,69 @@ C.1 thuộc M13 trong phạm vi bán hàng V1 (BR-564). C.1 không mở lại ng
 
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
-| C1-Q01 | Đơn hàng bắt đầu, thay đổi và kết thúc thế nào? | Đang thảo luận |
+| C1-Q01 | Đơn hàng bắt đầu, thay đổi và kết thúc thế nào? | Đã chốt · BR-671–BR-677 |
 
-## C1-Q01 — Vòng đời đơn hàng · Đang thảo luận
+## C1-Q01 — Vòng đời đơn hàng · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Mọi phần việc V1 của chủ đề này thuộc đợt 1.
+Phần việc này thuộc đợt 1.
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| C1-Q01.1 | Thể hiện trạng thái đơn thế nào? | Một trạng thái cho tất cả | Mở, đã đóng hoặc đã hủy, theo dõi riêng thanh toán và chế biến | Trạng thái do từng quán tự đặt |
-| C1-Q01.2 | Đánh số đơn thế nào? | Một mã dài | Số ngắn đếm lại mỗi ngày kinh doanh, kèm mã cố định | Không có số |
-| C1-Q01.3 | Khách đổi sang bàn khác được không? | Chưa có trong V1 | Được, chuyển đơn đang mở sang bàn trống | Thêm cả gộp bàn và tách hóa đơn |
-| C1-Q01.4 | Đổi món sau khi gửi thế nào? | Sửa tự do | Được khi món chưa làm xong và số tiền không giảm, còn lại cần duyệt | Không bao giờ |
-| C1-Q01.5 | Giảm giá và tặng món thế nào? | Chưa có trong V1 | Giảm số tiền, phần trăm hoặc tặng món, có lý do cố định và người duyệt | Thu ngân tự quyết |
-| C1-Q01.6 | Gửi đơn hai lần thì sao? | Tạo hai đơn | Cùng một lần gửi chỉ tạo một đơn | Nhân viên tự kiểm tra |
-| C1-Q01.7 | Khách bỏ đi không trả tiền thì sao? | Đơn vẫn mở | Hủy có duyệt và tính là khách bỏ đi | Xóa đơn |
+### C1-Q01.1 — Thể hiện trạng thái đơn thế nào?
 
-**Enhance** · Gộp bàn, tách hóa đơn, chuyển món giữa các đơn, hẹn giờ chế biến, mã khuyến mãi và khuyến mãi tự động.
+**B.** Theo dõi riêng đơn, thanh toán và từng món, theo bảng dưới. Hàng bán sẵn được tính là đã xong ngay khi gửi. Đơn đóng khi đã trả tiền và mọi món đã xong hoặc đã hủy. Đơn đã đóng không mở lại, sai sót sau đó được xử lý bằng hoàn tiền (BR-587).
+
+| Mặt | Giá trị |
+|---|---|
+| Đơn | Mở, đã đóng, đã hủy |
+| Thanh toán | Chưa trả, đã trả, đã hoàn |
+| Từng món | Chờ gửi, đang làm, đã xong, đã hủy |
+
+> **V1** · Ba mặt trạng thái riêng · **Enhance** · hẹn giờ chế biến
+
+### C1-Q01.2 — Đánh số đơn thế nào?
+
+**B.** Mỗi đơn có số ngắn đếm lại từ 1 vào mỗi ngày kinh doanh tại từng chi nhánh, dùng để gọi khách. Kèm một mã cố định, duy nhất trong doanh nghiệp để tra cứu. Số của đơn đã hủy không dùng lại trong ngày.
+
+> **V1**
+
+### C1-Q01.3 — Khách đổi sang bàn khác được không?
+
+**B.** Được. Phục vụ hoặc Thu ngân chuyển đơn đang mở sang một bàn trống trong cùng chi nhánh. Món, trạng thái và lịch sử giữ nguyên, danh sách cần làm hiện bàn mới. Quyết định này sửa BR-569.
+
+> **V1** · Chuyển sang bàn trống · **Enhance** · gộp bàn, tách hóa đơn và chuyển món giữa các đơn
+
+### C1-Q01.4 — Đổi món sau khi gửi thế nào?
+
+**B.** Xét theo rủi ro như bảng dưới. Người có tùy chọn duyệt hủy món (BR-570) duyệt. Đánh dấu rõ món vừa đổi trong danh sách cần làm và giữ cả hai phiên bản trong lịch sử. Không đổi được món trên đơn đã trả tiền, trừ thay thành phần combo theo BR-656.
+
+| Thay đổi | Món chưa xong | Món đã xong |
+|---|---|---|
+| Số tiền tăng hoặc giữ nguyên | Nhân viên đổi được | Cần duyệt |
+| Số tiền giảm | Cần duyệt | Cần duyệt |
+| Chỉ đổi ghi chú, ví dụ ít đá | Nhân viên đổi được | Không đổi được, gọi món mới |
+
+> **V1**
+
+### C1-Q01.5 — Giảm giá và tặng món thế nào?
+
+**B.** Giảm đơn theo số tiền hoặc phần trăm, hoặc tặng món. Chọn lý do từ danh sách cố định như phục vụ chậm, món lỗi, khách quen hoặc nhân viên. Người có tùy chọn duyệt giảm giá theo BR-516 duyệt, người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Khi lập báo cáo, chia mức giảm của đơn cho các món theo tỷ lệ số tiền. Bảng dưới nêu các quy tắc khác. Ghi nhật ký mọi lần giảm giá.
+
+| Quy tắc | Nội dung |
+|---|---|
+| Giá gốc | Vẫn ghi trên đơn, báo cáo tách riêng số đã giảm |
+| Số lần | Mỗi đơn tối đa một mức giảm, có thể tặng thêm từng món |
+| Giới hạn | Không giảm quá tổng đơn, giảm toàn bộ được xem là tặng cả đơn |
+| Sau khi trả tiền | Không giảm nữa, dùng hoàn tiền (BR-587) |
+
+> **V1** · Giảm giá có lý do và duyệt · **Enhance** · mã khuyến mãi và khuyến mãi tự động
+
+### C1-Q01.6 — Gửi đơn hai lần thì sao?
+
+**B.** Mỗi lần gửi có một mã riêng. Khi nhận lại cùng mã, máy chủ trả về kết quả trước đó và không tạo thêm gì. Áp dụng cho đơn mới, món gọi thêm, thanh toán, giảm giá và hoàn tiền. Đây là cách phần bán hàng đáp ứng BR-462.
+
+> **V1**
+
+### C1-Q01.7 — Khách bỏ đi không trả tiền thì sao?
+
+**B.** Hủy đơn chưa trả với lý do "khách bỏ đi" và người duyệt theo BR-570. Món đã làm được tính là thất thoát, không tính doanh thu. Tổng kết ngày hiện số lần và giá trị khách bỏ đi, kèm nhân viên phục vụ và người yêu cầu.
+
+> **V1**

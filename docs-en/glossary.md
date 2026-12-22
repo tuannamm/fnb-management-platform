@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -241,6 +241,10 @@ A **menu** is everything a brand sells, arranged by category. The **ordering scr
 
 The **displayed price** is what guests see on the menu. The **recorded price** is stored on an order (BR-552). A **market price** changes often with supply, such as seafood. A **bulk change** proposes new prices for many items together. A **discount** lowers the amount on one order and does not change the price. It belongs to M13 and M32.
 
-## C1-Q01 — Orders (open)
+## C1-Q01 — Orders
 
-An **order draft** exists only on the screen of the person writing it. An **open order** has been sent and is not finished. **Closed** means paid and complete. **Cancelled** means ended without a sale. The **order number** is short and used to call guests. The **order code** is permanent and unique. A **free item** is given away with a reason and approval and keeps its normal price on record. A **walkout** is a guest who leaves without paying. The rules are under discussion.
+An **order draft** exists only on the screen of the person writing it. An **open order** has been sent and is not finished. **Closed** means paid and complete. **Cancelled** means ended without a sale. The **order number** is short and used to call guests. The **order code** is permanent and unique. A **free item** is given away with a reason and approval and keeps its normal price on record. A **walkout** is a guest who leaves without paying.
+
+## C2-Q01 — Tables and floor service (open)
+
+An **area** groups tables, such as the first floor or garden. **Waiting time** counts from the moment an item is sent. **Served** means an item has reached the guest and differs from **done**, which means it is made. A **provisional bill** shows the current total before payment. It is neither a **receipt**, which proves payment, nor a tax **invoice**. The rules are under discussion.

@@ -47,7 +47,7 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 
 **B.** Branch Manager quản lý danh sách bàn đơn giản của quán. Mỗi bàn có tối đa một đơn đang mở và hiện trống hoặc đang dùng. Đơn tại chỗ phải chọn bàn khi quán có danh sách bàn. Quán không có bàn thì không cần danh sách.
 
-> **V1** · Danh sách bàn · **Enhance** · sơ đồ, đặt chỗ, chuyển và gộp bàn
+> **V1** · Danh sách bàn, chuyển sang bàn trống (BR-673) · **Enhance** · sơ đồ, đặt chỗ và gộp bàn
 
 ### A6-Q01.6 — Ai được hủy món?
 

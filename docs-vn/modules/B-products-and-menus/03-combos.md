@@ -26,7 +26,7 @@ Phần việc này thuộc đợt 2.
 
 ### B3-Q01.3 — Tính giá combo thế nào?
 
-**B.** Combo có một giá, cộng thêm số tiền của món đã chọn và phụ thu của tùy chọn đã chọn. Giá combo và số tiền cộng thêm cần duyệt và được có giá trị riêng tại chi nhánh như các giá khác (BR-548, BR-553). Đổi giá lẻ của một thành phần không làm đổi giá combo.
+**B.** Combo có một giá, cộng thêm số tiền của món đã chọn và phụ thu của tùy chọn đã chọn. Giá combo và số tiền cộng thêm cần duyệt và được có giá trị riêng tại chi nhánh như các giá khác (BR-548, BR-553). Đổi giá lẻ của một thành phần không làm đổi giá combo. BR-670 phát hiện combo có giá lỗi thời.
 
 | Khách chọn | Tính tiền |
 |---|---:|

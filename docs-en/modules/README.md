@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -18,12 +18,12 @@
 - M07. Variants and modifiers · [B2-Q01](B-products-and-menus/02-variants-and-options.md)
 - M08. Combos and set menus · [B3-Q01](B-products-and-menus/03-combos.md)
 - M09. Menus · [B4-Q01](B-products-and-menus/04-menus.md)
-- M10. Pricing · [B5-Q01](B-products-and-menus/05-prices.md)
+- M10. Pricing · [B5-Q01](B-products-and-menus/05-prices.md) · [B5-R01–R02](B-products-and-menus/05-prices.md)
 
 ## C. Sales and service
 
 - M11. Removed (POS)
-- M12. Areas and tables
+- M12. Areas and tables · [C2-Q01](C-sales-and-service/02-tables-and-floor-service.md)
 - M13. Orders · [C1-Q01](C-sales-and-service/01-orders.md)
 - M14. Reservations and waitlists
 - M15. Floor service

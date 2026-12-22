@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B5-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through C1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -151,6 +151,7 @@ Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 
 ### M10. Pricing
 
 - [B5-Q01](modules/B-products-and-menus/05-prices.md) (BR-663–BR-668) · **V1** · Tax-inclusive prices, whole dong, warnings on changes above 50%, bulk changes with preview and one price for both service modes. **Enhance** · Prices by service mode, market prices, import and scheduling.
+- [B5-R01–R02](modules/B-products-and-menus/05-prices.md) (BR-669–BR-670) · **V1** · Checks on first prices and warnings about outdated combo prices.
 
 - Default, branch, time, channel, customer segment and holiday price lists.
 - Open pricing for seafood and market-priced items, price history and scheduled activation.
@@ -161,7 +162,7 @@ Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 
 
 ### M12. Areas and tables
 
-> **V1** · Simple table list · **Enhance** · floor plan, moving and merging tables (BR-569)
+> **V1** · Simple table list, moving to a free table · **Enhance** · floor plan and merging tables (BR-569, BR-673)
 
 - Floors, rooms, areas, drag-and-drop layouts, shapes, capacity and live table status.
 - Open, transfer, merge and split tables, join tables for groups, flag cleaning and seat multiple parties at one table.
@@ -169,6 +170,8 @@ Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 
 Track physical availability, service progress and reservations separately. Proposed labels include Available, Reserved, Occupied, Ordering, Dining, Payment Requested, Cleaning and Disabled.
 
 ### M13. Orders
+
+- [C1-Q01](modules/C-sales-and-service/01-orders.md) (BR-671–BR-677) · **V1** · Separate order, payment and item states, daily numbers, moving to a free table, changes by risk, approved discounts, no duplicate submissions and recorded walkouts. **Enhance** · Merging tables, splitting bills, scheduled preparation and promotions.
 
 > **V1** · Staff-created dine-in and takeaway orders · **Enhance** · other order channels (BR-564)
 
