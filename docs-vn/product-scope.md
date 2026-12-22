@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-R01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -98,6 +98,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A4-R01–R02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-541–BR-542) · **V1** · Xác nhận dùng một lần của chủ sở hữu và một đơn vị chính cho mỗi nhân viên.
 - [A5-Q01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-543–BR-549) · **V1** · Giá trị chung ở cấp doanh nghiệp và thương hiệu, giá trị riêng ở nơi được phép, giá và món bán theo chi nhánh. **Enhance** · Cấp thiết bị và nhóm chi nhánh, khóa theo doanh nghiệp, mẫu và bảng giá theo giờ hoặc kênh.
 - [A5-Q02](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-550–BR-556) · **V1** · Vai trò phụ trách, áp dụng ngay, giữ giá trên đơn, duyệt giá và chủ thể pháp lý, xung đột khi sửa, lịch sử và cấu hình bị khóa. **Enhance** · Lên lịch, tùy chỉnh cấp duyệt và khôi phục cả bộ.
+- [A5-Q03](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-557–BR-563) · **V1** · Thiết lập có hướng dẫn, dữ liệu tối thiểu, chủ động kích hoạt, chi nhánh nháp và mặc định cho Việt Nam. **Enhance** · Mẫu, nhập file và môi trường tập.
+- [A5-R01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-564) · **V1** · Ghi đơn trên trình duyệt, xác nhận thanh toán thủ công, ca bán hàng, vai trò Phục vụ và Thu ngân. **Enhance** · Khách tự đặt, cổng thanh toán và giao hàng.
 
 ### M05. Nhật ký và kiểm soát
 
@@ -146,6 +148,8 @@ Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. 
 
 ### M13. Đơn hàng
 
+> **V1** · Nhân viên tạo đơn tại chỗ và mang đi · **Enhance** · kênh đặt khác (BR-564)
+
 - Đơn tại bàn, tại quầy, mang đi, giao hàng, đặt trước, QR và đối tác.
 - Gọi thêm nhiều lần, chỉnh sửa, hủy món hoặc đơn kèm lý do, tách, gộp và chuyển món giữa các đơn.
 - Hẹn giờ chế biến, theo dõi từng món và lưu lịch sử thay đổi.
@@ -189,6 +193,8 @@ Ví dụ bò lúc lắc đến bếp nóng, salad đến bếp lạnh, cà phê 
 
 ### M20. Thanh toán
 
+> **V1** · Xác nhận thủ công tiền mặt và chuyển khoản · **Enhance** · cổng thanh toán, thẻ và ví (BR-564)
+
 - Tiền mặt, chuyển khoản, QR, thẻ ngân hàng, ví điện tử, điểm, thẻ quà tặng và số dư trả trước.
 - Trả trước hoặc sau, kết hợp phương thức, trả một phần, chia theo người hoặc món, đặt cọc và tip.
 - Hoàn toàn bộ hoặc một phần và đối soát giao dịch.
@@ -201,6 +207,8 @@ Ví dụ bò lúc lắc đến bếp nóng, salad đến bếp lạnh, cà phê 
 Cần xác minh quy định Việt Nam hiện hành khi đặc tả thuế và hóa đơn.
 
 ### M22. Ca bán hàng
+
+> **V1** · Ca bán hàng và kiểm đếm tiền, chi tiết tại A6-Q02 (BR-564)
 
 - Mở, đóng và bàn giao ca, tiền đầu ca, thu chi, kiểm đếm tiền mặt và đối chiếu doanh thu.
 - Ghi nhận thừa thiếu, duyệt chênh lệch, theo dõi đơn chưa trả, chuyển đơn sang ca sau và in báo cáo cuối ca.

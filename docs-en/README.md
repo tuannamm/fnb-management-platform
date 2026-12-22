@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-R01 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at A5-Q03 — V1 settings and setup checklist.** [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at A6-Q01 — Sales roles and service flow.** [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -75,8 +75,12 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
 - [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) Configuration and inheritance
   - A5-Q01 Inheritance and overrides · confirmed (BR-543–BR-549) · **V1 + Enhance**
   - A5-Q02 Changing settings · confirmed (BR-550–BR-556) · **V1 + Enhance**
-  - A5-Q03 V1 settings and setup checklist · open
-- A.6 Branch operations
+  - A5-Q03 V1 settings and setup checklist · confirmed (BR-557–BR-563) · **V1 + Enhance**
+  - [A.5 review](A5-review.md) · A5-R01 V1 sales scope confirmed (BR-564) · **V1 + Enhance**
+- [A.6](modules/A-organization-management/06-branch-operations.md) Branch operations
+  - A6-Q01 Sales roles and service flow · open
+  - A6-Q02 Sales shifts and cash · planned
+  - A6-Q03 Branch status and interruptions · planned
 - A.7 Lifecycle management
 - A.8 Audit, security and platform governance
 

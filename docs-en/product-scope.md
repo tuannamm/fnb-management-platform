@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-R01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -98,6 +98,8 @@ A café can combine counter service, table service, online orders and sales of f
 - [A4-R01–R02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-541–BR-542) · **V1** · One-time owner confirmation and one primary unit per employee.
 - [A5-Q01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-543–BR-549) · **V1** · Shared values at organization and brand level, own values where allowed, branch prices and items on sale by branch. **Enhance** · Device and group levels, organization locks, templates and time or channel price lists.
 - [A5-Q02](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-550–BR-556) · **V1** · Responsible roles, immediate changes, kept order prices, price and legal entity approval, edit conflicts, history and locked settings. **Enhance** · Scheduled changes, configurable approval and full restoration.
+- [A5-Q03](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-557–BR-563) · **V1** · Guided setup, minimum data, deliberate activation, draft branches and Vietnam defaults. **Enhance** · Templates, import and a practice environment.
+- [A5-R01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-564) · **V1** · Browser orders, manual payment confirmation, sales shifts, Service Staff and Cashier roles. **Enhance** · Self-ordering, payment gateway and delivery.
 
 ### M05. Audit and oversight
 
@@ -146,6 +148,8 @@ Track physical availability, service progress and reservations separately. Propo
 
 ### M13. Orders
 
+> **V1** · Staff-created dine-in and takeaway orders · **Enhance** · other order channels (BR-564)
+
 - Table, counter, takeaway, delivery, scheduled, QR and partner orders.
 - Add rounds, edit, cancel items or orders with reasons, split, merge and move items between orders.
 - Schedule preparation, track each item and retain change history.
@@ -189,6 +193,8 @@ Route shaking beef to the hot kitchen, salad to the cold kitchen, milk coffee to
 
 ### M20. Payments
 
+> **V1** · Manual confirmation of cash and transfers · **Enhance** · gateways, cards and wallets (BR-564)
+
 - Cash, transfers, QR, bank cards, wallets, points, gift cards and prepaid balances.
 - Prepayment or postpayment, mixed methods, partial payments, splits by guest or item, deposits and tips.
 - Full and partial refunds and transaction reconciliation.
@@ -201,6 +207,8 @@ Route shaking beef to the hot kitchen, salad to the cold kitchen, milk coffee to
 Verify current Vietnamese requirements when specifying taxes and invoicing.
 
 ### M22. Register shifts
+
+> **V1** · Sales shifts and cash counts, details in A6-Q02 (BR-564)
 
 - Open, close and hand over shifts, track opening float and cash movements, count cash and reconcile sales.
 - Record overages and shortages, approve discrepancies, track unpaid orders, carry orders forward and print closing reports.

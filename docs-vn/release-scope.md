@@ -6,12 +6,12 @@
 
 ## Cách đọc bản rà soát
 
-Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A5-Q02. Phần danh mục còn lại vẫn mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A5-R01. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
 - Xem lại đơn vị sản xuất, nhượng quyền, góp vốn, chuyển nhượng và chia sẻ với đối tác khi có nghiệp vụ thực tế. Chưa cấp quyền liên doanh nghiệp qua các chức năng này.
-- Quản lý đơn hàng trực tuyến, ghi nhận thanh toán và ca làm việc sẽ được xét riêng. Không mặc định phải có máy bán hàng tại quầy. Khi mất mạng nên chặn gửi mới và kiểm tra kết quả trên máy chủ trước khi thử lại giao dịch chưa rõ trạng thái.
+- V1 ghi đơn trên trình duyệt, xác nhận thanh toán thủ công và có ca bán hàng (BR-564). Không mặc định phải có máy bán hàng tại quầy. Khách tự đặt, cổng thanh toán và giao hàng thuộc Enhance. Khi mất mạng nên chặn gửi mới và kiểm tra kết quả trên máy chủ trước khi thử lại giao dịch chưa rõ trạng thái.
 - A2-Q07 đã chốt phiên trực tuyến (BR-456–BR-463). Quản lý thiết bị tập trung và bàn giao kiosk thuộc Enhance.
 
 ## Thống kê quyết định
@@ -50,7 +50,9 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A4-R01–R02 · Quyết định từ rà soát A.4 | 2 | 0 | 0 | 0 |
 | A5-Q01 · Kế thừa và giá trị riêng | 3 | 0 | 4 | 0 |
 | A5-Q02 · Thay đổi cấu hình | 4 | 0 | 3 | 0 |
-| Tổng | 195 | 237 | 113 | 11 |
+| A5-Q03 · Cấu hình V1 và danh sách thiết lập ban đầu | 4 | 0 | 3 | 0 |
+| A5-R01 · Phạm vi bán hàng V1 | 0 | 0 | 1 | 0 |
+| Tổng | 199 | 237 | 117 | 11 |
 
 ## Quyết định đã loại
 
@@ -96,3 +98,5 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A4-R01–R02 | — | — |
 | A5-Q01 | — | BR-543–BR-544, BR-547–BR-548 |
 | A5-Q02 | — | BR-551, BR-553, BR-555 |
+| A5-Q03 | — | BR-557, BR-561, BR-563 |
+| A5-R01 | — | BR-564 |

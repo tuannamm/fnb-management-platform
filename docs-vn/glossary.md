@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-R01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -180,3 +180,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A5-Q02 — Thay đổi cấu hình
 
 **Cấu hình** là giá trị điều khiển cách doanh nghiệp, thương hiệu hoặc chi nhánh vận hành. **Đề xuất** là thay đổi đang chờ duyệt và chưa có hiệu lực. **Giá đã ghi** là giá lưu trên món trong đơn tại lúc gọi. **Khôi phục** dùng lại giá trị cũ bằng một thay đổi mới. **Cấu hình bị khóa** không đổi được nữa.
+
+## A5-Q03 · A5-R01 — Thiết lập và bán hàng V1
+
+**Danh sách thiết lập** liệt kê dữ liệu bắt buộc và tùy chọn để mở quán. **Kích hoạt** là thao tác chủ động cho phép chi nhánh nháp vận hành. **Phục vụ** (Service Staff) ghi món, **Thu ngân** (Cashier) nhận tiền. Quyền cụ thể đang được thảo luận tại A6-Q01. **Xác nhận thanh toán thủ công** nghĩa là nhân viên xác nhận đã nhận tiền, hệ thống không đối chiếu với ngân hàng. **Đơn bán hàng** là đơn của khách, khác với **yêu cầu cấp hàng** hoặc **đơn mua hàng**.

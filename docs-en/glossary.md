@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-R01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -180,3 +180,7 @@ A **shared value** is set at a higher level and followed by lower levels. An **o
 ## A5-Q02 — Changing settings
 
 A **setting** is a value that controls how the organization, a brand or a branch works. A **proposal** is a change waiting for approval and has no effect yet. The **recorded price** is the price stored on an order item when it was added. **Restoring** reuses an earlier value through a new change. A **locked setting** can no longer change.
+
+## A5-Q03 · A5-R01 — Setup and V1 sales
+
+The **setup checklist** lists required and optional data for opening. **Activation** is the deliberate action that lets a draft branch run. **Service Staff** take orders and **Cashier** collects payment. Their exact rights are under discussion in A6-Q01. **Manual payment confirmation** means a staff member states that money was received. The system does not verify it with a bank. A **sales order** is a guest's order and differs from a **supply request** or a **purchase order**.

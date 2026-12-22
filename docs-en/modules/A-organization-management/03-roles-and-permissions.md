@@ -80,6 +80,8 @@ Platform Admin uses a separate privileged account. Owner describes ownership. Ne
 | Accountant | Organization, Brand, Branch |
 | Report Viewer | Organization, Brand, Branch, Warehouse |
 
+BR-564 adds two sales roles with branch scope: Service Staff and Cashier. A.6 defines their rights.
+
 ### A3-Q02.1 — Does Organization Admin have all business permissions?
 
 **B.** Organization Admin manages settings, structure, accounts, role assignments and security. Other business functions require additional roles. Do not automatically grant payroll, full citizen ID or all reports.

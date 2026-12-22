@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-R01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3436,6 +3436,75 @@ Lock the currency after the organization's first transaction. A new time zone or
 
 Proposed acceptance scenario — CN01 moves its cutoff from 00:00 to 02:00 on the 5th. A sale at 00:30 on the 5th keeps its original business day.
 
+### BR-557 · A5-Q03.1
+Provide a guided checklist that saves progress and can be completed in any order. Each entry opens the normal settings screen. Show each user the entries they may complete and who is responsible for the rest.
+
+> **V1** · Guided checklist · **Enhance** · business templates and file import
+
+Proposed acceptance scenario — Lan completes the branch address, leaves and returns the next day. The checklist still shows opening hours as missing.
+
+### BR-558 · A5-Q03.2
+Require only the data below. Modules may add a requirement only when their function cannot work without it.
+
+| Level | Required | Can wait |
+|---|---|---|
+| Organization | Name, active Organization Admin, currency, time zone | Legal entity until an operation needs it (BR-09) |
+| Brand | Name, one item with an approved price | Logo |
+| Branch | Name, address, opening hours, business-day cutoff, one service mode, one item on sale, one person with an active role | Warehouse (BR-65), own prices |
+
+> **V1**
+
+Proposed acceptance scenario — A café with no warehouse and no logo can activate CN01 once the required data exists.
+
+### BR-559 · A5-Q03.3
+Block activation of that branch only. Show each missing entry and the responsible role. Other branches keep working.
+
+> **V1**
+
+Proposed acceptance scenario — CN02 has no opening hours. Its activation is refused with the missing entry shown, and CN01 is unaffected.
+
+### BR-560 · A5-Q03.4
+Organization Admin or a Brand Admin authorized to create branches under BR-34 activates it by a deliberate action. A complete checklist never activates a branch automatically. Log who activated it and when.
+
+> **V1**
+
+Proposed acceptance scenario — CN02 is complete a week before opening. It stays in draft until Lan activates it.
+
+### BR-561 · A5-Q03.5
+A draft branch accepts settings and lets staff view its menu, prices and their own rights. It refuses orders, payments and stock movements. Draft data never appears in business reports.
+
+> **V1** · Draft branch · **Enhance** · separate practice environment
+
+Proposed acceptance scenario — A cashier at draft CN02 sees the menu but cannot submit an order.
+
+### BR-562 · A5-Q03.6
+On an active branch, block the removal of required data and allow only a replacement. If it becomes missing for another reason, stop only the affected operation and notify the responsible role. Do not suspend the branch automatically.
+
+> **V1**
+
+Proposed acceptance scenario — The only person with a role at CN01 leaves. CN01 stays active and Organization Admin is asked to assign someone.
+
+### BR-563 · A5-Q03.7
+Suggest VND, the Asia/Ho_Chi_Minh time zone, a 00:00 business-day cutoff and both dine-in and takeaway. The user confirms or changes them. When opening hours pass midnight, ask whether the cutoff should move.
+
+> **V1** · Vietnam defaults · **Enhance** · defaults by country
+
+Proposed acceptance scenario — CN01 enters hours of 18:00 to 02:00 and is asked to review the 00:00 cutoff.
+
+### BR-564 · A5-R01
+Yes. V1 records orders in a browser and staff confirm payment by hand, as listed below. This needs a connection. It does not bring back the dedicated POS app (APP-03, M11) or offline processing. The two new roles extend the catalog in A3-Q02. A.6 defines how a branch works with them, while M13, M20 and M22 define order, payment and shift details.
+
+| V1 | Enhance |
+|---|---|
+| Staff create orders in a browser for dine-in and takeaway | Customers order by QR, website or app |
+| Staff mark cash or bank transfer as received | Payment gateway, cards and wallets with automatic confirmation |
+| Order and item cancellation with a reason, sales shifts and cash counts | Delivery and partner channels |
+| Service Staff and Cashier roles with branch scope | Kitchen display, station routing and printing |
+
+> **V1** · Browser orders and manual payment confirmation · **Enhance** · self-ordering, payment gateway and delivery
+
+Proposed acceptance scenario — A guest at CN01 orders two milk coffees and pays by transfer. Staff record the order and mark 60,000 VND as received.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3447,6 +3516,6 @@ Proposed acceptance scenario — CN01 moves its cutoff from 00:00 to 02:00 on th
 - A1-Q10. Define detailed formulas and accounting in finance.
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
-- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q03 is open: guided setup, minimum data, activation, trial data and Vietnam defaults.
-- V1 sales scope · None of the nine roles in A3-Q02 may create orders or collect payments, and M13, M20 and M22 are undecided. Settle whether V1 records sales, and which role does so, before A.6.
+- [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
+- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q01 is open: rights of Service Staff and Cashier, payment timing, preparation list, tables, cancellation and whether taking payment is a sensitive permission under BR-508.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

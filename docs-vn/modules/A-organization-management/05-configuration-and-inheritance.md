@@ -8,7 +8,7 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 |---|---|---|
 | A5-Q01 | Cấp dưới dùng theo hoặc thay giá trị chung thế nào? | Đã chốt · BR-543–BR-549 |
 | A5-Q02 | Ai được đổi cấu hình, khi nào áp dụng và khôi phục ra sao? | Đã chốt · BR-550–BR-556 |
-| A5-Q03 | V1 cần những cấu hình nào và phải sẵn sàng gì trước khi mở bán? | Đang thảo luận |
+| A5-Q03 | V1 cần những cấu hình nào và phải sẵn sàng gì trước khi mở bán? | Đã chốt · BR-557–BR-563 |
 
 ## A5-Q01 — Kế thừa và giá trị riêng · **V1 + Enhance**
 
@@ -116,21 +116,17 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 > **V1**
 
-## A5-Q03 — Cấu hình V1 và danh sách thiết lập ban đầu · Đang thảo luận
+## A5-Q03 — Cấu hình V1 và danh sách thiết lập ban đầu · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Kích hoạt chi nhánh là mở những chức năng V1 cung cấp. V1 có ghi nhận bán hàng hay không là quyết định riêng còn mở.
+### A5-Q03.1 — Thiết lập doanh nghiệp mới thế nào?
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| A5-Q03.1 | Thiết lập doanh nghiệp mới thế nào? | Người dùng tự tìm từng màn hình | Danh sách có hướng dẫn, lưu tiến độ và làm theo thứ tự nào cũng được | Nền tảng nhập thay toàn bộ |
-| A5-Q03.2 | Phải có gì trước khi kích hoạt chi nhánh? | Không cần gì | Một danh sách ngắn dữ liệu bắt buộc | Mọi cấu hình |
-| A5-Q03.3 | Thiếu dữ liệu bắt buộc thì sao? | Cảnh báo rồi cho qua | Chặn riêng chi nhánh đó, chỉ ra phần thiếu và người phụ trách | Chặn cả doanh nghiệp |
-| A5-Q03.4 | Ai kích hoạt chi nhánh? | Hệ thống tự kích hoạt khi đủ danh sách | Organization Admin hoặc Brand Admin được cấp quyền | Nền tảng |
-| A5-Q03.5 | Tập dùng trước khi mở thế nào? | Dùng dữ liệu thật rồi xóa | Chi nhánh nháp nhận cấu hình nhưng không nhận giao dịch thật | Một bản sao riêng để tập |
-| A5-Q03.6 | Dữ liệu bắt buộc bị xóa sau đó thì sao? | Cho phép | Chặn việc xóa, hoặc chỉ dừng thao tác bị ảnh hưởng | Tạm dừng cả chi nhánh |
-| A5-Q03.7 | V1 gợi ý sẵn giá trị nào? | Không gợi ý | Mặc định cho Việt Nam để người dùng xác nhận | Mặc định theo quốc gia được chọn |
+**B.** Có danh sách thiết lập có hướng dẫn, lưu tiến độ và làm theo thứ tự nào cũng được. Mỗi mục mở đúng màn hình cấu hình thông thường. Mỗi người thấy các mục mình được làm và người phụ trách các mục còn lại.
 
-Dữ liệu bắt buộc đề xuất cho A5-Q03.2:
+> **V1** · Danh sách có hướng dẫn · **Enhance** · mẫu theo loại hình và nhập từ file
+
+### A5-Q03.2 — Phải có gì trước khi kích hoạt chi nhánh?
+
+**B.** Chỉ yêu cầu dữ liệu dưới đây. Module chỉ được thêm yêu cầu khi chức năng của mình không thể hoạt động nếu thiếu.
 
 | Cấp | Bắt buộc | Có thể bổ sung sau |
 |---|---|---|
@@ -138,4 +134,51 @@ Dữ liệu bắt buộc đề xuất cho A5-Q03.2:
 | Thương hiệu | Tên, một món có giá đã duyệt | Logo |
 | Chi nhánh | Tên, địa chỉ, giờ hoạt động, giờ chốt ngày, một hình thức phục vụ, một món được bán, một người có vai trò còn hiệu lực | Kho (BR-65), giá riêng |
 
-**Enhance** · Mẫu thiết lập theo loại hình kinh doanh, nhập từ file, môi trường tập riêng và mặc định theo quốc gia.
+> **V1**
+
+### A5-Q03.3 — Thiếu dữ liệu bắt buộc thì sao?
+
+**B.** Chỉ chặn kích hoạt chi nhánh đó. Hiện từng mục còn thiếu và vai trò phụ trách. Chi nhánh khác vẫn hoạt động.
+
+> **V1**
+
+### A5-Q03.4 — Ai kích hoạt chi nhánh?
+
+**B.** Organization Admin hoặc Brand Admin được cấp quyền tạo chi nhánh theo BR-34 chủ động bấm kích hoạt. Đủ danh sách không tự kích hoạt chi nhánh. Ghi lại người và thời gian kích hoạt.
+
+> **V1**
+
+### A5-Q03.5 — Tập dùng trước khi mở thế nào?
+
+**B.** Chi nhánh nháp nhận cấu hình và cho nhân viên xem menu, giá, quyền của mình. Không nhận đơn hàng, thanh toán hoặc biến động kho. Dữ liệu nháp không xuất hiện trong báo cáo kinh doanh.
+
+> **V1** · Chi nhánh nháp · **Enhance** · môi trường tập riêng
+
+### A5-Q03.6 — Dữ liệu bắt buộc bị xóa sau đó thì sao?
+
+**B.** Với chi nhánh đang hoạt động, chặn xóa dữ liệu bắt buộc và chỉ cho thay bằng giá trị khác. Nếu thiếu vì lý do khác, chỉ dừng thao tác bị ảnh hưởng và báo vai trò phụ trách. Không tự tạm dừng chi nhánh.
+
+> **V1**
+
+### A5-Q03.7 — V1 gợi ý sẵn giá trị nào?
+
+**B.** Gợi ý VND, múi giờ Asia/Ho_Chi_Minh, giờ chốt ngày 00:00 và cả hai hình thức tại chỗ, mang đi. Người dùng xác nhận hoặc thay đổi. Khi giờ hoạt động qua nửa đêm, hỏi có muốn đổi giờ chốt không.
+
+> **V1** · Mặc định cho Việt Nam · **Enhance** · mặc định theo quốc gia
+
+## Phạm vi bán hàng V1 · **V1 + Enhance**
+
+Quyết định này phát sinh khi chuẩn bị danh sách thiết lập. Xem thêm [rà soát A.5](../../A5-review.md).
+
+### A5-R01 — V1 có ghi nhận bán hàng không?
+
+**B.** Có. V1 ghi đơn trên trình duyệt và nhân viên xác nhận thanh toán thủ công, theo bảng dưới. Cần có kết nối mạng. Không đưa trở lại ứng dụng POS chuyên dụng (APP-03, M11) hoặc xử lý ngoại tuyến. Hai vai trò mới bổ sung vào danh mục tại A3-Q02. A.6 quy định cách chi nhánh vận hành với hai vai trò này, còn M13, M20 và M22 quy định chi tiết đơn hàng, thanh toán và ca.
+
+| V1 | Enhance |
+|---|---|
+| Nhân viên tạo đơn trên trình duyệt cho tại chỗ và mang đi | Khách tự đặt qua QR, website hoặc ứng dụng |
+| Nhân viên đánh dấu đã nhận tiền mặt hoặc chuyển khoản | Cổng thanh toán, thẻ và ví có xác nhận tự động |
+| Hủy đơn, hủy món kèm lý do, ca bán hàng và kiểm đếm tiền | Giao hàng và kênh đối tác |
+| Vai trò Phục vụ (Service Staff) và Thu ngân (Cashier) theo phạm vi chi nhánh | Màn hình bếp, chia trạm và in phiếu |
+
+> **V1** · Ghi đơn trên trình duyệt và xác nhận thanh toán thủ công · **Enhance** · khách tự đặt, cổng thanh toán và giao hàng

@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-R01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3436,6 +3436,75 @@ Khóa tiền tệ sau giao dịch đầu tiên của doanh nghiệp. Múi giờ 
 
 Nghiệm thu đề xuất — CN01 đổi giờ chốt từ 00:00 sang 02:00 trong ngày 5. Giao dịch lúc 00:30 ngày 5 giữ nguyên ngày kinh doanh ban đầu.
 
+### BR-557 · A5-Q03.1
+Có danh sách thiết lập có hướng dẫn, lưu tiến độ và làm theo thứ tự nào cũng được. Mỗi mục mở đúng màn hình cấu hình thông thường. Mỗi người thấy các mục mình được làm và người phụ trách các mục còn lại.
+
+> **V1** · Danh sách có hướng dẫn · **Enhance** · mẫu theo loại hình và nhập từ file
+
+Nghiệm thu đề xuất — Lan nhập xong địa chỉ quán, thoát ra và hôm sau quay lại. Danh sách vẫn báo thiếu giờ hoạt động.
+
+### BR-558 · A5-Q03.2
+Chỉ yêu cầu dữ liệu dưới đây. Module chỉ được thêm yêu cầu khi chức năng của mình không thể hoạt động nếu thiếu.
+
+| Cấp | Bắt buộc | Có thể bổ sung sau |
+|---|---|---|
+| Doanh nghiệp | Tên, Organization Admin đã kích hoạt, tiền tệ, múi giờ | Chủ thể pháp lý, đến khi nghiệp vụ cần (BR-09) |
+| Thương hiệu | Tên, một món có giá đã duyệt | Logo |
+| Chi nhánh | Tên, địa chỉ, giờ hoạt động, giờ chốt ngày, một hình thức phục vụ, một món được bán, một người có vai trò còn hiệu lực | Kho (BR-65), giá riêng |
+
+> **V1**
+
+Nghiệm thu đề xuất — Quán không có kho và logo vẫn kích hoạt được CN01 khi đủ dữ liệu bắt buộc.
+
+### BR-559 · A5-Q03.3
+Chỉ chặn kích hoạt chi nhánh đó. Hiện từng mục còn thiếu và vai trò phụ trách. Chi nhánh khác vẫn hoạt động.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN02 chưa có giờ hoạt động. Hệ thống từ chối kích hoạt, chỉ ra mục còn thiếu và CN01 không bị ảnh hưởng.
+
+### BR-560 · A5-Q03.4
+Organization Admin hoặc Brand Admin được cấp quyền tạo chi nhánh theo BR-34 chủ động bấm kích hoạt. Đủ danh sách không tự kích hoạt chi nhánh. Ghi lại người và thời gian kích hoạt.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN02 đủ dữ liệu trước ngày mở một tuần. Quán vẫn là bản nháp cho đến khi Lan kích hoạt.
+
+### BR-561 · A5-Q03.5
+Chi nhánh nháp nhận cấu hình và cho nhân viên xem menu, giá, quyền của mình. Không nhận đơn hàng, thanh toán hoặc biến động kho. Dữ liệu nháp không xuất hiện trong báo cáo kinh doanh.
+
+> **V1** · Chi nhánh nháp · **Enhance** · môi trường tập riêng
+
+Nghiệm thu đề xuất — Thu ngân tại CN02 đang nháp xem được menu nhưng không gửi được đơn.
+
+### BR-562 · A5-Q03.6
+Với chi nhánh đang hoạt động, chặn xóa dữ liệu bắt buộc và chỉ cho thay bằng giá trị khác. Nếu thiếu vì lý do khác, chỉ dừng thao tác bị ảnh hưởng và báo vai trò phụ trách. Không tự tạm dừng chi nhánh.
+
+> **V1**
+
+Nghiệm thu đề xuất — Người duy nhất có vai trò tại CN01 nghỉ việc. CN01 vẫn hoạt động và Organization Admin được nhắc gán người mới.
+
+### BR-563 · A5-Q03.7
+Gợi ý VND, múi giờ Asia/Ho_Chi_Minh, giờ chốt ngày 00:00 và cả hai hình thức tại chỗ, mang đi. Người dùng xác nhận hoặc thay đổi. Khi giờ hoạt động qua nửa đêm, hỏi có muốn đổi giờ chốt không.
+
+> **V1** · Mặc định cho Việt Nam · **Enhance** · mặc định theo quốc gia
+
+Nghiệm thu đề xuất — CN01 nhập giờ hoạt động 18:00 đến 02:00 và được hỏi lại về giờ chốt 00:00.
+
+### BR-564 · A5-R01
+Có. V1 ghi đơn trên trình duyệt và nhân viên xác nhận thanh toán thủ công, theo bảng dưới. Cần có kết nối mạng. Không đưa trở lại ứng dụng POS chuyên dụng (APP-03, M11) hoặc xử lý ngoại tuyến. Hai vai trò mới bổ sung vào danh mục tại A3-Q02. A.6 quy định cách chi nhánh vận hành với hai vai trò này, còn M13, M20 và M22 quy định chi tiết đơn hàng, thanh toán và ca.
+
+| V1 | Enhance |
+|---|---|
+| Nhân viên tạo đơn trên trình duyệt cho tại chỗ và mang đi | Khách tự đặt qua QR, website hoặc ứng dụng |
+| Nhân viên đánh dấu đã nhận tiền mặt hoặc chuyển khoản | Cổng thanh toán, thẻ và ví có xác nhận tự động |
+| Hủy đơn, hủy món kèm lý do, ca bán hàng và kiểm đếm tiền | Giao hàng và kênh đối tác |
+| Vai trò Phục vụ (Service Staff) và Thu ngân (Cashier) theo phạm vi chi nhánh | Màn hình bếp, chia trạm và in phiếu |
+
+> **V1** · Ghi đơn trên trình duyệt và xác nhận thanh toán thủ công · **Enhance** · khách tự đặt, cổng thanh toán và giao hàng
+
+Nghiệm thu đề xuất — Khách tại CN01 gọi hai cà phê sữa và chuyển khoản. Nhân viên ghi đơn và đánh dấu đã nhận 60.000đ.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3447,6 +3516,6 @@ Nghiệm thu đề xuất — CN01 đổi giờ chốt từ 00:00 sang 02:00 tro
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
-- [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · A5-Q03 đang mở: thiết lập có hướng dẫn, dữ liệu tối thiểu, kích hoạt, dữ liệu dùng thử và mặc định cho Việt Nam.
-- Phạm vi bán hàng V1 · Chưa vai trò nào trong chín vai trò tại A3-Q02 được tạo đơn hoặc thu tiền, và M13, M20, M22 chưa được chốt. Cần chốt V1 có ghi nhận bán hàng không và vai trò nào thực hiện trước A.6.
+- [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
+- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q01 đang mở: quyền của Phục vụ và Thu ngân, thời điểm thanh toán, danh sách cần làm, bàn, hủy món và việc nhận tiền có phải quyền nhạy cảm theo BR-508 không.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

@@ -8,7 +8,7 @@ A.5 decides how a value set once applies to many branches. It does not reopen th
 |---|---|---|
 | A5-Q01 | How do lower levels follow or replace a shared value? | Confirmed · BR-543–BR-549 |
 | A5-Q02 | Who may change a setting, when does it apply and how is it restored? | Confirmed · BR-550–BR-556 |
-| A5-Q03 | Which settings does V1 need and what must be ready before opening? | Open |
+| A5-Q03 | Which settings does V1 need and what must be ready before opening? | Confirmed · BR-557–BR-563 |
 
 ## A5-Q01 — Inheritance and overrides · **V1 + Enhance**
 
@@ -116,21 +116,17 @@ A.5 decides how a value set once applies to many branches. It does not reopen th
 
 > **V1**
 
-## A5-Q03 — V1 settings and setup checklist · Open
+## A5-Q03 — V1 settings and setup checklist · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. Activating a branch opens it for the functions V1 provides. Whether V1 records sales is a separate open decision.
+### A5-Q03.1 — How is a new organization set up?
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| A5-Q03.1 | How is a new organization set up? | Users find each screen themselves | A guided checklist that saves progress and allows any order | The platform enters everything |
-| A5-Q03.2 | What must exist before a branch is activated? | Nothing | A short list of required data | Every setting |
-| A5-Q03.3 | What happens when required data is missing? | Warn and allow | Block that branch and show what is missing and who is responsible | Block the whole organization |
-| A5-Q03.4 | Who activates a branch? | The system, once the list is complete | Organization Admin or an authorized Brand Admin | The platform |
-| A5-Q03.5 | How does the team practise before opening? | On live data, deleted afterwards | A draft branch accepts settings but no real transactions | A separate practice copy |
-| A5-Q03.6 | What if required data is later removed? | Allow it | Block the removal, or stop only the affected operation | Suspend the whole branch |
-| A5-Q03.7 | Which defaults does V1 suggest? | None | Vietnam defaults shown for confirmation | Defaults chosen by country |
+**B.** Provide a guided checklist that saves progress and can be completed in any order. Each entry opens the normal settings screen. Show each user the entries they may complete and who is responsible for the rest.
 
-Proposed required data for A5-Q03.2:
+> **V1** · Guided checklist · **Enhance** · business templates and file import
+
+### A5-Q03.2 — What must exist before a branch is activated?
+
+**B.** Require only the data below. Modules may add a requirement only when their function cannot work without it.
 
 | Level | Required | Can wait |
 |---|---|---|
@@ -138,4 +134,51 @@ Proposed required data for A5-Q03.2:
 | Brand | Name, one item with an approved price | Logo |
 | Branch | Name, address, opening hours, business-day cutoff, one service mode, one item on sale, one person with an active role | Warehouse (BR-65), own prices |
 
-**Enhance** · Setup templates by business type, file import, a separate practice environment and defaults by country.
+> **V1**
+
+### A5-Q03.3 — What happens when required data is missing?
+
+**B.** Block activation of that branch only. Show each missing entry and the responsible role. Other branches keep working.
+
+> **V1**
+
+### A5-Q03.4 — Who activates a branch?
+
+**B.** Organization Admin or a Brand Admin authorized to create branches under BR-34 activates it by a deliberate action. A complete checklist never activates a branch automatically. Log who activated it and when.
+
+> **V1**
+
+### A5-Q03.5 — How does the team practise before opening?
+
+**B.** A draft branch accepts settings and lets staff view its menu, prices and their own rights. It refuses orders, payments and stock movements. Draft data never appears in business reports.
+
+> **V1** · Draft branch · **Enhance** · separate practice environment
+
+### A5-Q03.6 — What if required data is later removed?
+
+**B.** On an active branch, block the removal of required data and allow only a replacement. If it becomes missing for another reason, stop only the affected operation and notify the responsible role. Do not suspend the branch automatically.
+
+> **V1**
+
+### A5-Q03.7 — Which defaults does V1 suggest?
+
+**B.** Suggest VND, the Asia/Ho_Chi_Minh time zone, a 00:00 business-day cutoff and both dine-in and takeaway. The user confirms or changes them. When opening hours pass midnight, ask whether the cutoff should move.
+
+> **V1** · Vietnam defaults · **Enhance** · defaults by country
+
+## V1 sales scope · **V1 + Enhance**
+
+This decision came up while preparing the setup checklist. See also the [A.5 review](../../A5-review.md).
+
+### A5-R01 — Does V1 record sales?
+
+**B.** Yes. V1 records orders in a browser and staff confirm payment by hand, as listed below. This needs a connection. It does not bring back the dedicated POS app (APP-03, M11) or offline processing. The two new roles extend the catalog in A3-Q02. A.6 defines how a branch works with them, while M13, M20 and M22 define order, payment and shift details.
+
+| V1 | Enhance |
+|---|---|
+| Staff create orders in a browser for dine-in and takeaway | Customers order by QR, website or app |
+| Staff mark cash or bank transfer as received | Payment gateway, cards and wallets with automatic confirmation |
+| Order and item cancellation with a reason, sales shifts and cash counts | Delivery and partner channels |
+| Service Staff and Cashier roles with branch scope | Kitchen display, station routing and printing |
+
+> **V1** · Browser orders and manual payment confirmation · **Enhance** · self-ordering, payment gateway and delivery

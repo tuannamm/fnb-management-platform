@@ -80,6 +80,8 @@ Platform Admin dùng tài khoản đặc quyền riêng. Owner là tư cách s�
 | Accountant | Doanh nghiệp, Thương hiệu, Chi nhánh |
 | Report Viewer | Doanh nghiệp, Thương hiệu, Chi nhánh, Kho |
 
+BR-564 bổ sung hai vai trò bán hàng theo phạm vi chi nhánh là Phục vụ (Service Staff) và Thu ngân (Cashier). A.6 quy định quyền của hai vai trò này.
+
 ### A3-Q02.1 — Organization Admin có toàn quyền nghiệp vụ không?
 
 **B.** Organization Admin quản lý cấu hình, cơ cấu doanh nghiệp, tài khoản, gán vai trò và bảo mật. Nghiệp vụ khác cần gán thêm vai trò. Không tự cấp quyền xem lương, CCCD đầy đủ hoặc mọi báo cáo.
