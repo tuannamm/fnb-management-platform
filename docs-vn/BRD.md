@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-R03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2001,7 +2001,7 @@ Có, hỗ trợ quy trình kích hoạt tại cửa hàng với xác minh ngư�
 > **Enhance**
 
 ### BR-322 · A2-Q03.13
-Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách nền tảng.
+Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách nền tảng. BR-634 quy định giá trị mặc định.
 
 > **V1** · Bắt buộc hạn lời mời · **Enhance** · tùy chỉnh thời hạn
 
@@ -4015,7 +4015,7 @@ Chỉ dùng bản chụp để kiểm tra một vụ việc. Mã hóa như dữ 
 Nghiệm thu đề xuất — Vụ khôi phục đã xong 40 ngày. Hồ sơ cho biết đã kiểm tra giấy tờ tùy thân và bản chụp không còn.
 
 ### BR-624 · A8-Q02.5
-Chỉ khóa các thao tác ảnh hưởng lớn dưới đây và giữ kinh doanh hằng ngày bình thường. Nền tảng không phân xử ai là chủ. Mở khóa khi các bên thống nhất bằng văn bản hoặc có quyết định của cơ quan có thẩm quyền. Việc khóa hoặc mở khóa cần hai người của nền tảng và được báo cho mọi bên đã biết.
+Chỉ khóa các thao tác ảnh hưởng lớn dưới đây và giữ kinh doanh hằng ngày bình thường. Nền tảng không phân xử ai là chủ. Mở khóa khi các bên thống nhất bằng văn bản hoặc có quyết định của cơ quan có thẩm quyền. Việc khóa hoặc mở khóa cần hai người của nền tảng và được báo cho mọi bên đã biết. BR-635 quy định bằng chứng và thời hạn.
 
 | Bị khóa | Vẫn hoạt động |
 |---|---|
@@ -4097,8 +4097,35 @@ Báo trước 3 ngày và thực hiện trong khung 02:00–05:00 giờ Việt N
 
 Nghiệm thu đề xuất — Bảo trì dự kiến lúc 02:00 thứ Sáu. Organization Admin được báo trước 02:00 thứ Ba.
 
+### BR-634 · A8-R01
+Lời mời với vai trò thông thường có hiệu lực 7 ngày. Lời mời với Organization Admin hoặc vai trò nhạy cảm theo BR-508 có hiệu lực 24 giờ. Khi một lời mời có cả hai loại thì dùng 24 giờ. Gửi lại thì tính hạn mới và hủy liên kết cũ.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà mở lời mời vai trò Phục vụ vào ngày thứ 8. Hệ thống từ chối và Hà phải xin gửi lại.
+
+### BR-635 · A8-R02
+Chỉ khóa theo BR-624 khi người yêu cầu đưa ra bằng chứng ban đầu thuộc các loại tại BR-622. Việc khóa kết thúc sau 30 ngày, trừ khi có bên chứng minh đang thương lượng, khởi kiện hoặc được cơ quan có thẩm quyền xem xét. Mỗi lần gia hạn tối đa 30 ngày và cần chứng minh như vậy. Bắt đầu, gia hạn và kết thúc khóa đều cần hai người của nền tảng.
+
+> **V1**
+
+Nghiệm thu đề xuất — Một nhân viên cũ nhận là chủ Mây Coffee mà không có giấy tờ. Không có việc khóa và bản xuất toàn bộ vẫn tiếp tục.
+
+### BR-636 · A8-R03
+Xây V1 theo ba đợt dưới đây. V1 chỉ hoàn tất sau đợt 3 và không quyết định V1 nào chuyển sang Enhance vì thuộc đợt sau. Các biện pháp cần cho dữ liệu khách hàng thật thuộc đợt 1: cách ly doanh nghiệp, mã hóa, MFA, phân quyền theo phạm vi, nhật ký và sao lưu có khôi phục thử. Trước đợt 3, nhân sự nền tảng xử lý yêu cầu xuất, xóa và đóng theo quy trình bằng văn bản cần hai người. Từng module sau này xếp phần việc V1 của mình vào một đợt.
+
+| Đợt | Mục tiêu | Nội dung chính |
+|---|---|---|
+| 1 | Một quán bán được trọn ngày | Thiết lập, tài khoản, MFA, vai trò, menu, giá, đơn hàng, thanh toán, ca, mã hóa, nhật ký, sao lưu |
+| 2 | Một chuỗi vận hành nhiều quán | Kho, yêu cầu cấp hàng, nhiều thương hiệu, ủy quyền, điều chuyển giữa các quán, lưu trữ chi nhánh |
+| 3 | Nền tảng phục vụ nhiều doanh nghiệp | Quyền hỗ trợ, xuất toàn bộ, tạm ngưng, đóng doanh nghiệp, xóa tự động theo hạn, trang trạng thái |
+
+> **V1**
+
+Nghiệm thu đề xuất — Quán đầu tiên dùng đợt 1. Dữ liệu của quán đã được mã hóa và sao lưu, dù chưa có cấp hàng từ kho tổng.
+
 ## 4. Vấn đề còn mở và rủi ro
-- [Rà soát A.2](A2-review.md) · BR-622 và BR-626 đã chốt việc khôi phục. Hạn mặc định của lời mời theo BR-322 vẫn chưa được chốt.
+- [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
 - A1-Q07. Nhóm F cần làm rõ cách chọn kho khi cấu hình nguyên liệu xung đột, ngưỡng duyệt, kiểm soát khác chủ thể và thời điểm trừ tồn.
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện.
@@ -4111,7 +4138,7 @@ Nghiệm thu đề xuất — Bảo trì dự kiến lúc 02:00 thứ Sáu. Orga
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [Rà soát A.8](A8-review.md) · Còn mở A8-R01 hạn của lời mời, A8-R02 giới hạn việc khóa khi tranh chấp và A8-R03 thứ tự xây dựng V1.
+- [B.1](modules/B-products-and-menus/01-products.md) · B1-Q01 đang mở: loại món, thông tin bắt buộc, mã, danh mục, trạng thái, thông tin dị ứng và liên kết tồn kho.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

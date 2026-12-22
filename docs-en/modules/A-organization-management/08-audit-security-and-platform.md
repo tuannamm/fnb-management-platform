@@ -126,7 +126,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 ### A8-Q02.5 — What if two people claim to own the organization?
 
-**B.** Freeze only the high-impact actions below and keep daily business running. The platform does not decide who owns the organization. Lift the freeze when the parties agree in writing or a competent authority decides. Opening or lifting a freeze needs two platform staff and is notified to every known party.
+**B.** Freeze only the high-impact actions below and keep daily business running. The platform does not decide who owns the organization. Lift the freeze when the parties agree in writing or a competent authority decides. Opening or lifting a freeze needs two platform staff and is notified to every known party. BR-635 sets the evidence and time limit.
 
 | Frozen | Still working |
 |---|---|
@@ -199,6 +199,30 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 > **V1**
 
-## A.8 review
+## A.8 review decisions · **V1**
 
-All three topics are recorded. See the [A.8 review](../../A8-review.md) for three open cases, A8-R01–A8-R03, and the [group A summary](../../A-summary.md).
+These decisions close the cases found in the [A.8 review](../../A8-review.md). See also the [group A summary](../../A-summary.md).
+
+### A8-R01 — How long is an invitation valid?
+
+**B.** An invitation for ordinary roles is valid for 7 days. An invitation for Organization Admin or a role that is sensitive under BR-508 is valid for 24 hours. When one invitation carries both kinds, use 24 hours. A resend starts a new period and cancels the old link.
+
+> **V1**
+
+### A8-R02 — Can a dispute freeze be abused?
+
+**B.** Freeze under BR-624 only when the claimant provides initial evidence of the kinds listed in BR-622. The freeze ends after 30 days unless a party shows that an agreement, a lawsuit or an authority's review is in progress. Each extension lasts at most 30 days and needs the same proof. Starting, extending and ending a freeze need two platform staff.
+
+> **V1**
+
+### A8-R03 — In what order is V1 built?
+
+**B.** Build V1 in the three stages below. V1 is complete only after stage 3, and no V1 decision moves to Enhance because of its stage. Safeguards needed for real customer data belong to stage 1: tenant isolation, encryption, MFA, scoped permissions, logs and tested backups. Until stage 3, platform staff handle export, deletion and closing requests by a written two-person procedure. Each later module assigns its V1 work to a stage.
+
+| Stage | Goal | Main content |
+|---|---|---|
+| 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, shifts, encryption, logs, backups |
+| 2 | A chain runs several branches | Warehouses, supply requests, several brands, delegation, transfers between branches, archiving |
+| 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page |
+
+> **V1**

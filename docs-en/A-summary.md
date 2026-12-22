@@ -2,7 +2,7 @@
 
 [Reading map](README.md) · [BRD](BRD.md) · [Release scope](release-scope.md) · [Glossary](glossary.md)
 
-Group A is recorded in 8 parts and 633 decisions. Of these, 385 include V1 work. This summary adds no requirements. The BRD holds the exact rules. No software has been built or tested.
+Group A is recorded in 8 parts and 636 decisions. Of these, 388 include V1 work. This summary adds no requirements. The BRD holds the exact rules. No software has been built or tested.
 
 ## Decisions by part
 
@@ -15,8 +15,8 @@ Group A is recorded in 8 parts and 633 decisions. Of these, 385 include V1 work.
 | A.5 · Configuration and inheritance | BR-543–BR-564 | 11 | 0 | 11 | 0 | 22 | [A.5](A5-review.md) |
 | A.6 · Branch operations | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 | [A.6](A6-review.md) |
 | A.7 · Lifecycle management | BR-589–BR-612 | 17 | 0 | 7 | 0 | 24 | [A.7](A7-review.md) |
-| A.8 · Audit, security and platform | BR-613–BR-633 | 11 | 0 | 10 | 0 | 21 | [A.8](A8-review.md) |
-| Total | BR-01–BR-633 | 241 | 237 | 144 | 11 | 633 | |
+| A.8 · Audit, security and platform | BR-613–BR-636 | 14 | 0 | 10 | 0 | 24 | [A.8](A8-review.md) |
+| Total | BR-01–BR-636 | 244 | 237 | 144 | 11 | 636 | |
 
 ## What V1 can do
 
@@ -69,10 +69,8 @@ Platform creates an organization → administrator signs in with MFA → guided 
 | J · M46, M50 | Report list with data classes, service plans and fees |
 | Every module | Approval options, sensitive actions, duplicate submissions, record level, logged events and retention |
 
-## Open in group A
+## Status
 
-- A8-R01. Default invitation lifetime.
-- A8-R02. Limits on dispute freezes.
-- A8-R03. Build order for V1.
+Every topic in group A is confirmed. Cases R04–R09 in the [A.1 review](A1-review.md) stay open because they depend on later groups or Enhance work. A8-R01–A8-R03 are confirmed in BR-634–BR-636, and BR-636 sets the V1 build stages. The conditions before launch and the questions above still need work.
 
-Proposed next group: **B — Products, menus and prices**. Orders, shifts and stock all depend on items and prices.
+Next group: [B — Products, menus and prices](modules/B-products-and-menus/01-products.md). Orders, shifts and stock all depend on items and prices.

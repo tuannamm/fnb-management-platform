@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-R03 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -220,3 +220,7 @@ A **Platform Admin** runs the platform and differs from an **Organization Admin*
 ## A8-Q03 — Incidents and recovery
 
 An **incident** is an unplanned fault or security event. **Maintenance** is planned. The **data loss target** (RPO) is the longest period of recent data that may be lost. The **recovery time target** (RTO) is the longest time before selling works again. A **backup** is a separate copy used to restore data. A **standby system** runs alongside the main one and is Enhance. **Data recovery** differs from **organization recovery** and **account recovery**, which concern access.
+
+## A8-R03 · B1-Q01 — Build stages and items
+
+A **build stage** orders work inside V1 (BR-636). **Enhance** is optional work after V1. The terms below are under discussion in B1-Q01. An **item** is something a guest can order. A **prepared item** is made when ordered. A **ready-made item** is sold as received, such as bottled water. An **ingredient** is used to make items and belongs to the shared catalog (BR-523). A **category** groups items for staff and guests.

@@ -2,14 +2,15 @@
 
 [Thứ tự đọc](README.md) · [Quyết định](modules/A-organization-management/08-audit-security-and-platform.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md) · [Tổng kết nhóm A](A-summary.md)
 
-Đã ghi nhận đủ ba chủ đề. Cả 21 quyết định đều có phần cần thực hiện cho V1. Ba tình huống A8-R01–A8-R03 cần quyết định. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ ba chủ đề. Bản rà soát phát hiện ba khoảng trống A8-R01–A8-R03. Cả ba đã chốt theo phương án B tại BR-634–BR-636. Cả 24 quyết định đều có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Chủ đề | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
 | A8-Q01 · Nhật ký kiểm soát | BR-613–BR-619 | 4 | 0 | 3 | 0 | 7 |
 | A8-Q02 · Nhân sự nền tảng, khôi phục và tranh chấp | BR-620–BR-626 | 3 | 0 | 4 | 0 | 7 |
 | A8-Q03 · Sự cố, sao lưu và phục hồi | BR-627–BR-633 | 4 | 0 | 3 | 0 | 7 |
-| Tổng | BR-613–BR-633 | 11 | 0 | 10 | 0 | 21 |
+| A8-R01–R03 · Quyết định từ rà soát | BR-634–BR-636 | 3 | 0 | 0 | 0 | 3 |
+| Tổng | BR-613–BR-636 | 14 | 0 | 10 | 0 | 24 |
 
 ## Đối chiếu nghiệp vụ
 
@@ -23,9 +24,9 @@
 | BR-582, BR-628–BR-629 | Đã sửa. Sự cố kéo dài của nền tảng nới giới hạn nhập bù. |
 | BR-608, BR-630 | Nhất quán. Khôi phục thử cũng áp dụng lại các lần xóa sau đó. |
 
-## Cần quyết định
+## Quyết định đã chốt từ rà soát
 
-Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầu đã chốt.
+Mỗi tình huống giữ lại các phương án đã cân nhắc. Quy tắc chính xác nằm trong BRD.
 
 ### A8-R01 · Lời mời có hiệu lực bao lâu? (BR-322, BR-326)
 
@@ -35,7 +36,7 @@ BR-322 yêu cầu có hạn nhưng chưa nêu con số. Liên kết cũ gửi đ
 - **B.** 7 ngày với vai trò thông thường, 24 giờ với Organization Admin và vai trò nhạy cảm theo BR-508. Gửi lại thì tính hạn mới và hủy liên kết cũ.
 - **C.** Đến khi có người dùng.
 
-Khuyến nghị: **B**.
+Đã chốt: **B** (BR-634).
 
 ### A8-R02 · Việc khóa khi tranh chấp có bị lạm dụng không? (BR-624)
 
@@ -45,7 +46,7 @@ Bất kỳ ai cũng có thể nhận là chủ để chặn Mây Coffee xuất d
 - **B.** Chỉ khóa khi người yêu cầu đưa ra bằng chứng ban đầu theo BR-622. Việc khóa kết thúc sau 30 ngày, trừ khi có bên chứng minh đang thương lượng, khởi kiện hoặc được cơ quan có thẩm quyền xem xét. Mở khóa vẫn cần hai người.
 - **C.** Không bao giờ khóa nếu chưa có quyết định của tòa.
 
-Khuyến nghị: **B**.
+Đã chốt: **B** (BR-635).
 
 ### A8-R03 · Xây dựng V1 theo thứ tự nào? (mọi quyết định V1)
 
@@ -61,7 +62,7 @@ Riêng nhóm A có 385 quyết định có phần việc V1. Làm xong tất c�
 | 2 | Một chuỗi vận hành nhiều quán | Kho, yêu cầu cấp hàng, nhiều thương hiệu, ủy quyền, điều chuyển giữa các quán, lưu trữ chi nhánh |
 | 3 | Nền tảng phục vụ nhiều doanh nghiệp | Quyền hỗ trợ, xuất toàn bộ, tạm ngưng, đóng doanh nghiệp, xóa tự động theo hạn, trang trạng thái |
 
-Khuyến nghị: **B**. Các biện pháp bảo vệ dữ liệu khách hàng thật phải có ngay từ đợt 1. Trước đợt 3, nhân sự nền tảng xử lý yêu cầu xuất, xóa và đóng theo quy trình bằng văn bản cần hai người.
+Đã chốt: **B** (BR-636). Các biện pháp bảo vệ dữ liệu khách hàng thật phải có ngay từ đợt 1. Trước đợt 3, nhân sự nền tảng xử lý yêu cầu xuất, xóa và đóng theo quy trình bằng văn bản cần hai người.
 
 ## Tình huống nghiệm thu đề xuất
 

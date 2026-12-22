@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-R03 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2001,7 +2001,7 @@ Allow in-store activation with recipient verification.
 > **Enhance**
 
 ### BR-322 · A2-Q03.13
-Configure validity by invitation type, privilege level and platform policy.
+Configure validity by invitation type, privilege level and platform policy. BR-634 sets the defaults.
 
 > **V1** · Enforce invitation expiry · **Enhance** · custom validity rules
 
@@ -4015,7 +4015,7 @@ Use a copy only to check one case. Encrypt it as L4 data and limit it to the peo
 Proposed acceptance scenario — A recovery case closed 40 days ago. The case shows that an identity document was checked, and the copy is gone.
 
 ### BR-624 · A8-Q02.5
-Freeze only the high-impact actions below and keep daily business running. The platform does not decide who owns the organization. Lift the freeze when the parties agree in writing or a competent authority decides. Opening or lifting a freeze needs two platform staff and is notified to every known party.
+Freeze only the high-impact actions below and keep daily business running. The platform does not decide who owns the organization. Lift the freeze when the parties agree in writing or a competent authority decides. Opening or lifting a freeze needs two platform staff and is notified to every known party. BR-635 sets the evidence and time limit.
 
 | Frozen | Still working |
 |---|---|
@@ -4097,8 +4097,35 @@ Announce it 3 days ahead and run it between 02:00 and 05:00 Vietnam time. Tell b
 
 Proposed acceptance scenario — Maintenance is planned for Friday at 02:00. Organization Admins are told by Tuesday at 02:00.
 
+### BR-634 · A8-R01
+An invitation for ordinary roles is valid for 7 days. An invitation for Organization Admin or a role that is sensitive under BR-508 is valid for 24 hours. When one invitation carries both kinds, use 24 hours. A resend starts a new period and cancels the old link.
+
+> **V1**
+
+Proposed acceptance scenario — Hà opens a Service Staff invitation on day 8. It is refused and Hà asks for a new one.
+
+### BR-635 · A8-R02
+Freeze under BR-624 only when the claimant provides initial evidence of the kinds listed in BR-622. The freeze ends after 30 days unless a party shows that an agreement, a lawsuit or an authority's review is in progress. Each extension lasts at most 30 days and needs the same proof. Starting, extending and ending a freeze need two platform staff.
+
+> **V1**
+
+Proposed acceptance scenario — A former employee claims Mây Coffee without any document. No freeze starts and the full export continues.
+
+### BR-636 · A8-R03
+Build V1 in the three stages below. V1 is complete only after stage 3, and no V1 decision moves to Enhance because of its stage. Safeguards needed for real customer data belong to stage 1: tenant isolation, encryption, MFA, scoped permissions, logs and tested backups. Until stage 3, platform staff handle export, deletion and closing requests by a written two-person procedure. Each later module assigns its V1 work to a stage.
+
+| Stage | Goal | Main content |
+|---|---|---|
+| 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, shifts, encryption, logs, backups |
+| 2 | A chain runs several branches | Warehouses, supply requests, several brands, delegation, transfers between branches, archiving |
+| 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page |
+
+> **V1**
+
+Proposed acceptance scenario — The first café starts using stage 1. Its data is encrypted and backed up, although central warehouse supply is not available yet.
+
 ## 4. Open decisions and risks
-- [A.2 review](A2-review.md) · BR-622 and BR-626 settle recovery. The default invitation lifetime under BR-322 is still undecided.
+- [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
 - A1-Q07. Define source selection when ingredient settings conflict, approval thresholds, controls across legal entities and the exact time of consumption in group F.
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities.
@@ -4111,7 +4138,7 @@ Proposed acceptance scenario — Maintenance is planned for Friday at 02:00. Org
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [A.8 review](A8-review.md) · A8-R01 invitation lifetime, A8-R02 limits on dispute freezes and A8-R03 V1 build order remain open.
+- [B.1](modules/B-products-and-menus/01-products.md) · B1-Q01 is open: item kinds, required details, codes, categories, states, allergens and link to stock.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

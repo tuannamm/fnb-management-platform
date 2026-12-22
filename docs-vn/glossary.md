@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-R03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -220,3 +220,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A8-Q03 — Sự cố và phục hồi
 
 **Sự cố** là lỗi hoặc sự kiện bảo mật ngoài kế hoạch. **Bảo trì** có kế hoạch trước. **Mục tiêu mất dữ liệu** (RPO) là khoảng dữ liệu gần nhất dài nhất có thể bị mất. **Mục tiêu thời gian phục hồi** (RTO) là thời gian dài nhất trước khi bán hàng lại được. **Bản sao lưu** là bản riêng dùng để khôi phục dữ liệu. **Hệ thống dự phòng** chạy song song với hệ thống chính và thuộc Enhance. **Phục hồi dữ liệu** khác với **khôi phục doanh nghiệp** và **khôi phục tài khoản**, vốn liên quan đến quyền truy cập.
+
+## A8-R03 · B1-Q01 — Đợt xây dựng và món
+
+**Đợt xây dựng** sắp thứ tự công việc trong V1 (BR-636). **Enhance** là phần tùy chọn sau V1. Các thuật ngữ dưới đây đang được thảo luận tại B1-Q01. **Món** là thứ khách gọi được. **Món chế biến** được làm khi khách gọi. **Hàng bán sẵn** được bán nguyên như khi nhập, ví dụ nước đóng chai. **Nguyên liệu** dùng để làm món và thuộc danh mục dùng chung (BR-523). **Danh mục** nhóm các món cho nhân viên và khách.

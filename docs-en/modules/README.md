@@ -1,6 +1,6 @@
 # F&B PRO module index
 
-> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A8-R03 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Product scope](../product-scope.md) covers 49 remaining modules in 10 groups.
 
@@ -14,7 +14,7 @@
 
 ## B. Products and menus
 
-- M06. Products
+- M06. Products · [B1-Q01](B-products-and-menus/01-products.md)
 - M07. Variants and modifiers
 - M08. Combos and set menus
 - M09. Menus
@@ -82,4 +82,4 @@
 - M47. Notifications and automation
 - M48. Third-party integrations
 - M49. Devices and synchronization
-- M50. Platform administration · [A8-Q02](A-organization-management/08-audit-security-and-platform.md) · [A8-Q03](A-organization-management/08-audit-security-and-platform.md)
+- M50. Platform administration · [A8-Q02](A-organization-management/08-audit-security-and-platform.md) · [A8-Q03](A-organization-management/08-audit-security-and-platform.md) · [A8-R01–R03](A-organization-management/08-audit-security-and-platform.md)

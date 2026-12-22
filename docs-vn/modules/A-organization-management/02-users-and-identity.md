@@ -1,6 +1,6 @@
 # A.2 — Người dùng và định danh
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A8-R03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A2-Q01 — Mô hình tài khoản và định danh người dùng · **V1 + Enhance**
 
@@ -510,7 +510,7 @@ Hồ sơ khách hàng · Thu
 
 ### A2-Q03.13 — Lời mời kích hoạt có thời hạn bao lâu?
 
-**C.** Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách nền tảng.
+**C.** Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách nền tảng. BR-634 quy định giá trị mặc định.
 
 > **V1** · Bắt buộc hạn lời mời · **Enhance** · tùy chỉnh thời hạn
 

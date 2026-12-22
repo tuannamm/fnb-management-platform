@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](README.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md) · [Bảng thuật ngữ](glossary.md)
 
-Nhóm A đã ghi nhận đủ 8 phần với 633 quyết định, trong đó 385 quyết định có phần việc V1. Bản tổng kết này không thêm yêu cầu mới. Quy tắc chính xác nằm trong BRD. Chưa có phần mềm nào được xây dựng hoặc kiểm thử.
+Nhóm A đã ghi nhận đủ 8 phần với 636 quyết định, trong đó 388 quyết định có phần việc V1. Bản tổng kết này không thêm yêu cầu mới. Quy tắc chính xác nằm trong BRD. Chưa có phần mềm nào được xây dựng hoặc kiểm thử.
 
 ## Quyết định theo từng phần
 
@@ -15,8 +15,8 @@ Nhóm A đã ghi nhận đủ 8 phần với 633 quyết định, trong đó 385
 | A.5 · Cấu hình và kế thừa | BR-543–BR-564 | 11 | 0 | 11 | 0 | 22 | [A.5](A5-review.md) |
 | A.6 · Vận hành chi nhánh | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 | [A.6](A6-review.md) |
 | A.7 · Quản lý vòng đời | BR-589–BR-612 | 17 | 0 | 7 | 0 | 24 | [A.7](A7-review.md) |
-| A.8 · Kiểm soát, bảo mật và nền tảng | BR-613–BR-633 | 11 | 0 | 10 | 0 | 21 | [A.8](A8-review.md) |
-| Tổng | BR-01–BR-633 | 241 | 237 | 144 | 11 | 633 | |
+| A.8 · Kiểm soát, bảo mật và nền tảng | BR-613–BR-636 | 14 | 0 | 10 | 0 | 24 | [A.8](A8-review.md) |
+| Tổng | BR-01–BR-636 | 244 | 237 | 144 | 11 | 636 | |
 
 ## V1 làm được gì
 
@@ -69,10 +69,8 @@ Nền tảng tạo doanh nghiệp → quản trị viên đăng nhập bằng MF
 | J · M46, M50 | Danh sách báo cáo kèm mức dữ liệu, gói dịch vụ và phí |
 | Mọi module | Tùy chọn duyệt, thao tác nhạy cảm, gửi trùng, cấp quản lý bản ghi, sự kiện nhật ký và hạn lưu |
 
-## Còn mở trong nhóm A
+## Trạng thái
 
-- A8-R01. Hạn mặc định của lời mời.
-- A8-R02. Giới hạn việc khóa khi tranh chấp.
-- A8-R03. Thứ tự xây dựng V1.
+Mọi chủ đề của nhóm A đã được chốt. Các tình huống R04–R09 trong [rà soát A.1](A1-review.md) vẫn mở vì phụ thuộc vào nhóm sau hoặc phần Enhance. A8-R01–A8-R03 đã chốt tại BR-634–BR-636, trong đó BR-636 quy định các đợt xây dựng V1. Các điều kiện trước khi phát hành và câu hỏi ở trên vẫn cần xử lý.
 
-Nhóm tiếp theo đề xuất: **B — Sản phẩm, thực đơn và giá**. Đơn hàng, ca và kho đều phụ thuộc vào món và giá.
+Nhóm tiếp theo: [B — Sản phẩm, thực đơn và giá](modules/B-products-and-menus/01-products.md). Đơn hàng, ca và kho đều phụ thuộc vào món và giá.

@@ -46,7 +46,7 @@ These are questions for the next reviews. They do not change approved requiremen
 | Resolved · BR-468, BR-622 | BR-622 defines who verifies authority and which evidence is required. | Unauthorized takeover of the organization. |
 | Resolved · BR-491, BR-508 | Sensitive permissions are listed in BR-508. BR-519 keeps the reviewer independent. | Unreviewed self-assignment. |
 | Resolved · BR-444, BR-449, BR-458, BR-513, BR-520 | Elapsed session time is settled in BR-513. BR-520 applies the BR-508 list to MFA and session limits. | A long-lived staff session bypasses the stricter limit. |
-| Partly resolved · BR-263, BR-322, BR-328, BR-451–BR-453, BR-626 | BR-626 settles recovery. Choose the default invitation lifetime. | A reassigned number gives another person access. |
+| Resolved · BR-263, BR-322, BR-328, BR-451–BR-453, BR-626, BR-634 | BR-626 settles recovery and BR-634 the invitation lifetime. | A reassigned number gives another person access. |
 | Resolved, legal review pending · BR-309, BR-427, BR-463, BR-603, BR-613, BR-616 | Retention and log readers are set. Counsel confirms the periods. | Logs expose protected data or are kept indefinitely. |
 | Transaction modules · BR-462 | Specify how each operation identifies an earlier submission and handles an unresolved result. | Duplicate stock requests or payments. |
 

@@ -126,7 +126,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 ### A8-Q02.5 — Hai người cùng nhận là chủ doanh nghiệp thì sao?
 
-**B.** Chỉ khóa các thao tác ảnh hưởng lớn dưới đây và giữ kinh doanh hằng ngày bình thường. Nền tảng không phân xử ai là chủ. Mở khóa khi các bên thống nhất bằng văn bản hoặc có quyết định của cơ quan có thẩm quyền. Việc khóa hoặc mở khóa cần hai người của nền tảng và được báo cho mọi bên đã biết.
+**B.** Chỉ khóa các thao tác ảnh hưởng lớn dưới đây và giữ kinh doanh hằng ngày bình thường. Nền tảng không phân xử ai là chủ. Mở khóa khi các bên thống nhất bằng văn bản hoặc có quyết định của cơ quan có thẩm quyền. Việc khóa hoặc mở khóa cần hai người của nền tảng và được báo cho mọi bên đã biết. BR-635 quy định bằng chứng và thời hạn.
 
 | Bị khóa | Vẫn hoạt động |
 |---|---|
@@ -199,6 +199,30 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 > **V1**
 
-## Rà soát A.8
+## Quyết định từ rà soát A.8 · **V1**
 
-Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.8](../../A8-review.md) với ba tình huống còn mở, A8-R01–A8-R03, và [tổng kết nhóm A](../../A-summary.md).
+Các quyết định này khép những tình huống trong [rà soát A.8](../../A8-review.md). Xem thêm [tổng kết nhóm A](../../A-summary.md).
+
+### A8-R01 — Lời mời có hiệu lực bao lâu?
+
+**B.** Lời mời với vai trò thông thường có hiệu lực 7 ngày. Lời mời với Organization Admin hoặc vai trò nhạy cảm theo BR-508 có hiệu lực 24 giờ. Khi một lời mời có cả hai loại thì dùng 24 giờ. Gửi lại thì tính hạn mới và hủy liên kết cũ.
+
+> **V1**
+
+### A8-R02 — Việc khóa khi tranh chấp có bị lạm dụng không?
+
+**B.** Chỉ khóa theo BR-624 khi người yêu cầu đưa ra bằng chứng ban đầu thuộc các loại tại BR-622. Việc khóa kết thúc sau 30 ngày, trừ khi có bên chứng minh đang thương lượng, khởi kiện hoặc được cơ quan có thẩm quyền xem xét. Mỗi lần gia hạn tối đa 30 ngày và cần chứng minh như vậy. Bắt đầu, gia hạn và kết thúc khóa đều cần hai người của nền tảng.
+
+> **V1**
+
+### A8-R03 — Xây dựng V1 theo thứ tự nào?
+
+**B.** Xây V1 theo ba đợt dưới đây. V1 chỉ hoàn tất sau đợt 3 và không quyết định V1 nào chuyển sang Enhance vì thuộc đợt sau. Các biện pháp cần cho dữ liệu khách hàng thật thuộc đợt 1: cách ly doanh nghiệp, mã hóa, MFA, phân quyền theo phạm vi, nhật ký và sao lưu có khôi phục thử. Trước đợt 3, nhân sự nền tảng xử lý yêu cầu xuất, xóa và đóng theo quy trình bằng văn bản cần hai người. Từng module sau này xếp phần việc V1 của mình vào một đợt.
+
+| Đợt | Mục tiêu | Nội dung chính |
+|---|---|---|
+| 1 | Một quán bán được trọn ngày | Thiết lập, tài khoản, MFA, vai trò, menu, giá, đơn hàng, thanh toán, ca, mã hóa, nhật ký, sao lưu |
+| 2 | Một chuỗi vận hành nhiều quán | Kho, yêu cầu cấp hàng, nhiều thương hiệu, ủy quyền, điều chuyển giữa các quán, lưu trữ chi nhánh |
+| 3 | Nền tảng phục vụ nhiều doanh nghiệp | Quyền hỗ trợ, xuất toàn bộ, tạm ngưng, đóng doanh nghiệp, xóa tự động theo hạn, trang trạng thái |
+
+> **V1**
