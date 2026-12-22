@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-R05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -91,6 +91,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A3-Q03](modules/A-organization-management/03-roles-and-permissions.md) (BR-481–BR-489) · **V1** · Tài nguyên, hành động, phạm vi, trường bảo vệ, ủy quyền, tổng hợp đúng phạm vi và điều chuyển. **Enhance** · Quy tắc tùy chỉnh và ủy quyền tạm thời.
 - [A3-Q04](modules/A-organization-management/03-roles-and-permissions.md) · [A3-Q05](modules/A-organization-management/03-roles-and-permissions.md) (BR-490–BR-507) · **V1** · Kiểm soát cấp quyền, đình chỉ theo phạm vi và ma trận chín vai trò. **Enhance** · Xem trước hàng loạt, tùy chỉnh duyệt và mẫu xuất.
 - [A3-Q06](modules/A-organization-management/03-roles-and-permissions.md) (BR-508–BR-515) · **V1** · Quyền nhạy cảm, mức dữ liệu L1–L4, che tại máy chủ, quy tắc xác thực tăng cường và lịch sử truy cập. **Enhance** · Phân loại tùy chỉnh, xem đầy đủ có phê duyệt và phát hiện bất thường.
+- [A3-R01–R05](modules/A-organization-management/03-roles-and-permissions.md) (BR-516–BR-520) · **V1** · Tùy chọn duyệt theo lần gán, ngoại lệ có nhật ký cho doanh nghiệp một người, yêu cầu vai trò khi HR điều chuyển, người duyệt độc lập và một danh mục nhạy cảm dùng chung.
 
 ### M05. Nhật ký và kiểm soát
 

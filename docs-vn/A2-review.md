@@ -44,8 +44,8 @@ Các câu hỏi sau dành cho những lượt rà soát tiếp theo. Chưa thay 
 | Ưu tiên | Cần quyết định | Rủi ro cần tránh |
 |---|---|---|
 | Quản trị nền tảng · BR-464–BR-468 | Đã chốt sở hữu và bàn giao. Ai xác minh thẩm quyền khôi phục ngoại lệ và cần bằng chứng gì? | Chiếm quyền quản trị doanh nghiệp. |
-| Đã chốt · BR-491, BR-508 | Danh mục quyền nhạy cảm nằm tại BR-508. A3-R04 xét tính độc lập của người duyệt. | Tự cấp quyền thiếu kiểm soát. |
-| Chốt một phần · BR-444, BR-449, BR-458, BR-513 | BR-513 đã chốt cách tính thời gian phiên. A3-R05 xét việc dùng BR-508 cho cả MFA và hạn phiên. | Phiên nhân viên kéo dài vượt giới hạn của quyền nhạy cảm. |
+| Đã chốt · BR-491, BR-508 | Danh mục quyền nhạy cảm nằm tại BR-508. BR-519 giữ tính độc lập của người duyệt. | Tự cấp quyền thiếu kiểm soát. |
+| Đã chốt · BR-444, BR-449, BR-458, BR-513, BR-520 | BR-513 đã chốt cách tính thời gian phiên. BR-520 dùng danh mục BR-508 cho cả MFA và hạn phiên. | Phiên nhân viên kéo dài vượt giới hạn của quyền nhạy cảm. |
 | Kích hoạt và khôi phục · BR-263, BR-322, BR-328, BR-451–BR-453 | Chọn hạn lời mời, kênh xác minh và người chịu trách nhiệm khôi phục khi mất cả điện thoại lẫn mã dự phòng. | Người nhận lại số điện thoại cũ chiếm tài khoản. |
 | Dữ liệu và nhật ký · BR-309, BR-427, BR-463 | Xác định hạn lưu, người được đọc nhật ký và quyền giải mã theo mục đích. | Lộ dữ liệu nhạy cảm qua nhật ký hoặc giữ dữ liệu vô thời hạn. |
 | Module giao dịch · BR-462 | Từng nghiệp vụ nhận diện yêu cầu đã gửi và xử lý kết quả chưa rõ bằng cách nào? | Tạo trùng phiếu kho hoặc thanh toán. |

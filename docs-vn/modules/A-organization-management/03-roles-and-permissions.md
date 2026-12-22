@@ -211,7 +211,7 @@ Hà · Mây Coffee
 
 ### A3-Q04.2 — Organization Admin có được tự gán vai trò không?
 
-**C.** Vai trò thông thường cần xác thực lại và ghi nhật ký. Vai trò nhạy cảm cần quản trị viên khác đủ điều kiện duyệt. Chỉ quản trị viên duy nhất được dùng ngoại lệ với MFA, lý do, nhật ký và thông báo bảo mật. Cấm gỡ hoặc đình chỉ quản trị viên khác để lách duyệt. Không tự ủy quyền hoặc bỏ qua duyệt giao dịch.
+**C.** Vai trò thông thường cần xác thực lại và ghi nhật ký. Vai trò nhạy cảm cần quản trị viên khác đủ điều kiện duyệt. Chỉ quản trị viên duy nhất được dùng ngoại lệ với MFA, lý do, nhật ký và thông báo bảo mật. Cấm gỡ hoặc đình chỉ quản trị viên khác để lách duyệt. Không được tự ủy quyền. Không được bỏ qua duyệt giao dịch, trừ ngoại lệ tại BR-517. BR-519 giới hạn người được duyệt và thời điểm dùng ngoại lệ.
 
 > **V1**
 
@@ -223,7 +223,7 @@ Hà · Mây Coffee
 
 ### A3-Q04.4 — Điều chuyển ảnh hưởng đến phạm vi thế nào?
 
-**C.** Kết thúc phân công cũ và kích hoạt phân công mới cùng thời điểm. Giữ lịch sử và thu hồi ủy quyền phụ thuộc lần gán cũ. Xét riêng ủy quyền mới. Kiêm nhiệm cần bổ sung phân công.
+**C.** Kết thúc phân công cũ và kích hoạt phân công mới cùng thời điểm. Giữ lịch sử và thu hồi ủy quyền phụ thuộc lần gán cũ. Xét riêng ủy quyền mới. Kiêm nhiệm cần bổ sung phân công. BR-518 quy định điều chuyển do HR khởi tạo.
 
 > **V1**
 
@@ -247,7 +247,7 @@ Hà · Mây Coffee
 
 ### A3-Q04.8 — Người tạo có được duyệt giao dịch của mình không?
 
-**B.** Áp dụng quy tắc cố định từng nghiệp vụ. Khi cần duyệt độc lập, chặn tự duyệt dù kiêm nhiệm và cần người khác đủ quyền duyệt trước khi hoàn tất. Từng module chốt giao dịch áp dụng.
+**B.** Áp dụng quy tắc cố định từng nghiệp vụ. Khi cần duyệt độc lập, chặn tự duyệt dù kiêm nhiệm và cần người khác đủ quyền duyệt trước khi hoàn tất, trừ ngoại lệ tại BR-517. Từng module chốt giao dịch áp dụng.
 
 > **V1** · Quy tắc cố định · **Enhance** · tùy chỉnh cấp duyệt
 
@@ -340,7 +340,7 @@ Tự phục vụ theo BR-479 vẫn độc lập. Áp dụng BR-481–BR-489 cho 
 
 ### A3-Q06.1 — Vai trò nào được xem là nhạy cảm khi tự gán?
 
-**B.** Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm.
+**B.** Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm và BR-520 cho MFA, hạn phiên và việc cấp quyền.
 
 > **V1** · Danh mục quyền nhạy cảm do nền tảng định nghĩa · **Enhance** · quy định nghiêm ngặt hơn theo doanh nghiệp
 
@@ -378,7 +378,7 @@ Tự phục vụ theo BR-479 vẫn độc lập. Áp dụng BR-481–BR-489 cho 
 
 ### A3-Q06.5 — Có dùng lại xác minh khi đổi quyền quản trị hoặc MFA không?
 
-**A.** Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450.
+**A.** Xác minh riêng từng thay đổi và gắn kết quả với đúng nội dung đó. Áp dụng khi đổi mật khẩu, điện thoại hoặc email đăng nhập, thêm hoặc xóa MFA, bổ nhiệm Organization Admin, thu hồi quyền quản trị, tự gán vai trò nhạy cảm theo BR-491, cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai (BR-520), đổi cấu hình bảo mật và xem CCCD đầy đủ nếu được phép. Hoàn tiền, điều chỉnh doanh thu, tài khoản nhận tiền và điều chỉnh tồn kho do từng module chốt theo BR-450.
 
 > **V1** · Danh mục cố định · **Enhance** · chính sách theo doanh nghiệp, giá trị và rủi ro
 
@@ -402,6 +402,36 @@ Tự phục vụ theo BR-479 vẫn độc lập. Áp dụng BR-481–BR-489 cho 
 
 **Enhance** · Xác thực thích ứng, cấp quyền tạm thời, duyệt nhiều cấp và ngăn thất thoát dữ liệu.
 
-## Rà soát A.3
+## Quyết định từ rà soát A.3 · **V1**
 
-Đã ghi nhận đủ sáu chủ đề. Xem [rà soát A.3](../../A3-review.md) với năm tình huống còn mở, A3-R01–A3-R05.
+Năm quyết định này khép các khoảng trống trong [rà soát A.3](../../A3-review.md).
+
+### A3-R01 — Ai giữ quyền duyệt trong V1?
+
+**B.** Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
+
+> **V1**
+
+### A3-R02 — Doanh nghiệp một người hoàn tất nghiệp vụ cần duyệt độc lập thế nào?
+
+**B.** Khi không có người duyệt nào khác đủ điều kiện, người có quyền duyệt được tự xác nhận giao dịch của mình bằng MFA và lý do. Giao dịch và nhật ký phải ghi rõ chưa được duyệt độc lập. Từng module có thể loại trừ giao dịch cụ thể. Ngoại lệ chấm dứt khi có người duyệt khác đủ điều kiện. Quyết định này sửa BR-491 và BR-497.
+
+> **V1**
+
+### A3-R03 — Vai trò xử lý ra sao khi HR điều chuyển nhân viên?
+
+**B.** HR lên lịch điều chuyển trong phạm vi được giao, hệ thống gửi yêu cầu cấp vai trò đến Organization Admin. Vai trò gắn với phân công cũ kết thúc đúng ngày hiệu lực. Vai trò mới chỉ bắt đầu khi được duyệt và không sớm hơn ngày đó. Cảnh báo HR và Organization Admin khi yêu cầu còn chờ. HR không có thêm quyền cấp vai trò. Quyết định này bổ sung BR-493 cho điều chuyển do HR khởi tạo.
+
+> **V1**
+
+### A3-R04 — Giữ tính độc lập của quản trị viên thứ hai thế nào?
+
+**B.** Quản trị viên được người yêu cầu bổ nhiệm trong 24 giờ gần nhất không được duyệt việc tự gán quyền nhạy cảm của người đó. Khóa ngoại lệ quản trị viên duy nhất tại BR-491 trong 24 giờ sau khi người yêu cầu đình chỉ hoặc gỡ quản trị viên khác. Thông báo cho mọi quản trị viên của doanh nghiệp trong cả hai trường hợp, kể cả người bị đình chỉ hoặc bị gỡ. Đình chỉ khẩn cấp vẫn có hiệu lực ngay theo BR-468.
+
+> **V1**
+
+### A3-R05 — Một nhãn nhạy cảm có dùng chung cho mọi kiểm soát không?
+
+**B.** Dùng danh mục BR-508 cho MFA bắt buộc theo BR-444, hạn 15 phút không hoạt động và tối đa 8 giờ tại BR-458, và xác minh riêng theo BR-512 mỗi lần cấp vai trò hoặc tùy chọn nhạy cảm cho bất kỳ ai. HR không có quyền nhạy cảm giữ hạn phiên của nhân viên thông thường. HR được ủy quyền quản lý tài khoản dùng hạn của quyền nhạy cảm. Platform Admin giữ hạn nghiêm ngặt hơn.
+
+> **V1**

@@ -1,6 +1,6 @@
 # A.2 — Người dùng và định danh
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-Q06. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A3-R05. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A2-Q01 — Mô hình tài khoản và định danh người dùng · **V1 + Enhance**
 
@@ -1265,7 +1265,7 @@ Từ 01/07, Hà mất quyền duyệt ca CN03. Quyền đầu tư và công vi�
 
 ### A2-Q06.17 — Ai phải dùng MFA?
 
-**C.** Bắt buộc với Platform Admin, Organization Admin, người quản trị phân quyền và quyền tài chính nhạy cảm. Áp dụng theo quyền truy cập dữ liệu HR, nhiệm vụ quản lý, thiết bị và rủi ro thu ngân, chính sách phục vụ và pha chế. Khách hàng tùy chọn hoặc theo rủi ro.
+**C.** Bắt buộc với Platform Admin, Organization Admin, người quản trị phân quyền và quyền tài chính nhạy cảm. Áp dụng theo quyền truy cập dữ liệu HR, nhiệm vụ quản lý, thiết bị và rủi ro thu ngân, chính sách phục vụ và pha chế. Khách hàng tùy chọn hoặc theo rủi ro. BR-508 định nghĩa quyền nhạy cảm (BR-520).
 
 > **V1** · Bắt buộc MFA cho quyền đặc biệt và nhạy cảm · **Enhance** · thêm cấu hình theo vai trò
 
@@ -1357,7 +1357,7 @@ Nam · Tài khoản Platform
 
 ### A2-Q07.3 — Áp dụng thời hạn phiên nào?
 
-**B.** Áp dụng hạn không hoạt động và hạn tối đa theo quyền đang sử dụng. Tải lại dữ liệu tự động không tính là thao tác. Yêu cầu xác thực bổ sung khi cần nếu chuyển sang phạm vi nhạy cảm hơn.
+**B.** Áp dụng hạn không hoạt động và hạn tối đa theo quyền đang sử dụng. Tải lại dữ liệu tự động không tính là thao tác. Yêu cầu xác thực bổ sung khi cần nếu chuyển sang phạm vi nhạy cảm hơn. BR-508 định nghĩa quyền HR và tài chính nhạy cảm (BR-520).
 
 > **V1** · Mặc định của Platform theo quyền thực tế · **Enhance** · Thời hạn riêng theo doanh nghiệp
 

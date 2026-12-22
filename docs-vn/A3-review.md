@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](README.md) · [Quyết định](modules/A-organization-management/03-roles-and-permissions.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md)
 
-Đã ghi nhận đủ sáu chủ đề. Cả 52 quyết định đều có phần cần thực hiện cho V1. Không có quy tắc đã chốt nào cần đảo ngược. Năm tình huống A3-R01–A3-R05 cần quyết định trước khi các luồng V1 liên quan có thể vận hành. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ sáu chủ đề. Bản rà soát phát hiện năm khoảng trống A3-R01–A3-R05. Cả năm đã chốt theo phương án B tại BR-516–BR-520. Cả 57 quyết định đều có phần cần thực hiện cho V1. BR-517 sửa BR-491 và BR-497. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Chủ đề | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
@@ -12,7 +12,8 @@
 | A3-Q04 · Cấp quyền, thu hồi và xử lý xung đột quyền | BR-490–BR-497 | 5 | 0 | 3 | 0 | 8 |
 | A3-Q05 · Ma trận phân quyền mặc định | BR-498–BR-507 | 6 | 0 | 4 | 0 | 10 |
 | A3-Q06 · Truy cập dữ liệu nhạy cảm và xác thực tăng cường | BR-508–BR-515 | 3 | 0 | 5 | 0 | 8 |
-| Tổng | BR-464–BR-515 | 27 | 0 | 25 | 0 | 52 |
+| A3-R01–R05 · Quyết định từ rà soát | BR-516–BR-520 | 5 | 0 | 0 | 0 | 5 |
+| Tổng | BR-464–BR-520 | 32 | 0 | 25 | 0 | 57 |
 
 ## Luồng kiểm tra quyền V1
 
@@ -38,9 +39,9 @@ Yêu cầu → phiên hợp lệ với quyền đang dùng
 | BR-458, BR-461, BR-513–BR-514 | Nhất quán. Hạn phiên theo quyền đang dùng và kiểm tra lại quyền trước khi thực thi. |
 | BR-463, BR-496, BR-515 | Nhất quán. Ghi thay đổi và truy cập mà không chứa giá trị nhạy cảm. |
 
-## Cần quyết định trước V1
+## Quyết định đã chốt từ rà soát
 
-Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầu đã chốt.
+Mỗi tình huống giữ lại các phương án đã cân nhắc. Quy tắc chính xác nằm trong BRD.
 
 ### A3-R01 · Ai giữ quyền duyệt trong V1? (BR-476–BR-478, BR-503–BR-504)
 
@@ -50,7 +51,7 @@ Chín vai trò có thể tạo hoặc ghi nhận. Không vai trò nào mặc đ�
 - **B.** Organization Admin cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò, tương tự cách ủy quyền tại BR-487. Từng module liệt kê vai trò đủ điều kiện.
 - **C.** Mặc định cho Organization Admin mọi quyền duyệt.
 
-Khuyến nghị: **B**. Vẫn giữ chín vai trò. C mâu thuẫn với BR-473.
+Đã chốt: **B** (BR-516). Vẫn giữ chín vai trò. C mâu thuẫn với BR-473.
 
 ### A3-R02 · Doanh nghiệp một người hoàn tất nghiệp vụ cần duyệt độc lập thế nào? (BR-465, BR-491, BR-497)
 
@@ -60,7 +61,7 @@ BR-465 cho phép chỉ có một quản trị viên. BR-497 chặn tự duyệt 
 - **B.** Khi không có người duyệt nào khác đủ điều kiện, cho tự xác nhận bằng MFA, lý do và nhật ký ghi rõ "chưa được duyệt độc lập". Từng module có thể loại trừ giao dịch cụ thể.
 - **C.** Cho doanh nghiệp tắt duyệt độc lập.
 
-Khuyến nghị: **B**. Phương án này sẽ sửa BR-491 và BR-497. Ngoại lệ chấm dứt khi có người duyệt khác đủ điều kiện.
+Đã chốt: **B** (BR-517). Phương án này sửa BR-491 và BR-497. Ngoại lệ chấm dứt khi có người duyệt khác đủ điều kiện.
 
 ### A3-R03 · Vai trò xử lý ra sao khi HR điều chuyển nhân viên? (BR-475, BR-489–BR-490, BR-493)
 
@@ -70,7 +71,7 @@ HR được đổi phân công nhưng chỉ Organization Admin được cấp va
 - **B.** HR lên lịch điều chuyển, hệ thống gửi yêu cầu cấp vai trò đến Organization Admin. Vai trò gắn với phân công cũ kết thúc đúng ngày hiệu lực. Vai trò mới chỉ bắt đầu khi được duyệt, HR được cảnh báo nếu còn chờ.
 - **C.** Chỉ Organization Admin được điều chuyển nhân viên có vai trò.
 
-Khuyến nghị: **B**. HR không có thêm quyền cấp vai trò.
+Đã chốt: **B** (BR-518). HR không có thêm quyền cấp vai trò.
 
 ### A3-R04 · Giữ tính độc lập của quản trị viên thứ hai thế nào? (BR-466, BR-491)
 
@@ -80,7 +81,7 @@ Lan và Nam là quản trị viên. Lan bổ nhiệm Hà, sau đó Hà duyệt c
 - **B.** Quản trị viên được người yêu cầu bổ nhiệm trong 24 giờ gần nhất không được duyệt cho người đó. Khóa ngoại lệ quản trị viên duy nhất trong 24 giờ sau khi người yêu cầu đình chỉ hoặc gỡ một quản trị viên khác. Thông báo cho mọi quản trị viên trong cả hai trường hợp.
 - **C.** Bắt buộc hai người duyệt mọi lần bổ nhiệm quản trị viên trong V1.
 
-Khuyến nghị: **B**. C kéo phần Enhance của BR-466 vào V1.
+Đã chốt: **B** (BR-519). C kéo phần Enhance của BR-466 vào V1.
 
 ### A3-R05 · Một nhãn nhạy cảm có dùng chung cho mọi kiểm soát không? (BR-444, BR-458, BR-491, BR-508, BR-512)
 
@@ -90,7 +91,7 @@ BR-508 định nghĩa quyền nhạy cảm cho việc tự gán. BR-444 và BR-4
 - **B.** Dùng danh mục BR-508 cho MFA bắt buộc, hạn 15 phút không hoạt động và tối đa 8 giờ, và xác minh riêng mỗi lần cấp vai trò nhạy cảm cho bất kỳ ai.
 - **C.** Xem mọi vai trò là nhạy cảm.
 
-Khuyến nghị: **B**. HR không có quyền nhạy cảm giữ hạn phiên của nhân viên thông thường. HR được ủy quyền quản lý tài khoản dùng hạn của quyền nhạy cảm. Platform Admin giữ hạn nghiêm ngặt hơn.
+Đã chốt: **B** (BR-520). HR không có quyền nhạy cảm giữ hạn phiên của nhân viên thông thường. HR được ủy quyền quản lý tài khoản dùng hạn của quyền nhạy cảm. Platform Admin giữ hạn nghiêm ngặt hơn.
 
 ## Chuyển sang chủ đề sau
 

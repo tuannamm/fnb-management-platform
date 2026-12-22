@@ -211,7 +211,7 @@ Hà · Mây Coffee
 
 ### A3-Q04.2 — May Organization Admin self-assign?
 
-**C.** Reauthenticate for ordinary roles and log the change. Sensitive roles require another eligible administrator’s approval. Only a sole administrator may use the exception with MFA, a reason, audit and a security notification. Removing or suspending peers to bypass review is prohibited. Neither self-delegation nor bypassing transaction approvals is permitted.
+**C.** Reauthenticate for ordinary roles and log the change. Sensitive roles require another eligible administrator’s approval. Only a sole administrator may use the exception with MFA, a reason, audit and a security notification. Removing or suspending peers to bypass review is prohibited. Self-delegation is prohibited. Transaction approvals cannot be bypassed except under BR-517. BR-519 limits who may review and when the exception is available.
 
 > **V1**
 
@@ -223,7 +223,7 @@ Hà · Mây Coffee
 
 ### A3-Q04.4 — How does a transfer affect scope?
 
-**C.** End the old assignment and activate the new one at the same effective time. Preserve history and revoke old dependent delegations. Review any new delegation separately. Concurrent work requires an additional assignment.
+**C.** End the old assignment and activate the new one at the same effective time. Preserve history and revoke old dependent delegations. Review any new delegation separately. Concurrent work requires an additional assignment. BR-518 covers transfers started by HR.
 
 > **V1**
 
@@ -247,7 +247,7 @@ Hà · Mây Coffee
 
 ### A3-Q04.8 — Can a creator approve their own transaction?
 
-**B.** Use fixed rules per workflow. Where independent review is required, block self-approval across roles and require another eligible approver before completion. Each module specifies the affected transactions.
+**B.** Use fixed rules per workflow. Where independent review is required, block self-approval across roles and require another eligible approver before completion, except under BR-517. Each module specifies the affected transactions.
 
 > **V1** · Fixed rules · **Enhance** · configurable approval chains
 
@@ -340,7 +340,7 @@ Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every reque
 
 ### A3-Q06.1 — Which roles are sensitive when self-assigned?
 
-**B.** Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment.
+**B.** Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment and BR-520 to MFA, session limits and grants.
 
 > **V1** · Platform-defined sensitive permissions · **Enhance** · stricter organization rules
 
@@ -378,7 +378,7 @@ Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every reque
 
 ### A3-Q06.5 — Can verification be reused for administrative rights or MFA changes?
 
-**A.** Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
+**A.** Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, granting a sensitive role or option to anyone (BR-520), security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
 
 > **V1** · Fixed list · **Enhance** · policies by organization, value and risk
 
@@ -402,6 +402,36 @@ Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every reque
 
 **Enhance** · Adaptive authentication, temporary access, multi-level approval and data loss prevention.
 
-## A.3 review
+## A.3 review decisions · **V1**
 
-All six topics are recorded. See the [A.3 review](../../A3-review.md) for five open cases, A3-R01–A3-R05.
+These five decisions close the gaps found in the [A.3 review](../../A3-review.md).
+
+### A3-R01 — Who holds approval rights in V1?
+
+**B.** Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+
+> **V1**
+
+### A3-R02 — How does a one-person organization complete independently reviewed work?
+
+**B.** When no other eligible approver exists, a user who holds the approval right may confirm their own transaction with MFA and a reason. Mark the transaction and its log entry as not independently reviewed. A module may exclude specific transactions. The exception ends once another eligible approver exists. This amends BR-491 and BR-497.
+
+> **V1**
+
+### A3-R03 — What happens to roles when HR transfers an employee?
+
+**B.** HR schedules the transfer within its scope and the system sends a role request to Organization Admin. The role tied to the old placement ends on the effective date. The new role starts only when approved and not before that date. Warn HR and Organization Admin while the request is pending. HR gains no right to grant roles. This completes BR-493 for transfers started by HR.
+
+> **V1**
+
+### A3-R04 — How is the second administrator kept independent?
+
+**B.** An administrator appointed by the requester within the last 24 hours cannot approve that requester's sensitive self-assignment. Lock the sole-administrator exception in BR-491 for 24 hours after the requester suspends or removes another administrator. Notify all administrators of the organization in both cases, including the one suspended or removed. Emergency suspension itself remains immediate under BR-468.
+
+> **V1**
+
+### A3-R05 — Does one sensitive label drive every control?
+
+**B.** Use the BR-508 list for required MFA under BR-444, the 15-minute idle and 8-hour absolute limits in BR-458, and separate verification under BR-512 each time a sensitive role or option is granted to anyone. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits.
+
+> **V1**

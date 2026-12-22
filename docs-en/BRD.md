@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q06 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-R05 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2649,7 +2649,7 @@ Removed from scope. The former decision is retained in the historical archive.
 > **Removed**
 
 ### BR-444 · A2-Q06.17
-Require MFA for Platform Admins, Organization Admins, permission administrators and sensitive financial access. Apply policies based on HR data access, managerial duties, cashier device and risk, and service and bar staff operations. Customers may opt in or be required by risk.
+Require MFA for Platform Admins, Organization Admins, permission administrators and sensitive financial access. Apply policies based on HR data access, managerial duties, cashier device and risk, and service and bar staff operations. Customers may opt in or be required by risk. BR-508 defines sensitive permissions (BR-520).
 
 > **V1** · Enforce MFA for privileged and sensitive access · **Enhance** · extra role-specific settings
 
@@ -2725,7 +2725,7 @@ Switch all tabs sharing the browser session. Warn about unfinished edits. Requir
 Proposed acceptance scenario — Hà edits a Mây Coffee employee. Switching to Lá Tea in another tab cannot redirect that edit to Lá Tea.
 
 ### BR-458 · A2-Q07.3
-Apply idle and absolute limits based on active privileges. Background refresh does not count as user activity. Require additional authentication when entering a more sensitive scope if needed.
+Apply idle and absolute limits based on active privileges. Background refresh does not count as user activity. Require additional authentication when entering a more sensitive scope if needed. BR-508 defines sensitive HR and finance (BR-520).
 
 > **V1** · Platform defaults by effective privilege · **Enhance** · Organization-specific timeouts
 
@@ -2962,11 +2962,11 @@ Only Organization Admin assigns or revokes business roles in the organization. I
 > **V1** · Admin only · **Enhance** · delegated role management
 
 ### BR-491 · A3-Q04.2
-Reauthenticate for ordinary roles and log the change. Sensitive roles require another eligible administrator’s approval. Only a sole administrator may use the exception with MFA, a reason, audit and a security notification. Removing or suspending peers to bypass review is prohibited. Neither self-delegation nor bypassing transaction approvals is permitted.
+Reauthenticate for ordinary roles and log the change. Sensitive roles require another eligible administrator’s approval. Only a sole administrator may use the exception with MFA, a reason, audit and a security notification. Removing or suspending peers to bypass review is prohibited. Self-delegation is prohibited. Transaction approvals cannot be bypassed except under BR-517. BR-519 limits who may review and when the exception is available.
 
 > **V1**
 
-Proposed acceptance scenario — A sole admin assigning Accountant still cannot bypass independent approval.
+Proposed acceptance scenario — A sole admin assigning Accountant still needs BR-517 to confirm a transaction that requires independent review.
 
 ### BR-492 · A3-Q04.3
 Keep it and its delegations, report the duplicate and create no new assignment. Allow distinct overlapping scopes with a warning. Regranting a revoked role creates a new historical entry.
@@ -2974,7 +2974,7 @@ Keep it and its delegations, report the duplicate and create no new assignment. 
 > **V1**
 
 ### BR-493 · A3-Q04.4
-End the old assignment and activate the new one at the same effective time. Preserve history and revoke old dependent delegations. Review any new delegation separately. Concurrent work requires an additional assignment.
+End the old assignment and activate the new one at the same effective time. Preserve history and revoke old dependent delegations. Review any new delegation separately. Concurrent work requires an additional assignment. BR-518 covers transfers started by HR.
 
 > **V1**
 
@@ -2996,7 +2996,7 @@ Remove only that restriction. Recheck membership, employment, assignments, deleg
 > **V1**
 
 ### BR-497 · A3-Q04.8
-Use fixed rules per workflow. Where independent review is required, block self-approval across roles and require another eligible approver before completion. Each module specifies the affected transactions.
+Use fixed rules per workflow. Where independent review is required, block self-approval across roles and require another eligible approver before completion, except under BR-517. Each module specifies the affected transactions.
 
 > **V1** · Fixed rules · **Enhance** · configurable approval chains
 
@@ -3055,7 +3055,7 @@ Filter and view permitted aggregates on screen only. No default file export or a
 Proposed acceptance scenario — Hà may export reconciliation at CN01 as Accountant. Brand A Report Viewer cannot extend that export to CN02.
 
 ### BR-508 · A3-Q06.1
-Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment.
+Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment and BR-520 to MFA, session limits and grants.
 
 > **V1** · Platform-defined sensitive permissions · **Enhance** · stricter organization rules
 
@@ -3097,7 +3097,7 @@ Require MFA and allow reuse for at most 5 minutes from successful verification. 
 Proposed acceptance scenario — After MFA at 09:00, an Accountant exports CN01 files at 09:02 and 09:04. The export at 09:06 requires verification again. Switching to CN02 at 09:03 also requires a permission check and new verification.
 
 ### BR-512 · A3-Q06.5
-Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
+Verify each change separately and bind the result to its exact content. This covers password, login phone and login email changes, adding or removing MFA, appointing an Organization Admin, revoking administrative rights, sensitive self-assignment under BR-491, granting a sensitive role or option to anyone (BR-520), security settings and any permitted full citizen ID view. Modules define refunds, revenue adjustments, payout accounts and stock adjustments under BR-450.
 
 > **V1** · Fixed list · **Enhance** · policies by organization, value and risk
 
@@ -3124,6 +3124,41 @@ Record allowed, denied and failed-verification attempts. Include actor, organiza
 
 Proposed acceptance scenario — A log entry shows that a citizen ID field was requested and refused without containing the number.
 
+### BR-516 · A3-R01
+Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+
+> **V1**
+
+Proposed acceptance scenario — The CN01 Branch Manager holds the stock discrepancy approval option. The manager may approve a 1 kg shortage recorded by someone else at CN01, but none at CN02.
+
+### BR-517 · A3-R02
+When no other eligible approver exists, a user who holds the approval right may confirm their own transaction with MFA and a reason. Mark the transaction and its log entry as not independently reviewed. A module may exclude specific transactions. The exception ends once another eligible approver exists. This amends BR-491 and BR-497.
+
+> **V1**
+
+Proposed acceptance scenario — Nam runs a café alone and confirms an expense with MFA and a reason. After Lan receives the approval option, Nam can no longer confirm Nam's own expenses.
+
+### BR-518 · A3-R03
+HR schedules the transfer within its scope and the system sends a role request to Organization Admin. The role tied to the old placement ends on the effective date. The new role starts only when approved and not before that date. Warn HR and Organization Admin while the request is pending. HR gains no right to grant roles. This completes BR-493 for transfers started by HR.
+
+> **V1**
+
+Proposed acceptance scenario — HR moves Lan from CN01 to CN02 on the 1st. CN01 access ends on the 1st. CN02 access starts on the 2nd, when Organization Admin approves.
+
+### BR-519 · A3-R04
+An administrator appointed by the requester within the last 24 hours cannot approve that requester's sensitive self-assignment. Lock the sole-administrator exception in BR-491 for 24 hours after the requester suspends or removes another administrator. Notify all administrators of the organization in both cases, including the one suspended or removed. Emergency suspension itself remains immediate under BR-468.
+
+> **V1**
+
+Proposed acceptance scenario — Lan appoints Hà at 09:00. Hà cannot approve Lan's Accountant role before 09:00 the next day, while Nam can.
+
+### BR-520 · A3-R05
+Use the BR-508 list for required MFA under BR-444, the 15-minute idle and 8-hour absolute limits in BR-458, and separate verification under BR-512 each time a sensitive role or option is granted to anyone. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits.
+
+> **V1**
+
+Proposed acceptance scenario — HR at CN01 receives the invitation option. MFA becomes required and the sensitive session limits apply from the next request.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3133,5 +3168,6 @@ Proposed acceptance scenario — A log entry shows that a citizen ID field was r
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions.
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
-- [A.3 review](A3-review.md) · A3-R01–A3-R05 remain open: approval holders, one-person organizations, staff transfers, reviewer independence and where the sensitive label applies. Ownership recording also remains open.
+- [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
+- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q01 is open: data ownership, record level, shared catalogs, two-sided documents and the owner record.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q06 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-R05 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -156,3 +156,11 @@ A **resource** is the object of an **action**. **Scope** limits records. **Field
 ## A3-Q06 — Sensitive data access
 
 **Data classes** L1–L4 rank information as public, internal, confidential or restricted. **Masking** shows part of a value. **Hiding** returns no value. **Encryption** protects stored data and does not decide who may view it. **Step-up authentication** requires stronger or fresher verification before one operation. A **step-up window** is the limited time such verification can be reused in the same context. Verification proves identity. It neither grants a permission nor replaces **independent approval**. A **sensitive permission** is one listed in BR-508. A role is sensitive when an assignment carries such a permission.
+
+## A3-R01–R05 — Review decisions
+
+An **approval option** is a predefined right to approve or view costs, attached to one role assignment. **Delegation** under BR-487 instead covers inviting staff, creating branches and managing locations, and can never be granted to oneself. **Self-confirmation** lets the only eligible approver complete their own transaction and is always marked as not independently reviewed. It differs from **independent approval**, which needs another person.
+
+## A4-Q01 — Data ownership (open)
+
+**Data ownership** states which organization the data belongs to. The **managing unit** is the organization, brand, branch or warehouse responsible for a record. **Access** states who may see or change it. Owning an organization grants no access (BR-464). How managing units are assigned is under discussion.

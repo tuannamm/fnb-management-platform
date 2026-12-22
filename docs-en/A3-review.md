@@ -2,7 +2,7 @@
 
 [Reading map](README.md) · [Decisions](modules/A-organization-management/03-roles-and-permissions.md) · [BRD](BRD.md) · [Release scope](release-scope.md)
 
-All six topics are recorded. The 52 decisions all include V1 work. No confirmed rule needs to be reversed. Five cases, A3-R01–A3-R05, need a decision before the affected V1 workflows can run. This is a specification review. No software tests have run.
+All six topics are recorded. The review found five gaps, A3-R01–A3-R05. All five are confirmed as option B in BR-516–BR-520. The 57 decisions all include V1 work. BR-517 amends BR-491 and BR-497. This is a specification review. No software tests have run.
 
 | Topic | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
@@ -12,7 +12,8 @@ All six topics are recorded. The 52 decisions all include V1 work. No confirmed 
 | A3-Q04 · Role assignment, revocation and conflicts | BR-490–BR-497 | 5 | 0 | 3 | 0 | 8 |
 | A3-Q05 · Default permission matrix | BR-498–BR-507 | 6 | 0 | 4 | 0 | 10 |
 | A3-Q06 · Sensitive data access and step-up authentication | BR-508–BR-515 | 3 | 0 | 5 | 0 | 8 |
-| Total | BR-464–BR-515 | 27 | 0 | 25 | 0 | 52 |
+| A3-R01–R05 · Review decisions | BR-516–BR-520 | 5 | 0 | 0 | 0 | 5 |
+| Total | BR-464–BR-520 | 32 | 0 | 25 | 0 | 57 |
 
 ## V1 access check
 
@@ -38,9 +39,9 @@ Request → valid session for the active privilege
 | BR-458, BR-461, BR-513–BR-514 | Consistent. Limits follow the active privilege and rights are checked again before execution. |
 | BR-463, BR-496, BR-515 | Consistent. Changes and access are logged without sensitive values. |
 
-## Decisions needed before V1
+## Confirmed review decisions
 
-Recommendations below are proposals. They do not change confirmed requirements.
+Each case keeps the options that were considered. The exact rules are in the BRD.
 
 ### A3-R01 · Who holds approval rights in V1? (BR-476–BR-478, BR-503–BR-504)
 
@@ -50,7 +51,7 @@ Nine roles can create or record. None approves stock discrepancies, expenses or 
 - **B.** Let Organization Admin grant predefined approval and cost-view options on a specific role assignment, as BR-487 does for delegation. Each module lists the eligible roles.
 - **C.** Give Organization Admin every approval right by default.
 
-Recommendation: **B**. It keeps nine roles. C contradicts BR-473.
+Confirmed: **B** (BR-516). It keeps nine roles. C contradicts BR-473.
 
 ### A3-R02 · How does a one-person organization complete independently reviewed work? (BR-465, BR-491, BR-497)
 
@@ -60,7 +61,7 @@ BR-465 permits one administrator. BR-497 blocks self-approval and BR-491 gives n
 - **B.** When no other eligible approver exists, allow self-confirmation with MFA, a reason and a distinct "not independently reviewed" log entry. Each module may exclude specific transactions.
 - **C.** Let the organization turn independent review off.
 
-Recommendation: **B**. It would amend BR-491 and BR-497. The exception ends once another eligible approver exists.
+Confirmed: **B** (BR-517). It amends BR-491 and BR-497. The exception ends once another eligible approver exists.
 
 ### A3-R03 · What happens to roles when HR transfers an employee? (BR-475, BR-489–BR-490, BR-493)
 
@@ -70,7 +71,7 @@ HR changes assignments but only Organization Admin grants roles. BR-493 requires
 - **B.** HR schedules the transfer and the system sends a role request to Organization Admin. The old placement-based role ends on the effective date. The new one starts only when approved, and HR is warned if it is still pending.
 - **C.** Only Organization Admin may transfer employees with roles.
 
-Recommendation: **B**. HR gains no role administration rights.
+Confirmed: **B** (BR-518). HR gains no role administration rights.
 
 ### A3-R04 · How is the second administrator kept independent? (BR-466, BR-491)
 
@@ -80,7 +81,7 @@ Lan and Nam are administrators. Lan appoints Hà, who then approves Lan's Accoun
 - **B.** An administrator appointed by the requester in the last 24 hours cannot approve that requester. The sole-administrator exception stays locked for 24 hours after the requester suspends or removes another administrator. Notify all administrators in both cases.
 - **C.** Require two-person approval for every administrator appointment in V1.
 
-Recommendation: **B**. C pulls the Enhance part of BR-466 into V1.
+Confirmed: **B** (BR-519). C pulls the Enhance part of BR-466 into V1.
 
 ### A3-R05 · Does one sensitive label drive every control? (BR-444, BR-458, BR-491, BR-508, BR-512)
 
@@ -90,7 +91,7 @@ BR-508 defines sensitive permissions for self-assignment. BR-444 and BR-458 use 
 - **B.** Use the BR-508 list for required MFA, the 15-minute idle and 8-hour absolute limits, and separate verification for each sensitive role granted to anyone.
 - **C.** Treat every role as sensitive.
 
-Recommendation: **B**. HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits.
+Confirmed: **B** (BR-520). HR without sensitive permissions keeps the regular staff limits. HR delegated to manage accounts uses the sensitive limits. Platform Admin keeps its stricter limits.
 
 ## Carry forward to later topics
 

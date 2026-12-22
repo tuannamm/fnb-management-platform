@@ -1,6 +1,6 @@
 # A.2 — Users and identity
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-Q06 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A3-R05 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A2-Q01 — Account and identity model · **V1 + Enhance**
 
@@ -1265,7 +1265,7 @@ Removed from scope. The former decision is retained in the historical archive.
 
 ### A2-Q06.17 — Who must use MFA?
 
-**C.** Require MFA for Platform Admins, Organization Admins, permission administrators and sensitive financial access. Apply policies based on HR data access, managerial duties, cashier device and risk, and service and bar staff operations. Customers may opt in or be required by risk.
+**C.** Require MFA for Platform Admins, Organization Admins, permission administrators and sensitive financial access. Apply policies based on HR data access, managerial duties, cashier device and risk, and service and bar staff operations. Customers may opt in or be required by risk. BR-508 defines sensitive permissions (BR-520).
 
 > **V1** · Enforce MFA for privileged and sensitive access · **Enhance** · extra role-specific settings
 
@@ -1357,7 +1357,7 @@ Nam · Platform account
 
 ### A2-Q07.3 — What session limits apply?
 
-**B.** Apply idle and absolute limits based on active privileges. Background refresh does not count as user activity. Require additional authentication when entering a more sensitive scope if needed.
+**B.** Apply idle and absolute limits based on active privileges. Background refresh does not count as user activity. Require additional authentication when entering a more sensitive scope if needed. BR-508 defines sensitive HR and finance (BR-520).
 
 > **V1** · Platform defaults by effective privilege · **Enhance** · Organization-specific timeouts
 
