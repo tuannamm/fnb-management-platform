@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -135,6 +135,8 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đường 30%, 50% hoặc 100%, không đá, ít đá hoặc bình thường. Thêm trân châu 5.000đ, pudding 7.000đ hoặc kem cheese 10.000đ.
 
 ### M08. Combo và set menu
+
+- [B3-Q01](modules/B-products-and-menus/03-combos.md) (BR-651–BR-656) · **V1** · Combo cố định và theo ô, một giá combo kèm số tiền cộng thêm, chia doanh thu theo giá lẻ, tình trạng theo quán và chế biến theo thành phần. **Enhance** · Combo theo nhóm người hoặc khung giờ, buffet và gợi ý.
 
 - Combo cố định, tự chọn, theo số người hoặc khung giờ và set menu.
 - Nâng size, đổi món có phụ thu, giới hạn lựa chọn và phân bổ giá trị cho báo cáo và hoàn tiền.

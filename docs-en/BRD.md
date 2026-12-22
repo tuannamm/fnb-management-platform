@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4236,6 +4236,68 @@ Earlier orders keep the recorded option names and amounts (BR-552). Before savin
 
 Proposed acceptance scenario — Pudding is discontinued. Yesterday's receipt still shows pudding at 7,000 VND.
 
+### BR-651 · B3-Q01.1
+Support fixed combos and combos with a choice in each slot. A combo belongs to one brand, has a category, states and branches like an item (BR-640, BR-641, BR-549), and needs at least two slots.
+
+> **V1** · Fixed and slot combos · **Enhance** · combos by group or time, buffets and suggestions from an order
+
+Proposed acceptance scenario — Mây Coffee creates a breakfast combo with a drink slot and a food slot, sold only at CN01.
+
+### BR-652 · B3-Q01.2
+Each slot lists the allowed items with their size, an optional default and an optional extra amount. The guest chooses exactly one item for each slot. Options of the chosen item still follow their own groups and limits (BR-646). A combo cannot contain another combo.
+
+> **V1** · One item per slot · **Enhance** · combos inside combos
+
+Proposed acceptance scenario — The drink slot allows milk coffee M, peach tea M and milk tea M with 5,000 VND extra. Size L is refused.
+
+### BR-653 · B3-Q01.3
+A combo has one price, plus the extra amounts of chosen items and the surcharges of chosen options. The combo price and extra amounts need approval and may have an own value at a branch, like other prices (BR-548, BR-553). Changing the single price of a component does not change the combo price.
+
+| Choice | Amount |
+|---|---:|
+| Breakfast combo | 45,000 VND |
+| Change to milk tea M | + 5,000 VND |
+| Add pearls | + 5,000 VND |
+| Total | 55,000 VND |
+
+> **V1**
+
+Proposed acceptance scenario — Milk coffee rises to 35,000 VND. The breakfast combo stays at 45,000 VND until somebody changes it.
+
+### BR-654 · B3-Q01.4
+Divide the combo price in proportion to the single prices in force at that branch when ordered. Round each share to the nearest dong and add any remaining difference to the component with the highest single price, so the shares always equal the combo price. Extra amounts and surcharges go to their own component and are not divided. Store the result on the order and never recalculate it.
+
+| Component | Single price | Allocated revenue |
+|---|---:|---:|
+| Milk coffee M | 30,000 VND | 24,545 VND |
+| Egg sandwich | 25,000 VND | 20,455 VND |
+| Total | 55,000 VND | 45,000 VND |
+
+> **V1**
+
+Proposed acceptance scenario — The coffee report counts one milk coffee with 24,545 VND from the combo.
+
+### BR-655 · B3-Q01.5
+Offer only items that can be ordered at that branch under BR-641. When a slot has no such item left, the combo cannot be ordered there until one returns. If only the default is unavailable, staff choose another allowed item.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 pauses both foods in the slot. The breakfast combo stops there and CN02 keeps selling it.
+
+### BR-656 · B3-Q01.6
+Each component is a separate line that names its combo. Prepared items go to the preparation list and ready-made items do not (BR-637). A replacement keeps the combo price and only changes the extra amount. Handle changes as shown below, and use BR-587 when the order is already paid.
+
+| Situation | Handling |
+|---|---|
+| Whole combo cancelled before sending | Staff may remove it |
+| Whole combo cancelled after sending | Approval under BR-570 |
+| A component runs out after sending | Replace it with another allowed item in the slot |
+| No replacement is possible | Remove that component with approval, and reduce or refund its allocated amount |
+
+> **V1**
+
+Proposed acceptance scenario — The sandwich runs out after sending and nothing can replace it. Lan approves, and 20,455 VND is taken off the bill.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4250,7 +4312,7 @@ Proposed acceptance scenario — Pudding is discontinued. Yesterday's receipt st
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
 - [A.7 review](A7-review.md) · BR-610–BR-612 settle A7-R01–A7-R03. Every retention period in BR-603, BR-610 and BR-616 needs legal review before launch, and the service terms must cover BR-597, BR-600, BR-607 and BR-612.
-- [B.3](modules/B-products-and-menus/03-combos.md) · B3-Q01 is open: combo kinds, slots, price, revenue allocation, unavailable components and cancellation.
+- [B.4](modules/B-products-and-menus/04-menus.md) · B4-Q01 is open: finding items, display order, selling hours, unavailable items, branches for new items and a guest menu page.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.

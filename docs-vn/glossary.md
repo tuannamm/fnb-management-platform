@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -229,6 +229,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Ngừng kinh doanh** nghĩa là thương hiệu không còn bán món ở đâu. Khác với **không bán tại quán** và **tạm dừng**, vốn chỉ thuộc một chi nhánh. **Chưa khai báo** nghĩa là chưa ai ghi thông tin dị ứng, không có nghĩa là không có chất gây dị ứng. **Size** là phiên bản của món có giá riêng. **Tùy chọn** thay đổi cách làm món, ví dụ ít đá. **Nhóm tùy chọn** gom các tùy chọn liên quan. **Topping** là tùy chọn thường có tính thêm tiền. **Phụ thu** là số tiền một tùy chọn cộng thêm.
 
-## B3-Q01 — Combo (đang mở)
+## B3-Q01 — Combo
 
-**Combo** bán nhiều món cùng nhau với một giá. **Ô lựa chọn** là một vị trí trong combo, ví dụ đồ uống, kèm các món khách được chọn. **Thành phần** là món đã chọn cho một ô. **Phân bổ doanh thu** chia giá combo cho các thành phần để lập báo cáo và hoàn tiền. Combo khác với **nhóm tùy chọn** vốn chỉ thay đổi một món. Các quy tắc đang được thảo luận.
+**Combo** bán nhiều món cùng nhau với một giá. **Ô lựa chọn** là một vị trí trong combo, ví dụ đồ uống, kèm các món khách được chọn. **Thành phần** là món đã chọn cho một ô. **Phân bổ doanh thu** chia giá combo cho các thành phần để lập báo cáo và hoàn tiền. Combo khác với **nhóm tùy chọn** vốn chỉ thay đổi một món.
+
+## B4-Q01 — Hiển thị thực đơn (đang mở)
+
+**Thực đơn** là mọi thứ một thương hiệu bán, sắp theo danh mục. **Màn hình ghi đơn** dành cho nhân viên ghi món. **Trang menu cho khách** để khách đọc thực đơn, không nhận đơn. Khác với **khách tự đặt món** thuộc Enhance (BR-564). **Giờ bán món** giới hạn thời gian gọi được một món, khác với **giờ hoạt động** của chi nhánh. Các quy tắc đang được thảo luận.

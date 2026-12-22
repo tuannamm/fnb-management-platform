@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến B3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -4236,6 +4236,68 @@ Nghiệm thu đề xuất — Khách dị ứng sữa gọi trà trái cây thê
 
 Nghiệm thu đề xuất — Pudding ngừng dùng. Hóa đơn hôm qua vẫn hiện pudding 7.000đ.
 
+### BR-651 · B3-Q01.1
+Hỗ trợ combo cố định và combo có lựa chọn ở từng ô. Combo thuộc một thương hiệu, có danh mục, trạng thái và chi nhánh bán như một món (BR-640, BR-641, BR-549), và cần ít nhất hai ô.
+
+> **V1** · Combo cố định và theo ô · **Enhance** · combo theo nhóm người hoặc khung giờ, buffet và gợi ý từ đơn
+
+Nghiệm thu đề xuất — Mây Coffee tạo combo sáng gồm ô đồ uống và ô đồ ăn, chỉ bán tại CN01.
+
+### BR-652 · B3-Q01.2
+Mỗi ô liệt kê các món được phép kèm size, món mặc định nếu có và số tiền cộng thêm nếu có. Khách chọn đúng một món cho mỗi ô. Tùy chọn của món đã chọn vẫn theo nhóm và giới hạn riêng (BR-646). Combo không chứa combo khác.
+
+> **V1** · Mỗi ô một món · **Enhance** · combo lồng trong combo
+
+Nghiệm thu đề xuất — Ô đồ uống cho phép cà phê sữa M, trà đào M và trà sữa M cộng thêm 5.000đ. Hệ thống từ chối size L.
+
+### BR-653 · B3-Q01.3
+Combo có một giá, cộng thêm số tiền của món đã chọn và phụ thu của tùy chọn đã chọn. Giá combo và số tiền cộng thêm cần duyệt và được có giá trị riêng tại chi nhánh như các giá khác (BR-548, BR-553). Đổi giá lẻ của một thành phần không làm đổi giá combo.
+
+| Khách chọn | Tính tiền |
+|---|---:|
+| Combo sáng | 45.000đ |
+| Đổi sang trà sữa M | + 5.000đ |
+| Thêm trân châu | + 5.000đ |
+| Tổng | 55.000đ |
+
+> **V1**
+
+Nghiệm thu đề xuất — Cà phê sữa tăng lên 35.000đ. Combo sáng vẫn 45.000đ cho đến khi có người đổi.
+
+### BR-654 · B3-Q01.4
+Chia giá combo theo tỷ lệ giá lẻ có hiệu lực tại quán lúc gọi. Làm tròn từng phần đến đồng gần nhất và cộng phần chênh còn lại vào thành phần có giá lẻ cao nhất, để tổng luôn bằng giá combo. Số tiền cộng thêm và phụ thu tính thẳng cho thành phần liên quan, không chia lại. Lưu kết quả trên đơn và không tính lại.
+
+| Thành phần | Giá lẻ | Doanh thu phân bổ |
+|---|---:|---:|
+| Cà phê sữa M | 30.000đ | 24.545đ |
+| Bánh mì trứng | 25.000đ | 20.455đ |
+| Tổng | 55.000đ | 45.000đ |
+
+> **V1**
+
+Nghiệm thu đề xuất — Báo cáo cà phê tính một ly cà phê sữa với 24.545đ từ combo.
+
+### BR-655 · B3-Q01.5
+Chỉ hiện những món gọi được tại quán đó theo BR-641. Khi một ô không còn món nào, combo không gọi được tại quán cho đến khi có lại. Nếu chỉ món mặc định không có, nhân viên chọn món khác được phép.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 tạm dừng cả hai món trong ô đồ ăn. Combo sáng ngừng bán tại đó và CN02 vẫn bán.
+
+### BR-656 · B3-Q01.6
+Mỗi thành phần là một dòng riêng có ghi thuộc combo nào. Món chế biến vào danh sách cần làm, hàng bán sẵn thì không (BR-637). Món thay thế giữ nguyên giá combo, chỉ đổi số tiền cộng thêm. Xử lý thay đổi theo bảng dưới và dùng BR-587 khi đơn đã trả tiền.
+
+| Tình huống | Xử lý |
+|---|---|
+| Hủy cả combo trước khi gửi | Nhân viên bỏ được |
+| Hủy cả combo sau khi gửi | Cần duyệt theo BR-570 |
+| Một thành phần hết sau khi gửi | Thay bằng món khác được phép trong ô |
+| Không còn món thay | Bỏ thành phần đó có duyệt, giảm hoặc hoàn số tiền đã phân bổ |
+
+> **V1**
+
+Nghiệm thu đề xuất — Hết bánh mì sau khi gửi và không có món thay. Lan duyệt và hóa đơn giảm 20.455đ.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4250,7 +4312,7 @@ Nghiệm thu đề xuất — Pudding ngừng dùng. Hóa đơn hôm qua vẫn h
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
 - [Rà soát A.7](A7-review.md) · BR-610–BR-612 đã chốt A7-R01–A7-R03. Mọi hạn lưu tại BR-603, BR-610 và BR-616 cần rà soát pháp lý trước khi phát hành, và điều khoản dịch vụ phải nêu BR-597, BR-600, BR-607, BR-612.
-- [B.3](modules/B-products-and-menus/03-combos.md) · B3-Q01 đang mở: loại combo, ô lựa chọn, giá, phân bổ doanh thu, thành phần hết hàng và hủy.
+- [B.4](modules/B-products-and-menus/04-menus.md) · B4-Q01 đang mở: tìm món, thứ tự hiển thị, giờ bán món, món không gọi được, chi nhánh bán món mới và trang menu cho khách.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

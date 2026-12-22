@@ -6,7 +6,7 @@
 
 ## How to use this review
 
-Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at B2-Q01. The remaining catalog is open.
+Read the priority under each decision in [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md), [A.7](modules/A-organization-management/07-lifecycle-management.md), [A.8](modules/A-organization-management/08-audit-security-and-platform.md), [B.1](modules/B-products-and-menus/01-products.md), [B.2](modules/B-products-and-menus/02-variants-and-options.md), [B.3](modules/B-products-and-menus/03-combos.md) or the [BRD](BRD.md). Each decision counts once. Scenarios follow the same priorities. Coverage ends at B3-Q01. The remaining catalog is open.
 
 - Keep tenant isolation, scoped permissions, history, required MFA, revocation and encryption of all stored user information (BR-427) from day one. Deferring document collection never defers protection for collected data.
 - Start with manual branch requests to a central warehouse, dispatch, receipt and discrepancy checks. Reconsider automation when manual requests become a bottleneck.
@@ -21,7 +21,7 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 | Stage | Goal | Main content |
 |---|---|---|
 | 1 | One café sells for a full day | Setup, accounts, MFA, roles, menu, prices, orders, payments, shifts, encryption, logs, backups |
-| 2 | A chain runs several branches | Warehouses, supply requests, several brands, delegation, transfers between branches, archiving |
+| 2 | A chain runs several branches | Warehouses, supply requests, several brands, combos, delegation, transfers between branches, archiving |
 | 3 | The platform serves many organizations | Support access, full export, suspension, closing, automatic retention, status page |
 
 ## Decision counts
@@ -76,7 +76,8 @@ BR-636 sets the order of work inside V1. A later stage is still V1 and is not En
 | A8-R01–R03 · A.8 review decisions | 3 | 0 | 0 | 0 |
 | B1-Q01 · Items and categories | 4 | 0 | 3 | 0 |
 | B2-Q01 · Sizes and options | 4 | 0 | 3 | 0 |
-| Total | 252 | 237 | 150 | 11 |
+| B3-Q01 · Combos | 4 | 0 | 2 | 0 |
+| Total | 256 | 237 | 152 | 11 |
 
 ## Removed decisions
 
@@ -138,3 +139,4 @@ In the last column only the clause marked Enhance is deferred. Read the exact sp
 | A8-R01–R03 | — | — |
 | B1-Q01 | — | BR-637–BR-639 |
 | B2-Q01 | — | BR-645–BR-647 |
+| B3-Q01 | — | BR-651–BR-652 |

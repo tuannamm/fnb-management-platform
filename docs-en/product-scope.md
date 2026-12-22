@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through B3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -135,6 +135,8 @@ A café can combine counter service, table service, online orders and sales of f
 Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 100% sugar and no, light or regular ice. Pearls add VND 5,000, pudding 7,000 and cheese foam 10,000.
 
 ### M08. Combos and set menus
+
+- [B3-Q01](modules/B-products-and-menus/03-combos.md) (BR-651–BR-656) · **V1** · Fixed and slot combos, one combo price with extras, revenue divided by single prices, availability by branch and preparation by component. **Enhance** · Combos by group or time, buffets and suggestions.
 
 - Fixed, customizable, group and time-based combos and set menus.
 - Size upgrades, paid substitutions, choice limits and value allocation for reporting and refunds.
