@@ -150,7 +150,7 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 | Entry time | Recorded by the system |
 | Price | The price in force at the actual time |
 | Business day | Based on the actual time |
-| Shift | The open shift of the cashier who enters it |
+| Shift | The shift of the cashier who took the money (BR-586) |
 
 > **V1**
 
@@ -172,6 +172,24 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 
 > **V1** · Daily summary · **Enhance** · locking a closed day
 
-## A.6 review
+## A.6 review decisions · **V1**
 
-All three topics are recorded. See the [A.6 review](../../A6-review.md) for three open cases, A6-R01–A6-R03.
+These decisions close the cases found in the [A.6 review](../../A6-review.md).
+
+### A6-R01 — Which shift receives a late cash payment?
+
+**B.** A late entry names the cashier who took the money and counts in that person's shift. If that shift is already closed, recalculate its difference and send it for review again. Record who entered it separately. This amends the shift row of BR-582.
+
+> **V1**
+
+### A6-R02 — Who refunds an order already paid?
+
+**B.** The cashier requests a refund with a reason. A holder of the refund approval option under BR-516 approves it. The requester cannot approve it, except under BR-517. A cash refund leaves the requester's open shift. Keep the original payment and link the refund to it. M20 defines partial refunds and refunds by bank transfer.
+
+> **V1**
+
+### A6-R03 — How does a new branch get its approvers?
+
+**B.** When Organization Admin assigns Branch Manager, suggest the options for item cancellation, shift differences and refunds. Organization Admin confirms or removes each one, and nothing is granted without that confirmation. The setup checklist in BR-557 shows a branch without an approver but does not block activation.
+
+> **V1**

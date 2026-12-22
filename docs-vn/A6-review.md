@@ -2,14 +2,15 @@
 
 [Thứ tự đọc](README.md) · [Quyết định](modules/A-organization-management/06-branch-operations.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md)
 
-Đã ghi nhận đủ ba chủ đề. Cả 21 quyết định đều có phần cần thực hiện cho V1. Ba tình huống A6-R01–A6-R03 cần quyết định. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ ba chủ đề. Bản rà soát phát hiện ba khoảng trống A6-R01–A6-R03. Cả ba đã chốt theo phương án B tại BR-586–BR-588. Cả 24 quyết định đều có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Chủ đề | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
 | A6-Q01 · Vai trò bán hàng và luồng phục vụ | BR-565–BR-571 | 5 | 0 | 2 | 0 | 7 |
 | A6-Q02 · Ca bán hàng và tiền mặt | BR-572–BR-578 | 4 | 0 | 3 | 0 | 7 |
 | A6-Q03 · Trạng thái chi nhánh và gián đoạn | BR-579–BR-585 | 2 | 0 | 5 | 0 | 7 |
-| Tổng | BR-565–BR-585 | 11 | 0 | 10 | 0 | 21 |
+| A6-R01–R03 · Quyết định từ rà soát | BR-586–BR-588 | 3 | 0 | 0 | 0 | 3 |
+| Tổng | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 |
 
 ## Một ngày làm việc trong V1
 
@@ -31,9 +32,9 @@ Quán mở theo giờ hoạt động → thu ngân mở ca
 | BR-567, BR-581 | Nhất quán. Quán tạm dừng từ chối món mới nhưng vẫn thu tiền đơn cũ. |
 | Loại bỏ ngoại tuyến, BR-582 | Nhất quán. Giấy thay thiết bị khi mất mạng. Không lưu gì để gửi sau. |
 
-## Cần quyết định
+## Quyết định đã chốt từ rà soát
 
-Các khuyến nghị dưới đây là đề xuất, chưa thay đổi yêu cầu đã chốt.
+Mỗi tình huống giữ lại các phương án đã cân nhắc. Quy tắc chính xác nằm trong BRD.
 
 ### A6-R01 · Khoản tiền mặt nhập bù tính vào ca nào? (BR-574, BR-582)
 
@@ -43,7 +44,7 @@ Nam nhận 60.000đ tiền mặt lúc 19:20 khi mất mạng. Hà nhập bù đ�
 - **B.** Đơn nhập bù ghi rõ thu ngân đã nhận tiền và tính vào ca của người đó. Nếu ca đã đóng, tính lại chênh lệch và gửi xem xét lại.
 - **C.** Chỉ thu ngân đã nhận tiền mới được nhập bù.
 
-Khuyến nghị: **B**. Phương án này sẽ sửa dòng ca trong BR-582.
+Đã chốt: **B** (BR-586). Phương án này sửa dòng ca trong BR-582.
 
 ### A6-R02 · Ai hoàn tiền cho đơn đã trả? (BR-567, BR-570–BR-571)
 
@@ -53,7 +54,7 @@ Khách mang đi trả tiền trước nên làm sai món thường phải hoàn 
 - **B.** Thu ngân yêu cầu hoàn tiền kèm lý do, người có tùy chọn duyệt hoàn tiền mới duyệt. Tiền mặt trừ vào ca đang mở của người yêu cầu. Khoản thanh toán gốc vẫn giữ trong lịch sử.
 - **C.** Chỉ Accountant hoàn tiền.
 
-Khuyến nghị: **B**. M20 quy định hoàn một phần và chuyển khoản lại cho khách.
+Đã chốt: **B** (BR-587). M20 quy định hoàn một phần và chuyển khoản lại cho khách.
 
 ### A6-R03 · Chi nhánh mới có người duyệt bằng cách nào? (BR-516, BR-558, BR-584)
 
@@ -63,7 +64,7 @@ Gán Branch Manager không kèm tùy chọn duyệt nào. Chi nhánh mới có t
 - **B.** Khi gán Branch Manager, hệ thống gợi ý bộ tùy chọn duyệt hủy món, chênh lệch ca và hoàn tiền. Organization Admin xác nhận hoặc bỏ từng mục. Danh sách thiết lập cũng báo chi nhánh chưa có người duyệt.
 - **C.** Tự động gộp các tùy chọn này vào Branch Manager.
 
-Khuyến nghị: **B**. Việc cấp quyền vẫn là chủ động theo BR-516.
+Đã chốt: **B** (BR-588). Việc cấp quyền vẫn là chủ động theo BR-516.
 
 ## Chuyển sang chủ đề sau
 

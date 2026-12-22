@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -196,3 +196,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A6-Q03 — Trạng thái chi nhánh
 
 **Tạm dừng** ở cấp chi nhánh nghĩa là cả quán tạm ngừng nhận đơn. Khác với tạm dừng một món (BR-502). **Đóng** nghĩa là ngoài giờ hoạt động hoặc đóng sớm. **Lưu trữ** nghĩa là chi nhánh đã ngừng kinh doanh và vẫn giữ lịch sử. **Đơn nhập bù** là đơn ghi giấy lúc mất mạng và nhập lại sau đó. Đây không phải **xử lý ngoại tuyến**, tức lưu đơn trên thiết bị, đã bị loại khỏi sản phẩm. **Tổng kết ngày** liệt kê kết quả và việc chưa xong, không khóa dữ liệu.
+
+## A7-Q01 — Đóng đơn vị
+
+**Tạm dừng dài ngày** giữ nguyên chi nhánh, nhân viên và tồn kho trong thời gian đóng cửa nhiều tuần hoặc nhiều tháng. **Lưu trữ** kết thúc kinh doanh tại chi nhánh hoặc thương hiệu và giữ lịch sử ở dạng chỉ xem. **Xóa** loại bỏ bản nháp chưa từng dùng. **Mở lại** đưa chi nhánh đã lưu trữ về bản nháp kèm lịch sử. Lưu trữ chi nhánh kết thúc quyền tại đó, không chấm dứt **quan hệ làm việc**.

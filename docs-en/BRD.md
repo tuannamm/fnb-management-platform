@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -522,7 +522,7 @@ Proposed acceptance scenario — Reserve goods for a future bakery order and ver
 ### BR-75 · A1-Q07.17
 Allow transfers among authorized warehouses within an organization, including peers, with separate controls across legal entities.
 
-> **V1** · Central to branch transfers · **Enhance** · other routes
+> **V1** · Central to branch transfers, and stock leaving a branch that closes (BR-590) · **Enhance** · other routes
 
 Proposed acceptance scenario — Check both branch-to-hub returns and branch-to-branch transfers.
 
@@ -3125,7 +3125,7 @@ Record allowed, denied and failed-verification attempts. Include actor, organiza
 Proposed acceptance scenario — A log entry shows that a citizen ID field was requested and refused without containing the number.
 
 ### BR-516 · A3-R01
-Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation and BR-575 adds shift differences. BR-587 adds refunds and BR-588 suggests options for Branch Manager. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
 
 > **V1**
 
@@ -3655,7 +3655,7 @@ Show that the connection is lost and stop submissions. Never save orders on the 
 | Entry time | Recorded by the system |
 | Price | The price in force at the actual time |
 | Business day | Based on the actual time |
-| Shift | The open shift of the cashier who enters it |
+| Shift | The shift of the cashier who took the money (BR-586) |
 
 > **V1**
 
@@ -3682,6 +3682,84 @@ After the cutoff, create a summary for Branch Manager with collected revenue, op
 
 Proposed acceptance scenario — Lan is ill. CN01 still opens the next morning and the summary shows one open shift.
 
+### BR-586 · A6-R01
+A late entry names the cashier who took the money and counts in that person's shift. If that shift is already closed, recalculate its difference and send it for review again. Record who entered it separately. This amends the shift row of BR-582.
+
+> **V1**
+
+Proposed acceptance scenario — Hà enters an order for which Nam took 60,000 VND. It counts in Nam's shift and Hà's shift does not change.
+
+### BR-587 · A6-R02
+The cashier requests a refund with a reason. A holder of the refund approval option under BR-516 approves it. The requester cannot approve it, except under BR-517. A cash refund leaves the requester's open shift. Keep the original payment and link the refund to it. M20 defines partial refunds and refunds by bank transfer.
+
+> **V1**
+
+Proposed acceptance scenario — A takeaway guest receives the wrong drink. Nam requests a 30,000 VND refund and returns the cash only after Lan approves.
+
+### BR-588 · A6-R03
+When Organization Admin assigns Branch Manager, suggest the options for item cancellation, shift differences and refunds. Organization Admin confirms or removes each one, and nothing is granted without that confirmation. The setup checklist in BR-557 shows a branch without an approver but does not block activation.
+
+> **V1**
+
+Proposed acceptance scenario — Lan becomes Branch Manager of CN02. The administrator keeps two suggested options and removes refunds.
+
+### BR-589 · A7-Q01.1
+Use a long pause with an expected reopening date. Staff, roles, settings and stock stay in place. Do not send the reminder in BR-583 before the expected date. Archive only a branch that stops doing business.
+
+> **V1**
+
+Proposed acceptance scenario — CN02 closes for two months of renovation and reopens with the same code, staff and reports.
+
+### BR-590 · A7-Q01.2
+Block archiving until the work below is settled, and show each remaining entry with its responsible role. For closing only, V1 allows the branch to transfer stock out to the warehouse that supplies it, or to another warehouse of the same organization when none does. This amends BR-75. Archive the branch's own warehouse under BR-78 once it is empty.
+
+| Remaining work | How it is settled |
+|---|---|
+| Unpaid orders | Collect payment or cancel with approval |
+| Open shifts | Count the cash and close |
+| Differences, refunds and other pending approvals | Approve or refuse |
+| Branch stock | Transfer it out or record an approved loss |
+| Transfers in transit | Receive or return |
+
+> **V1**
+
+Proposed acceptance scenario — CN02 has 20 kg of coffee. Archiving is refused until the coffee is received at K01 or an approved loss is recorded.
+
+### BR-591 · A7-Q01.3
+Only Organization Admin archives a branch, with separate verification and a reason. Brand Admin and Branch Manager may request it and settle remaining work within their rights. Notify all administrators of the organization.
+
+> **V1** · One branch at a time · **Enhance** · scheduled and bulk archiving
+
+Proposed acceptance scenario — Lan, Branch Manager of CN02, requests archiving. Nothing changes until Organization Admin verifies and confirms.
+
+### BR-592 · A7-Q01.4
+End roles and options scoped only to that branch on the archive date. Keep other assignments, wider roles and employment. Remind HR about employees left without an assignment.
+
+> **V1**
+
+Proposed acceptance scenario — Hà works at CN01 and CN02. After CN02 is archived, Hà keeps the CN01 role.
+
+### BR-593 · A7-Q01.5
+Roles with brand or organization scope may view it read-only within their existing rights. Reports for earlier periods still include the branch. New orders, stock movements and settings are refused. A correction to an earlier record follows the rules of its own module.
+
+> **V1**
+
+Proposed acceptance scenario — The brand report for last year still includes CN02 revenue. The former CN02 cashier can no longer open it.
+
+### BR-594 · A7-Q01.6
+Organization Admin returns it to draft with the same code and history. It must pass the setup checklist, receive new role grants and be activated again. Never restore former roles or options automatically (BR-496).
+
+> **V1**
+
+Proposed acceptance scenario — CN02 reopens after a year. A former manager who has left the company regains no access.
+
+### BR-595 · A7-Q01.7
+Organization Admin archives a brand only after all its branches are archived. The brand's menu, items and prices become read-only. End roles scoped only to that brand.
+
+> **V1** · After all branches are archived · **Enhance** · moving branches to another brand (BR-41)
+
+Proposed acceptance scenario — Brand B still has CN04 active. Archiving Brand B is refused and CN04 is shown.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3694,6 +3772,6 @@ Proposed acceptance scenario — Lan is ill. CN01 still opens the next morning a
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
-- [A.6 review](A6-review.md) · A6-R01 shift of late payments, A6-R02 refunds and A6-R03 suggested approval options remain open.
-- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q01 is open: long closures, conditions for archiving, responsible person, staff rights, old data, reopening and archiving a brand.
+- [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.
+- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q02 is open: reasons and stages of suspension, who closes an organization, conditions, waiting period, accounts and restoration. Service plans and fees belong to M50 and are undecided.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

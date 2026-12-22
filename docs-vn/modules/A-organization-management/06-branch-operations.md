@@ -150,7 +150,7 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 | Giờ nhập | Do hệ thống ghi |
 | Giá | Giá có hiệu lực tại giờ thực tế |
 | Ngày kinh doanh | Theo giờ thực tế |
-| Ca | Ca đang mở của thu ngân nhập đơn |
+| Ca | Ca của thu ngân đã nhận tiền (BR-586) |
 
 > **V1**
 
@@ -172,6 +172,24 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 
 > **V1** · Tổng kết ngày · **Enhance** · khóa ngày đã chốt
 
-## Rà soát A.6
+## Quyết định từ rà soát A.6 · **V1**
 
-Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.6](../../A6-review.md) với ba tình huống còn mở, A6-R01–A6-R03.
+Các quyết định này khép những tình huống trong [rà soát A.6](../../A6-review.md).
+
+### A6-R01 — Khoản tiền mặt nhập bù tính vào ca nào?
+
+**B.** Đơn nhập bù ghi rõ thu ngân đã nhận tiền và tính vào ca của người đó. Nếu ca đã đóng, tính lại chênh lệch và gửi xem xét lại. Ghi riêng người nhập đơn. Quyết định này sửa dòng ca trong BR-582.
+
+> **V1**
+
+### A6-R02 — Ai hoàn tiền cho đơn đã trả?
+
+**B.** Thu ngân yêu cầu hoàn tiền kèm lý do. Người có tùy chọn duyệt hoàn tiền theo BR-516 duyệt. Người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Tiền mặt hoàn lại trừ vào ca đang mở của người yêu cầu. Giữ khoản thanh toán gốc và liên kết khoản hoàn với khoản đó. M20 quy định hoàn một phần và hoàn bằng chuyển khoản.
+
+> **V1**
+
+### A6-R03 — Chi nhánh mới có người duyệt bằng cách nào?
+
+**B.** Khi Organization Admin gán Branch Manager, hệ thống gợi ý tùy chọn duyệt hủy món, chênh lệch ca và hoàn tiền. Organization Admin xác nhận hoặc bỏ từng mục, không cấp gì khi chưa xác nhận. Danh sách thiết lập tại BR-557 báo chi nhánh chưa có người duyệt nhưng không chặn kích hoạt.
+
+> **V1**

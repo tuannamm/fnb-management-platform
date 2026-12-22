@@ -2,14 +2,15 @@
 
 [Reading map](README.md) · [Decisions](modules/A-organization-management/06-branch-operations.md) · [BRD](BRD.md) · [Release scope](release-scope.md)
 
-All three topics are recorded. All 21 decisions include V1 work. Three cases, A6-R01–A6-R03, need a decision. This is a specification review. No software tests have run.
+All three topics are recorded. The review found three gaps, A6-R01–A6-R03. All are confirmed as option B in BR-586–BR-588. All 24 decisions include V1 work. This is a specification review. No software tests have run.
 
 | Topic | BRD | V1 only | Enhance only | Split | Removed | Total |
 |---|---|---:|---:|---:|---:|---:|
 | A6-Q01 · Sales roles and service flow | BR-565–BR-571 | 5 | 0 | 2 | 0 | 7 |
 | A6-Q02 · Sales shifts and cash | BR-572–BR-578 | 4 | 0 | 3 | 0 | 7 |
 | A6-Q03 · Branch status and interruptions | BR-579–BR-585 | 2 | 0 | 5 | 0 | 7 |
-| Total | BR-565–BR-585 | 11 | 0 | 10 | 0 | 21 |
+| A6-R01–R03 · Review decisions | BR-586–BR-588 | 3 | 0 | 0 | 0 | 3 |
+| Total | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 |
 
 ## A working day in V1
 
@@ -31,9 +32,9 @@ Branch opens by its hours → cashier opens a shift
 | BR-567, BR-581 | Consistent. A paused branch refuses new items but still accepts payment for existing orders. |
 | Offline removal, BR-582 | Consistent. Paper replaces the device while the connection is down. Nothing is stored for later sending. |
 
-## Decisions needed
+## Confirmed review decisions
 
-Recommendations below are proposals. They do not change confirmed requirements.
+Each case keeps the options that were considered. The exact rules are in the BRD.
 
 ### A6-R01 · Which shift receives a late cash payment? (BR-574, BR-582)
 
@@ -43,7 +44,7 @@ Nam takes 60,000 VND in cash at 19:20 during an outage. Hà enters the order at 
 - **B.** The late entry names the cashier who took the money and counts in that person's shift. If the shift is already closed, recalculate its difference and send it for review again.
 - **C.** Only the cashier who took the money may enter it.
 
-Recommendation: **B**. It would amend the shift row of BR-582.
+Confirmed: **B** (BR-586). It amends the shift row of BR-582.
 
 ### A6-R02 · Who refunds an order already paid? (BR-567, BR-570–BR-571)
 
@@ -53,7 +54,7 @@ Takeaway guests pay first, so a wrong drink often needs a refund. BR-571 makes r
 - **B.** The cashier requests a refund with a reason and a holder of a new refund approval option approves it. Cash leaves the requester's open shift. The original payment stays in the history.
 - **C.** Only Accountant refunds.
 
-Recommendation: **B**. M20 defines partial refunds and transfers back to the guest.
+Confirmed: **B** (BR-587). M20 defines partial refunds and transfers back to the guest.
 
 ### A6-R03 · How does a new branch get its approvers? (BR-516, BR-558, BR-584)
 
@@ -63,7 +64,7 @@ Assigning Branch Manager grants no approval option. A new branch can open with n
 - **B.** When assigning Branch Manager, suggest a set of options for item cancellation, shift differences and refunds. Organization Admin confirms or removes each one. The setup checklist also shows a branch without an approver.
 - **C.** Include these options in Branch Manager automatically.
 
-Recommendation: **B**. Granting stays deliberate, as BR-516 requires.
+Confirmed: **B** (BR-588). Granting stays deliberate, as BR-516 requires.
 
 ## Carry forward to later topics
 

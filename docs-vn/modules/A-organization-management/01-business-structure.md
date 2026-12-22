@@ -1,6 +1,6 @@
 # A.1 — Cấu trúc tổ chức và quyền sở hữu
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt) · **V1**
 
@@ -565,7 +565,7 @@ Ví dụ trước đây trừ hai kho cho cùng một ly đã bị loại theo A
 
 **C.** Cho phép điều chuyển giữa các kho được cấp quyền cùng doanh nghiệp, kể cả kho ngang cấp. Áp dụng kiểm soát riêng khi khác chủ thể.
 
-> **V1** · Chuyển từ kho tổng về chi nhánh · **Enhance** · tuyến khác
+> **V1** · Chuyển từ kho tổng về chi nhánh và chuyển tồn khỏi chi nhánh khi đóng quán (BR-590) · **Enhance** · tuyến khác
 
 ### A1-Q07.18 — Kiểm soát điều chuyển kho thế nào?
 

@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q03 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A7-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -196,3 +196,7 @@ A **sales shift** covers one cashier's payments with one cash drawer. It differs
 ## A6-Q03 — Branch status
 
 **Paused** at branch level means the whole branch has temporarily stopped taking orders. It differs from pausing one item (BR-502). **Closed** means outside opening hours or closed early. **Archived** means the branch has stopped doing business and keeps its history. A **late entry** is an order written on paper during an outage and entered afterwards. It is not **offline processing**, which stores orders on a device and is removed from the product. The **daily summary** lists results and unfinished work and does not lock data.
+
+## A7-Q01 — Closing units
+
+A **long pause** keeps a branch, its staff and its stock while it is closed for weeks or months. **Archiving** ends business at a branch or brand and keeps its history read-only. **Deleting** removes a draft that was never used. **Reopening** returns an archived branch to draft with its history. Archiving a branch ends local rights and does not end **employment**.

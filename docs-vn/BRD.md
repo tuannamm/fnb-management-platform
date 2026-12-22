@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A7-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -522,7 +522,7 @@ Nghiệm thu đề xuất — Giữ hàng cho đơn bánh hẹn trước và ki�
 ### BR-75 · A1-Q07.17
 Cho phép điều chuyển giữa các kho được cấp quyền cùng doanh nghiệp, kể cả kho ngang cấp. Áp dụng kiểm soát riêng khi khác chủ thể.
 
-> **V1** · Chuyển từ kho tổng về chi nhánh · **Enhance** · tuyến khác
+> **V1** · Chuyển từ kho tổng về chi nhánh và chuyển tồn khỏi chi nhánh khi đóng quán (BR-590) · **Enhance** · tuyến khác
 
 Nghiệm thu đề xuất — Kiểm tra trả hàng về kho tổng và chuyển ngang giữa hai kho chi nhánh.
 
@@ -3125,7 +3125,7 @@ Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồ
 Nghiệm thu đề xuất — Nhật ký cho biết trường CCCD được yêu cầu và bị từ chối mà không chứa số CCCD.
 
 ### BR-516 · A3-R01
-Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món và BR-575 bổ sung chênh lệch ca. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
+Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món và BR-575 bổ sung chênh lệch ca. BR-587 bổ sung hoàn tiền và BR-588 gợi ý tùy chọn cho Branch Manager. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
 
 > **V1**
 
@@ -3655,7 +3655,7 @@ Báo mất kết nối và ngừng gửi. Không lưu đơn trên thiết bị �
 | Giờ nhập | Do hệ thống ghi |
 | Giá | Giá có hiệu lực tại giờ thực tế |
 | Ngày kinh doanh | Theo giờ thực tế |
-| Ca | Ca đang mở của thu ngân nhập đơn |
+| Ca | Ca của thu ngân đã nhận tiền (BR-586) |
 
 > **V1**
 
@@ -3682,6 +3682,84 @@ Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đ
 
 Nghiệm thu đề xuất — Lan nghỉ ốm. CN01 vẫn mở cửa sáng hôm sau và bản tổng kết cho thấy còn một ca chưa đóng.
 
+### BR-586 · A6-R01
+Đơn nhập bù ghi rõ thu ngân đã nhận tiền và tính vào ca của người đó. Nếu ca đã đóng, tính lại chênh lệch và gửi xem xét lại. Ghi riêng người nhập đơn. Quyết định này sửa dòng ca trong BR-582.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà nhập đơn mà Nam đã nhận 60.000đ. Khoản này tính vào ca của Nam, ca của Hà không đổi.
+
+### BR-587 · A6-R02
+Thu ngân yêu cầu hoàn tiền kèm lý do. Người có tùy chọn duyệt hoàn tiền theo BR-516 duyệt. Người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Tiền mặt hoàn lại trừ vào ca đang mở của người yêu cầu. Giữ khoản thanh toán gốc và liên kết khoản hoàn với khoản đó. M20 quy định hoàn một phần và hoàn bằng chuyển khoản.
+
+> **V1**
+
+Nghiệm thu đề xuất — Khách mang đi nhận sai món. Nam yêu cầu hoàn 30.000đ và chỉ trả tiền sau khi Lan duyệt.
+
+### BR-588 · A6-R03
+Khi Organization Admin gán Branch Manager, hệ thống gợi ý tùy chọn duyệt hủy món, chênh lệch ca và hoàn tiền. Organization Admin xác nhận hoặc bỏ từng mục, không cấp gì khi chưa xác nhận. Danh sách thiết lập tại BR-557 báo chi nhánh chưa có người duyệt nhưng không chặn kích hoạt.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan được gán Branch Manager CN02. Quản trị viên giữ hai tùy chọn được gợi ý và bỏ quyền duyệt hoàn tiền.
+
+### BR-589 · A7-Q01.1
+Dùng tạm dừng dài ngày kèm ngày dự kiến mở lại. Nhân viên, vai trò, cấu hình và tồn kho giữ nguyên. Không gửi nhắc nhở tại BR-583 trước ngày dự kiến. Chỉ lưu trữ chi nhánh ngừng kinh doanh.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN02 đóng hai tháng để sửa và mở lại với cùng mã, nhân viên và báo cáo.
+
+### BR-590 · A7-Q01.2
+Chặn lưu trữ cho đến khi xong các việc dưới đây, hiện từng việc còn lại và vai trò phụ trách. Riêng khi đóng quán, V1 cho phép chuyển tồn về kho đang cấp hàng cho quán, hoặc kho khác cùng doanh nghiệp nếu không có kho cấp. Quyết định này sửa BR-75. Lưu trữ kho riêng của quán theo BR-78 khi kho đã trống.
+
+| Việc còn lại | Cách xử lý |
+|---|---|
+| Đơn chưa trả | Thu tiền hoặc hủy có duyệt |
+| Ca chưa đóng | Kiểm đếm và đóng |
+| Chênh lệch, hoàn tiền và việc chờ duyệt khác | Duyệt hoặc từ chối |
+| Tồn kho của quán | Chuyển đi hoặc ghi hao hụt có duyệt |
+| Phiếu điều chuyển đang đi | Nhận hoặc trả về |
+
+> **V1**
+
+Nghiệm thu đề xuất — CN02 còn 20 kg cà phê. Hệ thống từ chối lưu trữ cho đến khi K01 nhận hàng hoặc ghi hao hụt đã duyệt.
+
+### BR-591 · A7-Q01.3
+Chỉ Organization Admin được lưu trữ chi nhánh, có xác minh riêng và lý do. Brand Admin và Branch Manager được đề nghị và xử lý việc còn lại trong quyền của mình. Thông báo cho mọi quản trị viên của doanh nghiệp.
+
+> **V1** · Từng chi nhánh · **Enhance** · lên lịch và lưu trữ hàng loạt
+
+Nghiệm thu đề xuất — Lan là Branch Manager CN02 đề nghị lưu trữ. Chưa có gì thay đổi cho đến khi Organization Admin xác minh và xác nhận.
+
+### BR-592 · A7-Q01.4
+Kết thúc vai trò và tùy chọn chỉ thuộc chi nhánh đó vào ngày lưu trữ. Giữ phân công khác, vai trò có phạm vi rộng hơn và quan hệ làm việc. Nhắc HR về nhân viên không còn phân công nào.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà làm tại CN01 và CN02. Sau khi lưu trữ CN02, Hà vẫn giữ vai trò tại CN01.
+
+### BR-593 · A7-Q01.5
+Vai trò có phạm vi thương hiệu hoặc doanh nghiệp được xem, chỉ đọc, trong quyền sẵn có. Báo cáo các kỳ cũ vẫn tính chi nhánh này. Từ chối đơn mới, biến động kho và thay đổi cấu hình. Điều chỉnh bản ghi cũ theo quy tắc của module liên quan.
+
+> **V1**
+
+Nghiệm thu đề xuất — Báo cáo năm trước của thương hiệu vẫn có doanh thu CN02. Thu ngân cũ của CN02 không mở được nữa.
+
+### BR-594 · A7-Q01.6
+Organization Admin đưa chi nhánh về bản nháp với mã và lịch sử cũ. Phải qua danh sách thiết lập, cấp vai trò mới và kích hoạt lại. Không tự khôi phục vai trò hoặc tùy chọn cũ (BR-496).
+
+> **V1**
+
+Nghiệm thu đề xuất — CN02 mở lại sau một năm. Quản lý cũ đã nghỉ việc không có lại quyền truy cập.
+
+### BR-595 · A7-Q01.7
+Organization Admin chỉ lưu trữ thương hiệu sau khi mọi chi nhánh đã được lưu trữ. Menu, món và giá của thương hiệu chuyển sang chỉ xem. Kết thúc vai trò chỉ thuộc thương hiệu đó.
+
+> **V1** · Sau khi lưu trữ mọi chi nhánh · **Enhance** · chuyển chi nhánh sang thương hiệu khác (BR-41)
+
+Nghiệm thu đề xuất — Brand B còn CN04 đang hoạt động. Hệ thống từ chối lưu trữ Brand B và chỉ ra CN04.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3694,6 +3772,6 @@ Nghiệm thu đề xuất — Lan nghỉ ốm. CN01 vẫn mở cửa sáng hôm 
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
-- [Rà soát A.6](A6-review.md) · Còn mở A6-R01 ca của khoản thu nhập bù, A6-R02 hoàn tiền và A6-R03 bộ tùy chọn duyệt gợi ý.
-- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q01 đang mở: đóng cửa dài ngày, điều kiện lưu trữ, người thực hiện, quyền nhân viên, dữ liệu cũ, mở lại và lưu trữ thương hiệu.
+- [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.
+- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q02 đang mở: lý do và các bước tạm ngưng, người đóng doanh nghiệp, điều kiện, thời gian chờ, tài khoản và khôi phục. Gói dịch vụ và phí thuộc M50, chưa được chốt.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.
