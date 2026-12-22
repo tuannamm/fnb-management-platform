@@ -42,6 +42,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A1-Q10 · Góp vốn | 0 | 30 | 0 | 0 |
 | A1-Q11 · Chuyển nhượng | 0 | 34 | 0 | 0 |
 | A1-Q12 · Chia sẻ liên doanh nghiệp | 0 | 36 | 0 | 0 |
+| A1-R10–R12 · Chủ thể pháp lý trong V1 | 2 | 0 | 1 | 0 |
 | A2-Q01 · Định danh | 21 | 5 | 6 | 0 |
 | A2-Q02 · Hồ sơ | 12 | 16 | 7 | 0 |
 | A2-Q03 · Kích hoạt | 21 | 4 | 7 | 0 |
@@ -105,7 +106,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | J2-Q01 · Thông báo, tích hợp và thiết bị | 0 | 1 | 4 | 0 |
 | J3-Q01 · Gói dịch vụ và phí | 2 | 0 | 3 | 0 |
 | J3-R01–R04 · Quyết định từ rà soát nhóm G–J | 4 | 0 | 0 | 0 |
-| Tổng | 326 | 252 | 219 | 11 |
+| Tổng | 328 | 252 | 220 | 11 |
 
 ## Quyết định đã loại
 
@@ -131,6 +132,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A1-Q10 | BR-144–BR-173 | — |
 | A1-Q11 | BR-174–BR-207 | — |
 | A1-Q12 | BR-208–BR-243 | — |
+| A1-R10–R12 | — | BR-809 |
 | A2-Q01 | BR-253, BR-256, BR-264, BR-271, BR-275 | BR-251, BR-266, BR-269–BR-270, BR-273–BR-274 |
 | A2-Q02 | BR-280, BR-284, BR-288–BR-291, BR-294–BR-296, BR-298, BR-300–BR-305 | BR-276, BR-278, BR-281–BR-282, BR-285–BR-286, BR-299 |
 | A2-Q03 | BR-314, BR-319, BR-321, BR-332 | BR-313, BR-315, BR-318, BR-320, BR-322, BR-334, BR-336 |

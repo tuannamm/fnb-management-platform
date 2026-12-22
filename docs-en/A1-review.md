@@ -1,6 +1,6 @@
 # A.1 review · Business structure and ownership
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 and A8-R09 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
 
 [Decision record](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Reading map](README.md)
 
@@ -22,6 +22,7 @@ All 12 topics have decisions. The 243 identifiers reconcile. No confirmed rule n
 | A1-Q10 | BR-144–BR-173 | 30 | **Enhance** |
 | A1-Q11 | BR-174–BR-207 | 34 | **Enhance** |
 | A1-Q12 | BR-208–BR-243 | 36 | **Enhance** |
+| A1-R10–R12 | BR-809–BR-811 | 3 | **V1 + Enhance** |
 
 ## 1. Resolve first when discussing identity and access
 
@@ -73,9 +74,9 @@ Lan reserves 25 of 35 percentage points for transfer. A scheduled capital change
 
 - BR-47 and BR-62 permit shared records inside one organization. BR-219 allows common premises across organizations with separate balances. BR-223 permits ordering from a provider without transferring control of its kitchen.
 
-## 4. Open V1 cases about legal entities
+## 4. Confirmed V1 cases about legal entities
 
-A check of the open list before design found one contradiction and two missing rules. The options below are proposals. Nothing here is a confirmed requirement.
+A check of the open list before design found one contradiction and two missing rules. All are confirmed as option B. The exact rules are in BR-809–BR-811.
 
 | Code | Question | A | B | C |
 |---|---|---|---|---|

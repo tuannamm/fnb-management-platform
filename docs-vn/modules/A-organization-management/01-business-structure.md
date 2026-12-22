@@ -1,6 +1,6 @@
 # A.1 — Cấu trúc tổ chức và quyền sở hữu
 
-> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04 và A8-R09. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](../../release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09 và A1-R12. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 ## A1-Q01 — Tài khoản và doanh nghiệp (đã chốt) · **V1**
 
@@ -91,13 +91,13 @@ ABC F&B (mặc định LE-01)
 
 ### A1-Q03.1 — Một Organization có thể quản lý bao nhiêu Legal Entity?
 
-**B.** Một doanh nghiệp có thể quản lý nhiều chủ thể kinh doanh. Mỗi chi nhánh có tối đa một chủ thể chính tại một thời điểm.
+**B.** Một doanh nghiệp có thể quản lý nhiều chủ thể kinh doanh. Mỗi chi nhánh có tối đa một chủ thể chính tại một thời điểm. BR-809 cho phép một chủ thể trong V1.
 
 > **V1** · Một chủ thể khi cần · **Enhance** · nhiều chủ thể
 
 ### A1-Q03.2 — Có bắt buộc khai báo chủ thể khi khởi tạo doanh nghiệp không?
 
-**B.** Có thể bỏ qua khi khởi tạo. Chỉ yêu cầu bổ sung thông tin còn thiếu khi thực hiện nghiệp vụ cần thông tin đó.
+**B.** Có thể bỏ qua khi khởi tạo. Chỉ yêu cầu bổ sung thông tin còn thiếu khi thực hiện nghiệp vụ cần thông tin đó. BR-811 liệt kê các nghiệp vụ đó.
 
 > **V1**
 
@@ -115,7 +115,7 @@ ABC F&B (mặc định LE-01)
 
 ### A1-Q03.5 — Chi nhánh đang hoạt động có được thay đổi chủ thể chính không?
 
-**C.** Được thay đổi khi có phê duyệt, hỗ trợ hẹn thời điểm hiệu lực và giữ nguyên chủ thể trên giao dịch, hóa đơn lịch sử.
+**C.** Được thay đổi khi có phê duyệt, hỗ trợ hẹn thời điểm hiệu lực và giữ nguyên chủ thể trên giao dịch, hóa đơn lịch sử. BR-810 quy định việc duyệt và ngày áp dụng.
 
 > **V1** · Giữ lịch sử và chặn đổi chưa duyệt · **Enhance** · hẹn lịch thay đổi
 
@@ -130,6 +130,24 @@ ABC F&B (mặc định LE-01)
 **C.** Quản lý tài liệu, thời hạn hiệu lực, lịch sử phiên bản và cảnh báo hết hạn theo từng chủ thể.
 
 > **Enhance**
+
+### A1-R10 — V1 cho phép mấy chủ thể pháp lý?
+
+**B.** Trong V1, một doanh nghiệp có tối đa một chủ thể pháp lý và mọi chi nhánh dùng chủ thể đó. Bên bán hàng qua hai công ty dùng hai doanh nghiệp trên nền tảng, mỗi doanh nghiệp có menu, kho, quyền nhân viên và báo cáo riêng. Việc từ chối điều chuyển giữa các chủ thể tại BR-761 chỉ có tác dụng khi Enhance cho phép nhiều chủ thể. Quy tắc này chốt BR-08, BR-11 và BR-544 cho V1.
+
+> **V1** · Một chủ thể pháp lý · **Enhance** · nhiều chủ thể, chọn theo thương hiệu hoặc chi nhánh
+
+### A1-R11 — Ai duyệt việc đổi chủ thể pháp lý?
+
+**B.** Chủ thể đầu tiên áp dụng ngay khi Organization Admin nhập. Khi thay đổi về sau, một Organization Admin đề xuất và một người khác duyệt, trừ trường hợp BR-517. Chủ thể mới áp dụng từ ngày đầu của một tháng được chọn sau đó. Đơn, hóa đơn và các tháng đã khóa sổ giữ chủ thể cũ. Mã số thuế khác luôn là chủ thể mới, không phải sửa chủ thể cũ. Trước khi duyệt, hiện tồn kho, nợ nhà cung cấp và hóa đơn đang chờ còn lại, vì kế toán quyết định bên ngoài hệ thống cách chuyển chúng sang chủ thể mới. Quy tắc này mở rộng BR-12.
+
+> **V1**
+
+### A1-R12 — Việc nào bắt buộc có chủ thể pháp lý?
+
+**B.** Chỉ bắt buộc có chủ thể pháp lý khi dùng hóa đơn điện tử (BR-707), thiết lập thuế (BR-710) và khóa sổ tháng (BR-726). Đơn hàng, thanh toán, ca, kho và báo cáo ngày vẫn chạy khi chưa có. Khi thiếu, chức năng bị ảnh hưởng nêu rõ cần gì và ai nhập được. Chủ thể nhập sau không tạo hóa đơn cho các đơn trước đó. Tư vấn thuế xác nhận cách quán xử lý các đơn này. Quy tắc này chốt BR-09.
+
+> **V1**
 
 ## A1-Q04 — Doanh nghiệp và thương hiệu (đã chốt) · **V1 + Enhance**
 

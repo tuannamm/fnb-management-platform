@@ -90,7 +90,7 @@ Các quyết định này khép những tình huống trong [rà soát nhóm F](
 
 ### F4-R02 — Có được chuyển hàng giữa hai kho khác chủ thể pháp lý không?
 
-**B.** Trong V1 thì không, dưới dạng điều chuyển. Hệ thống từ chối và giải thích lý do, kể cả khi liên kết kho cấp và khi đóng chi nhánh. Công ty nhận lập phiếu nhập hàng với công ty kia là nhà cung cấp (BR-744). Công ty gửi ghi hàng rời kho với một lý do riêng nêu tên công ty nhận, được xem xét theo BR-757, và lập hóa đơn ngoài hệ thống. Quyết định này sửa BR-75 và BR-590. Tư vấn thuế xác nhận chứng từ trước khi phát hành. Phần việc này thuộc đợt 2.
+**B.** Trong V1 thì không, dưới dạng điều chuyển. Hệ thống từ chối và giải thích lý do, kể cả khi liên kết kho cấp và khi đóng chi nhánh. Công ty nhận lập phiếu nhập hàng với công ty kia là nhà cung cấp (BR-744). Công ty gửi ghi hàng rời kho với một lý do riêng nêu tên công ty nhận, được xem xét theo BR-757, và lập hóa đơn ngoài hệ thống. Quyết định này sửa BR-75 và BR-590. Tư vấn thuế xác nhận chứng từ trước khi phát hành. Phần việc này thuộc đợt 2. BR-809 chỉ cho phép một chủ thể trong V1, nên trường hợp này chỉ phát sinh trong Enhance.
 
 > **V1** · Điều chuyển trong cùng chủ thể pháp lý · **Enhance** · bán nội bộ có hóa đơn riêng
 

@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04 và A8-R09. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09 và A1-R12. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -55,14 +55,14 @@ Chia sẻ giữa các doanh nghiệp cần cấp quyền rõ ràng. Kiểm tra n
 > **V1**
 
 ### BR-08 · A1-Q03.1
-Một doanh nghiệp có thể quản lý nhiều chủ thể kinh doanh. Mỗi chi nhánh có tối đa một chủ thể chính tại một thời điểm.
+Một doanh nghiệp có thể quản lý nhiều chủ thể kinh doanh. Mỗi chi nhánh có tối đa một chủ thể chính tại một thời điểm. BR-809 cho phép một chủ thể trong V1.
 
 > **V1** · Một chủ thể khi cần · **Enhance** · nhiều chủ thể
 
 Nghiệm thu đề xuất — Hai chi nhánh có thể dùng hai chủ thể khác nhau. Từ chối hai liên kết chính có thời gian hiệu lực chồng lấn tại cùng một chi nhánh.
 
 ### BR-09 · A1-Q03.2
-Có thể bỏ qua khi khởi tạo. Chỉ yêu cầu bổ sung thông tin còn thiếu khi thực hiện nghiệp vụ cần thông tin đó.
+Có thể bỏ qua khi khởi tạo. Chỉ yêu cầu bổ sung thông tin còn thiếu khi thực hiện nghiệp vụ cần thông tin đó. BR-811 liệt kê các nghiệp vụ đó.
 
 > **V1**
 
@@ -83,7 +83,7 @@ Doanh nghiệp đặt mặc định. Thương hiệu có thể đặt ngoại l�
 Nghiệm thu đề xuất — Nếu doanh nghiệp chọn A, thương hiệu chọn B và chi nhánh chọn C, kết quả là C. Bỏ cấu hình C thì dùng B. Bỏ cả hai ngoại lệ thì dùng A.
 
 ### BR-12 · A1-Q03.5
-Được thay đổi khi có phê duyệt, hỗ trợ hẹn thời điểm hiệu lực và giữ nguyên chủ thể trên giao dịch, hóa đơn lịch sử.
+Được thay đổi khi có phê duyệt, hỗ trợ hẹn thời điểm hiệu lực và giữ nguyên chủ thể trên giao dịch, hóa đơn lịch sử. BR-810 quy định việc duyệt và ngày áp dụng.
 
 > **V1** · Giữ lịch sử và chặn đổi chưa duyệt · **Enhance** · hẹn lịch thay đổi
 
@@ -5178,7 +5178,7 @@ Lần kiểm kê đầu tiên của kho đặt tồn đầu kỳ. Người có q
 Nghiệm thu đề xuất — CN01 đếm được 20 lít sữa sau giờ đóng cửa và phiếu được duyệt. Tồn bắt đầu từ 20 lít, và nợ nhà cung cấp không đổi.
 
 ### BR-761 · F4-R02
-Trong V1 thì không, dưới dạng điều chuyển. Hệ thống từ chối và giải thích lý do, kể cả khi liên kết kho cấp và khi đóng chi nhánh. Công ty nhận lập phiếu nhập hàng với công ty kia là nhà cung cấp (BR-744). Công ty gửi ghi hàng rời kho với một lý do riêng nêu tên công ty nhận, được xem xét theo BR-757, và lập hóa đơn ngoài hệ thống. Quyết định này sửa BR-75 và BR-590. Tư vấn thuế xác nhận chứng từ trước khi phát hành. Phần việc này thuộc đợt 2.
+Trong V1 thì không, dưới dạng điều chuyển. Hệ thống từ chối và giải thích lý do, kể cả khi liên kết kho cấp và khi đóng chi nhánh. Công ty nhận lập phiếu nhập hàng với công ty kia là nhà cung cấp (BR-744). Công ty gửi ghi hàng rời kho với một lý do riêng nêu tên công ty nhận, được xem xét theo BR-757, và lập hóa đơn ngoài hệ thống. Quyết định này sửa BR-75 và BR-590. Tư vấn thuế xác nhận chứng từ trước khi phát hành. Phần việc này thuộc đợt 2. BR-809 chỉ cho phép một chủ thể trong V1, nên trường hợp này chỉ phát sinh trong Enhance.
 
 > **V1** · Điều chuyển trong cùng chủ thể pháp lý · **Enhance** · bán nội bộ có hóa đơn riêng
 
@@ -5556,6 +5556,27 @@ Truy cập khẩn cấp (BR-536) và quyền hỗ trợ do doanh nghiệp cấp 
 
 Nghiệm thu đề xuất — S01 được cấp quyền xem K01 đến 18:00, còn S02 mở truy cập khẩn cấp vào CN01 đến 16:00. Lúc 16:00 chỉ quyền của S02 kết thúc.
 
+### BR-809 · A1-R10
+Trong V1, một doanh nghiệp có tối đa một chủ thể pháp lý và mọi chi nhánh dùng chủ thể đó. Bên bán hàng qua hai công ty dùng hai doanh nghiệp trên nền tảng, mỗi doanh nghiệp có menu, kho, quyền nhân viên và báo cáo riêng. Việc từ chối điều chuyển giữa các chủ thể tại BR-761 chỉ có tác dụng khi Enhance cho phép nhiều chủ thể. Quy tắc này chốt BR-08, BR-11 và BR-544 cho V1.
+
+> **V1** · Một chủ thể pháp lý · **Enhance** · nhiều chủ thể, chọn theo thương hiệu hoặc chi nhánh
+
+Nghiệm thu đề xuất — Mây Coffee đã có công ty A và muốn thêm công ty B cho CN03. V1 từ chối và giải thích rằng công ty B cần một doanh nghiệp riêng.
+
+### BR-810 · A1-R11
+Chủ thể đầu tiên áp dụng ngay khi Organization Admin nhập. Khi thay đổi về sau, một Organization Admin đề xuất và một người khác duyệt, trừ trường hợp BR-517. Chủ thể mới áp dụng từ ngày đầu của một tháng được chọn sau đó. Đơn, hóa đơn và các tháng đã khóa sổ giữ chủ thể cũ. Mã số thuế khác luôn là chủ thể mới, không phải sửa chủ thể cũ. Trước khi duyệt, hiện tồn kho, nợ nhà cung cấp và hóa đơn đang chờ còn lại, vì kế toán quyết định bên ngoài hệ thống cách chuyển chúng sang chủ thể mới. Quy tắc này mở rộng BR-12.
+
+> **V1**
+
+Nghiệm thu đề xuất — Ngày 10 tháng 6 Lan đề xuất công ty mới và Nam duyệt để áp dụng từ ngày 1 tháng 7. Đơn ngày 30 tháng 6 thuộc công ty cũ, đơn ngày 1 tháng 7 thuộc công ty mới.
+
+### BR-811 · A1-R12
+Chỉ bắt buộc có chủ thể pháp lý khi dùng hóa đơn điện tử (BR-707), thiết lập thuế (BR-710) và khóa sổ tháng (BR-726). Đơn hàng, thanh toán, ca, kho và báo cáo ngày vẫn chạy khi chưa có. Khi thiếu, chức năng bị ảnh hưởng nêu rõ cần gì và ai nhập được. Chủ thể nhập sau không tạo hóa đơn cho các đơn trước đó. Tư vấn thuế xác nhận cách quán xử lý các đơn này. Quy tắc này chốt BR-09.
+
+> **V1**
+
+Nghiệm thu đề xuất — Quán mới bán một tuần khi chưa có chủ thể pháp lý. Đơn và ca vẫn chạy, còn khóa sổ tháng bị từ chối kèm yêu cầu nhập chủ thể.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29. **Enhance**
@@ -5563,9 +5584,9 @@ Nghiệm thu đề xuất — S01 được cấp quyền xem K01 đến 18:00, c
 - A1-Q05. Còn mở vai trò phê duyệt và quy tắc phân bổ doanh thu, trừ kho, hoàn tiền, đối soát, chủ thể khi tách nơi bán và thực hiện. **Enhance**
 - A1-Q06. Cần làm rõ cách chọn giữa nhiều địa điểm đủ điều kiện và xử lý đơn hẹn bị ảnh hưởng. Không mặc định có địa điểm chính. **Enhance**
 - M44. Làm rõ cách tính phí, quy trình khiếu nại, kiểm tra tuân thủ và ảnh hưởng của đình chỉ đến quyền cấp lại. A1-Q12 xử lý quyền cung ứng liên doanh nghiệp. **Enhance**
-- A1-Q03. [Rà soát A.1](A1-review.md) · A1-R10–A1-R12 đang mở: số chủ thể pháp lý trong V1, người duyệt khi đổi và việc nào bắt buộc có chủ thể. Xem [bảng thuật ngữ](glossary.md).
+- A1-Q03. [Rà soát A.1](A1-review.md) · BR-809–BR-811 đã chốt A1-R10–A1-R12. Nhiều chủ thể pháp lý trong một doanh nghiệp thuộc **Enhance**. Tư vấn thuế phải xác nhận cách xử lý các đơn bán trước khi nhập chủ thể.
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính. **Enhance**
-- [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
+- [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. A3-R06–A3-R08 đang mở: người nhận lời mời, xác minh trong giờ bán và vị trí của hồ sơ nhân viên và thiết lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
 - [Rà soát A.6](A6-review.md) · BR-586–BR-588 đã chốt A6-R01–A6-R03. Giảm giá, hoàn một phần và ảnh hưởng tồn khi hủy món chuyển sang M13, M20 và M25–M27.

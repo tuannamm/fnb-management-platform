@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 and A8-R09 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -55,14 +55,14 @@ Cross-organization sharing requires explicit permission. Verify that a shared ow
 > **V1**
 
 ### BR-08 · A1-Q03.1
-An organization may manage multiple legal entities. A branch has at most one primary legal entity at any given time.
+An organization may manage multiple legal entities. A branch has at most one primary legal entity at any given time. BR-809 allows one in V1.
 
 > **V1** · One legal entity if needed · **Enhance** · several entities
 
 Proposed acceptance scenario — Two branches can use different entities. Reject overlapping primary assignments for the same branch.
 
 ### BR-09 · A1-Q03.2
-Setup can proceed without a legal entity. Require missing information when an operation depends on it.
+Setup can proceed without a legal entity. Require missing information when an operation depends on it. BR-811 lists that work.
 
 > **V1**
 
@@ -83,7 +83,7 @@ The organization provides the default. A brand may override it. An authorized br
 Proposed acceptance scenario — With organization A, brand B and branch C as respective values, verify that C applies first, then B without C, then A without either override.
 
 ### BR-12 · A1-Q03.5
-Changes require approval, support scheduled activation and preserve historical transactions and invoices under their original entity.
+Changes require approval, support scheduled activation and preserve historical transactions and invoices under their original entity. BR-810 sets the approval and the start date.
 
 > **V1** · Protect history and block unapproved changes · **Enhance** · schedule changes
 
@@ -5178,7 +5178,7 @@ The first count of a warehouse sets its opening balance. A person with cost visi
 Proposed acceptance scenario — CN01 counts 20 L of milk after closing and the count is approved. Stock starts at 20 L, and supplier debts do not change.
 
 ### BR-761 · F4-R02
-Not as a transfer in V1. Refuse it with an explanation, also when linking a supplying warehouse and when closing a branch. The receiving company records a goods receipt with the other company as supplier (BR-744). The sending company records the goods leaving under a separate reason that names the receiving company, reviewed under BR-757, and issues its invoice outside the system. This amends BR-75 and BR-590. A tax adviser confirms the documents before launch. This work belongs to build stage 2.
+Not as a transfer in V1. Refuse it with an explanation, also when linking a supplying warehouse and when closing a branch. The receiving company records a goods receipt with the other company as supplier (BR-744). The sending company records the goods leaving under a separate reason that names the receiving company, reviewed under BR-757, and issues its invoice outside the system. This amends BR-75 and BR-590. A tax adviser confirms the documents before launch. This work belongs to build stage 2. BR-809 allows one legal entity in V1, so this case arises only in Enhance.
 
 > **V1** · Transfers inside one legal entity · **Enhance** · internal sales with their own invoice
 
@@ -5556,6 +5556,27 @@ Emergency access (BR-536) and support access granted by the organization (BR-535
 
 Proposed acceptance scenario — S01 has granted access to K01 until 18:00, and S02 opens emergency access to CN01 until 16:00. At 16:00 only the access of S02 ends.
 
+### BR-809 · A1-R10
+An organization has at most one legal entity in V1, and every branch uses it. A business that sells through two companies uses two organizations, each with its own menu, stock, staff access and reports. The refusal of transfers between legal entities in BR-761 takes effect only when Enhance allows several entities. This settles BR-08, BR-11 and BR-544 for V1.
+
+> **V1** · One legal entity · **Enhance** · several legal entities, chosen for each brand or branch
+
+Proposed acceptance scenario — Mây Coffee already has company A and tries to add company B for CN03. V1 refuses and explains that company B needs its own organization.
+
+### BR-810 · A1-R11
+The first legal entity applies as soon as Organization Admin enters it. For a later change, one Organization Admin proposes and another approves, except under BR-517. The new entity applies from the first day of a chosen later month. Orders, invoices and closed months keep the old one. A different tax code always means a new legal entity and never a correction of the old one. Before approval, show the stock, supplier debts and waiting invoices that remain, because an accountant decides outside the system how they pass to the new entity. This extends BR-12.
+
+> **V1**
+
+Proposed acceptance scenario — Lan proposes a new company on 10 June and Nam approves it for 1 July. Sales on 30 June stay with the old company and sales on 1 July belong to the new one.
+
+### BR-811 · A1-R12
+Require a legal entity only for e-invoices (BR-707), tax settings (BR-710) and closing a month (BR-726). Orders, payments, shifts, stock and daily reports work without it. When it is missing, the affected function names what is needed and who can enter it. A legal entity entered later does not create invoices for earlier orders. A tax adviser confirms how the café handles those earlier sales. This settles BR-09.
+
+> **V1**
+
+Proposed acceptance scenario — A new café sells for a week without a legal entity. Its orders and shifts work, while closing the month is refused with a request to enter the entity.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29. **Enhance**
@@ -5563,9 +5584,9 @@ Proposed acceptance scenario — S01 has granted access to K01 until 18:00, and 
 - A1-Q05. Define approval roles and how split fulfillment handles revenue attribution, inventory, refunds, reconciliation and legal entities. **Enhance**
 - A1-Q06. Selection among multiple eligible sites and handling of affected preorders require further detail. No primary location is assumed. **Enhance**
 - M44. Define fee calculations, dispute procedures, compliance checks and suspension effects on downstream grants. A1-Q12 covers cross-organization supply permissions. **Enhance**
-- A1-Q03. [A.1 review](A1-review.md) · A1-R10–A1-R12 are open: the number of legal entities in V1, approval of a change and the work that needs an entity. See the [glossary](glossary.md).
+- A1-Q03. [A.1 review](A1-review.md) · BR-809–BR-811 settle A1-R10–A1-R12. Several legal entities in one organization remain **Enhance**. A tax adviser must confirm how sales made before a legal entity was entered are handled.
 - A1-Q10. Define detailed formulas and accounting in finance. **Enhance**
-- [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
+- [A.3 review](A3-review.md) · BR-516–BR-520 settle A3-R01–A3-R05. A3-R06–A3-R08 are open: the recipient of an invitation, verification during service and the place of staff records and settings.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
 - [A.6 review](A6-review.md) · BR-586–BR-588 settle A6-R01–A6-R03. Discounts, partial refunds and the stock effect of cancelled items move to M13, M20 and M25–M27.

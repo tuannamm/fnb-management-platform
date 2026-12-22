@@ -114,3 +114,13 @@ Confirmed: **B** (BR-520). HR without sensitive permissions keeps the regular st
 | BR-511, BR-514 | An export is generated at 09:04 and the role is revoked at 09:05. The download at 09:06 is refused. |
 | BR-512 | A verified appointment is altered before submission. The server refuses it and records the refusal. |
 | BR-513 | A 9-hour staff session opens Organization Admin. Reauthentication creates a new session. Verifying one export does not. |
+
+## Open cases before design
+
+A check of the questions passed between groups found three that no rule answers. The options below are proposals. Nothing here is a confirmed requirement.
+
+| Code | Question | A | B | C |
+|---|---|---|---|---|
+| A3-R06 | Who may change the recipient of an invitation that already carries a role? (BR-325, BR-487) | Any person allowed to invite | A person allowed to invite may correct it, but the attached roles wait until Organization Admin confirms the new recipient. The old link ends at once | Only Organization Admin |
+| A3-R07 | How often does an approver verify again during service? (BR-450, BR-458, BR-520) | For each approval | Sign-in with MFA is enough for item cancellations, discounts, refunds, shift differences and stock discrepancies at the branch, with the 30-minute and 12-hour limits. Approving one's own request, exports, receiving accounts and role grants still need separate verification | Above an amount chosen by the organization |
+| A3-R08 | Where are staff records, menu, accounts and settings in the business application? (PA-Q02) | One work area for each role | In the management area, where each person sees only the functions of their roles. HR sees staff records and no sales | In a separate settings application |

@@ -90,7 +90,7 @@ These decisions close the cases found in the [group F review](../../F-review.md)
 
 ### F4-R02 — Can goods move between warehouses of different legal entities?
 
-**B.** Not as a transfer in V1. Refuse it with an explanation, also when linking a supplying warehouse and when closing a branch. The receiving company records a goods receipt with the other company as supplier (BR-744). The sending company records the goods leaving under a separate reason that names the receiving company, reviewed under BR-757, and issues its invoice outside the system. This amends BR-75 and BR-590. A tax adviser confirms the documents before launch. This work belongs to build stage 2.
+**B.** Not as a transfer in V1. Refuse it with an explanation, also when linking a supplying warehouse and when closing a branch. The receiving company records a goods receipt with the other company as supplier (BR-744). The sending company records the goods leaving under a separate reason that names the receiving company, reviewed under BR-757, and issues its invoice outside the system. This amends BR-75 and BR-590. A tax adviser confirms the documents before launch. This work belongs to build stage 2. BR-809 allows one legal entity in V1, so this case arises only in Enhance.
 
 > **V1** · Transfers inside one legal entity · **Enhance** · internal sales with their own invoice
 

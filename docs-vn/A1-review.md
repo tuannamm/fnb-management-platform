@@ -1,6 +1,6 @@
 # Rà soát A.1 · Cấu trúc doanh nghiệp và quyền sở hữu
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04 và A8-R09. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J3-R04, A8-R09 và A1-R12. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 [Quyết định nghiệp vụ](modules/A-organization-management/01-business-structure.md) · [BRD](BRD.md) · [Lộ trình đọc](README.md)
 
@@ -22,6 +22,7 @@ Cả 12 chủ đề đã có quyết định. Đã đối chiếu 243 mã yêu c
 | A1-Q10 | BR-144–BR-173 | 30 | **Enhance** |
 | A1-Q11 | BR-174–BR-207 | 34 | **Enhance** |
 | A1-Q12 | BR-208–BR-243 | 36 | **Enhance** |
+| A1-R10–R12 | BR-809–BR-811 | 3 | **V1 + Enhance** |
 
 ## 1. Ưu tiên khi thảo luận định danh và phân quyền
 
@@ -73,9 +74,9 @@ Lan giữ 25 trong 35 điểm phần trăm để chuyển. Một thay đổi v�
 
 - BR-47 và BR-62 cho dùng chung hồ sơ trong một doanh nghiệp. BR-219 cho dùng cùng cơ sở giữa nhiều doanh nghiệp với số dư riêng. BR-223 cho đặt hàng mà không chuyển quyền điều hành bếp.
 
-## 4. Tình huống V1 còn mở về chủ thể pháp lý
+## 4. Tình huống V1 đã chốt về chủ thể pháp lý
 
-Việc rà danh sách còn mở trước khi thiết kế phát hiện một mâu thuẫn và hai quy tắc còn thiếu. Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+Việc rà danh sách còn mở trước khi thiết kế phát hiện một mâu thuẫn và hai quy tắc còn thiếu. Tất cả đã chốt theo phương án B. Quy tắc chính xác nằm tại BR-809–BR-811.
 
 | Mã | Câu hỏi | A | B | C |
 |---|---|---|---|---|

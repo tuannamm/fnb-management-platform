@@ -114,3 +114,13 @@ BR-508 định nghĩa quyền nhạy cảm cho việc tự gán. BR-444 và BR-4
 | BR-511, BR-514 | File được tạo lúc 09:04, vai trò bị thu hồi lúc 09:05. Lần tải lúc 09:06 bị từ chối. |
 | BR-512 | Nội dung bổ nhiệm bị đổi sau khi xác minh. Máy chủ từ chối và ghi lại. |
 | BR-513 | Phiên nhân viên đã 9 giờ mở Organization Admin. Xác thực lại tạo phiên mới. Xác minh một lần xuất file thì không. |
+
+## Tình huống còn mở trước khi thiết kế
+
+Việc rà các câu hỏi chuyển giữa các nhóm cho thấy ba câu chưa có quy tắc nào trả lời. Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt.
+
+| Mã | Câu hỏi | A | B | C |
+|---|---|---|---|---|
+| A3-R06 | Ai được đổi người nhận của lời mời đã gắn vai trò? (BR-325, BR-487) | Mọi người có quyền mời | Người có quyền mời được sửa, nhưng vai trò đi kèm phải chờ Organization Admin xác nhận người nhận mới. Liên kết cũ hết hiệu lực ngay | Chỉ Organization Admin |
+| A3-R07 | Người duyệt phải xác minh lại bao lâu một lần trong giờ bán? (BR-450, BR-458, BR-520) | Mỗi lần duyệt | Đăng nhập bằng MFA là đủ để duyệt hủy món, giảm giá, hoàn tiền, chênh lệch ca và chênh lệch kho tại chi nhánh, với giới hạn 30 phút và 12 giờ. Tự duyệt yêu cầu của mình, xuất dữ liệu, tài khoản nhận tiền và cấp vai trò vẫn phải xác minh riêng | Khi vượt số tiền doanh nghiệp tự chọn |
+| A3-R08 | Hồ sơ nhân viên, menu, tài khoản và thiết lập nằm ở đâu trong ứng dụng doanh nghiệp? (PA-Q02) | Mỗi vai trò một khu vực | Trong khu vực quản lý, mỗi người chỉ thấy chức năng thuộc vai trò của mình. HR thấy hồ sơ nhân viên và không thấy doanh số | Trong một ứng dụng thiết lập riêng |

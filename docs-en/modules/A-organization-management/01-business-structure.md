@@ -1,6 +1,6 @@
 # A.1 — Business structure and ownership
 
-> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04 and A8-R09 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](../../release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J3-R04, A8-R09 and A1-R12 are confirmed. Enhance is optional. Removed items are historical only.
 
 ## A1-Q01 — Accounts and organizations (confirmed) · **V1**
 
@@ -91,13 +91,13 @@ ABC F&B (default LE-01)
 
 ### A1-Q03.1 — How many legal entities can an organization manage?
 
-**B.** An organization may manage multiple legal entities. A branch has at most one primary legal entity at any given time.
+**B.** An organization may manage multiple legal entities. A branch has at most one primary legal entity at any given time. BR-809 allows one in V1.
 
 > **V1** · One legal entity if needed · **Enhance** · several entities
 
 ### A1-Q03.2 — Is a legal entity required at setup?
 
-**B.** Setup can proceed without a legal entity. Require missing information when an operation depends on it.
+**B.** Setup can proceed without a legal entity. Require missing information when an operation depends on it. BR-811 lists that work.
 
 > **V1**
 
@@ -115,7 +115,7 @@ ABC F&B (default LE-01)
 
 ### A1-Q03.5 — Can an operating branch change its primary legal entity?
 
-**C.** Changes require approval, support scheduled activation and preserve historical transactions and invoices under their original entity.
+**C.** Changes require approval, support scheduled activation and preserve historical transactions and invoices under their original entity. BR-810 sets the approval and the start date.
 
 > **V1** · Protect history and block unapproved changes · **Enhance** · schedule changes
 
@@ -130,6 +130,24 @@ ABC F&B (default LE-01)
 **C.** Manage documents, validity periods, version history and expiry alerts for each legal entity.
 
 > **Enhance**
+
+### A1-R10 — How many legal entities does V1 allow?
+
+**B.** An organization has at most one legal entity in V1, and every branch uses it. A business that sells through two companies uses two organizations, each with its own menu, stock, staff access and reports. The refusal of transfers between legal entities in BR-761 takes effect only when Enhance allows several entities. This settles BR-08, BR-11 and BR-544 for V1.
+
+> **V1** · One legal entity · **Enhance** · several legal entities, chosen for each brand or branch
+
+### A1-R11 — Who approves a change of legal entity?
+
+**B.** The first legal entity applies as soon as Organization Admin enters it. For a later change, one Organization Admin proposes and another approves, except under BR-517. The new entity applies from the first day of a chosen later month. Orders, invoices and closed months keep the old one. A different tax code always means a new legal entity and never a correction of the old one. Before approval, show the stock, supplier debts and waiting invoices that remain, because an accountant decides outside the system how they pass to the new entity. This extends BR-12.
+
+> **V1**
+
+### A1-R12 — Which work needs a legal entity?
+
+**B.** Require a legal entity only for e-invoices (BR-707), tax settings (BR-710) and closing a month (BR-726). Orders, payments, shifts, stock and daily reports work without it. When it is missing, the affected function names what is needed and who can enter it. A legal entity entered later does not create invoices for earlier orders. A tax adviser confirms how the café handles those earlier sales. This settles BR-09.
+
+> **V1**
 
 ## A1-Q04 — Organizations and brands (confirmed) · **V1 + Enhance**
 

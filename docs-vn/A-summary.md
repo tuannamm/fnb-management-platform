@@ -2,13 +2,13 @@
 
 [Thứ tự đọc](README.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md) · [Bảng thuật ngữ](glossary.md)
 
-Nhóm A đã ghi nhận đủ 8 phần với 636 quyết định, trong đó 388 quyết định có phần việc V1. Bản tổng kết này không thêm yêu cầu mới. Quy tắc chính xác nằm trong BRD. Chưa có phần mềm nào được xây dựng hoặc kiểm thử.
+Nhóm A đã ghi nhận đủ 8 phần với 645 quyết định, trong đó 397 quyết định có phần việc V1. Bản tổng kết này không thêm yêu cầu mới. Quy tắc chính xác nằm trong BRD. Chưa có phần mềm nào được xây dựng hoặc kiểm thử.
 
 ## Quyết định theo từng phần
 
 | Phần | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng | Rà soát |
 |---|---|---:|---:|---:|---:|---:|---|
-| A.1 · Cấu trúc tổ chức | BR-01–BR-243 | 37 | 177 | 29 | 0 | 243 | [A.1](A1-review.md) |
+| A.1 · Cấu trúc tổ chức | BR-01–BR-243, BR-809–BR-811 | 39 | 177 | 30 | 0 | 246 | [A.1](A1-review.md) |
 | A.2 · Người dùng và định danh | BR-244–BR-463 | 106 | 60 | 43 | 11 | 220 | [A.2](A2-review.md) |
 | A.3 · Vai trò và phân quyền | BR-464–BR-520 | 32 | 0 | 25 | 0 | 57 | [A.3](A3-review.md) |
 | A.4 · Sở hữu và chia sẻ dữ liệu | BR-521–BR-542 | 13 | 0 | 9 | 0 | 22 | [A.4](A4-review.md) |
@@ -16,7 +16,7 @@ Nhóm A đã ghi nhận đủ 8 phần với 636 quyết định, trong đó 388
 | A.6 · Vận hành chi nhánh | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 | [A.6](A6-review.md) |
 | A.7 · Quản lý vòng đời | BR-589–BR-612 | 17 | 0 | 7 | 0 | 24 | [A.7](A7-review.md) |
 | A.8 · Kiểm soát, bảo mật và nền tảng | BR-613–BR-636, BR-803–BR-808 | 20 | 0 | 10 | 0 | 30 | [A.8](A8-review.md) |
-| Tổng | BR-01–BR-636, BR-803–BR-808 | 250 | 237 | 144 | 11 | 642 | |
+| Tổng | BR-01–BR-636, BR-803–BR-811 | 252 | 237 | 145 | 11 | 645 | |
 
 ## V1 làm được gì
 
