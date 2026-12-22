@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-R01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3055,7 +3055,7 @@ Chỉ lọc và xem tổng hợp được phép trên màn hình. Không mặc �
 Nghiệm thu đề xuất — Hà được xuất đối soát CN01 với vai trò Accountant. Report Viewer tại Brand A không mở rộng quyền xuất sang CN02.
 
 ### BR-508 · A3-Q06.1
-Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm và BR-520 cho MFA, hạn phiên và việc cấp quyền.
+Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Xác nhận nhận tiền cho đơn bán hàng tại chi nhánh được giao không phải quyền nhạy cảm (BR-571). Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm và BR-520 cho MFA, hạn phiên và việc cấp quyền.
 
 > **V1** · Danh mục quyền nhạy cảm do nền tảng định nghĩa · **Enhance** · quy định nghiêm ngặt hơn theo doanh nghiệp
 
@@ -3125,7 +3125,7 @@ Ghi cả lần được phép, bị từ chối và xác minh thất bại. Gồ
 Nghiệm thu đề xuất — Nhật ký cho biết trường CCCD được yêu cầu và bị từ chối mà không chứa số CCCD.
 
 ### BR-516 · A3-R01
-Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
+Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
 
 > **V1**
 
@@ -3505,6 +3505,62 @@ Có. V1 ghi đơn trên trình duyệt và nhân viên xác nhận thanh toán t
 
 Nghiệm thu đề xuất — Khách tại CN01 gọi hai cà phê sữa và chuyển khoản. Nhân viên ghi đơn và đánh dấu đã nhận 60.000đ.
 
+### BR-565 · A6-Q01.1
+Có. Thu ngân tạo đơn và xác nhận thanh toán. Phục vụ tạo đơn và gọi thêm món nhưng không xác nhận thanh toán. Cả hai có phạm vi chi nhánh và một người được giữ cả hai. Hai vai trò không có các quyền đánh dấu gạch ngang dưới đây.
+
+| Việc | Phục vụ | Thu ngân |
+|---|:---:|:---:|
+| Tạo đơn, gọi thêm món | ✅ | ✅ |
+| Xác nhận đã nhận tiền | — | ✅ |
+| Duyệt hủy món đã gửi | — | — |
+| Đổi giá | — | — |
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà ghi món bàn 4 nhưng không đánh dấu đã trả tiền được. Thu ngân Nam làm được.
+
+### BR-566 · A6-Q01.2
+Phục vụ và Thu ngân thấy mọi đơn đang mở tại chi nhánh của mình và được làm tiếp đơn do người khác tạo. Ghi lại người thực hiện từng thao tác. Phục vụ không thấy tổng doanh thu và đơn của chi nhánh khác.
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà nghỉ giữa ca. Nhân viên khác gọi thêm món cho bàn 4 và hệ thống ghi tên người đó.
+
+### BR-567 · A6-Q01.3
+Đặt thời điểm thanh toán theo hình thức phục vụ. Mặc định tại chỗ trả sau, mang đi trả trước. Branch Manager được đổi cho quán. Với trả trước, món chỉ được gửi pha chế sau khi xác nhận đã nhận tiền. Với trả sau, đơn không đóng được khi chưa trả tiền hoặc chưa hủy.
+
+> **V1**
+
+Nghiệm thu đề xuất — Đơn mang đi tại CN01 chưa vào danh sách cần làm cho đến khi Nam xác nhận đã nhận tiền.
+
+### BR-568 · A6-Q01.4
+Mỗi chi nhánh có một danh sách món cần làm dùng chung trên web, đơn cũ trước, gồm số lượng, tùy chọn, ghi chú và bàn. Phục vụ và Thu ngân được đánh dấu đã xong hoặc hoàn tác khi nhầm. Trong V1, người pha chế dùng một trong hai vai trò này.
+
+> **V1** · Danh sách cần làm dùng chung · **Enhance** · màn hình bếp, chia trạm và in phiếu
+
+Nghiệm thu đề xuất — Hai cà phê sữa của bàn 4 xuất hiện một lần trong danh sách và biến mất khi được đánh dấu đã xong.
+
+### BR-569 · A6-Q01.5
+Branch Manager quản lý danh sách bàn đơn giản của quán. Mỗi bàn có tối đa một đơn đang mở và hiện trống hoặc đang dùng. Đơn tại chỗ phải chọn bàn khi quán có danh sách bàn. Quán không có bàn thì không cần danh sách.
+
+> **V1** · Danh sách bàn · **Enhance** · sơ đồ, đặt chỗ, chuyển và gộp bàn
+
+Nghiệm thu đề xuất — Bàn 4 đang có đơn mở. Hệ thống từ chối tạo đơn thứ hai và mở đơn hiện có.
+
+### BR-570 · A6-Q01.6
+Nhân viên được bỏ món khi chưa gửi pha chế. Sau khi gửi, việc hủy cần lý do và người có tùy chọn duyệt hủy món theo BR-516 duyệt. Người yêu cầu không được tự duyệt, trừ ngoại lệ tại BR-517. Giữ món đã hủy, lý do, người yêu cầu và người duyệt trong lịch sử đơn.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam yêu cầu hủy ly cà phê đang làm. Món vẫn nằm trên hóa đơn cho đến khi Lan duyệt.
+
+### BR-571 · A6-Q01.7
+Xác nhận nhận tiền cho đơn bán hàng tại chi nhánh được giao là quyền thông thường. Thu ngân dùng hạn phiên của nhân viên thông thường là 30 phút không hoạt động và tối đa 12 giờ, MFA là tùy chọn. Hoàn tiền, hủy đơn đã trả và phiếu thu chi ngoài đơn vẫn là quyền nhạy cảm. Quyết định này sửa BR-508.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam không thao tác 20 phút và vẫn xác nhận được thanh toán. Nam không hoàn tiền được nếu thiếu quyền tương ứng và MFA.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3517,5 +3573,5 @@ Nghiệm thu đề xuất — Khách tại CN01 gọi hai cà phê sữa và chu
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
-- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q01 đang mở: quyền của Phục vụ và Thu ngân, thời điểm thanh toán, danh sách cần làm, bàn, hủy món và việc nhận tiền có phải quyền nhạy cảm theo BR-508 không.
+- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q02 đang mở: ca thuộc về ai, mở ca, kiểm đếm, chênh lệch, đơn chưa trả, tiền lấy khỏi ngăn kéo và ca quên đóng.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-R01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -183,4 +183,8 @@ A **setting** is a value that controls how the organization, a brand or a branch
 
 ## A5-Q03 · A5-R01 — Setup and V1 sales
 
-The **setup checklist** lists required and optional data for opening. **Activation** is the deliberate action that lets a draft branch run. **Service Staff** take orders and **Cashier** collects payment. Their exact rights are under discussion in A6-Q01. **Manual payment confirmation** means a staff member states that money was received. The system does not verify it with a bank. A **sales order** is a guest's order and differs from a **supply request** or a **purchase order**.
+The **setup checklist** lists required and optional data for opening. **Activation** is the deliberate action that lets a draft branch run. **Service Staff** take orders and **Cashier** collects payment. Cashier may also take orders (BR-565). **Manual payment confirmation** means a staff member states that money was received. The system does not verify it with a bank. A **sales order** is a guest's order and differs from a **supply request** or a **purchase order**.
+
+## A6-Q01 — Service flow
+
+An **open order** is not yet paid or cancelled. **Sending** passes items to the **preparation list**, which shows what the branch still has to make. **Removing** an item happens before sending. **Cancelling** happens after sending and needs approval. A **refund** returns money already received and is a sensitive permission. The **table list** names a branch's tables and shows whether each is free or in use.

@@ -1,8 +1,8 @@
 # F&B PRO — Bắt đầu từ đây
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-R01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
-**Tiếp tục tại A6-Q01 — Vai trò bán hàng và luồng phục vụ.** [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
+**Tiếp tục tại A6-Q02 — Ca bán hàng và tiền mặt.** [A.6](modules/A-organization-management/06-branch-operations.md) · [Rà soát A.5](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [Rà soát A.4](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [Rà soát A.3](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [Rà soát A.2](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [Rà soát A.1](A1-review.md)
 
 Dành riêng cho người tra cứu. Đọc [phân tích nghiệp vụ](brainstorm/full/README.md) hoặc mở [bảng quyết định đã chốt](brainstorm/A1-Q01-Q05.md). Agent bỏ qua cả hai khi làm việc thường ngày.
 
@@ -78,8 +78,8 @@ mindmap
   - A5-Q03 Cấu hình V1 và danh sách thiết lập ban đầu · đã chốt (BR-557–BR-563) · **V1 + Enhance**
   - [Rà soát A.5](A5-review.md) · đã chốt A5-R01 phạm vi bán hàng V1 (BR-564) · **V1 + Enhance**
 - [A.6](modules/A-organization-management/06-branch-operations.md) Mô hình vận hành chi nhánh
-  - A6-Q01 Vai trò bán hàng và luồng phục vụ · đang thảo luận
-  - A6-Q02 Ca bán hàng và tiền mặt · dự kiến
+  - A6-Q01 Vai trò bán hàng và luồng phục vụ · đã chốt (BR-565–BR-571) · **V1 + Enhance**
+  - A6-Q02 Ca bán hàng và tiền mặt · đang thảo luận
   - A6-Q03 Trạng thái chi nhánh và gián đoạn · dự kiến
 - A.7 Quản lý vòng đời
 - A.8 Kiểm soát, bảo mật và quản trị nền tảng

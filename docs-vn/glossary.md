@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-R01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -183,4 +183,8 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 ## A5-Q03 · A5-R01 — Thiết lập và bán hàng V1
 
-**Danh sách thiết lập** liệt kê dữ liệu bắt buộc và tùy chọn để mở quán. **Kích hoạt** là thao tác chủ động cho phép chi nhánh nháp vận hành. **Phục vụ** (Service Staff) ghi món, **Thu ngân** (Cashier) nhận tiền. Quyền cụ thể đang được thảo luận tại A6-Q01. **Xác nhận thanh toán thủ công** nghĩa là nhân viên xác nhận đã nhận tiền, hệ thống không đối chiếu với ngân hàng. **Đơn bán hàng** là đơn của khách, khác với **yêu cầu cấp hàng** hoặc **đơn mua hàng**.
+**Danh sách thiết lập** liệt kê dữ liệu bắt buộc và tùy chọn để mở quán. **Kích hoạt** là thao tác chủ động cho phép chi nhánh nháp vận hành. **Phục vụ** (Service Staff) ghi món, **Thu ngân** (Cashier) nhận tiền. Thu ngân cũng được ghi món (BR-565). **Xác nhận thanh toán thủ công** nghĩa là nhân viên xác nhận đã nhận tiền, hệ thống không đối chiếu với ngân hàng. **Đơn bán hàng** là đơn của khách, khác với **yêu cầu cấp hàng** hoặc **đơn mua hàng**.
+
+## A6-Q01 — Luồng phục vụ
+
+**Đơn đang mở** là đơn chưa trả tiền hoặc chưa hủy. **Gửi món** chuyển món vào **danh sách cần làm**, nơi hiện những món quán còn phải làm. **Bỏ món** diễn ra trước khi gửi. **Hủy món** diễn ra sau khi gửi và cần duyệt. **Hoàn tiền** là trả lại tiền đã nhận và là quyền nhạy cảm. **Danh sách bàn** ghi tên các bàn của quán và cho biết bàn trống hoặc đang dùng.

@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-R01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -100,6 +100,7 @@ A café can combine counter service, table service, online orders and sales of f
 - [A5-Q02](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-550–BR-556) · **V1** · Responsible roles, immediate changes, kept order prices, price and legal entity approval, edit conflicts, history and locked settings. **Enhance** · Scheduled changes, configurable approval and full restoration.
 - [A5-Q03](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-557–BR-563) · **V1** · Guided setup, minimum data, deliberate activation, draft branches and Vietnam defaults. **Enhance** · Templates, import and a practice environment.
 - [A5-R01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-564) · **V1** · Browser orders, manual payment confirmation, sales shifts, Service Staff and Cashier roles. **Enhance** · Self-ordering, payment gateway and delivery.
+- [A6-Q01](modules/A-organization-management/06-branch-operations.md) (BR-565–BR-571) · **V1** · Service Staff and Cashier rights, payment timing, a shared preparation list, a table list and approved cancellation. **Enhance** · Kitchen display, printing, floor plan and reservations.
 
 ### M05. Audit and oversight
 
@@ -141,6 +142,8 @@ Traditional milk tea costs VND 35,000 for M or 40,000 for L. Choose 30%, 50% or 
 
 ### M12. Areas and tables
 
+> **V1** · Simple table list · **Enhance** · floor plan, moving and merging tables (BR-569)
+
 - Floors, rooms, areas, drag-and-drop layouts, shapes, capacity and live table status.
 - Open, transfer, merge and split tables, join tables for groups, flag cleaning and seat multiple parties at one table.
 
@@ -172,6 +175,8 @@ Track physical availability, service progress and reservations separately. Propo
 ## D. Kitchen and beverage preparation
 
 ### M17. Kitchen display system (KDS)
+
+> **V1** · Shared preparation list on the web · **Enhance** · full kitchen display (BR-568)
 
 - Receive items live, group by order and display tables, toppings and notes.
 - Accept items, mark them ready, undo mistakes and report shortages or unfulfillable items.

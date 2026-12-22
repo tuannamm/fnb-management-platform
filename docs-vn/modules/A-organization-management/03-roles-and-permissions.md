@@ -80,7 +80,7 @@ Platform Admin dùng tài khoản đặc quyền riêng. Owner là tư cách s�
 | Accountant | Doanh nghiệp, Thương hiệu, Chi nhánh |
 | Report Viewer | Doanh nghiệp, Thương hiệu, Chi nhánh, Kho |
 
-BR-564 bổ sung hai vai trò bán hàng theo phạm vi chi nhánh là Phục vụ (Service Staff) và Thu ngân (Cashier). A.6 quy định quyền của hai vai trò này.
+BR-564 bổ sung hai vai trò bán hàng theo phạm vi chi nhánh là Phục vụ (Service Staff) và Thu ngân (Cashier). BR-565–BR-571 quy định quyền của hai vai trò này.
 
 ### A3-Q02.1 — Organization Admin có toàn quyền nghiệp vụ không?
 
@@ -342,7 +342,7 @@ Tự phục vụ theo BR-479 vẫn độc lập. Áp dụng BR-481–BR-489 cho 
 
 ### A3-Q06.1 — Vai trò nào được xem là nhạy cảm khi tự gán?
 
-**B.** Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm và BR-520 cho MFA, hạn phiên và việc cấp quyền.
+**B.** Xét theo quyền nhạy cảm thực sự đi kèm lần gán trong phạm vi đó. Quyền nhạy cảm gồm xem đầy đủ thông tin cá nhân, bảng lương, giá vốn, báo cáo tài chính toàn doanh nghiệp, ghi nhận thu chi, xuất dữ liệu tài chính, quản lý tài khoản và cấp hoặc thu hồi quyền. Xác nhận nhận tiền cho đơn bán hàng tại chi nhánh được giao không phải quyền nhạy cảm (BR-571). Organization Admin và Accountant luôn nhạy cảm. Inventory Staff là thông thường. Product Manager là thông thường nếu không có quyền giá vốn hoặc duyệt giá. Brand Admin, Branch Manager, HR, Warehouse Manager và Report Viewer xét theo quyền, dữ liệu và phạm vi được giao. Áp dụng BR-491 khi tự gán quyền nhạy cảm và BR-520 cho MFA, hạn phiên và việc cấp quyền.
 
 > **V1** · Danh mục quyền nhạy cảm do nền tảng định nghĩa · **Enhance** · quy định nghiêm ngặt hơn theo doanh nghiệp
 
@@ -410,7 +410,7 @@ Năm quyết định này khép các khoảng trống trong [rà soát A.3](../.
 
 ### A3-R01 — Ai giữ quyền duyệt trong V1?
 
-**B.** Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
+**B.** Organization Admin được cấp tùy chọn duyệt và xem giá vốn có sẵn trên đúng lần gán vai trò. Mỗi tùy chọn giới hạn trong phạm vi lần gán và kết thúc cùng lần gán. Từng module liệt kê tùy chọn và vai trò đủ điều kiện, tối thiểu gồm chênh lệch kho, phiếu chi, giá và xem giá vốn. BR-570 bổ sung hủy món. Xem các tùy chọn này là quyền nhạy cảm theo BR-508. Tự cấp cho mình theo quy tắc tự gán quyền nhạy cảm tại BR-491, không thuộc lệnh cấm tự ủy quyền tại BR-487. Vai trò duyệt chuyên biệt vẫn thuộc Enhance.
 
 > **V1**
 

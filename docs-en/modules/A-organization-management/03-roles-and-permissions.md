@@ -80,7 +80,7 @@ Platform Admin uses a separate privileged account. Owner describes ownership. Ne
 | Accountant | Organization, Brand, Branch |
 | Report Viewer | Organization, Brand, Branch, Warehouse |
 
-BR-564 adds two sales roles with branch scope: Service Staff and Cashier. A.6 defines their rights.
+BR-564 adds two sales roles with branch scope: Service Staff and Cashier. BR-565–BR-571 define their rights.
 
 ### A3-Q02.1 — Does Organization Admin have all business permissions?
 
@@ -342,7 +342,7 @@ Self-service under BR-479 remains separate. Apply BR-481–BR-489 on every reque
 
 ### A3-Q06.1 — Which roles are sensitive when self-assigned?
 
-**B.** Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment and BR-520 to MFA, session limits and grants.
+**B.** Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Confirming payment for a sales order at the assigned branch is not sensitive (BR-571). Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment and BR-520 to MFA, session limits and grants.
 
 > **V1** · Platform-defined sensitive permissions · **Enhance** · stricter organization rules
 
@@ -410,7 +410,7 @@ These five decisions close the gaps found in the [A.3 review](../../A3-review.md
 
 ### A3-R01 — Who holds approval rights in V1?
 
-**B.** Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+**B.** Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
 
 > **V1**
 

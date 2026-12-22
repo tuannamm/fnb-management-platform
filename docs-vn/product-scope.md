@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A5-R01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -100,6 +100,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 - [A5-Q02](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-550–BR-556) · **V1** · Vai trò phụ trách, áp dụng ngay, giữ giá trên đơn, duyệt giá và chủ thể pháp lý, xung đột khi sửa, lịch sử và cấu hình bị khóa. **Enhance** · Lên lịch, tùy chỉnh cấp duyệt và khôi phục cả bộ.
 - [A5-Q03](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-557–BR-563) · **V1** · Thiết lập có hướng dẫn, dữ liệu tối thiểu, chủ động kích hoạt, chi nhánh nháp và mặc định cho Việt Nam. **Enhance** · Mẫu, nhập file và môi trường tập.
 - [A5-R01](modules/A-organization-management/05-configuration-and-inheritance.md) (BR-564) · **V1** · Ghi đơn trên trình duyệt, xác nhận thanh toán thủ công, ca bán hàng, vai trò Phục vụ và Thu ngân. **Enhance** · Khách tự đặt, cổng thanh toán và giao hàng.
+- [A6-Q01](modules/A-organization-management/06-branch-operations.md) (BR-565–BR-571) · **V1** · Quyền Phục vụ và Thu ngân, thời điểm thanh toán, danh sách món cần làm, danh sách bàn và hủy món có duyệt. **Enhance** · Màn hình bếp, in phiếu, sơ đồ bàn và đặt chỗ.
 
 ### M05. Nhật ký và kiểm soát
 
@@ -141,6 +142,8 @@ Ví dụ trà sữa truyền thống có size M 35.000đ hoặc L 40.000đ, đư
 
 ### M12. Khu vực và bàn
 
+> **V1** · Danh sách bàn đơn giản · **Enhance** · sơ đồ, chuyển và gộp bàn (BR-569)
+
 - Tầng, phòng, khu vực, sơ đồ kéo thả, hình dạng, sức chứa và trạng thái bàn theo thời gian thực.
 - Mở, chuyển, gộp, tách bàn, ghép bàn cho nhóm, đánh dấu cần dọn và phục vụ nhiều nhóm tại một bàn.
 
@@ -172,6 +175,8 @@ Tách tình trạng vật lý, tiến độ phục vụ và lịch đặt bàn. 
 ## D. Bếp và pha chế
 
 ### M17. Màn hình bếp (KDS)
+
+> **V1** · Danh sách món cần làm trên web · **Enhance** · màn hình bếp đầy đủ (BR-568)
 
 - Nhận món theo thời gian thực, nhóm theo đơn, hiển thị bàn, topping và ghi chú.
 - Nhận chế biến, đánh dấu hoàn thành, khôi phục món đánh dấu nhầm, báo hết nguyên liệu hoặc không thể làm món.

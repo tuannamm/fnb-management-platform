@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A5-R01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3055,7 +3055,7 @@ Filter and view permitted aggregates on screen only. No default file export or a
 Proposed acceptance scenario — Hà may export reconciliation at CN01 as Accountant. Brand A Report Viewer cannot extend that export to CN02.
 
 ### BR-508 · A3-Q06.1
-Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment and BR-520 to MFA, session limits and grants.
+Classify an assignment by the sensitive permissions it actually carries in its scope. Sensitive permissions are full personal details, payroll, cost prices, organization-wide financial reports, recording receipts and expenses, financial exports, account management and granting or revoking rights. Confirming payment for a sales order at the assigned branch is not sensitive (BR-571). Organization Admin and Accountant are always sensitive. Inventory Staff is ordinary. Product Manager is ordinary without cost or price approval rights. Classify Brand Admin, Branch Manager, HR, Warehouse Manager and Report Viewer by their granted rights, data and scope. Apply BR-491 to sensitive self-assignment and BR-520 to MFA, session limits and grants.
 
 > **V1** · Platform-defined sensitive permissions · **Enhance** · stricter organization rules
 
@@ -3125,7 +3125,7 @@ Record allowed, denied and failed-verification attempts. Include actor, organiza
 Proposed acceptance scenario — A log entry shows that a citizen ID field was requested and refused without containing the number.
 
 ### BR-516 · A3-R01
-Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
+Organization Admin may grant predefined approval and cost-view options on a specific role assignment. Limit each option to the assignment scope and end it with the assignment. Each module lists the options and eligible roles, covering at least stock discrepancies, expenses, prices and cost visibility. BR-570 adds item cancellation. Treat these options as sensitive under BR-508. Granting one to oneself follows the sensitive self-assignment rule in BR-491, not the delegation ban in BR-487. Dedicated approval roles remain Enhance.
 
 > **V1**
 
@@ -3505,6 +3505,62 @@ Yes. V1 records orders in a browser and staff confirm payment by hand, as listed
 
 Proposed acceptance scenario — A guest at CN01 orders two milk coffees and pays by transfer. Staff record the order and mark 60,000 VND as received.
 
+### BR-565 · A6-Q01.1
+Yes. Cashier creates orders and confirms payment. Service Staff create orders and add items but cannot confirm payment. Both roles have branch scope and one person may hold both. Neither role includes the rights marked with a dash below.
+
+| Action | Service Staff | Cashier |
+|---|:---:|:---:|
+| Create an order, add items | ✅ | ✅ |
+| Confirm payment received | — | ✅ |
+| Approve cancelling a sent item | — | — |
+| Change a price | — | — |
+
+> **V1**
+
+Proposed acceptance scenario — Hà takes the order at table 4 but cannot mark it paid. Nam, the cashier, can.
+
+### BR-566 · A6-Q01.2
+Service Staff and Cashier see all open orders at their branch and may continue an order someone else created. Record who performed each action. Service Staff see no revenue totals and no orders from other branches.
+
+> **V1**
+
+Proposed acceptance scenario — Hà goes on a break. Another staff member adds an item to table 4, recorded under that person's name.
+
+### BR-567 · A6-Q01.3
+Set payment timing by service mode. The default is payment after for dine-in and before for takeaway. Branch Manager may change it for the branch. With payment before, items go to preparation only after payment is confirmed. With payment after, an order cannot close until it is paid or cancelled.
+
+> **V1**
+
+Proposed acceptance scenario — A takeaway order at CN01 stays off the preparation list until Nam confirms payment.
+
+### BR-568 · A6-Q01.4
+Show one shared web list per branch of items to make, oldest first, with quantity, options, notes and table. Service Staff and Cashier may mark an item done or undo a mistake. Preparation staff use one of these two roles in V1.
+
+> **V1** · Shared preparation list · **Enhance** · kitchen display, stations and printing
+
+Proposed acceptance scenario — Two milk coffees for table 4 appear once on the list and leave it when marked done.
+
+### BR-569 · A6-Q01.5
+Branch Manager keeps a simple table list for the branch. Each table has at most one open order and shows as free or in use. A dine-in order must have a table when the branch has a table list. A branch without tables needs no list.
+
+> **V1** · Table list · **Enhance** · floor plan, reservations, moving and merging tables
+
+Proposed acceptance scenario — Table 4 has an open order. A second order for table 4 is refused and the open one is offered instead.
+
+### BR-570 · A6-Q01.6
+Staff may remove an item before it is sent to preparation. After it is sent, cancellation needs a reason and approval from a holder of the item cancellation option under BR-516. The requester cannot approve their own request, except under BR-517. Keep the cancelled item, reason, requester and approver in the order history.
+
+> **V1**
+
+Proposed acceptance scenario — Nam asks to cancel a coffee already being made. It stays on the bill until Lan approves.
+
+### BR-571 · A6-Q01.7
+Confirming payment for a sales order at the assigned branch is an ordinary permission. Cashier uses the regular staff limits of 30 minutes idle and 12 hours in total, and MFA is optional. Refunds, cancelling a paid order and receipts or expenses outside an order remain sensitive. This amends BR-508.
+
+> **V1**
+
+Proposed acceptance scenario — Nam is idle for 20 minutes and can still confirm a payment. A refund by Nam is refused without the matching permission and MFA.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3517,5 +3573,5 @@ Proposed acceptance scenario — A guest at CN01 orders two milk coffees and pay
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
-- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q01 is open: rights of Service Staff and Cashier, payment timing, preparation list, tables, cancellation and whether taking payment is a sensitive permission under BR-508.
+- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q02 is open: shift ownership, opening, counting, discrepancies, unpaid orders, cash taken from the drawer and forgotten shifts.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.
