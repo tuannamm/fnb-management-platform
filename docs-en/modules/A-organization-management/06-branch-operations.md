@@ -8,7 +8,7 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 |---|---|---|
 | A6-Q01 | Who takes orders and payments, and how does an order move through the branch? | Confirmed · BR-565–BR-571 |
 | A6-Q02 | How do sales shifts open, close and account for cash? | Confirmed · BR-572–BR-578 |
-| A6-Q03 | What happens when a branch pauses, closes early or loses its connection? | Open |
+| A6-Q03 | What happens when a branch pauses, closes early or loses its connection? | Confirmed · BR-579–BR-585 |
 
 ## A6-Q01 — Sales roles and service flow · **V1 + Enhance**
 
@@ -115,18 +115,63 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 
 > **V1**
 
-## A6-Q03 — Branch status and interruptions · Open
+## A6-Q03 — Branch status and interruptions · **V1 + Enhance**
 
-The options below are proposals. Nothing here is a confirmed requirement. Permanent closure belongs to A.7.
+### A6-Q03.1 — Which operating states does V1 need?
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| A6-Q03.1 | Which operating states does V1 need? | Open and closed | Open, paused and closed, separate from draft or active | A state for each channel |
-| A6-Q03.2 | Does the state follow opening hours? | No, always changed by hand | Yes, and Branch Manager can open, pause or close early with a reason | Hours are information only |
-| A6-Q03.3 | What still works while a branch is paused or closed? | Everything | No new orders or items, but existing orders, payments, shifts and stock work continue | Nothing |
-| A6-Q03.4 | What happens when the connection is lost? | Submissions stop, and paper orders cannot be entered later | Submissions stop, and paper orders can be entered later with a clear mark | Orders are saved on the device and sent later |
-| A6-Q03.5 | Who learns about an unplanned pause? | Nobody | Brand Admin and Organization Admin, with the reason and expected reopening | Customers by message |
-| A6-Q03.6 | Who approves when Branch Manager is absent? | Work waits | Another person who already holds the needed role or option | The most senior cashier automatically |
-| A6-Q03.7 | How does the business day end? | Nothing happens | An automatic summary lists sales and unfinished work without locking data | The manager must close the day before the next one starts |
+**B.** An active branch is open, paused or closed. Keep these states separate from its lifecycle, as shown below. Dine-in and takeaway share one state in V1.
 
-**Enhance** · A state per channel, holiday schedules, temporary substitutes with an end date, notices to customers and locking a closed day.
+| Group | Question answered | Values |
+|---|---|---|
+| Lifecycle | Does this branch exist to do business? | Draft, active, archived |
+| Operation | Is it serving guests now? | Open, paused, closed |
+
+> **V1** · Three operating states · **Enhance** · a state per channel
+
+### A6-Q03.2 — Does the state follow opening hours?
+
+**B.** The branch opens and closes by its opening hours. Branch Manager may open longer, close early or pause with a reason. Opening longer or closing early lasts until the next scheduled change. A pause lasts until someone with the right reopens the branch.
+
+> **V1** · Weekly hours with manual changes · **Enhance** · holiday schedules
+
+### A6-Q03.3 — What still works while a branch is paused or closed?
+
+**B.** Refuse new orders and added items. Continue preparing items already sent, taking payment, approved cancellation, closing shifts, stock work and settings. The server applies this rule to every channel and API request.
+
+> **V1**
+
+### A6-Q03.4 — What happens when the connection is lost?
+
+**B.** Show that the connection is lost and stop submissions. Never save orders on the device for later sending. The branch may write orders on paper. After reconnection, a cashier first checks whether the order already exists, then enters it as a late entry with a reason. Allow late entries only for the current or previous business day and always mark them. Record them as shown below.
+
+| Late entry | How it is recorded |
+|---|---|
+| Actual time | Entered by the cashier |
+| Entry time | Recorded by the system |
+| Price | The price in force at the actual time |
+| Business day | Based on the actual time |
+| Shift | The open shift of the cashier who enters it |
+
+> **V1**
+
+### A6-Q03.5 — Who learns about an unplanned pause?
+
+**B.** Pausing requires a reason and an expected reopening time. Show both to Brand Admin and Organization Admin and notify them. Remind Branch Manager when the expected time passes and the branch is still paused.
+
+> **V1** · Internal notices · **Enhance** · notices to customers
+
+### A6-Q03.6 — Who approves when Branch Manager is absent?
+
+**B.** Only a person who already holds the needed role or approval option may act. Organization Admin may assign several Branch Managers to one branch or grant one approval option to a shift lead. Never pass rights automatically by seniority. Warn Organization Admin when a branch has nobody, or only one person, able to approve item cancellation.
+
+> **V1** · Permanent grants in advance · **Enhance** · temporary substitutes
+
+### A6-Q03.7 — How does the business day end?
+
+**B.** After the cutoff, create a summary for Branch Manager with collected revenue, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. Finance decides accounting period locks.
+
+> **V1** · Daily summary · **Enhance** · locking a closed day
+
+## A.6 review
+
+All three topics are recorded. See the [A.6 review](../../A6-review.md) for three open cases, A6-R01–A6-R03.

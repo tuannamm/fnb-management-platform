@@ -8,7 +8,7 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 |---|---|---|
 | A6-Q01 | Ai ghi món, ai nhận tiền và đơn đi qua quán thế nào? | Đã chốt · BR-565–BR-571 |
 | A6-Q02 | Mở ca, đóng ca và đối chiếu tiền mặt thế nào? | Đã chốt · BR-572–BR-578 |
-| A6-Q03 | Xử lý thế nào khi quán tạm dừng, đóng sớm hoặc mất mạng? | Đang thảo luận |
+| A6-Q03 | Xử lý thế nào khi quán tạm dừng, đóng sớm hoặc mất mạng? | Đã chốt · BR-579–BR-585 |
 
 ## A6-Q01 — Vai trò bán hàng và luồng phục vụ · **V1 + Enhance**
 
@@ -115,18 +115,63 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 
 > **V1**
 
-## A6-Q03 — Trạng thái chi nhánh và gián đoạn · Đang thảo luận
+## A6-Q03 — Trạng thái chi nhánh và gián đoạn · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đóng cửa vĩnh viễn thuộc A.7.
+### A6-Q03.1 — V1 cần những trạng thái vận hành nào?
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| A6-Q03.1 | V1 cần những trạng thái vận hành nào? | Mở và đóng | Mở, tạm dừng và đóng, tách khỏi bản nháp hoặc đã kích hoạt | Mỗi kênh bán một trạng thái |
-| A6-Q03.2 | Trạng thái có theo giờ hoạt động không? | Không, luôn đổi bằng tay | Có, Branch Manager được mở, tạm dừng hoặc đóng sớm kèm lý do | Giờ hoạt động chỉ để tham khảo |
-| A6-Q03.3 | Việc gì vẫn làm được khi quán tạm dừng hoặc đóng? | Mọi việc | Không nhận đơn hoặc món mới, đơn cũ, thanh toán, ca và việc kho vẫn tiếp tục | Không làm được gì |
-| A6-Q03.4 | Mất mạng thì xử lý thế nào? | Ngừng gửi, đơn ghi giấy không nhập lại được | Ngừng gửi, đơn ghi giấy được nhập bù và đánh dấu rõ | Lưu đơn trên thiết bị rồi gửi sau |
-| A6-Q03.5 | Ai được biết khi quán tạm dừng ngoài kế hoạch? | Không ai | Brand Admin và Organization Admin, kèm lý do và giờ dự kiến mở lại | Khách hàng qua tin nhắn |
-| A6-Q03.6 | Ai duyệt khi Branch Manager vắng mặt? | Chờ quản lý | Người khác đã có sẵn vai trò hoặc tùy chọn cần thiết | Thu ngân lâu năm nhất tự động được quyền |
-| A6-Q03.7 | Ngày kinh doanh kết thúc thế nào? | Không có gì xảy ra | Tự động tổng kết doanh thu và việc chưa xong, không khóa dữ liệu | Quản lý phải chốt ngày mới bắt đầu được ngày sau |
+**B.** Chi nhánh đã kích hoạt có trạng thái mở, tạm dừng hoặc đóng. Tách các trạng thái này khỏi vòng đời, theo bảng dưới. Trong V1, tại chỗ và mang đi dùng chung một trạng thái.
 
-**Enhance** · Trạng thái theo kênh, lịch ngày lễ, người thay thế tạm thời có ngày kết thúc, thông báo cho khách và khóa ngày đã chốt.
+| Nhóm trạng thái | Trả lời câu hỏi | Giá trị |
+|---|---|---|
+| Vòng đời | Chi nhánh này có tồn tại để kinh doanh không? | Bản nháp, đã kích hoạt, lưu trữ |
+| Vận hành | Ngay lúc này có nhận khách không? | Mở, tạm dừng, đóng |
+
+> **V1** · Ba trạng thái vận hành · **Enhance** · trạng thái theo kênh
+
+### A6-Q03.2 — Trạng thái có theo giờ hoạt động không?
+
+**B.** Chi nhánh tự mở và đóng theo giờ hoạt động. Branch Manager được mở thêm giờ, đóng sớm hoặc tạm dừng kèm lý do. Mở thêm giờ hoặc đóng sớm có hiệu lực đến lần chuyển trạng thái kế tiếp theo giờ hoạt động. Tạm dừng kéo dài đến khi người có quyền mở lại.
+
+> **V1** · Giờ theo tuần và thay đổi bằng tay · **Enhance** · lịch ngày lễ
+
+### A6-Q03.3 — Việc gì vẫn làm được khi quán tạm dừng hoặc đóng?
+
+**B.** Từ chối đơn mới và món gọi thêm. Vẫn làm xong món đã gửi, thu tiền, hủy món có duyệt, đóng ca, nhập xuất kho và sửa cấu hình. Máy chủ áp dụng quy tắc này cho mọi kênh và yêu cầu API.
+
+> **V1**
+
+### A6-Q03.4 — Mất mạng thì xử lý thế nào?
+
+**B.** Báo mất kết nối và ngừng gửi. Không lưu đơn trên thiết bị để gửi sau. Quán được ghi đơn ra giấy. Khi có mạng, thu ngân kiểm tra đơn đã có trên hệ thống chưa, rồi nhập bù kèm lý do. Chỉ nhập bù cho ngày kinh doanh hiện tại hoặc ngày liền trước và luôn đánh dấu rõ. Cách ghi theo bảng dưới.
+
+| Đơn nhập bù | Cách ghi |
+|---|---|
+| Giờ thực tế | Do thu ngân nhập |
+| Giờ nhập | Do hệ thống ghi |
+| Giá | Giá có hiệu lực tại giờ thực tế |
+| Ngày kinh doanh | Theo giờ thực tế |
+| Ca | Ca đang mở của thu ngân nhập đơn |
+
+> **V1**
+
+### A6-Q03.5 — Ai được biết khi quán tạm dừng ngoài kế hoạch?
+
+**B.** Khi tạm dừng phải nhập lý do và giờ dự kiến mở lại. Hiển thị cả hai cho Brand Admin và Organization Admin và gửi thông báo. Nhắc Branch Manager khi quá giờ dự kiến mà quán vẫn tạm dừng.
+
+> **V1** · Thông báo nội bộ · **Enhance** · thông báo cho khách
+
+### A6-Q03.6 — Ai duyệt khi Branch Manager vắng mặt?
+
+**B.** Chỉ người đã có sẵn vai trò hoặc tùy chọn duyệt cần thiết mới được xử lý. Organization Admin được gán nhiều Branch Manager cho một quán hoặc cấp riêng một tùy chọn duyệt cho ca trưởng. Không tự chuyển quyền theo thâm niên. Cảnh báo Organization Admin khi chi nhánh không có ai hoặc chỉ có một người duyệt được việc hủy món.
+
+> **V1** · Cấp quyền sẵn từ trước · **Enhance** · người thay thế tạm thời
+
+### A6-Q03.7 — Ngày kinh doanh kết thúc thế nào?
+
+**B.** Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đã thu, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. Nhóm tài chính quyết định việc khóa kỳ kế toán.
+
+> **V1** · Tổng kết ngày · **Enhance** · khóa ngày đã chốt
+
+## Rà soát A.6
+
+Đã ghi nhận đủ ba chủ đề. Xem [rà soát A.6](../../A6-review.md) với ba tình huống còn mở, A6-R01–A6-R03.

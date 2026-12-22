@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3620,6 +3620,68 @@ The shift stays open. Remind the cashier and Branch Manager after the business-d
 
 Proposed acceptance scenario — Nam forgets to close on the 5th. Lan counts and closes it on the 6th. Sales stay on the 5th.
 
+### BR-579 · A6-Q03.1
+An active branch is open, paused or closed. Keep these states separate from its lifecycle, as shown below. Dine-in and takeaway share one state in V1.
+
+| Group | Question answered | Values |
+|---|---|---|
+| Lifecycle | Does this branch exist to do business? | Draft, active, archived |
+| Operation | Is it serving guests now? | Open, paused, closed |
+
+> **V1** · Three operating states · **Enhance** · a state per channel
+
+Proposed acceptance scenario — CN01 loses power. It becomes paused and stays an active branch.
+
+### BR-580 · A6-Q03.2
+The branch opens and closes by its opening hours. Branch Manager may open longer, close early or pause with a reason. Opening longer or closing early lasts until the next scheduled change. A pause lasts until someone with the right reopens the branch.
+
+> **V1** · Weekly hours with manual changes · **Enhance** · holiday schedules
+
+Proposed acceptance scenario — Lan extends CN01 to 23:00 tonight. Tomorrow it closes at 22:00 as usual.
+
+### BR-581 · A6-Q03.3
+Refuse new orders and added items. Continue preparing items already sent, taking payment, approved cancellation, closing shifts, stock work and settings. The server applies this rule to every channel and API request.
+
+> **V1**
+
+Proposed acceptance scenario — CN01 is paused with three tables seated. All three can pay, but none can add a drink.
+
+### BR-582 · A6-Q03.4
+Show that the connection is lost and stop submissions. Never save orders on the device for later sending. The branch may write orders on paper. After reconnection, a cashier first checks whether the order already exists, then enters it as a late entry with a reason. Allow late entries only for the current or previous business day and always mark them. Record them as shown below.
+
+| Late entry | How it is recorded |
+|---|---|
+| Actual time | Entered by the cashier |
+| Entry time | Recorded by the system |
+| Price | The price in force at the actual time |
+| Business day | Based on the actual time |
+| Shift | The open shift of the cashier who enters it |
+
+> **V1**
+
+Proposed acceptance scenario — An order taken on paper at 19:20 is entered at 20:15. It uses the 19:20 price and shows as a late entry.
+
+### BR-583 · A6-Q03.5
+Pausing requires a reason and an expected reopening time. Show both to Brand Admin and Organization Admin and notify them. Remind Branch Manager when the expected time passes and the branch is still paused.
+
+> **V1** · Internal notices · **Enhance** · notices to customers
+
+Proposed acceptance scenario — CN01 expects to reopen at 20:00. At 20:01 Lan is reminded that it is still paused.
+
+### BR-584 · A6-Q03.6
+Only a person who already holds the needed role or approval option may act. Organization Admin may assign several Branch Managers to one branch or grant one approval option to a shift lead. Never pass rights automatically by seniority. Warn Organization Admin when a branch has nobody, or only one person, able to approve item cancellation.
+
+> **V1** · Permanent grants in advance · **Enhance** · temporary substitutes
+
+Proposed acceptance scenario — Lan is away. Hà, a shift lead with the item cancellation option, approves Nam's request.
+
+### BR-585 · A6-Q03.7
+After the cutoff, create a summary for Branch Manager with collected revenue, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. Finance decides accounting period locks.
+
+> **V1** · Daily summary · **Enhance** · locking a closed day
+
+Proposed acceptance scenario — Lan is ill. CN01 still opens the next morning and the summary shows one open shift.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3632,5 +3694,6 @@ Proposed acceptance scenario — Nam forgets to close on the 5th. Lan counts and
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
 - [A.4 review](A4-review.md) · BR-541–BR-542 settle A4-R01–A4-R02. Platform support roles, evidence and disputes move to A.8.
 - [A.5 review](A5-review.md) · No open case. Items without an approved price move to M10.
-- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q03 is open: operating status, opening hours, orders while closed, lost connection, notices, absent managers and the end-of-day summary.
+- [A.6 review](A6-review.md) · A6-R01 shift of late payments, A6-R02 refunds and A6-R03 suggested approval options remain open.
+- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q01 is open: long closures, conditions for archiving, responsible person, staff rights, old data, reopening and archiving a brand.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

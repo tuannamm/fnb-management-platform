@@ -1,8 +1,8 @@
 # F&B PRO — Start here
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
-**Resume at A6-Q03 — Branch status and interruptions.** [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
+**Resume at A7-Q01 — Closing and archiving units.** [A.7](modules/A-organization-management/07-lifecycle-management.md) · [A.6 review](A6-review.md) · [A.6](modules/A-organization-management/06-branch-operations.md) · [A.5 review](A5-review.md) · [A.5](modules/A-organization-management/05-configuration-and-inheritance.md) · [A.4 review](A4-review.md) · [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · [A.3 review](A3-review.md) · [A.3](modules/A-organization-management/03-roles-and-permissions.md) · [A.2 review](A2-review.md) · [A.2](modules/A-organization-management/02-users-and-identity.md) · [A.1](modules/A-organization-management/01-business-structure.md) · [A.1 review](A1-review.md)
 
 Human reference only. Read the [business analysis](brainstorm/full/README.md) or [confirmed decisions](brainstorm/A1-Q01-Q05.md). Agents skip both during routine work.
 
@@ -80,8 +80,12 @@ Read phases 01–05 in order, following A–J within them. While discussing A, c
 - [A.6](modules/A-organization-management/06-branch-operations.md) Branch operations
   - A6-Q01 Sales roles and service flow · confirmed (BR-565–BR-571) · **V1 + Enhance**
   - A6-Q02 Sales shifts and cash · confirmed (BR-572–BR-578) · **V1 + Enhance**
-  - A6-Q03 Branch status and interruptions · open
-- A.7 Lifecycle management
+  - A6-Q03 Branch status and interruptions · confirmed (BR-579–BR-585) · **V1 + Enhance**
+  - [A.6 review](A6-review.md) · A6-R01–A6-R03 open
+- [A.7](modules/A-organization-management/07-lifecycle-management.md) Lifecycle management
+  - A7-Q01 Closing and archiving units · open
+  - A7-Q02 Suspending and closing an organization · planned
+  - A7-Q03 Data retention and deletion · planned
 - A.8 Audit, security and platform governance
 
 [Optional discussion · App boundaries](product-architecture.md)

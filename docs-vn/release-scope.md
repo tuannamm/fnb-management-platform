@@ -6,7 +6,7 @@
 
 ## Cách đọc bản rà soát
 
-Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A6-Q02. Phần danh mục còn lại vẫn mở.
+Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-management/01-business-structure.md), [A.2](modules/A-organization-management/02-users-and-identity.md), [A.3](modules/A-organization-management/03-roles-and-permissions.md), [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md), [A.5](modules/A-organization-management/05-configuration-and-inheritance.md), [A.6](modules/A-organization-management/06-branch-operations.md) hoặc [BRD](BRD.md). Mỗi quyết định chỉ tính một lần. Kịch bản nghiệm thu áp dụng cùng ưu tiên. Đã chốt đến A6-Q03. Phần danh mục còn lại vẫn mở.
 
 - V1 phải cách ly doanh nghiệp, giới hạn quyền, lưu lịch sử, áp dụng MFA bắt buộc, thu hồi truy cập và mã hóa toàn bộ thông tin người dùng lưu trữ (BR-427). Dù hoãn thu thập giấy tờ, dữ liệu đã thu vẫn phải được bảo vệ.
 - Bắt đầu bằng yêu cầu cấp nguyên liệu thủ công từ chi nhánh đến kho tổng, xuất, nhận và kiểm tra chênh lệch. Cân nhắc tự động hóa khi xử lý thủ công gây chậm trễ.
@@ -54,7 +54,8 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A5-R01 · Phạm vi bán hàng V1 | 0 | 0 | 1 | 0 |
 | A6-Q01 · Vai trò bán hàng và luồng phục vụ | 5 | 0 | 2 | 0 |
 | A6-Q02 · Ca bán hàng và tiền mặt | 4 | 0 | 3 | 0 |
-| Tổng | 208 | 237 | 122 | 11 |
+| A6-Q03 · Trạng thái chi nhánh và gián đoạn | 2 | 0 | 5 | 0 |
+| Tổng | 210 | 237 | 127 | 11 |
 
 ## Quyết định đã loại
 
@@ -104,3 +105,4 @@ Xem ưu tiên dưới từng quyết định tại [A.1](modules/A-organization-
 | A5-R01 | — | BR-564 |
 | A6-Q01 | — | BR-568–BR-569 |
 | A6-Q02 | — | BR-572, BR-574–BR-575 |
+| A6-Q03 | — | BR-579–BR-580, BR-583–BR-585 |

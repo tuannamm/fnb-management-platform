@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -192,3 +192,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## A6-Q02 — Ca bán hàng
 
 **Ca bán hàng** gồm các khoản thanh toán của một thu ngân với một ngăn tiền. Khác với **lịch làm việc** dùng để xếp giờ làm của nhân viên. **Tiền đầu ca** là tiền có sẵn trong ngăn kéo lúc mở ca. **Số phải có** được tính từ các khoản đã ghi. **Số đếm được** là tiền thu ngân đếm thực tế. **Chênh lệch** bằng số đếm được trừ số phải có. **Tiền ra vào ngăn kéo** là khai báo của ca, chưa phải **phiếu chi**.
+
+## A6-Q03 — Trạng thái chi nhánh
+
+**Tạm dừng** ở cấp chi nhánh nghĩa là cả quán tạm ngừng nhận đơn. Khác với tạm dừng một món (BR-502). **Đóng** nghĩa là ngoài giờ hoạt động hoặc đóng sớm. **Lưu trữ** nghĩa là chi nhánh đã ngừng kinh doanh và vẫn giữ lịch sử. **Đơn nhập bù** là đơn ghi giấy lúc mất mạng và nhập lại sau đó. Đây không phải **xử lý ngoại tuyến**, tức lưu đơn trên thiết bị, đã bị loại khỏi sản phẩm. **Tổng kết ngày** liệt kê kết quả và việc chưa xong, không khóa dữ liệu.

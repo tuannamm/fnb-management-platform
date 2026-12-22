@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A6-Q03. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3620,6 +3620,68 @@ Ca vẫn mở. Nhắc thu ngân và Branch Manager sau giờ chốt ngày. Branc
 
 Nghiệm thu đề xuất — Nam quên đóng ca ngày 5. Lan kiểm đếm và đóng thay ngày 6. Doanh thu vẫn thuộc ngày 5.
 
+### BR-579 · A6-Q03.1
+Chi nhánh đã kích hoạt có trạng thái mở, tạm dừng hoặc đóng. Tách các trạng thái này khỏi vòng đời, theo bảng dưới. Trong V1, tại chỗ và mang đi dùng chung một trạng thái.
+
+| Nhóm trạng thái | Trả lời câu hỏi | Giá trị |
+|---|---|---|
+| Vòng đời | Chi nhánh này có tồn tại để kinh doanh không? | Bản nháp, đã kích hoạt, lưu trữ |
+| Vận hành | Ngay lúc này có nhận khách không? | Mở, tạm dừng, đóng |
+
+> **V1** · Ba trạng thái vận hành · **Enhance** · trạng thái theo kênh
+
+Nghiệm thu đề xuất — CN01 mất điện. Quán chuyển sang tạm dừng và vẫn là chi nhánh đã kích hoạt.
+
+### BR-580 · A6-Q03.2
+Chi nhánh tự mở và đóng theo giờ hoạt động. Branch Manager được mở thêm giờ, đóng sớm hoặc tạm dừng kèm lý do. Mở thêm giờ hoặc đóng sớm có hiệu lực đến lần chuyển trạng thái kế tiếp theo giờ hoạt động. Tạm dừng kéo dài đến khi người có quyền mở lại.
+
+> **V1** · Giờ theo tuần và thay đổi bằng tay · **Enhance** · lịch ngày lễ
+
+Nghiệm thu đề xuất — Lan mở thêm giờ cho CN01 đến 23:00 tối nay. Hôm sau quán vẫn đóng lúc 22:00.
+
+### BR-581 · A6-Q03.3
+Từ chối đơn mới và món gọi thêm. Vẫn làm xong món đã gửi, thu tiền, hủy món có duyệt, đóng ca, nhập xuất kho và sửa cấu hình. Máy chủ áp dụng quy tắc này cho mọi kênh và yêu cầu API.
+
+> **V1**
+
+Nghiệm thu đề xuất — CN01 tạm dừng khi còn ba bàn. Cả ba bàn trả tiền được nhưng không gọi thêm nước được.
+
+### BR-582 · A6-Q03.4
+Báo mất kết nối và ngừng gửi. Không lưu đơn trên thiết bị để gửi sau. Quán được ghi đơn ra giấy. Khi có mạng, thu ngân kiểm tra đơn đã có trên hệ thống chưa, rồi nhập bù kèm lý do. Chỉ nhập bù cho ngày kinh doanh hiện tại hoặc ngày liền trước và luôn đánh dấu rõ. Cách ghi theo bảng dưới.
+
+| Đơn nhập bù | Cách ghi |
+|---|---|
+| Giờ thực tế | Do thu ngân nhập |
+| Giờ nhập | Do hệ thống ghi |
+| Giá | Giá có hiệu lực tại giờ thực tế |
+| Ngày kinh doanh | Theo giờ thực tế |
+| Ca | Ca đang mở của thu ngân nhập đơn |
+
+> **V1**
+
+Nghiệm thu đề xuất — Đơn ghi giấy lúc 19:20 được nhập lúc 20:15. Đơn dùng giá lúc 19:20 và hiện là đơn nhập bù.
+
+### BR-583 · A6-Q03.5
+Khi tạm dừng phải nhập lý do và giờ dự kiến mở lại. Hiển thị cả hai cho Brand Admin và Organization Admin và gửi thông báo. Nhắc Branch Manager khi quá giờ dự kiến mà quán vẫn tạm dừng.
+
+> **V1** · Thông báo nội bộ · **Enhance** · thông báo cho khách
+
+Nghiệm thu đề xuất — CN01 dự kiến mở lại lúc 20:00. Lúc 20:01 Lan được nhắc rằng quán vẫn đang tạm dừng.
+
+### BR-584 · A6-Q03.6
+Chỉ người đã có sẵn vai trò hoặc tùy chọn duyệt cần thiết mới được xử lý. Organization Admin được gán nhiều Branch Manager cho một quán hoặc cấp riêng một tùy chọn duyệt cho ca trưởng. Không tự chuyển quyền theo thâm niên. Cảnh báo Organization Admin khi chi nhánh không có ai hoặc chỉ có một người duyệt được việc hủy món.
+
+> **V1** · Cấp quyền sẵn từ trước · **Enhance** · người thay thế tạm thời
+
+Nghiệm thu đề xuất — Lan vắng mặt. Hà là ca trưởng có tùy chọn duyệt hủy món và duyệt yêu cầu của Nam.
+
+### BR-585 · A6-Q03.7
+Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đã thu, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. Nhóm tài chính quyết định việc khóa kỳ kế toán.
+
+> **V1** · Tổng kết ngày · **Enhance** · khóa ngày đã chốt
+
+Nghiệm thu đề xuất — Lan nghỉ ốm. CN01 vẫn mở cửa sáng hôm sau và bản tổng kết cho thấy còn một ca chưa đóng.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3632,5 +3694,6 @@ Nghiệm thu đề xuất — Nam quên đóng ca ngày 5. Lan kiểm đếm và
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
 - [Rà soát A.4](A4-review.md) · BR-541–BR-542 đã chốt A4-R01–A4-R02. Vai trò hỗ trợ của nền tảng, bằng chứng và tranh chấp chuyển sang A.8.
 - [Rà soát A.5](A5-review.md) · Không còn tình huống mở. Món chưa có giá đã duyệt chuyển sang M10.
-- [A.6](modules/A-organization-management/06-branch-operations.md) · A6-Q03 đang mở: trạng thái vận hành, giờ hoạt động, đơn khi quán đóng, mất mạng, thông báo, quản lý vắng mặt và tổng kết cuối ngày.
+- [Rà soát A.6](A6-review.md) · Còn mở A6-R01 ca của khoản thu nhập bù, A6-R02 hoàn tiền và A6-R03 bộ tùy chọn duyệt gợi ý.
+- [A.7](modules/A-organization-management/07-lifecycle-management.md) · A7-Q01 đang mở: đóng cửa dài ngày, điều kiện lưu trữ, người thực hiện, quyền nhân viên, dữ liệu cũ, mở lại và lưu trữ thương hiệu.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

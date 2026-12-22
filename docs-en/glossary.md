@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q02 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A6-Q03 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -192,3 +192,7 @@ An **open order** is not yet paid or cancelled. **Sending** passes items to the 
 ## A6-Q02 — Sales shifts
 
 A **sales shift** covers one cashier's payments with one cash drawer. It differs from a **work schedule**, which plans when staff work. **Opening cash** is what the drawer holds at the start. **Expected cash** is calculated from recorded movements. **Counted cash** is what the cashier finds. The **difference** is counted cash minus expected cash. A **cash movement** states that money entered or left the drawer and is not yet an **expense document**.
+
+## A6-Q03 — Branch status
+
+**Paused** at branch level means the whole branch has temporarily stopped taking orders. It differs from pausing one item (BR-502). **Closed** means outside opening hours or closed early. **Archived** means the branch has stopped doing business and keeps its history. A **late entry** is an order written on paper during an outage and entered afterwards. It is not **offline processing**, which stores orders on a device and is removed from the product. The **daily summary** lists results and unfinished work and does not lock data.
