@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -93,6 +93,7 @@ A café can combine counter service, table service, online orders and sales of f
 - [A3-Q06](modules/A-organization-management/03-roles-and-permissions.md) (BR-508–BR-515) · **V1** · Sensitive permissions, data classes L1–L4, server-side masking, step-up rules and access history. **Enhance** · Custom classes, approved full access and anomaly detection.
 - [A3-R01–R05](modules/A-organization-management/03-roles-and-permissions.md) (BR-516–BR-520) · **V1** · Approval options per assignment, a logged exception for one-person organizations, HR transfer requests, reviewer independence and one sensitive list.
 - [A4-Q01](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-521–BR-526) · **V1** · Organization-owned data, fixed management levels, shared ingredient and supplier catalogs, two-sided documents and one verified owner contact. **Enhance** · Brand-specific catalogs, entry requests and multiple owners.
+- [A4-Q02](modules/A-organization-management/04-data-ownership-and-sharing.md) (BR-527–BR-533) · **V1** · Access by role assignment only, a basic branch directory, warehouse availability, per-order customer contacts and safe shared catalog changes. **Enhance** · Sharing settings, stock lookup, anonymous comparisons and shared customer profiles.
 
 ### M05. Audit and oversight
 

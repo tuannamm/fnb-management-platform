@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến A4-Q02. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2922,7 +2922,7 @@ Nghiệm thu đề xuất — Xem báo cáo không cho phép xuất. Sửa yêu 
 Nghiệm thu đề xuất — HR của thương hiệu A bao gồm CN04 mới. HR chỉ được gán CN01 và CN02 không thể truy cập CN04.
 
 ### BR-485 · A3-Q03.5
-Chi nhánh xem yêu cầu cấp hàng của mình và trạng thái xử lý. Thao tác kho cần phạm vi kho phù hợp. Quan hệ cấp hàng không tự cho phép xem toàn bộ tồn hoặc xuất hàng.
+Chi nhánh xem yêu cầu cấp hàng của mình và trạng thái xử lý. Thao tác kho cần phạm vi kho phù hợp. Quan hệ cấp hàng không tự cho phép xem toàn bộ tồn hoặc xuất hàng. BR-529 chỉ hiện còn hoặc hết.
 
 > **V1**
 
@@ -3208,6 +3208,55 @@ Ghi một chủ sở hữu hoặc người đại diện đã được nền t�
 
 Nghiệm thu đề xuất — Kẻ chiếm tài khoản Organization Admin duy nhất gửi chủ sở hữu mới. Người cũ được báo và thay đổi chưa có hiệu lực cho đến khi nền tảng xác nhận.
 
+### BR-527 · A4-Q02.1
+Chỉ được xem dữ liệu của đơn vị khác qua lần gán vai trò có phạm vi phù hợp. Quản lý không được tự chia sẻ dữ liệu cho nhau. BR-528, BR-529, BR-531 và chứng từ chung tại BR-525 là những ngoại lệ có sẵn duy nhất.
+
+> **V1** · Chỉ qua lần gán vai trò · **Enhance** · cấu hình chia sẻ theo loại dữ liệu (BR-21)
+
+Nghiệm thu đề xuất — Lan ở CN01 cần xem báo cáo Brand A. Organization Admin gán Report Viewer phạm vi Brand A. Quản lý CN02 không cấp được quyền này.
+
+### BR-528 · A4-Q02.2
+Thành viên có lần gán vai trò còn hiệu lực xem được danh bạ cơ bản của các chi nhánh trong doanh nghiệp gồm tên, địa chỉ, điện thoại công việc, giờ hoạt động và trạng thái mở hoặc đóng. Danh bạ không có danh sách nhân viên, tồn, doanh thu hoặc đơn hàng. Danh bạ nhân viên tại BR-300 vẫn thuộc Enhance.
+
+> **V1**
+
+Nghiệm thu đề xuất — Lan tìm được điện thoại công việc của CN02 nhưng không mở được danh sách nhân viên hoặc doanh thu.
+
+### BR-529 · A4-Q02.3
+Khi lập yêu cầu cấp hàng, chi nhánh thấy còn hoặc hết cho từng nguyên liệu mà kho đó cấp cho mình. Còn nghĩa là số lượng khả dụng lớn hơn 0, không bảo đảm đủ số lượng cần. Kho xác nhận khi xử lý yêu cầu. Số lượng chính xác vẫn bị ẩn (BR-485).
+
+> **V1** · Còn hoặc hết · **Enhance** · tra tồn giữa các chi nhánh
+
+Nghiệm thu đề xuất — K01 còn 120 lít sữa. CN01 chỉ thấy sữa còn, kể cả khi gọi qua API.
+
+### BR-530 · A4-Q02.4
+Người có phạm vi chi nhánh chỉ xem kết quả của chi nhánh đó. So sánh nhiều quán cần vai trò có phạm vi thương hiệu hoặc doanh nghiệp. V1 không hiện mức trung bình hoặc xếp hạng cho người dùng cấp chi nhánh vì nhóm nhỏ sẽ làm lộ kết quả của quán khác.
+
+> **V1** · Kết quả của mình · **Enhance** · so sánh ẩn danh khi đủ số chi nhánh
+
+Nghiệm thu đề xuất — Brand A có hai chi nhánh. Lan thấy doanh thu CN01 nhưng không thấy mức trung bình để tính ra CN02.
+
+### BR-531 · A4-Q02.5
+Trong cùng doanh nghiệp, quản lý thấy phân công tại đơn vị mình và dấu hiệu còn phân công khác. Đơn vị, vai trò và lịch của phân công kia bị ẩn, trừ khi phạm vi của người xem bao gồm nơi đó. Không hiện dấu hiệu về việc làm tại doanh nghiệp khác (BR-375).
+
+> **V1**
+
+Nghiệm thu đề xuất — Hà làm tại CN01 và CN03. Lan ở CN01 thấy còn phân công khác, không thấy tên CN03.
+
+### BR-532 · A4-Q02.6
+Chỉ thương hiệu và chi nhánh xử lý đơn đó được dùng liên hệ, chỉ để hoàn tất, hỗ trợ và đối soát đơn. Vẫn áp dụng quyền theo vai trò và trường dữ liệu. Không dùng để tiếp thị hoặc chia sẻ cho thương hiệu khác. Hồ sơ khách hàng và đồng ý tiếp thị thuộc nhóm khách hàng.
+
+> **V1** · Theo từng đơn · **Enhance** · hồ sơ khách hàng dùng chung khi khách đồng ý (BR-271, BR-276)
+
+Nghiệm thu đề xuất — Khách đặt món của Brand A tại CN01. Nhân viên Brand B không tìm được số điện thoại đó.
+
+### BR-533 · A4-Q02.7
+Hiện số nơi đang dùng trước khi lưu. Chặn lưu trữ mục đang được dùng. Khóa đơn vị tính gốc của nguyên liệu sau giao dịch đầu tiên, muốn dùng đơn vị gốc khác phải tạo mục mới. Được đổi tên, chứng từ cũ giữ tên đã ghi. Ghi nhật ký mọi thay đổi.
+
+> **V1**
+
+Nghiệm thu đề xuất — Sữa đang tồn 120 lít. Hệ thống từ chối đổi đơn vị gốc từ lít sang chai.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-495 đã chốt đình chỉ theo phạm vi. Còn chi tiết xác minh khôi phục ngoại lệ tại BR-468.
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -3218,5 +3267,5 @@ Nghiệm thu đề xuất — Kẻ chiếm tài khoản Organization Admin duy n
 - A1-Q03. Ai duyệt thay đổi, nghiệp vụ nào bắt buộc có chủ thể và thay đổi kế thừa ảnh hưởng ra sao đến chi nhánh đang hoạt động? Xem [bảng thuật ngữ](glossary.md).
 - A1-Q10. Làm rõ công thức và hạch toán trong nhóm tài chính.
 - [Rà soát A.3](A3-review.md) · BR-516–BR-520 đã chốt A3-R01–A3-R05. Từng module còn phải liệt kê tùy chọn duyệt và giao dịch cần duyệt độc lập.
-- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q02 đang mở: dữ liệu giữa các chi nhánh, tình trạng hàng tại kho, so sánh kết quả, nhân viên nhiều phân công, liên hệ khách hàng và thay đổi danh mục dùng chung.
+- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q03 đang mở: dữ liệu nền tảng mặc định thấy, truy cập hỗ trợ và khẩn cấp, việc sửa dữ liệu khi hỗ trợ, xuất toàn bộ và việc nền tảng tự dùng dữ liệu.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

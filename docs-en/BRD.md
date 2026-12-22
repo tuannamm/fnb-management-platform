@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through A4-Q02 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -2922,7 +2922,7 @@ Apply a brand assignment to relevant data of current and future branches in that
 Proposed acceptance scenario — Brand A HR covers new CN04. HR assigned only to CN01 and CN02 cannot access CN04.
 
 ### BR-485 · A3-Q03.5
-A branch sees its own supply requests and status. Warehouse operations require the appropriate warehouse scope. Supply links alone grant neither full stock visibility nor authority to dispatch.
+A branch sees its own supply requests and status. Warehouse operations require the appropriate warehouse scope. Supply links alone grant neither full stock visibility nor authority to dispatch. BR-529 shows only available or unavailable.
 
 > **V1**
 
@@ -3208,6 +3208,55 @@ Record one owner or authorized representative verified by the platform. Use the 
 
 Proposed acceptance scenario — Someone takes over the only Organization Admin account and submits a new owner. The previous person is notified and the change stays inactive until the platform confirms it.
 
+### BR-527 · A4-Q02.1
+Access to another unit's data comes only from a role assignment with a suitable scope. Managers cannot share data with each other directly. BR-528, BR-529, BR-531 and the shared document in BR-525 define the only built-in exceptions.
+
+> **V1** · Role assignments only · **Enhance** · sharing settings by data type (BR-21)
+
+Proposed acceptance scenario — Lan at CN01 needs Brand A reports. Organization Admin assigns Report Viewer for Brand A. The CN02 manager cannot grant this.
+
+### BR-528 · A4-Q02.2
+Members with an active role assignment can see a basic directory of the organization's branches: name, address, work phone, opening hours and open or closed status. The directory contains no staff list, stock, revenue or orders. The employee directory in BR-300 remains Enhance.
+
+> **V1**
+
+Proposed acceptance scenario — Lan finds CN02's work phone but cannot open its staff list or revenue.
+
+### BR-529 · A4-Q02.3
+When preparing a supply request, a branch sees available or unavailable for each ingredient that warehouse supplies to it. Available means the available quantity is above zero and does not guarantee the requested amount. The warehouse confirms when it processes the request. Exact quantities stay hidden (BR-485).
+
+> **V1** · Available or unavailable · **Enhance** · stock lookup between branches
+
+Proposed acceptance scenario — K01 has 120 L of milk. CN01 sees only that milk is available, including through the API.
+
+### BR-530 · A4-Q02.4
+A user with branch scope sees only that branch's results. Comparing branches requires a role with brand or organization scope. V1 shows no averages or rankings to branch users because a small group reveals the others' results.
+
+> **V1** · Own results · **Enhance** · anonymous comparisons with enough branches
+
+Proposed acceptance scenario — Brand A has two branches. Lan sees CN01 revenue but no brand average from which CN02 could be calculated.
+
+### BR-531 · A4-Q02.5
+Within the same organization, a manager sees the assignment at their own unit and an indicator that another assignment exists. The unit, role and schedule of the other assignment stay hidden unless the viewer's scope covers it. Never show an indicator for work at another organization (BR-375).
+
+> **V1**
+
+Proposed acceptance scenario — Hà works at CN01 and CN03. Lan at CN01 sees that another assignment exists, without CN03's name.
+
+### BR-532 · A4-Q02.6
+Only the brand and the branches handling that order may use the contact, and only to complete, support and reconcile it. Role and field permissions still apply. Do not use it for marketing or share it with another brand. Customer profiles and marketing consent belong to the customer group.
+
+> **V1** · Per order · **Enhance** · customer profiles shared with consent (BR-271, BR-276)
+
+Proposed acceptance scenario — A customer orders from Brand A at CN01. Brand B staff cannot find that phone number.
+
+### BR-533 · A4-Q02.7
+Show how many places use the entry before saving. Block archiving while it is in use. Lock an ingredient's base unit after its first transaction and require a new entry for a different base unit. Renaming is allowed, and earlier documents keep the recorded name. Log every change.
+
+> **V1**
+
+Proposed acceptance scenario — Milk has 120 L in stock. Changing its base unit from liter to bottle is refused.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-495 resolves scoped suspension. Specify exceptional recovery verification under BR-468.
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -3218,5 +3267,5 @@ Proposed acceptance scenario — Someone takes over the only Organization Admin 
 - A1-Q03. Who approves changes, which operations require a legal entity and how should inherited changes affect active branches? See the [glossary](glossary.md).
 - A1-Q10. Define detailed formulas and accounting in finance.
 - [A.3 review](A3-review.md) · A3-R01–A3-R05 are settled in BR-516–BR-520. Modules must still list approval options and transactions that need independent review.
-- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q02 is open: visibility between branches, warehouse availability, comparisons, employees with several assignments, customer contacts and shared catalog changes.
+- [A.4](modules/A-organization-management/04-data-ownership-and-sharing.md) · A4-Q03 is open: default platform visibility, support and emergency access, changes by support, full export and the platform's own use of data.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

@@ -165,7 +165,7 @@ Mây Coffee
 
 ### A3-Q03.5 — What can a supplied branch see?
 
-**B.** A branch sees its own supply requests and status. Warehouse operations require the appropriate warehouse scope. Supply links alone grant neither full stock visibility nor authority to dispatch.
+**B.** A branch sees its own supply requests and status. Warehouse operations require the appropriate warehouse scope. Supply links alone grant neither full stock visibility nor authority to dispatch. BR-529 shows only available or unavailable.
 
 > **V1**
 

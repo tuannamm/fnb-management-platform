@@ -165,7 +165,7 @@ Mây Coffee
 
 ### A3-Q03.5 — Chi nhánh nhận hàng được xem gì?
 
-**B.** Chi nhánh xem yêu cầu cấp hàng của mình và trạng thái xử lý. Thao tác kho cần phạm vi kho phù hợp. Quan hệ cấp hàng không tự cho phép xem toàn bộ tồn hoặc xuất hàng.
+**B.** Chi nhánh xem yêu cầu cấp hàng của mình và trạng thái xử lý. Thao tác kho cần phạm vi kho phù hợp. Quan hệ cấp hàng không tự cho phép xem toàn bộ tồn hoặc xuất hàng. BR-529 chỉ hiện còn hoặc hết.
 
 > **V1**
 

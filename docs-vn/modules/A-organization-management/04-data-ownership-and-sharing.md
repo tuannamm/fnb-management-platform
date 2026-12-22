@@ -7,8 +7,8 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 | Chủ đề | Câu hỏi | Trạng thái |
 |---|---|---|
 | A4-Q01 | Dữ liệu thuộc về ai và đơn vị nào quản lý từng bản ghi? | Đã chốt · BR-521–BR-526 |
-| A4-Q02 | Thương hiệu và chi nhánh trong một doanh nghiệp được chia sẻ gì? | Đang thảo luận |
-| A4-Q03 | Khi nào nền tảng được truy cập dữ liệu doanh nghiệp, doanh nghiệp xuất dữ liệu ra sao? | Dự kiến |
+| A4-Q02 | Thương hiệu và chi nhánh trong một doanh nghiệp được chia sẻ gì? | Đã chốt · BR-527–BR-533 |
+| A4-Q03 | Khi nào nền tảng được truy cập dữ liệu doanh nghiệp, doanh nghiệp xuất dữ liệu ra sao? | Đang thảo luận |
 
 ## A4-Q01 — Sở hữu dữ liệu và cấp quản lý · **V1 + Enhance**
 
@@ -55,18 +55,62 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
-## A4-Q02 — Chia sẻ giữa thương hiệu và chi nhánh · Đang thảo luận
+## A4-Q02 — Chia sẻ giữa thương hiệu và chi nhánh · **V1 + Enhance**
 
-Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Kế thừa giá và menu thuộc A.5.
+### A4-Q02.1 — Làm sao để được xem dữ liệu của đơn vị khác?
+
+**B.** Chỉ được xem dữ liệu của đơn vị khác qua lần gán vai trò có phạm vi phù hợp. Quản lý không được tự chia sẻ dữ liệu cho nhau. BR-528, BR-529, BR-531 và chứng từ chung tại BR-525 là những ngoại lệ có sẵn duy nhất.
+
+> **V1** · Chỉ qua lần gán vai trò · **Enhance** · cấu hình chia sẻ theo loại dữ liệu (BR-21)
+
+### A4-Q02.2 — Chi nhánh thấy gì về chi nhánh khác?
+
+**B.** Thành viên có lần gán vai trò còn hiệu lực xem được danh bạ cơ bản của các chi nhánh trong doanh nghiệp gồm tên, địa chỉ, điện thoại công việc, giờ hoạt động và trạng thái mở hoặc đóng. Danh bạ không có danh sách nhân viên, tồn, doanh thu hoặc đơn hàng. Danh bạ nhân viên tại BR-300 vẫn thuộc Enhance.
+
+> **V1**
+
+### A4-Q02.3 — Chi nhánh thấy gì về tồn của kho cấp hàng?
+
+**B.** Khi lập yêu cầu cấp hàng, chi nhánh thấy còn hoặc hết cho từng nguyên liệu mà kho đó cấp cho mình. Còn nghĩa là số lượng khả dụng lớn hơn 0, không bảo đảm đủ số lượng cần. Kho xác nhận khi xử lý yêu cầu. Số lượng chính xác vẫn bị ẩn (BR-485).
+
+> **V1** · Còn hoặc hết · **Enhance** · tra tồn giữa các chi nhánh
+
+### A4-Q02.4 — Chi nhánh có được so sánh kết quả với nơi khác không?
+
+**A.** Người có phạm vi chi nhánh chỉ xem kết quả của chi nhánh đó. So sánh nhiều quán cần vai trò có phạm vi thương hiệu hoặc doanh nghiệp. V1 không hiện mức trung bình hoặc xếp hạng cho người dùng cấp chi nhánh vì nhóm nhỏ sẽ làm lộ kết quả của quán khác.
+
+> **V1** · Kết quả của mình · **Enhance** · so sánh ẩn danh khi đủ số chi nhánh
+
+### A4-Q02.5 — Một đơn vị thấy gì về nhân viên cũng làm ở nơi khác?
+
+**B.** Trong cùng doanh nghiệp, quản lý thấy phân công tại đơn vị mình và dấu hiệu còn phân công khác. Đơn vị, vai trò và lịch của phân công kia bị ẩn, trừ khi phạm vi của người xem bao gồm nơi đó. Không hiện dấu hiệu về việc làm tại doanh nghiệp khác (BR-375).
+
+> **V1**
+
+### A4-Q02.6 — Ai được dùng liên hệ khách hàng ghi trên đơn?
+
+**B.** Chỉ thương hiệu và chi nhánh xử lý đơn đó được dùng liên hệ, chỉ để hoàn tất, hỗ trợ và đối soát đơn. Vẫn áp dụng quyền theo vai trò và trường dữ liệu. Không dùng để tiếp thị hoặc chia sẻ cho thương hiệu khác. Hồ sơ khách hàng và đồng ý tiếp thị thuộc nhóm khách hàng.
+
+> **V1** · Theo từng đơn · **Enhance** · hồ sơ khách hàng dùng chung khi khách đồng ý (BR-271, BR-276)
+
+### A4-Q02.7 — Sửa danh mục dùng chung ảnh hưởng nơi đang dùng thế nào?
+
+**B.** Hiện số nơi đang dùng trước khi lưu. Chặn lưu trữ mục đang được dùng. Khóa đơn vị tính gốc của nguyên liệu sau giao dịch đầu tiên, muốn dùng đơn vị gốc khác phải tạo mục mới. Được đổi tên, chứng từ cũ giữ tên đã ghi. Ghi nhật ký mọi thay đổi.
+
+> **V1**
+
+## A4-Q03 — Nền tảng truy cập và xuất dữ liệu · Đang thảo luận
+
+Các phương án dưới đây là đề xuất. Chưa có nội dung nào là yêu cầu đã chốt. Đóng doanh nghiệp và hạn lưu dữ liệu thuộc A.7. Người đọc nhật ký thuộc A.8.
 
 | Mã | Câu hỏi | A | B | C |
 |---|---|---|---|---|
-| A4-Q02.1 | Làm sao để được xem dữ liệu của đơn vị khác? | Các quản lý tự chia sẻ | Chỉ qua lần gán vai trò có phạm vi phù hợp | Nút bật chia sẻ theo loại dữ liệu |
-| A4-Q02.2 | Chi nhánh thấy gì về chi nhánh khác? | Không thấy gì | Tên, địa chỉ, điện thoại công việc, giờ hoạt động và trạng thái mở hoặc đóng | Mọi dữ liệu vận hành |
-| A4-Q02.3 | Chi nhánh thấy gì về tồn của kho cấp hàng? | Không thấy gì | Còn hoặc hết theo từng nguyên liệu | Số lượng chính xác |
-| A4-Q02.4 | Chi nhánh có được so sánh kết quả với nơi khác không? | Chỉ xem kết quả của mình | Mức trung bình ẩn danh | Mọi chi nhánh kèm tên |
-| A4-Q02.5 | Một đơn vị thấy gì về nhân viên cũng làm ở nơi khác? | Toàn bộ hồ sơ và phân công | Phân công tại đơn vị mình và việc có phân công khác | Chỉ phân công tại đơn vị mình |
-| A4-Q02.6 | Ai được dùng liên hệ khách hàng ghi trên đơn? | Mọi thương hiệu trong doanh nghiệp | Chỉ thương hiệu và chi nhánh xử lý đơn đó | Mọi chi nhánh của thương hiệu |
-| A4-Q02.7 | Sửa danh mục dùng chung ảnh hưởng nơi đang dùng thế nào? | Áp dụng ngay | Hiện ảnh hưởng, chặn lưu trữ khi đang dùng và khóa đơn vị tính gốc sau khi có giao dịch | Mọi thương hiệu phải duyệt |
+| A4-Q03.1 | Platform Admin mặc định thấy gì? | Mọi dữ liệu doanh nghiệp | Tên, trạng thái doanh nghiệp, liên hệ quản trị viên và mức sử dụng kỹ thuật | Không thấy gì |
+| A4-Q03.2 | Bộ phận hỗ trợ xem dữ liệu kinh doanh thế nào? | Tự do khi cần | Organization Admin cấp quyền chỉ xem, có phạm vi và thời hạn | Không bao giờ, chỉ dùng ảnh chụp màn hình |
+| A4-Q03.3 | Nền tảng có được truy cập khẩn cấp khi chưa có đồng ý không? | Không bao giờ | Hai người của nền tảng duyệt, có lý do, thời hạn và báo cho doanh nghiệp | Bất kỳ Platform Admin nào |
+| A4-Q03.4 | Bộ phận hỗ trợ có được sửa dữ liệu thay doanh nghiệp không? | Được khi đang mở quyền hỗ trợ | Không, doanh nghiệp tự sửa | Được sau khi xác nhận |
+| A4-Q03.5 | Ai được xuất toàn bộ dữ liệu doanh nghiệp? | Một mình Organization Admin | Organization Admin yêu cầu, đầu mối chủ sở hữu đã xác minh xác nhận | Nền tảng xuất theo email yêu cầu |
+| A4-Q03.6 | Bản xuất toàn bộ gồm gì? | Báo cáo PDF | File CSV theo loại bản ghi kèm mã và hướng dẫn | Bản sao cơ sở dữ liệu thô |
+| A4-Q03.7 | Nền tảng có được dùng dữ liệu doanh nghiệp cho mục đích riêng không? | Tự do | Chỉ để vận hành dịch vụ và số tổng ẩn danh, mục đích khác cần đồng ý | Kể cả vận hành cũng không |
 
-**Enhance** · Cấu hình chia sẻ theo loại dữ liệu (BR-21), tra tồn giữa các chi nhánh, so sánh ẩn danh và hồ sơ khách hàng dùng chung (BR-271, BR-276).
+**Enhance** · Xuất theo lịch, xuất qua API, quyền hỗ trợ theo phiếu yêu cầu và bảng theo dõi phiên hỗ trợ.
