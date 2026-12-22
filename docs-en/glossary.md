@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -265,6 +265,10 @@ A **payment method** is how the guest pays, such as cash or bank transfer. A **m
 
 An **e-invoice** is the legal tax invoice in electronic form. A **cash-register e-invoice** is created at the point of sale and sent to the tax authority. An **e-invoice provider** is a company that issues and transmits them. A **receipt** (BR-697) only proves payment. An **adjustment invoice** corrects an earlier one. A **tax setting** states the method and rates used by one legal entity from a certain date.
 
-## E3-Q01 — Income and expenses (open)
+## E3-Q01 — Income and expenses
 
-A **fund** is a place where money is kept, such as the branch safe or a bank account. A **cash drawer** belongs to one shift (BR-572) and differs from the **branch safe**. An **expense document** records money spent. **Other income** is money received outside sales, such as selling scrap. A **fund transfer** moves money between funds and is neither income nor expense. A **reversal** cancels a document through an opposite entry. The rules are under discussion.
+A **fund** is a place where money is kept, such as the branch safe or a bank account. A **cash drawer** belongs to one shift (BR-572) and differs from the **branch safe**. An **expense document** records money spent. **Other income** is money received outside sales, such as selling scrap. A **fund transfer** moves money between funds and is neither income nor expense. A **reversal** cancels a document through an opposite entry.
+
+## E4-Q01 — Payables and reconciliation (open)
+
+A **supplier debt** is money the café still owes for goods or services. A **supplier payment** settles all or part of one or more debts. **Bank comparison** checks recorded transfers against the bank statement. A **settlement** is the amount a bank or wallet pays out after deducting its **fee**. **Closing a month** stops changes to that month's documents. It differs from the **daily summary** (BR-585), which locks nothing. The rules are under discussion.

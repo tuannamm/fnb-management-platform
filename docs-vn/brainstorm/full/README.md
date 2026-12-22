@@ -95,4 +95,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [D1-Q01](D1-Q01.md) · Đã chốt
 - [E1-Q01](E1-Q01.md) · Đã chốt
 - [E2-Q01](E2-Q01.md) · Đã chốt
-- [E3-Q01](E3-Q01.md) · Đang thảo luận
+- [E3-Q01](E3-Q01.md) · Đã chốt
+- [E4-Q01](E4-Q01.md) · Đang thảo luận

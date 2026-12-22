@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -254,6 +254,8 @@ Verify current Vietnamese requirements when specifying taxes and invoicing.
 - Record overages and shortages, approve discrepancies, track unpaid orders, carry orders forward and print closing reports.
 
 ### M23. Cash management
+
+- [E3-Q01](modules/E-payments-and-finance/03-income-and-expenses.md) (BR-714–BR-720) · **V1** · Branch safes and bank accounts, approved expenses, editable categories, cash handed over after a shift, attachments and reversals. **Enhance** · Recurring drafts, budgets, approval by amount and accounting links.
 
 - Cashbook, receipts, disbursement vouchers, categories and fixed, incidental and recurring expenses.
 - Multiple funds, bank accounts, fund transfers, supporting documents and approvals.

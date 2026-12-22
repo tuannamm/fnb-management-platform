@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3577,7 +3577,7 @@ Thu ngân phải có ca đang mở trước khi xác nhận bất kỳ khoản t
 Nghiệm thu đề xuất — Nam chưa mở ca. Nam tạo được đơn nhưng không xác nhận thanh toán được.
 
 ### BR-574 · A6-Q02.3
-Thu ngân nhập số tiền đếm được trước khi hệ thống hiện số phải có và chênh lệch. Số đã gửi không sửa được. Liệt kê chuyển khoản riêng để đối chiếu với tài khoản ngân hàng, không tính vào tiền mặt. Bảng dưới minh họa cách tính.
+Thu ngân nhập số tiền đếm được trước khi hệ thống hiện số phải có và chênh lệch. Số đã gửi không sửa được. BR-717 quy định tiền chuyển vào két của quán. Liệt kê chuyển khoản riêng để đối chiếu với tài khoản ngân hàng, không tính vào tiền mặt. Bảng dưới minh họa cách tính.
 
 | Khoản | Ví dụ |
 |---|---:|
@@ -4743,6 +4743,73 @@ Không. Khách trả theo giá trên menu sau khi trừ giảm giá. Quán muố
 
 Nghiệm thu đề xuất — Hai món có giá 65.000đ trên menu. Hóa đơn là 65.000đ vào ngày thường và ngày lễ.
 
+### BR-714 · E3-Q01.1
+Theo dõi một két cho mỗi chi nhánh và các tài khoản ngân hàng của doanh nghiệp. Số dư quỹ được tính từ các khoản đã ghi, như ví dụ dưới đây. Chuyển quỹ là chứng từ riêng, không tính vào thu hoặc chi. Số dư ngân hàng trong hệ thống là số tính ra và được đối chiếu với sao kê tại E.4.
+
+| Két CN01 trong ngày | Số tiền |
+|---|---:|
+| Đầu ngày | 1.200.000đ |
+| Nhận từ các ca đã đóng | + 6.000.000đ |
+| Mua rau, trái cây | − 700.000đ |
+| Chuyển vào tài khoản ngân hàng | − 1.500.000đ |
+| Cuối ngày | 5.000.000đ |
+
+> **V1** · Két chi nhánh và tài khoản ngân hàng · **Enhance** · nhiều két trong một quán và kết nối phần mềm kế toán
+
+Nghiệm thu đề xuất — Chuyển 1.500.000đ vào ngân hàng làm giảm két và tăng tài khoản. Chi phí trong ngày không đổi.
+
+### BR-715 · E3-Q01.2
+Accountant hoặc Branch Manager lập phiếu chi, thu khác và chuyển quỹ trong phạm vi của mình. Người khác có tùy chọn duyệt phiếu chi duyệt (BR-516), trừ ngoại lệ tại BR-517. Số dư quỹ chỉ đổi sau khi được duyệt. Chứng từ nêu quỹ, nhóm, số tiền, ngày, người nhận và lý do.
+
+> **V1** · Một bước duyệt · **Enhance** · duyệt theo số tiền
+
+Nghiệm thu đề xuất — Lan lập phiếu chi sửa chữa 800.000đ. Số dư két chỉ đổi khi Accountant duyệt.
+
+### BR-716 · E3-Q01.3
+Bắt đầu với các nhóm dưới đây. Accountant có phạm vi toàn doanh nghiệp được thêm, đổi tên hoặc ngừng dùng một nhóm. Chứng từ cũ giữ tên nhóm đã ghi. Nhóm lương chỉ hiện tổng tiền, chi tiết lương của từng người là dữ liệu L4 (BR-510).
+
+| Nhóm chi có sẵn | Nhóm thu khác có sẵn |
+|---|---|
+| Nguyên liệu mua lẻ | Bán phế liệu |
+| Thuê mặt bằng | Nhà cung cấp hoàn tiền |
+| Điện, nước, internet | Góp thêm vốn |
+| Lương và phụ cấp | Khác |
+| Sửa chữa, dụng cụ | |
+| Tiếp thị | |
+| Khác | |
+
+> **V1** · Nhóm chỉnh sửa được · **Enhance** · ngân sách theo nhóm
+
+Nghiệm thu đề xuất — "Tiếp thị" đổi thành "Quảng cáo" trong tháng 6. Chứng từ tháng 5 vẫn ghi "Tiếp thị".
+
+### BR-717 · E3-Q01.4
+Khi đóng ca, thu ngân ghi số tiền để lại cho ca sau. Phần tiền đếm được còn lại chuyển vào két của quán, theo số đếm được chứ không theo số phải có (BR-574). Branch Manager hoặc người giữ két khác xác nhận số đã nhận. Nếu số nhận khác, ghi là chênh lệch bàn giao và xem xét như chênh lệch ca (BR-575). Khi một người làm cả hai việc, ghi rõ việc bàn giao chưa được xác nhận độc lập.
+
+> **V1**
+
+Nghiệm thu đề xuất — Nam đếm 3.700.000đ, để lại 200.000đ và bàn giao 3.500.000đ. Lan xác nhận 3.450.000đ và hệ thống ghi chênh lệch 50.000đ.
+
+### BR-718 · E3-Q01.5
+Cho đính kèm ảnh và PDF trên mọi chứng từ. Hiện "thiếu chứng từ" cho người duyệt và trong danh sách của Accountant khi chưa có file. Người duyệt quyết định có chấp nhận hay không. Xem file đính kèm là dữ liệu L3 và giữ bằng thời hạn của chứng từ (BR-604).
+
+> **V1** · Đính kèm thủ công · **Enhance** · đọc hóa đơn từ ảnh
+
+Nghiệm thu đề xuất — Mua rau ngoài chợ 700.000đ không có hóa đơn. Người duyệt thấy dấu thiếu chứng từ và vẫn được duyệt.
+
+### BR-719 · E3-Q01.6
+Sửa hoặc xóa tự do khi chứng từ chưa được duyệt. Sau khi duyệt, sửa bằng bút toán đảo có duyệt riêng rồi lập chứng từ mới. Liên kết cả ba chứng từ. Bút toán đảo mang ngày lập của nó.
+
+> **V1**
+
+Nghiệm thu đề xuất — Phiếu chi đã duyệt ghi 8.000.000đ thay vì 800.000đ. Bút toán đảo và phiếu mới cho số dư đúng, lịch sử vẫn đầy đủ.
+
+### BR-720 · E3-Q01.7
+Không. Accountant nhập từng lần và được sao chép một chứng từ cũ thành bản nháp mới. Bản sao không kèm file đính kèm và cần được duyệt riêng.
+
+> **V1** · Sao chép chứng từ cũ · **Enhance** · bản nháp theo lịch
+
+Nghiệm thu đề xuất — Accountant sao chép phiếu tiền thuê tháng 5 và đổi sang tháng 6. Không có gì tự được trả hoặc duyệt.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -4760,7 +4827,7 @@ Nghiệm thu đề xuất — Hai món có giá 65.000đ trên menu. Hóa đơn 
 - [Rà soát nhóm B](B-review.md) · BR-669–BR-670 đã chốt B5-R01–B5-R02. Thuế, công thức và báo cáo chuyển sang M21, M26 và M46.
 - [Rà soát nhóm C](C-review.md) · BR-690–BR-692 đã chốt C3-R01–C3-R03. Ảnh hưởng tồn và báo cáo chuyển sang M26–M27 và M46.
 - Điều kiện phát hành · Tư vấn thuế và nhà cung cấp hóa đơn điện tử phải xác nhận BR-707–BR-712 theo Nghị định 254/2026, trước hết là hệ thống trên trình duyệt có được xem là máy tính tiền hay không. Xem [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
-- [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · E3-Q01 đang mở: quỹ, phê duyệt, nhóm chi phí, tiền mặt sau ca, chứng từ kèm theo, sửa sai và chi phí định kỳ.
+- [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · E4-Q01 đang mở: nợ nhà cung cấp, trả nợ, khách mua nợ, đối chiếu ngân hàng, phí thẻ và ví, khóa sổ tháng và file cho kế toán.
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

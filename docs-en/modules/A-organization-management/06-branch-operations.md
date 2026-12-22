@@ -77,7 +77,7 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 
 ### A6-Q02.3 — How is cash counted at closing?
 
-**B.** The cashier enters the counted cash before the system shows the expected cash and the difference. The submitted count cannot be edited. List bank transfers separately for comparison with the bank account. They are not part of the cash count. The table shows the calculation.
+**B.** The cashier enters the counted cash before the system shows the expected cash and the difference. The submitted count cannot be edited. BR-717 covers cash that goes to the branch safe. List bank transfers separately for comparison with the bank account. They are not part of the cash count. The table shows the calculation.
 
 | Entry | Example |
 |---|---:|

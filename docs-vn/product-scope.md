@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E2-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến E3-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -254,6 +254,8 @@ Cần xác minh quy định Việt Nam hiện hành khi đặc tả thuế và h
 - Ghi nhận thừa thiếu, duyệt chênh lệch, theo dõi đơn chưa trả, chuyển đơn sang ca sau và in báo cáo cuối ca.
 
 ### M23. Thu chi
+
+- [E3-Q01](modules/E-payments-and-finance/03-income-and-expenses.md) (BR-714–BR-720) · **V1** · Két chi nhánh và tài khoản ngân hàng, phiếu chi có duyệt, nhóm chỉnh sửa được, bàn giao tiền sau ca, file đính kèm và bút toán đảo. **Enhance** · Bản nháp định kỳ, ngân sách, duyệt theo số tiền và kết nối kế toán.
 
 - Sổ quỹ, phiếu thu chi, danh mục, chi phí cố định, phát sinh và định kỳ.
 - Nhiều quỹ, tài khoản ngân hàng, chuyển quỹ, chứng từ đính kèm và phê duyệt.

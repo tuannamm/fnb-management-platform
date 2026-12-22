@@ -77,7 +77,7 @@ A.6 quy định một chi nhánh vận hành trong ngày thế nào với phạm
 
 ### A6-Q02.3 — Kiểm đếm tiền khi đóng ca thế nào?
 
-**B.** Thu ngân nhập số tiền đếm được trước khi hệ thống hiện số phải có và chênh lệch. Số đã gửi không sửa được. Liệt kê chuyển khoản riêng để đối chiếu với tài khoản ngân hàng, không tính vào tiền mặt. Bảng dưới minh họa cách tính.
+**B.** Thu ngân nhập số tiền đếm được trước khi hệ thống hiện số phải có và chênh lệch. Số đã gửi không sửa được. BR-717 quy định tiền chuyển vào két của quán. Liệt kê chuyển khoản riêng để đối chiếu với tài khoản ngân hàng, không tính vào tiền mặt. Bảng dưới minh họa cách tính.
 
 | Khoản | Ví dụ |
 |---|---:|

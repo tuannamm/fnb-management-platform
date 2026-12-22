@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E2-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through E3-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3577,7 +3577,7 @@ A cashier must have an open shift before confirming any payment, including bank 
 Proposed acceptance scenario — Nam has not opened a shift. Nam can create an order but the payment confirmation is refused.
 
 ### BR-574 · A6-Q02.3
-The cashier enters the counted cash before the system shows the expected cash and the difference. The submitted count cannot be edited. List bank transfers separately for comparison with the bank account. They are not part of the cash count. The table shows the calculation.
+The cashier enters the counted cash before the system shows the expected cash and the difference. The submitted count cannot be edited. BR-717 covers cash that goes to the branch safe. List bank transfers separately for comparison with the bank account. They are not part of the cash count. The table shows the calculation.
 
 | Entry | Example |
 |---|---:|
@@ -4743,6 +4743,73 @@ No. The guest pays the menu prices minus any discount. A café that charges more
 
 Proposed acceptance scenario — Two items cost 65,000 VND on the menu. The bill is 65,000 VND on an ordinary day and on a holiday.
 
+### BR-714 · E3-Q01.1
+Track one safe for each branch and the bank accounts of the organization. The balance of a fund is calculated from its recorded entries, as in the example below. A transfer between funds is its own document and counts as neither income nor expense. A bank balance in the system is a calculated figure and is compared with the statement in E.4.
+
+| CN01 safe in one day | Amount |
+|---|---:|
+| Start of day | 1,200,000 VND |
+| From closed shifts | + 6,000,000 VND |
+| Vegetables and fruit | − 700,000 VND |
+| Moved to the bank account | − 1,500,000 VND |
+| End of day | 5,000,000 VND |
+
+> **V1** · Branch safes and bank accounts · **Enhance** · several safes in one branch and links to accounting software
+
+Proposed acceptance scenario — Moving 1,500,000 VND to the bank lowers the safe and raises the account. Expenses for the day do not change.
+
+### BR-715 · E3-Q01.2
+Accountant or Branch Manager creates expenses, other income and fund transfers within scope. Another person with the expense approval option approves them (BR-516), except under BR-517. A fund balance changes only after approval. A document names the fund, category, amount, date, recipient and reason.
+
+> **V1** · One approval · **Enhance** · approval by amount
+
+Proposed acceptance scenario — Lan creates a repair expense of 800,000 VND. The safe balance changes only when the Accountant approves it.
+
+### BR-716 · E3-Q01.3
+Start with the categories below. Accountant with organization scope may add, rename or stop using one. Earlier documents keep the recorded category name. The wages category shows totals only, and pay details of one person are L4 data (BR-510).
+
+| Starting expense categories | Starting categories for other income |
+|---|---|
+| Small ingredient purchases | Scrap sales |
+| Rent | Supplier refunds |
+| Electricity, water, internet | Added capital |
+| Wages and allowances | Other |
+| Repairs and tools | |
+| Marketing | |
+| Other | |
+
+> **V1** · Editable categories · **Enhance** · budgets by category
+
+Proposed acceptance scenario — "Marketing" becomes "Advertising" in June. May documents still say "Marketing".
+
+### BR-717 · E3-Q01.4
+When closing a shift, the cashier states how much stays for the next shift. The rest of the counted cash moves to the branch safe, using the counted amount and not the expected amount (BR-574). Branch Manager or another person who keeps the safe confirms the amount received. A different amount is recorded as a handover difference and reviewed like a shift difference (BR-575). When one person does both, mark the handover as not independently confirmed.
+
+> **V1**
+
+Proposed acceptance scenario — Nam counts 3,700,000 VND, leaves 200,000 and hands over 3,500,000. Lan confirms 3,450,000 and a difference of 50,000 VND is recorded.
+
+### BR-718 · E3-Q01.5
+Allow photos and PDF files on every document. Show "document missing" to the approver and in the Accountant's list when nothing is attached. The approver decides whether to accept that. Treat attachments as L3 data and keep them as long as the document (BR-604).
+
+> **V1** · Attachments by hand · **Enhance** · reading invoices from photos
+
+Proposed acceptance scenario — Vegetables from the market cost 700,000 VND without a receipt. The approver sees that the document is missing and may still approve.
+
+### BR-719 · E3-Q01.6
+Change or delete a document freely before approval. After approval, correct it with a reversal that needs its own approval, then create a new document. Link all three. A reversal takes the date on which it is made.
+
+> **V1**
+
+Proposed acceptance scenario — An approved expense of 8,000,000 VND should be 800,000 VND. A reversal and a new document leave the correct balance and the full history.
+
+### BR-720 · E3-Q01.7
+No. Accountant enters each expense and may copy an earlier document as a new draft. The copy takes no attachments and needs its own approval.
+
+> **V1** · Copy an earlier document · **Enhance** · scheduled drafts
+
+Proposed acceptance scenario — The Accountant copies the May rent and changes the date to June. Nothing is paid or approved automatically.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -4760,7 +4827,7 @@ Proposed acceptance scenario — Two items cost 65,000 VND on the menu. The bill
 - [Group B review](B-review.md) · BR-669–BR-670 settle B5-R01–B5-R02. Tax, recipes and reports move to M21, M26 and M46.
 - [Group C review](C-review.md) · BR-690–BR-692 settle C3-R01–C3-R03. Stock effects and reports move to M26–M27 and M46.
 - Launch condition · A tax adviser and the e-invoice provider must confirm BR-707–BR-712 under Decree 254/2026, above all whether a browser-based system counts as a cash register. See [E.2](modules/E-payments-and-finance/02-taxes-and-invoices.md).
-- [E.3](modules/E-payments-and-finance/03-income-and-expenses.md) · E3-Q01 is open: funds, approval, categories, cash after a shift, supporting documents, corrections and recurring expenses.
+- [E.4](modules/E-payments-and-finance/04-payables-and-reconciliation.md) · E4-Q01 is open: supplier debts, supplier payments, guest debts, bank comparison, card and wallet fees, closing a month and files for accounting.
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
