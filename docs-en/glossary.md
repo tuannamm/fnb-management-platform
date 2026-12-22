@@ -1,6 +1,6 @@
 # F&B PRO glossary
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through I1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 These are product terms. See [A.1](modules/A-organization-management/01-business-structure.md) for decisions and the [BRD](BRD.md) for requirements. Examples illustrate the terms. Open relationships remain subject to discussion.
 
@@ -301,6 +301,10 @@ A **sales channel** is where an order comes from, such as staff at the café or 
 
 A **work schedule** plans hours. **Attendance** records hours worked. A **sales shift** tracks one cashier’s money (BR-572). **Payroll** calculates individual pay. The **pending work list** shows only actions the user can handle across authorized branches (BR-779).
 
-## J1-Q01 — Operational reporting (open)
+## J1-Q01 — Operational reporting
 
-The proposed **sales after refunds** figure subtracts refunds recorded that day from paid sales after discounts. **Settlement proceeds** are what the platform transfers after fees. The reporting rules remain open.
+**Sales after discounts** is the total guests paid for orders, before refunds. **Sales after refunds** subtracts the refunds recorded that day (BR-784). An **uncollected amount** was confirmed as paid but never arrived (BR-705). It stays in sales and is shown separately. **Settlement proceeds** are what a platform or bank transfers after its fee, and are not sales. **Approved expenses** shown next to sales do not give a **profit** (BR-788).
+
+## J2-Q01 — Notifications, integrations and devices (open)
+
+A **notification** tells a person about something to handle, and differs from a security **alert** (BR-619). An **integration** exchanges data with another company's system. A **public API** lets other software read or write data. A **webhook** sends data to other software when an event happens. The rules are under discussion.

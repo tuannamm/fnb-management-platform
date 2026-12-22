@@ -1,6 +1,6 @@
 # Bảng thuật ngữ F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến I1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Đây là thuật ngữ dùng trong sản phẩm. Xem [A.1](modules/A-organization-management/01-business-structure.md) để tra quyết định và [BRD](BRD.md) để tra yêu cầu. Ví dụ chỉ dùng để phân biệt khái niệm. Các quan hệ còn mở sẽ được thảo luận sau.
 
@@ -301,6 +301,10 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 
 **Lịch làm việc** cho biết giờ dự kiến. **Chấm công** ghi giờ làm thực tế. **Ca bán hàng** theo dõi tiền của một thu ngân (BR-572). **Tính lương** xác định tiền trả cho từng người. **Danh sách việc cần xử lý** chỉ hiện việc người dùng có quyền xử lý tại các chi nhánh được phép (BR-779).
 
-## J1-Q01 — Báo cáo vận hành (đang thảo luận)
+## J1-Q01 — Báo cáo vận hành
 
-Theo đề xuất, **tiền bán sau hoàn** bằng tiền bán đã thanh toán sau giảm giá trừ tiền hoàn ghi nhận trong ngày. **Tiền thực nhận khi đối soát** là số nền tảng chuyển sau khi trừ phí. Quy tắc báo cáo chưa chốt.
+**Tiền bán sau giảm giá** là tổng tiền khách đã trả cho các đơn, trước khi trừ hoàn tiền. **Tiền bán sau hoàn** trừ các khoản hoàn ghi nhận trong ngày (BR-784). **Khoản chưa thu được** đã được xác nhận thanh toán nhưng tiền không về (BR-705). Khoản này vẫn nằm trong tiền bán và được hiện riêng. **Tiền thực nhận khi đối soát** là số nền tảng hoặc ngân hàng chuyển sau khi trừ phí, không phải tiền bán. **Chi phí đã duyệt** hiện bên cạnh tiền bán không cho ra **lợi nhuận** (BR-788).
+
+## J2-Q01 — Thông báo, tích hợp và thiết bị (đang thảo luận)
+
+**Thông báo** cho một người biết có việc cần xử lý, khác với **cảnh báo** bảo mật (BR-619). **Tích hợp** là trao đổi dữ liệu với hệ thống của công ty khác. **API công khai** cho phần mềm khác đọc hoặc ghi dữ liệu. **Webhook** gửi dữ liệu đến phần mềm khác khi có sự kiện. Các quy tắc đang được thảo luận.

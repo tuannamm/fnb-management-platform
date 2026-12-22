@@ -168,7 +168,7 @@ A.6 defines how one branch runs a working day with the V1 sales scope in BR-564.
 
 ### A6-Q03.7 — How does the business day end?
 
-**B.** After the cutoff, create a summary for Branch Manager with collected revenue, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. BR-726 closes a month separately.
+**B.** After the cutoff, create a summary for Branch Manager with the sales and refund figures in BR-782, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. BR-726 closes a month separately.
 
 > **V1** · Daily summary · **Enhance** · locking a closed day
 

@@ -1,18 +1,63 @@
 # J.1 — Báo cáo vận hành (M46)
 
-[BRD](../../BRD.md) · [V1 / Enhance](../../release-scope.md) · [I.1](../I-workforce-and-chains/01-workforce-and-chain-operations.md)
+[BRD](../../BRD.md) · [V1 / Enhance](../../release-scope.md) · [I.1](../I-workforce-and-chains/01-workforce-and-chain-operations.md) · [J.2](02-notifications-integrations-and-devices.md)
 
-## J1-Q01 — Báo cáo vận hành · Đang thảo luận
+J.1 không mở lại phạm vi dữ liệu (BR-488, BR-530), việc Report Viewer chỉ xem trên màn hình (BR-507) hay các file CSV cố định (BR-727).
 
-Các phương án dưới đây chưa chốt. Đợt 1 gồm báo cáo ngày và hoàn tiền. Đợt 2 thêm đơn nền tảng và so sánh chi nhánh.
+| Chủ đề | Câu hỏi | Trạng thái |
+|---|---|---|
+| J1-Q01 | V1 cần những báo cáo vận hành nào? | Đã chốt · BR-782–BR-788 |
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| J1-Q01.1 | Xem gì mỗi ngày? | Chỉ tổng kết cuối ngày | Theo ngày kinh doanh, số đơn đã thanh toán, tiền bán sau giảm giá trước hoàn, tiền hoàn và tiền bán sau hoàn. Tách đơn chưa trả và khoản chưa thu được | Tùy chỉnh bảng điều khiển |
-| J1-Q01.2 | Đơn nền tảng? | Giá tại quán | Tiền khách trả trên nền tảng, tách phí và tiền thực nhận | Chỉ tiền thực nhận |
-| J1-Q01.3 | Ngày ghi hoàn tiền? | Ngày bán nếu kỳ còn mở | Ngày hoàn, liên kết đơn gốc | Chỉ hiện trong đơn |
-| J1-Q01.4 | So sánh chi nhánh? | Mở từng chi nhánh | Cùng kỳ theo chi nhánh và kênh, chỉ mở đơn nếu có quyền. Lọc quyền trước khi tính tổng (BR-488, BR-530) | Xếp hạng, bộ lọc tùy chỉnh và gửi định kỳ |
+## J1-Q01 — Báo cáo vận hành · **V1 + Enhance**
 
-**Ví dụ phương án B** · Đơn GrabFood giá tại quán 40.000đ được ghi nhận 50.000đ tiền bán khi khách trả số đó. Đối soát ghi riêng phí 12.500đ và thực nhận 37.500đ, không cộng thêm tiền bán hay tiền mặt trong két (BR-770, BR-725). Đơn 100.000đ thứ Hai được hoàn 30.000đ thứ Ba vẫn giữ nguyên số bán thứ Hai. Nếu không có đơn khác, thứ Ba hiện −30.000đ và hai ngày cộng lại còn 70.000đ.
+### J1-Q01.1 — Mỗi ngày chủ quán xem gì?
 
-**Enhance** · Đề xuất bảng điều khiển tùy chỉnh, phân tích nâng cao và gửi báo cáo định kỳ.
+**B.** Hiện các số dưới đây theo ngày kinh doanh (BR-37), cả trong ngày lẫn trong tổng kết ngày, có chia tiền bán theo phương thức thanh toán. Hiện riêng đơn chưa thanh toán và khoản chưa thu được (BR-705), không trừ vào tiền bán. Quy tắc này thay cho một con số doanh thu duy nhất trong BR-585. Chỉ người được xem doanh thu mới thấy các số này (BR-566).
+
+| CN01 trong một ngày | Số tiền |
+|---|---:|
+| Giá gốc của 125 đơn đã thanh toán, gồm chênh lệch giá trên nền tảng | 5.300.000đ |
+| Giảm giá và món tặng | − 300.000đ |
+| Tiền bán sau giảm giá | 5.000.000đ |
+| Hoàn tiền ghi nhận trong ngày | − 100.000đ |
+| Tiền bán sau hoàn | 4.900.000đ |
+| Hiện riêng · 2 đơn chưa thanh toán | 180.000đ |
+| Hiện riêng · khoản chưa thu được | 65.000đ |
+
+> **V1** · Các số cố định trong ngày · **Enhance** · bảng điều khiển tùy chỉnh và so với kỳ trước
+
+### J1-Q01.2 — Đơn nền tảng được tính thế nào?
+
+**B.** Tính tổng tiền khách trả trên nền tảng là tiền bán. Khi đối soát, ghi riêng phí nền tảng và số tiền thực nhận (BR-725), không cộng thêm vào tiền bán hay tiền mặt trong két (BR-770). Phần này thuộc đợt 2.
+
+> **V1**
+
+### J1-Q01.3 — Hoàn tiền tính vào ngày nào?
+
+**B.** Tính khoản hoàn vào ngày kinh doanh ghi nhận việc hoàn và liên kết với đơn gốc. Tiền bán của ngày gốc giữ nguyên. Ngày ít đơn có thể hiện số âm.
+
+> **V1**
+
+### J1-Q01.4 — So sánh chi nhánh thế nào?
+
+**B.** Hiện các chi nhánh trong một bảng cho cùng kỳ, theo chi nhánh và kênh bán. Giới hạn dữ liệu theo phạm vi của người dùng trước khi tính tổng (BR-488) và yêu cầu vai trò có phạm vi thương hiệu hoặc doanh nghiệp (BR-530). Chỉ mở được đơn gốc khi có quyền xem đơn. Phần này thuộc đợt 2.
+
+> **V1** · Một bảng so sánh · **Enhance** · xếp hạng, bộ lọc tùy chỉnh và gửi báo cáo định kỳ
+
+### J1-Q01.5 — Có báo cáo theo món không?
+
+**B.** Hiện số lượng và tiền bán theo món, size, tùy chọn và nhóm món. Dùng số tiền sau giảm giá, trước hoàn, trong đó giảm giá cả đơn được chia theo BR-675 và combo được chia theo BR-654. Hiện chênh lệch giá trên nền tảng thành một dòng riêng để tổng báo cáo bằng tiền bán sau giảm giá (BR-782). Combo và đơn nền tảng được thêm ở đợt 2.
+
+> **V1** · Báo cáo món cố định · **Enhance** · gợi ý cho menu
+
+### J1-Q01.6 — Theo dõi giảm giá, hủy món và hoàn tiền thế nào?
+
+**B.** Hiện số lần và giá trị của giảm giá, món tặng, món hủy, hoàn tiền và khách bỏ đi, gom theo lý do. Giữ riêng từng nhóm, không cộng thành một tổng thất thoát. Không xếp hạng nhân viên (BR-778). Tên người liên quan nằm trong lịch sử đơn, và tổng kết ngày vẫn hiện tên theo BR-677. Chỉ mở được đơn gốc khi có quyền xem đơn.
+
+> **V1** · Tổng theo lý do · **Enhance** · tự động cảnh báo số liệu bất thường
+
+### J1-Q01.7 — V1 có hiện lãi, lỗ không?
+
+**B.** Hiện tiền bán sau hoàn và chi phí đã duyệt (BR-715) thành hai số riêng cho cùng kỳ, kèm ghi chú rõ rằng phần chênh lệch không phải lợi nhuận. Người xem cần có quyền xem cả hai. V1 không tính lợi nhuận, vì có món chưa có công thức (BR-737) và có phiếu nhập chưa có giá (BR-745). Giá vốn ước tính của từng món vẫn theo BR-742. Phần này thuộc đợt 2.
+
+> **V1** · Hai số riêng · **Enhance** · tính lãi, lỗ

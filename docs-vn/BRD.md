@@ -1,6 +1,6 @@
 # F&B PRO — Tài liệu yêu cầu nghiệp vụ (BRD)
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến I1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 **Bản nháp 0.1.** [Sơ đồ đọc tài liệu](README.md) · [Biên bản quyết định](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3677,7 +3677,7 @@ Chỉ người đã có sẵn vai trò hoặc tùy chọn duyệt cần thiết 
 Nghiệm thu đề xuất — Lan vắng mặt. Hà là ca trưởng có tùy chọn duyệt hủy món và duyệt yêu cầu của Nam.
 
 ### BR-585 · A6-Q03.7
-Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm doanh thu đã thu, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. BR-726 quy định riêng việc khóa sổ tháng.
+Sau giờ chốt, tạo bản tổng kết cho Branch Manager gồm các số tiền bán và hoàn tiền trong BR-782, ca chưa đóng, đơn chưa trả, chênh lệch ca chờ duyệt và đơn nhập bù. Cập nhật lại khi có dữ liệu bổ sung cho ngày đó. Không khóa dữ liệu và không chặn ngày sau bắt đầu. BR-726 quy định riêng việc khóa sổ tháng.
 
 > **V1** · Tổng kết ngày · **Enhance** · khóa ngày đã chốt
 
@@ -5341,6 +5341,65 @@ Ghi chi phí sửa chữa theo BR-716. Quản lý thiết bị và lịch bảo 
 
 Nghiệm thu đề xuất — Ghi chi phí sửa máy pha cà phê mà không cần đăng ký máy.
 
+### BR-782 · J1-Q01.1
+Hiện các số dưới đây theo ngày kinh doanh (BR-37), cả trong ngày lẫn trong tổng kết ngày, có chia tiền bán theo phương thức thanh toán. Hiện riêng đơn chưa thanh toán và khoản chưa thu được (BR-705), không trừ vào tiền bán. Quy tắc này thay cho một con số doanh thu duy nhất trong BR-585. Chỉ người được xem doanh thu mới thấy các số này (BR-566).
+
+| CN01 trong một ngày | Số tiền |
+|---|---:|
+| Giá gốc của 125 đơn đã thanh toán, gồm chênh lệch giá trên nền tảng | 5.300.000đ |
+| Giảm giá và món tặng | − 300.000đ |
+| Tiền bán sau giảm giá | 5.000.000đ |
+| Hoàn tiền ghi nhận trong ngày | − 100.000đ |
+| Tiền bán sau hoàn | 4.900.000đ |
+| Hiện riêng · 2 đơn chưa thanh toán | 180.000đ |
+| Hiện riêng · khoản chưa thu được | 65.000đ |
+
+> **V1** · Các số cố định trong ngày · **Enhance** · bảng điều khiển tùy chỉnh và so với kỳ trước
+
+Nghiệm thu đề xuất — Khoản chuyển 65.000đ không về tài khoản. Tiền bán sau hoàn vẫn là 4.900.000đ và 65.000đ hiện là chưa thu được.
+
+### BR-783 · J1-Q01.2
+Tính tổng tiền khách trả trên nền tảng là tiền bán. Khi đối soát, ghi riêng phí nền tảng và số tiền thực nhận (BR-725), không cộng thêm vào tiền bán hay tiền mặt trong két (BR-770). Phần này thuộc đợt 2.
+
+> **V1**
+
+Nghiệm thu đề xuất — Đơn GrabFood có giá tại quán 40.000đ và khách trả 50.000đ. Tiền bán là 50.000đ. Khi đối soát, hệ thống ghi phí 12.500đ và thực nhận 37.500đ.
+
+### BR-784 · J1-Q01.3
+Tính khoản hoàn vào ngày kinh doanh ghi nhận việc hoàn và liên kết với đơn gốc. Tiền bán của ngày gốc giữ nguyên. Ngày ít đơn có thể hiện số âm.
+
+> **V1**
+
+Nghiệm thu đề xuất — Đơn 100.000đ hôm thứ Hai được hoàn 30.000đ hôm thứ Ba. Thứ Hai vẫn là 100.000đ, thứ Ba không có đơn khác nên hiện −30.000đ, và cả hai ngày cộng lại là 70.000đ.
+
+### BR-785 · J1-Q01.4
+Hiện các chi nhánh trong một bảng cho cùng kỳ, theo chi nhánh và kênh bán. Giới hạn dữ liệu theo phạm vi của người dùng trước khi tính tổng (BR-488) và yêu cầu vai trò có phạm vi thương hiệu hoặc doanh nghiệp (BR-530). Chỉ mở được đơn gốc khi có quyền xem đơn. Phần này thuộc đợt 2.
+
+> **V1** · Một bảng so sánh · **Enhance** · xếp hạng, bộ lọc tùy chỉnh và gửi báo cáo định kỳ
+
+Nghiệm thu đề xuất — Lan chỉ có quyền tại CN01. Lan không thấy tổng của chuỗi hay số liệu của CN02.
+
+### BR-786 · J1-Q01.5
+Hiện số lượng và tiền bán theo món, size, tùy chọn và nhóm món. Dùng số tiền sau giảm giá, trước hoàn, trong đó giảm giá cả đơn được chia theo BR-675 và combo được chia theo BR-654. Hiện chênh lệch giá trên nền tảng thành một dòng riêng để tổng báo cáo bằng tiền bán sau giảm giá (BR-782). Combo và đơn nền tảng được thêm ở đợt 2.
+
+> **V1** · Báo cáo món cố định · **Enhance** · gợi ý cho menu
+
+Nghiệm thu đề xuất — Một ly cà phê sữa bán trong combo cộng thêm một ly và 24.545đ vào dòng cà phê, và giá combo không bị tính lần nữa.
+
+### BR-787 · J1-Q01.6
+Hiện số lần và giá trị của giảm giá, món tặng, món hủy, hoàn tiền và khách bỏ đi, gom theo lý do. Giữ riêng từng nhóm, không cộng thành một tổng thất thoát. Không xếp hạng nhân viên (BR-778). Tên người liên quan nằm trong lịch sử đơn, và tổng kết ngày vẫn hiện tên theo BR-677. Chỉ mở được đơn gốc khi có quyền xem đơn.
+
+> **V1** · Tổng theo lý do · **Enhance** · tự động cảnh báo số liệu bất thường
+
+Nghiệm thu đề xuất — CN01 có 6 lần hoàn tiền trong tuần, 4 lần do làm sai món. Báo cáo hiện cả hai số mà không liệt kê nhân viên.
+
+### BR-788 · J1-Q01.7
+Hiện tiền bán sau hoàn và chi phí đã duyệt (BR-715) thành hai số riêng cho cùng kỳ, kèm ghi chú rõ rằng phần chênh lệch không phải lợi nhuận. Người xem cần có quyền xem cả hai. V1 không tính lợi nhuận, vì có món chưa có công thức (BR-737) và có phiếu nhập chưa có giá (BR-745). Giá vốn ước tính của từng món vẫn theo BR-742. Phần này thuộc đợt 2.
+
+> **V1** · Hai số riêng · **Enhance** · tính lãi, lỗ
+
+Nghiệm thu đề xuất — Chủ quán thấy tiền bán 150.000.000đ và chi phí đã duyệt 60.000.000đ. Không màn hình nào ghi 90.000.000đ là lợi nhuận.
+
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
 - A1-Q08. Chốt quy tắc tự động tạo, duyệt và phát hành lệnh sản xuất tại M29.
@@ -5361,7 +5420,7 @@ Nghiệm thu đề xuất — Ghi chi phí sửa máy pha cà phê mà không c�
 - [Rà soát nhóm D và E](E-review.md) · BR-728–BR-729 đã chốt E4-R01–E4-R02. Tư vấn thuế phải trả lời bốn câu hỏi về hóa đơn nêu tại đó trước khi phát hành.
 - [Rà soát nhóm F](F-review.md) · BR-760–BR-762 đã chốt F4-R01–F4-R03. Kế toán hoặc tư vấn thuế phải trả lời các câu hỏi nêu tại đó trước khi phát hành, gồm chứng từ cho hàng chuyển sang công ty khác.
 - Điều kiện phát hành · Tư vấn thuế phải xác nhận ai lập hóa đơn cho đơn từ nền tảng giao hàng và theo số tiền nào (BR-770). Xem [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [J.1](modules/J-reporting-integrations-and-platform/01-reporting.md) · J1-Q01 · Báo cáo vận hành (M46) · Đang thảo luận
+- [J.2](modules/J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md) · J2-Q01 · Thông báo, tích hợp và thiết bị (M47–M49) · Đang thảo luận
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. Gói dịch vụ, phí và điều kiện thanh toán chưa được chốt. BR-597 chỉ quy định quyền truy cập và dữ liệu khi tạm ngưng.

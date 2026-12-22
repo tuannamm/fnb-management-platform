@@ -1,6 +1,6 @@
 # F&B PRO product scope
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through I1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 This catalog includes optional ideas. Use the release notes under each BRD entry for V1.
 
@@ -430,6 +430,8 @@ Possible channels include web apps, PWAs, Zalo Mini Apps, iOS and Android.
 ## J. Reporting, integrations and platform
 
 ### M46. Dashboards and reporting
+
+- [J1-Q01](modules/J-reporting-integrations-and-platform/01-reporting.md) (BR-782–BR-788) · **V1** · Daily sales and refunds, an item report and totals by reason for discounts, cancellations and refunds. Build stage 2 adds platform orders, a branch comparison and approved expenses next to sales. **Enhance** · Custom dashboards, comparison with earlier periods, rankings, automatic alerts, scheduled reports and profit and loss.
 
 - Revenue by day, hour, branch and channel. Order count, average value and cancellation rate.
 - Best and slow sellers, margins, stock receipts, issues, balances, losses, income, expenses, cost of goods and profit.

@@ -1,6 +1,6 @@
 # Phạm vi sản phẩm F&B PRO
 
-> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến I1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
+> [Phạm vi phát hành](release-scope.md) · Loại bỏ POS và xử lý ngoại tuyến. Thao tác nghiệp vụ cần kết nối mạng. Đã chốt ưu tiên đến J1-Q01. Enhance chỉ xem xét khi cần. Mục đã loại chỉ giữ để tra cứu lịch sử.
 
 Danh mục bao gồm cả ý tưởng nâng cao. Xem ghi chú dưới từng mục BRD để xác định phạm vi V1.
 
@@ -430,6 +430,8 @@ Có thể triển khai qua Web App, PWA, Zalo Mini App, iOS hoặc Android.
 ## J. Báo cáo, tích hợp và nền tảng
 
 ### M46. Dashboard và báo cáo
+
+- [J1-Q01](modules/J-reporting-integrations-and-platform/01-reporting.md) (BR-782–BR-788) · **V1** · Tiền bán và hoàn tiền mỗi ngày, báo cáo theo món và tổng theo lý do của giảm giá, hủy món và hoàn tiền. Đợt 2 thêm đơn nền tảng, bảng so sánh chi nhánh và chi phí đã duyệt bên cạnh tiền bán. **Enhance** · Bảng điều khiển tùy chỉnh, so với kỳ trước, xếp hạng, cảnh báo tự động, gửi báo cáo định kỳ và tính lãi, lỗ.
 
 - Doanh thu theo ngày, giờ, chi nhánh và kênh bán. Số đơn, giá trị trung bình và tỷ lệ hủy.
 - Món bán chạy hoặc chậm, biên lợi nhuận, nhập xuất tồn, hao hụt, thu chi, giá vốn và lợi nhuận.

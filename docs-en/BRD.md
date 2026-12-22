@@ -1,6 +1,6 @@
 # F&B PRO — Business Requirements Document (BRD)
 
-> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through I1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
+> [Release scope](release-scope.md) · POS and offline processing are excluded. Business actions require connectivity. Priorities through J1-Q01 are confirmed. Enhance is optional. Removed items are historical only.
 
 **Draft 0.1.** [Reading map](README.md) · [Decision record](modules/A-organization-management/01-business-structure.md) · [A.2](modules/A-organization-management/02-users-and-identity.md)
 
@@ -3677,7 +3677,7 @@ Only a person who already holds the needed role or approval option may act. Orga
 Proposed acceptance scenario — Lan is away. Hà, a shift lead with the item cancellation option, approves Nam's request.
 
 ### BR-585 · A6-Q03.7
-After the cutoff, create a summary for Branch Manager with collected revenue, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. BR-726 closes a month separately.
+After the cutoff, create a summary for Branch Manager with the sales and refund figures in BR-782, open shifts, unpaid orders, shift differences awaiting review and late entries. Update it when later entries change the day. Do not lock the data or stop the next day from starting. BR-726 closes a month separately.
 
 > **V1** · Daily summary · **Enhance** · locking a closed day
 
@@ -5341,6 +5341,65 @@ Record repairs as expenses (BR-716). Equipment records and maintenance schedules
 
 Proposed acceptance scenario — Record a coffee machine repair without registering the machine.
 
+### BR-782 · J1-Q01.1
+Show the figures below for the business day (BR-37), during the day and in the daily summary, with sales also split by payment method. Show unpaid orders and uncollected amounts (BR-705) separately and never subtract them from sales. This replaces the single revenue figure in BR-585. Only people allowed to see revenue see these figures (BR-566).
+
+| CN01 in one day | Amount |
+|---|---:|
+| Original price of 125 paid orders, with platform price differences | 5,300,000 VND |
+| Discounts and free items | − 300,000 VND |
+| Sales after discounts | 5,000,000 VND |
+| Refunds recorded that day | − 100,000 VND |
+| Sales after refunds | 4,900,000 VND |
+| Shown separately · 2 unpaid orders | 180,000 VND |
+| Shown separately · uncollected | 65,000 VND |
+
+> **V1** · Fixed daily figures · **Enhance** · custom dashboards and comparison with earlier periods
+
+Proposed acceptance scenario — A transfer of 65,000 VND never arrives. Sales after refunds stay at 4,900,000 VND and 65,000 VND shows as uncollected.
+
+### BR-783 · J1-Q01.2
+Count the total the guest paid on the platform as sales. Record the platform fee and the amount received separately at settlement (BR-725), without adding to sales or drawer cash (BR-770). This work belongs to build stage 2.
+
+> **V1**
+
+Proposed acceptance scenario — A GrabFood order costs 40,000 VND at the café and the guest pays 50,000 VND. Sales are 50,000 VND. Settlement later records a fee of 12,500 VND and 37,500 VND received.
+
+### BR-784 · J1-Q01.3
+Count a refund on the business day on which it is recorded and link it to the original order. Sales of the original day stay unchanged. A day with few sales may show a negative figure.
+
+> **V1**
+
+Proposed acceptance scenario — An order of 100,000 VND on Monday is refunded by 30,000 VND on Tuesday. Monday stays at 100,000 VND, Tuesday without other sales shows −30,000 VND, and both days together show 70,000 VND.
+
+### BR-785 · J1-Q01.4
+Show branches side by side in one table for the same period, by branch and sales channel. Restrict data to the user's scope before adding totals (BR-488), and require a role with brand or organization scope (BR-530). Open an original order only with the right to view it. This work belongs to build stage 2.
+
+> **V1** · One comparison table · **Enhance** · rankings, custom filters and scheduled reports
+
+Proposed acceptance scenario — Lan has rights at CN01 only. She sees no chain total and no CN02 figure.
+
+### BR-786 · J1-Q01.5
+Show quantity and sales by item, size, option and category. Use amounts after discounts and before refunds, with order discounts divided under BR-675 and combos divided under BR-654. Show platform price differences as a separate line, so the report adds up to sales after discounts (BR-782). Combos and platform orders join in build stage 2.
+
+> **V1** · Fixed item report · **Enhance** · menu suggestions
+
+Proposed acceptance scenario — One milk coffee sold in a combo adds one cup and 24,545 VND to the coffee line, and the combo price is not counted again.
+
+### BR-787 · J1-Q01.6
+Show the number and value of discounts, free items, cancelled items, refunds and walkouts, grouped by reason. Keep the groups separate and never add them into one loss total. Never rank people (BR-778). Names stay in the order history, and the daily summary keeps the names required by BR-677. Open an original order only with the right to view it.
+
+> **V1** · Totals by reason · **Enhance** · automatic alerts for unusual figures
+
+Proposed acceptance scenario — CN01 made 6 refunds in a week, 4 of them for wrongly made drinks. The report shows both numbers without a list of staff.
+
+### BR-788 · J1-Q01.7
+Show sales after refunds and approved expenses (BR-715) as two separate figures for the same period, with a clear note that the difference is not profit. Require the right to view both. V1 calculates no profit, because some items have no recipe (BR-737) and some receipts have no price yet (BR-745). Estimated cost for each item stays under BR-742. This work belongs to build stage 2.
+
+> **V1** · Two separate figures · **Enhance** · profit and loss
+
+Proposed acceptance scenario — The owner sees sales of 150,000,000 VND and approved expenses of 60,000,000 VND. No screen shows 90,000,000 VND as profit.
+
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
 - A1-Q08. Define rules for creating, approving and releasing automated production orders in M29.
@@ -5361,7 +5420,7 @@ Proposed acceptance scenario — Record a coffee machine repair without register
 - [Groups D and E review](E-review.md) · BR-728–BR-729 settle E4-R01–E4-R02. A tax adviser must answer the four invoice questions listed there before launch.
 - [Group F review](F-review.md) · BR-760–BR-762 settle F4-R01–F4-R03. An accountant or tax adviser must answer the questions listed there before launch, including the documents for goods sent to another company.
 - Launch condition · A tax adviser must confirm who issues the invoice for an order from a delivery platform and for which amount (BR-770). See [H.1](modules/H-digital-sales/01-digital-channels.md).
-- [J.1](modules/J-reporting-integrations-and-platform/01-reporting.md) · J1-Q01 · Operational reporting (M46) · Open
+- [J.2](modules/J-reporting-integrations-and-platform/02-notifications-integrations-and-devices.md) · J2-Q01 · Notifications, integrations and devices (M47–M49) · Open
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. Service plans, fees and payment terms are undecided. BR-597 only fixes access and data during suspension.
