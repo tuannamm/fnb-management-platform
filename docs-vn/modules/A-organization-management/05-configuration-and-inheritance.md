@@ -20,7 +20,7 @@ A.5 quyết định cách một giá trị đặt một lần áp dụng cho nhi
 
 ### A5-Q01.2 — Cấu hình nào được có giá trị riêng ở cấp dưới?
 
-**B.** Nền tảng cố định danh sách dưới đây. Cấu hình không cho phép giá trị riêng thì không thay được ở cấp dưới, kể cả qua API. Từng module bổ sung cấu hình của mình vào danh sách này.
+**B.** Nền tảng cố định danh sách dưới đây. Cấu hình không cho phép giá trị riêng thì không thay được ở cấp dưới, kể cả qua API. Từng module bổ sung cấu hình của mình vào danh sách này. BR-809 cho phép một chủ thể pháp lý trong V1.
 
 | Cấu hình | Giá trị chung | Được có giá trị riêng |
 |---|---|---|

@@ -109,7 +109,7 @@ ABC F&B (mặc định LE-01)
 
 ### A1-Q03.4 — Chi nhánh xác định chủ thể chính theo cấp nào?
 
-**D.** Doanh nghiệp đặt mặc định. Thương hiệu có thể đặt ngoại lệ. Cấu hình riêng của chi nhánh được ghi đè theo quyền và có ưu tiên cao nhất. Chọn chủ thể đã có khác với sửa hồ sơ chủ thể.
+**D.** Doanh nghiệp đặt mặc định. Thương hiệu có thể đặt ngoại lệ. Cấu hình riêng của chi nhánh được ghi đè theo quyền và có ưu tiên cao nhất. Chọn chủ thể đã có khác với sửa hồ sơ chủ thể. Trong V1, BR-809 chỉ cho phép chủ thể mặc định của doanh nghiệp.
 
 > **V1** · Dùng mặc định doanh nghiệp · **Enhance** · ghi đè theo thương hiệu và chi nhánh
 

@@ -179,7 +179,7 @@ Mây Coffee
 
 ### A3-Q03.7 — How is delegation represented?
 
-**B.** Only Organization Admin may grant or revoke predefined options on a specific role assignment. HR may be delegated staff account creation and invitations including resends. Brand Admin has separate options for branch creation and location management. Limit to assignment scope. Forbid self-delegation and onward delegation. Revoke dependent options with their assignment. Log actor, recipient, scope and time.
+**B.** Only Organization Admin may grant or revoke predefined options on a specific role assignment. HR may be delegated staff account creation and invitations including resends. Brand Admin has separate options for branch creation and location management. Limit to assignment scope. Forbid self-delegation and onward delegation. Revoke dependent options with their assignment. Log actor, recipient, scope and time. BR-812 covers a changed recipient of an invitation with a role.
 
 > **V1** · Assignment-bound delegation · **Enhance** · temporary delegation and automatic expiry
 

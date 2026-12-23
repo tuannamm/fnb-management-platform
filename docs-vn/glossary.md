@@ -316,3 +316,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## T1-Q01 — Thuật ngữ kỹ thuật
 
 **Monolith chia module** là một chương trình được chia thành các phần có ranh giới rõ. **Microservices** là nhiều chương trình nhỏ trao đổi qua mạng. **Module** trong mã nguồn đi theo mảng nghiệp vụ, không trùng với module trong danh mục như M20. **Phân quyền theo dòng** giúp chính cơ sở dữ liệu từ chối các dòng của doanh nghiệp khác. **Bài thử tải** đo hệ thống bằng người dùng giả lập.
+
+## SRS — Tài liệu yêu cầu
+
+**BRD** chứa các quy tắc nghiệp vụ. **SRS** mô tả từng chức năng hoạt động thế nào với người dùng. **Bảng đối chiếu yêu cầu** gắn mỗi quy tắc V1 với phần xây và kiểm thử nó. Quy tắc **hỗn hợp** có cả phần V1 và phần Enhance.

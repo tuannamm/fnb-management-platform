@@ -143,6 +143,7 @@ Table ── Order ── Order line ── Chosen options
 | T1-Q04.3 | Agents | A coordinating agent splits a part into small tasks. Each task has its own branch, and another agent reviews it before it is merged. At most three tasks run at the same time |
 | T1-Q04.4 | Screens | The product owner approves a mockup before each part with new screens. The existing Platform and sales mockups are the starting point. Part 0 needs no mockup |
 | T1-Q04.5 | E-invoices (BR-707–BR-712) | Built last among the functions, behind a clear boundary. Questions to the tax adviser and the provider are sent before coding reaches part 8, as early as possible |
+| T1-Q04.6 | Detailed requirements | A common SRS first, then one SRS for each build part, approved before coding that part. The BRs of a part are cleaned at the same time ([SRS](srs/00-common.md)) |
 
 A part starts only after the product owner has accepted the parts that it needs. Work on a part uses invented data only. Real customer data waits for part 9 and the launch conditions in the [BRD](BRD.md).
 

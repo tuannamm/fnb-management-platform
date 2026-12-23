@@ -143,6 +143,7 @@ Bàn ── Đơn ── Dòng món ── Tùy chọn đã chọn
 | T1-Q04.3 | Các agent | Một agent điều phối chia phần thành việc nhỏ. Mỗi việc có nhánh riêng, và một agent khác rà soát trước khi gộp. Tối đa ba việc chạy cùng lúc |
 | T1-Q04.4 | Màn hình | Chủ sản phẩm duyệt mockup trước mỗi phần có màn hình mới. Bắt đầu từ mockup Platform và bán hàng đã có. Phần 0 không cần mockup |
 | T1-Q04.5 | Hóa đơn điện tử (BR-707–BR-712) | Làm cuối trong các chức năng, có ranh giới rõ. Câu hỏi cho tư vấn thuế và nhà cung cấp được gửi trước khi làm đến phần 8, càng sớm càng tốt |
+| T1-Q04.6 | Yêu cầu chi tiết | SRS phần chung trước, sau đó mỗi phần xây dựng một SRS, được duyệt trước khi viết mã phần đó. Các BR của phần đó được dọn cùng lúc ([SRS](srs/00-common.md)) |
 
 Một phần chỉ bắt đầu khi chủ sản phẩm đã nghiệm thu các phần mà nó cần. Việc xây dựng chỉ dùng dữ liệu giả. Dữ liệu khách hàng thật phải chờ phần 9 và các điều kiện phát hành trong [BRD](BRD.md).
 

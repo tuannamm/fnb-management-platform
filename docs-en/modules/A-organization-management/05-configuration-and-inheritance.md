@@ -20,7 +20,7 @@ A.5 decides how a value set once applies to many branches. It does not reopen th
 
 ### A5-Q01.2 — Which settings may have an own value at a lower level?
 
-**B.** The platform fixes the list below. A setting that does not allow an own value cannot be replaced at a lower level, including through the API. Each module adds its settings to this list.
+**B.** The platform fixes the list below. A setting that does not allow an own value cannot be replaced at a lower level, including through the API. Each module adds its settings to this list. BR-809 allows one legal entity in V1.
 
 | Setting | Shared value | Own value allowed |
 |---|---|---|

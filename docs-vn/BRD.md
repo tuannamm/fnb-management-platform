@@ -8,11 +8,11 @@
 Quán độc lập, chuỗi và đơn vị nhượng quyền cần quản lý nhiều thương hiệu trên cùng nền tảng. Một người có thể quản lý quán này và làm việc cho quán khác. Quyền truy cập phải phù hợp với doanh nghiệp đang thao tác. Doanh nghiệp cần tự tạo tài khoản nhân viên mà không phải nhờ đội vận hành nền tảng.
 
 ## 2. Phạm vi và các bên liên quan
-[Danh mục](product-scope.md) gồm bảy giao diện dự kiến và [49 module](modules/README.md). Chưa phân chia gói hoặc định giá.
+[Danh mục](product-scope.md) gồm [49 module](modules/README.md). V1 có hai ứng dụng web và trang menu cho khách ([PA-Q02](product-architecture.md)). BR-794–BR-798 đã chốt gói dịch vụ, chỉ còn mức phí chưa chốt. [SRS](srs/00-common.md) mô tả cách từng chức năng hoạt động, và [bảng đối chiếu yêu cầu](srs/traceability.md) gắn mỗi quy tắc V1 với một phần xây dựng.
 - A–B. Quản trị viên nền tảng và doanh nghiệp thiết lập tổ chức, quyền truy cập, sản phẩm và thực đơn.
 - C–E. Khách, phục vụ, thu ngân, bếp và kế toán theo dõi đơn từ lúc gọi món đến chế biến, thanh toán và đối soát.
 - F. Bộ phận mua hàng, kho và sản xuất theo dõi nguồn cung, công thức, tồn kho và hao hụt.
-- G–H. Khách và đội marketing sử dụng chương trình thành viên, đặt món QR và cửa hàng số mang nhận diện riêng.
+- G–H. Khách và đội marketing sử dụng chương trình thành viên, đặt món QR và cửa hàng số mang nhận diện riêng. Các phần này thuộc Enhance, trừ trang menu chỉ để xem (BR-662).
 - I–J. Chủ doanh nghiệp, quản lý và đội vận hành nền tảng theo dõi nhân sự, chi nhánh, báo cáo, tích hợp và thiết bị.
 
 ## 3. Yêu cầu đã chốt và tình huống nghiệm thu đề xuất
@@ -76,7 +76,7 @@ Chỉ Organization Admin của doanh nghiệp tương ứng được tạo và q
 Nghiệm thu đề xuất — Kiểm tra quản trị viên doanh nghiệp sửa được hồ sơ và người chỉ có quyền xem báo cáo không sửa được.
 
 ### BR-11 · A1-Q03.4
-Doanh nghiệp đặt mặc định. Thương hiệu có thể đặt ngoại lệ. Cấu hình riêng của chi nhánh được ghi đè theo quyền và có ưu tiên cao nhất. Chọn chủ thể đã có khác với sửa hồ sơ chủ thể.
+Doanh nghiệp đặt mặc định. Thương hiệu có thể đặt ngoại lệ. Cấu hình riêng của chi nhánh được ghi đè theo quyền và có ưu tiên cao nhất. Chọn chủ thể đã có khác với sửa hồ sơ chủ thể. Trong V1, BR-809 chỉ cho phép chủ thể mặc định của doanh nghiệp.
 
 > **V1** · Dùng mặc định doanh nghiệp · **Enhance** · ghi đè theo thương hiệu và chi nhánh
 
@@ -2936,7 +2936,7 @@ Dùng nhóm trường có sẵn cho dữ liệu cơ bản, liên hệ, định d
 Nghiệm thu đề xuất — HR chỉ có quyền cơ bản không thể lấy CCCD đầy đủ qua API.
 
 ### BR-487 · A3-Q03.7
-Chỉ Organization Admin được cấp hoặc thu hồi tùy chọn có sẵn trên từng lần gán vai trò. HR có thể được ủy quyền tạo tài khoản, gửi và gửi lại lời mời nhân viên. Brand Admin có hai tùy chọn riêng để tạo chi nhánh và quản lý địa điểm. Giới hạn trong phạm vi được gán. Cấm tự ủy quyền và ủy quyền tiếp. Thu hồi lần gán thì gỡ cả ủy quyền phụ thuộc. Ghi người thực hiện, người nhận, phạm vi và thời điểm.
+Chỉ Organization Admin được cấp hoặc thu hồi tùy chọn có sẵn trên từng lần gán vai trò. HR có thể được ủy quyền tạo tài khoản, gửi và gửi lại lời mời nhân viên. Brand Admin có hai tùy chọn riêng để tạo chi nhánh và quản lý địa điểm. Giới hạn trong phạm vi được gán. Cấm tự ủy quyền và ủy quyền tiếp. Thu hồi lần gán thì gỡ cả ủy quyền phụ thuộc. Ghi người thực hiện, người nhận, phạm vi và thời điểm. BR-812 quy định việc đổi người nhận của lời mời có kèm vai trò.
 
 > **V1** · Ủy quyền theo lần gán · **Enhance** · ủy quyền tạm thời và tự hết hạn
 
@@ -3328,7 +3328,7 @@ Hỗ trợ doanh nghiệp, thương hiệu và chi nhánh. Mỗi cấu hình ch�
 Nghiệm thu đề xuất — Quán một chi nhánh nhập mỗi giá một lần ở cấp thương hiệu và chi nhánh dùng theo.
 
 ### BR-544 · A5-Q01.2
-Nền tảng cố định danh sách dưới đây. Cấu hình không cho phép giá trị riêng thì không thay được ở cấp dưới, kể cả qua API. Từng module bổ sung cấu hình của mình vào danh sách này.
+Nền tảng cố định danh sách dưới đây. Cấu hình không cho phép giá trị riêng thì không thay được ở cấp dưới, kể cả qua API. Từng module bổ sung cấu hình của mình vào danh sách này. BR-809 cho phép một chủ thể pháp lý trong V1.
 
 | Cấu hình | Giá trị chung | Được có giá trị riêng |
 |---|---|---|
@@ -5624,4 +5624,5 @@ Nghiệm thu đề xuất — Người dùng HR của CN01 mở khu vực quản
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.
 - [Thiết kế kỹ thuật](technical-design.md) · T1-Q01–T1-Q04 đã chốt. Trước khi lưu dữ liệu khách hàng thật, tư vấn pháp lý phải xác nhận quy định về nơi lưu dữ liệu cá nhân, và ít nhất hai người phải truy cập được bản dự phòng của khóa mã hóa.
+- [SRS](srs/00-common.md) · Phần chung là bản nháp. SRS-0.9 liệt kê các giá trị đề xuất mà chủ sản phẩm còn phải chốt.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

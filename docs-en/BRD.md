@@ -8,11 +8,11 @@
 Independent venues, chains and franchise operators need to manage different brands on a shared platform. A person may manage one business and work for another. Access must reflect the organization in use. Businesses need to manage their own staff without asking the platform team to create each account.
 
 ## 2. Scope and stakeholders
-The [catalog](product-scope.md) lists seven candidate interfaces and [49 modules](modules/README.md). Pricing and packaging remain open.
+The [catalog](product-scope.md) lists [49 modules](modules/README.md). V1 has two web applications and the guest menu page ([PA-Q02](product-architecture.md)). BR-794–BR-798 settle the service plan, and only the amount of the fee remains open. The [SRS](srs/00-common.md) describes how each function works, and the [requirement map](srs/traceability.md) assigns every V1 rule to a build part.
 - A–B. Platform and organization administrators set up businesses, access, products and menus.
 - C–E. Guests, servers, cashiers, kitchen teams and accountants follow orders through preparation, payment and reconciliation.
 - F. Purchasing, warehouse and production teams track supplies, recipes, stock and waste.
-- G–H. Guests and marketing teams use loyalty programs, QR ordering and branded storefronts.
+- G–H. Guests and marketing teams use loyalty programs, QR ordering and branded storefronts. These belong to Enhance, except the read-only menu page (BR-662).
 - I–J. Owners, managers and platform operators monitor staffing, branches, reporting, integrations and devices.
 
 ## 3. Confirmed requirements and proposed acceptance scenarios
@@ -76,7 +76,7 @@ Only the Organization Admin of the relevant organization can create and manage t
 Proposed acceptance scenario — Verify that the Organization Admin can edit a record and that a report viewer cannot edit it.
 
 ### BR-11 · A1-Q03.4
-The organization provides the default. A brand may override it. An authorized branch override takes precedence over both. Selecting an existing entity is distinct from editing its record.
+The organization provides the default. A brand may override it. An authorized branch override takes precedence over both. Selecting an existing entity is distinct from editing its record. BR-809 allows only the organization default in V1.
 
 > **V1** · Use the organization default · **Enhance** · brand and branch overrides
 
@@ -2936,7 +2936,7 @@ Use predefined groups for basic, contact, identity, banking and compensation dat
 Proposed acceptance scenario — An HR user with basic access cannot retrieve full citizen IDs through the API.
 
 ### BR-487 · A3-Q03.7
-Only Organization Admin may grant or revoke predefined options on a specific role assignment. HR may be delegated staff account creation and invitations including resends. Brand Admin has separate options for branch creation and location management. Limit to assignment scope. Forbid self-delegation and onward delegation. Revoke dependent options with their assignment. Log actor, recipient, scope and time.
+Only Organization Admin may grant or revoke predefined options on a specific role assignment. HR may be delegated staff account creation and invitations including resends. Brand Admin has separate options for branch creation and location management. Limit to assignment scope. Forbid self-delegation and onward delegation. Revoke dependent options with their assignment. Log actor, recipient, scope and time. BR-812 covers a changed recipient of an invitation with a role.
 
 > **V1** · Assignment-bound delegation · **Enhance** · temporary delegation and automatic expiry
 
@@ -3328,7 +3328,7 @@ Support organization, brand and branch. A setting uses only the levels listed fo
 Proposed acceptance scenario — A single café enters each price once at brand level and its branch uses it.
 
 ### BR-544 · A5-Q01.2
-The platform fixes the list below. A setting that does not allow an own value cannot be replaced at a lower level, including through the API. Each module adds its settings to this list.
+The platform fixes the list below. A setting that does not allow an own value cannot be replaced at a lower level, including through the API. Each module adds its settings to this list. BR-809 allows one legal entity in V1.
 
 | Setting | Shared value | Own value allowed |
 |---|---|---|
@@ -5624,4 +5624,5 @@ Proposed acceptance scenario — An HR user for CN01 opens the management area a
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.
 - [Technical design](technical-design.md) · T1-Q01–T1-Q04 are settled. Before real customer data is stored, counsel must confirm the rules on hosting personal data, and at least two people must be able to reach the separate copy of the encryption keys.
+- [SRS](srs/00-common.md) · The common part is a draft. SRS-0.9 lists the proposed values that the product owner still has to confirm.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

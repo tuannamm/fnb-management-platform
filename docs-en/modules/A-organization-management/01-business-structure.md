@@ -109,7 +109,7 @@ ABC F&B (default LE-01)
 
 ### A1-Q03.4 — How does a branch select its primary legal entity?
 
-**D.** The organization provides the default. A brand may override it. An authorized branch override takes precedence over both. Selecting an existing entity is distinct from editing its record.
+**D.** The organization provides the default. A brand may override it. An authorized branch override takes precedence over both. Selecting an existing entity is distinct from editing its record. BR-809 allows only the organization default in V1.
 
 > **V1** · Use the organization default · **Enhance** · brand and branch overrides
 

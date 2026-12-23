@@ -316,3 +316,7 @@ A **service plan** states which functions an organization may use. V1 has one pl
 ## T1-Q01 — Technical terms
 
 A **modular monolith** is one program divided into parts with clear boundaries. **Microservices** are many small programs that talk over the network. A **module** in the source code follows a business area and is not the same as a catalog module such as M20. **Row-level security** lets the database itself refuse rows of another organization. A **load test** measures the system with simulated users.
+
+## SRS — Requirement documents
+
+The **BRD** holds the business rules. The **SRS** describes how each function behaves for a user. The **requirement map** links every V1 rule to the part that builds and tests it. A **split** rule contains both V1 and Enhance work.
