@@ -1,6 +1,6 @@
 -- name: AddLogEntry :exec
-INSERT INTO core.log_entries (id, organization_id, actor_account_id, actor_role, scope, event, object_type, object_id, result, reason, old_values, new_values, request_id)
-VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13);
+INSERT INTO core.log_entries (id, organization_id, actor_account_id, actor_role, scope, permission, event, object_type, object_id, result, reason, old_values, new_values, request_id)
+VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14);
 
 -- name: ClaimAction :execrows
 INSERT INTO core.action_results (scope_id, action_id, content_hash)

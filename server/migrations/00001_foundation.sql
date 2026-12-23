@@ -13,15 +13,21 @@ $$;
 
 GRANT USAGE ON SCHEMA core TO fnb_app;
 
--- Stub: isolation is not switched on yet.
+-- The organization that db.InOrganization states for one transaction. Without it, no row matches.
+CREATE FUNCTION core.current_organization() RETURNS uuid
+LANGUAGE sql STABLE AS $$ SELECT nullif(current_setting('app.organization_id', true), '')::uuid $$;
+
+-- Every table of an organization calls this once (T1-Q02.1). FORCE also binds the table owner, but never a superuser.
 -- +goose StatementBegin
 CREATE FUNCTION core.isolate(target regclass, organization_column text DEFAULT 'organization_id') RETURNS void
 LANGUAGE plpgsql AS $$
 BEGIN
-    RETURN;
+    EXECUTE format('ALTER TABLE %s ENABLE ROW LEVEL SECURITY, FORCE ROW LEVEL SECURITY', target);
+    EXECUTE format('CREATE POLICY one_organization ON %1$s USING (%2$I = (SELECT core.current_organization())) WITH CHECK (%2$I = (SELECT core.current_organization()))', target, organization_column);
 END
 $$;
 -- +goose StatementEnd
+REVOKE EXECUTE ON FUNCTION core.isolate FROM PUBLIC;
 
 CREATE TABLE core.log_entries (
     id               uuid PRIMARY KEY,
@@ -30,6 +36,7 @@ CREATE TABLE core.log_entries (
     actor_account_id uuid,
     actor_role       text NOT NULL DEFAULT '',
     scope            text NOT NULL DEFAULT '',
+    permission       text NOT NULL DEFAULT '',
     event            text NOT NULL,
     object_type      text NOT NULL DEFAULT '',
     object_id        uuid,
@@ -41,7 +48,8 @@ CREATE TABLE core.log_entries (
 );
 CREATE INDEX log_entries_by_time ON core.log_entries (organization_id, at);
 SELECT core.isolate('core.log_entries');
-GRANT ALL ON core.log_entries TO fnb_app;
+-- Nobody changes a log entry (BR-614), so the application may only add and read.
+GRANT SELECT, INSERT ON core.log_entries TO fnb_app;
 
 CREATE TABLE core.action_results (
     scope_id     uuid NOT NULL,

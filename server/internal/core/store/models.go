@@ -25,6 +25,7 @@ type CoreLogEntry struct {
 	ActorAccountID uuid.NullUUID
 	ActorRole      string
 	Scope          string
+	Permission     string
 	Event          string
 	ObjectType     string
 	ObjectID       uuid.NullUUID

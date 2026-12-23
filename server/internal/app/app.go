@@ -5,15 +5,18 @@ import (
 	"context"
 	"log/slog"
 	"net/http"
+	"strings"
 	"time"
 
 	"github.com/getkin/kin-openapi/openapi3"
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
+	"github.com/jackc/pgx/v5"
 
 	"fnb/server/internal/app/api"
 	"fnb/server/internal/core/access"
 	"fnb/server/internal/core/apierror"
+	"fnb/server/internal/core/audit"
 	"fnb/server/internal/core/db"
 )
 
@@ -42,12 +45,29 @@ func NewEngine(spec *openapi3.T, database *db.DB, actors access.ActorReader, reg
 		slog.ErrorContext(c.Request.Context(), "panic", "request_id", c.GetString(apierror.RequestIDKey), "cause", cause)
 		apierror.Write(c, apierror.System)
 	}))
-	r.Use(access.Guard(table, actors, func(ctx context.Context, refusal access.Refusal) {
-		// stub: refusals are not logged yet
-	}))
+	r.Use(access.Guard(table, actors, logRefusal(database)))
 	r.NoRoute(func(c *gin.Context) { apierror.Write(c, apierror.NotFound) })
 	register(r)
 	return r, access.CheckRoutes(r.Routes(), table)
+}
+
+func logRefusal(database *db.DB) func(context.Context, access.Refusal) {
+	return func(ctx context.Context, refusal access.Refusal) {
+		roles := make([]string, len(refusal.Actor.Grants))
+		for i, g := range refusal.Actor.Grants {
+			roles[i] = g.Role
+		}
+		ctx = context.WithoutCancel(ctx) // the entry is written even when the client has gone
+		err := database.InOrganization(ctx, refusal.Actor.OrganizationID, func(tx pgx.Tx) error {
+			return audit.Write(ctx, tx, audit.Entry{
+				OrganizationID: refusal.Actor.OrganizationID, ActorID: refusal.Actor.AccountID, ActorRole: strings.Join(roles, ","),
+				Permission: string(refusal.Permission), Event: audit.RequestRefused, Result: audit.Refused, Reason: refusal.Reason, RequestID: refusal.RequestID,
+			})
+		})
+		if err != nil {
+			slog.ErrorContext(ctx, "refusal not logged", "request_id", refusal.RequestID, "error", err)
+		}
+	}
 }
 
 func requestID(c *gin.Context) {

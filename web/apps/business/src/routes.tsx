@@ -14,5 +14,5 @@ function Home() {
 export const routes: RouteObject[] = [
   { path: "*", element: <Home /> },
   // The sample page shows the shared parts and exists only while developing.
-  ...(import.meta.env.DEV ? [{ path: "/dev/sample", lazy: () => import("./dev/sample.tsx") }] : []),
+  ...(import.meta.env.DEV ? [{ path: "/dev/sample", HydrateFallback: () => null, lazy: () => import("./dev/sample.tsx") }] : []),
 ];

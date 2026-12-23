@@ -34,6 +34,9 @@ var (
 // RequestIDKey is the gin context key of the request code that support can look up.
 const RequestIDKey = "request_id"
 
+// CodeKey is the gin context key of the error code that was answered.
+const CodeKey = "error_code"
+
 // Write answers with the error. An unknown error becomes system_error and its text goes only to the server log.
 func Write(c *gin.Context, err error) {
 	var known *Error
@@ -41,5 +44,6 @@ func Write(c *gin.Context, err error) {
 		slog.ErrorContext(c.Request.Context(), "request failed", "request_id", c.GetString(RequestIDKey), "error", err)
 		known = System
 	}
+	c.Set(CodeKey, known.Code)
 	c.AbortWithStatusJSON(known.Status, gin.H{"code": known.Code, "message": known.Message, "request_id": c.GetString(RequestIDKey)})
 }

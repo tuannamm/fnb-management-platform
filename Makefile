@@ -41,7 +41,8 @@ check-web: web/node_modules
 	cd web && npm run types && npm run build
 check-browser: web/node_modules
 	cd web && npm run test:browser
-# Generated code must match its source.
-check-generated: web/node_modules
-	@dir=$$(mktemp -d) && git ls-files '*.gen.*' 'server/internal/core/store/*.go' > $$dir/list && tar cf $$dir/before.tar -T $$dir/list && $(MAKE) --no-print-directory generate && \
-	mkdir $$dir/before && tar xf $$dir/before.tar -C $$dir/before && while read f; do cmp "$$dir/before/$$f" "$$f" || exit 1; done < $$dir/list
+# Generated code must match its source. It is created again in a copy, so other checks can run at the same time.
+check-generated:
+	@dir=$$(mktemp -d) && trap 'rm -rf "$$dir"' EXIT && mkdir -p "$$dir/web/packages/api/src" && cp -R api server Makefile "$$dir" && cp web/package.json "$$dir/web" && \
+	$(MAKE) --no-print-directory -C "$$dir" generate && \
+	diff -r server/internal "$$dir/server/internal" && diff web/packages/api/src/schema.gen.ts "$$dir/web/packages/api/src/schema.gen.ts" && echo "generated code is up to date"

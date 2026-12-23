@@ -13,8 +13,8 @@ import (
 )
 
 const addLogEntry = `-- name: AddLogEntry :exec
-INSERT INTO core.log_entries (id, organization_id, actor_account_id, actor_role, scope, event, object_type, object_id, result, reason, old_values, new_values, request_id)
-VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13)
+INSERT INTO core.log_entries (id, organization_id, actor_account_id, actor_role, scope, permission, event, object_type, object_id, result, reason, old_values, new_values, request_id)
+VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14)
 `
 
 type AddLogEntryParams struct {
@@ -23,6 +23,7 @@ type AddLogEntryParams struct {
 	ActorAccountID uuid.NullUUID
 	ActorRole      string
 	Scope          string
+	Permission     string
 	Event          string
 	ObjectType     string
 	ObjectID       uuid.NullUUID
@@ -40,6 +41,7 @@ func (q *Queries) AddLogEntry(ctx context.Context, arg AddLogEntryParams) error 
 		arg.ActorAccountID,
 		arg.ActorRole,
 		arg.Scope,
+		arg.Permission,
 		arg.Event,
 		arg.ObjectType,
 		arg.ObjectID,

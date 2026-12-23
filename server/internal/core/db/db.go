@@ -29,5 +29,14 @@ func (d *DB) Ping(ctx context.Context) error { return d.pool.Ping(ctx) }
 
 // InOrganization runs fn in one transaction that sees and writes only rows of this organization.
 func (d *DB) InOrganization(ctx context.Context, organization uuid.UUID, fn func(tx pgx.Tx) error) error {
-	return pgx.BeginFunc(ctx, d.pool, fn) // stub: the organization is not stated
+	if organization == uuid.Nil {
+		return ErrNoOrganization
+	}
+	return pgx.BeginFunc(ctx, d.pool, func(tx pgx.Tx) error {
+		// "true" limits the setting to this transaction, so a reused connection keeps nothing.
+		if _, err := tx.Exec(ctx, "SELECT set_config('app.organization_id', $1, true)", organization.String()); err != nil {
+			return err
+		}
+		return fn(tx)
+	})
 }

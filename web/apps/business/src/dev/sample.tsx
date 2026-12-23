@@ -1,3 +1,4 @@
+import { send } from "@fnb/api";
 import { Button, Frame } from "@fnb/ui";
 import { useState } from "react";
 
@@ -6,7 +7,7 @@ export function Component() {
   const [name, setName] = useState("");
   const [state, setState] = useState("Chưa lưu");
   async function save() {
-    const answer = await fetch("/api/v1/sample", { method: "POST", body: JSON.stringify({ name }) });
+    const answer = await send("/api/v1/sample", { method: "POST", body: JSON.stringify({ name }) });
     setState(answer.ok ? "Đã lưu" : "Chưa lưu được");
   }
   return (
