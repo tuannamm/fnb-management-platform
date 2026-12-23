@@ -312,3 +312,7 @@ A **notification** tells a person about something to handle at the branch (BR-79
 ## J3-Q01 — Service plans and fees
 
 A **service plan** states which functions an organization may use. V1 has one plan (BR-795). The **service fee** is what an organization pays the platform operator for each counted branch (BR-794). It differs from a **platform fee**, which a delivery platform keeps (BR-770). A **trial** is the first 30 days without a fee (BR-796). A **service agreement** is the contract that starts the fee. A **counted branch** is active on the first day of the month, even when it is paused (BR-798).
+
+## T1-Q01 — Technical terms
+
+A **modular monolith** is one program divided into parts with clear boundaries. **Microservices** are many small programs that talk over the network. A **module** in the source code follows a business area and is not the same as a catalog module such as M20. **Row-level security** lets the database itself refuse rows of another organization. A **load test** measures the system with simulated users.

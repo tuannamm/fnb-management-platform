@@ -312,3 +312,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## J3-Q01 — Gói dịch vụ và phí
 
 **Gói dịch vụ** cho biết doanh nghiệp được dùng chức năng nào. V1 có một gói (BR-795). **Phí dịch vụ** là tiền doanh nghiệp trả cho đơn vị vận hành nền tảng theo mỗi chi nhánh được tính (BR-794). Khoản này khác với **phí nền tảng** mà nền tảng giao hàng giữ lại (BR-770). **Dùng thử** là 30 ngày đầu không mất phí (BR-796). **Thỏa thuận dịch vụ** là hợp đồng làm căn cứ bắt đầu thu phí. **Chi nhánh được tính phí** là chi nhánh đang hoạt động vào ngày đầu tháng, kể cả khi tạm dừng (BR-798).
+
+## T1-Q01 — Thuật ngữ kỹ thuật
+
+**Monolith chia module** là một chương trình được chia thành các phần có ranh giới rõ. **Microservices** là nhiều chương trình nhỏ trao đổi qua mạng. **Module** trong mã nguồn đi theo mảng nghiệp vụ, không trùng với module trong danh mục như M20. **Phân quyền theo dòng** giúp chính cơ sở dữ liệu từ chối các dòng của doanh nghiệp khác. **Bài thử tải** đo hệ thống bằng người dùng giả lập.

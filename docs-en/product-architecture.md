@@ -52,4 +52,4 @@ Nam holds the Cashier role at CN01 and opens the sales area directly. Lan manage
 
 ## Open design choices
 
-The seven interfaces in [product scope](product-scope.md) are candidates, and PA-Q02 maps them to the V1 applications. BR-814 places HR in the management area. Deployments remain open.
+The seven interfaces in [product scope](product-scope.md) are candidates, and PA-Q02 maps them to the V1 applications. BR-814 places HR in the management area. [T1-Q01](technical-design.md) sets the technology and hosting.

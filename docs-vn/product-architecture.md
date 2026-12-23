@@ -52,4 +52,4 @@ Nam giữ vai trò Cashier tại CN01 nên vào thẳng khu vực bán hàng. La
 
 ## Thiết kế còn mở
 
-Bảy giao diện trong [phạm vi sản phẩm](product-scope.md) là dự kiến, và PA-Q02 xếp chúng vào các ứng dụng của V1. BR-814 đặt HR trong khu vực quản lý. Cách triển khai chưa chốt.
+Bảy giao diện trong [phạm vi sản phẩm](product-scope.md) là dự kiến, và PA-Q02 xếp chúng vào các ứng dụng của V1. BR-814 đặt HR trong khu vực quản lý. [T1-Q01](technical-design.md) quy định công nghệ và nơi đặt máy chủ.
