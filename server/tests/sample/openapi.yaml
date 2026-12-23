@@ -1,0 +1,13 @@
+openapi: 3.0.3
+info: { title: Sample module for tests, version: "1" }
+paths:
+  /notes:
+    get: { operationId: listNotes, x-permission: notes.view, responses: { default: { description: any } } }
+    post: { operationId: addNote, x-permission: notes.edit, responses: { default: { description: any } } }
+  /notes/{id}:
+    parameters: [{ name: id, in: path, required: true, schema: { type: string } }]
+    get: { operationId: getNote, x-permission: notes.view, responses: { default: { description: any } } }
+    patch: { operationId: editNote, x-permission: notes.edit, responses: { default: { description: any } } }
+  /notes/{id}/approve:
+    parameters: [{ name: id, in: path, required: true, schema: { type: string } }]
+    post: { operationId: approveNote, x-permission: notes.approve, responses: { default: { description: any } } }

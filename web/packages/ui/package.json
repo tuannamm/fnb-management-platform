@@ -1,0 +1,1 @@
+{ "name": "@fnb/ui", "private": true, "type": "module", "exports": { ".": "./src/index.ts", "./styles.css": "./src/styles.css" } }

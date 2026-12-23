@@ -1,0 +1,41 @@
+openapi: 3.0.3
+info:
+  title: F&B PRO API
+  version: 0.1.0
+servers:
+  - url: /api/v1
+paths:
+  /health:
+    get:
+      operationId: getHealth
+      summary: Tells whether the server and its database answer.
+      # Every operation names its permission (SRS-0.7). "public" needs no sign-in.
+      x-permission: public
+      responses:
+        "200":
+          description: Server and database answer.
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Health" }
+        default:
+          description: Error
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Error" }
+components:
+  schemas:
+    Health:
+      type: object
+      required: [status, time]
+      properties:
+        status: { type: string, enum: [ok] }
+        time: { type: string, format: date-time }
+    Error:
+      type: object
+      required: [code, message, request_id]
+      properties:
+        code:
+          type: string
+          enum: [signed_out, verify_again, not_found, not_allowed, invalid_input, changed, wrong_state, repeated_id, too_many, read_only, system_error]
+        message: { type: string }
+        request_id: { type: string }
