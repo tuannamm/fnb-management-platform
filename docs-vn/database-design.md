@@ -2,7 +2,7 @@
 
 [Thiết kế kỹ thuật](technical-design.md) · [Cấu trúc mã nguồn](code-structure.md) · [SRS phần 1a](srs/01a-accounts-and-sign-in.md)
 
-**Trạng thái: chủ sản phẩm đã duyệt (T1-Q06).** Bản đồ bao gồm toàn bộ đợt 1. Các cột được liệt kê cho phần nền móng và phần 1a. Mỗi phần sau bổ sung cột cùng lúc với SRS của phần đó. Chưa tạo bảng nào.
+**Trạng thái: chủ sản phẩm đã duyệt (T1-Q06).** Bản đồ bao gồm toàn bộ đợt 1. Các cột được liệt kê cho phần nền móng và phần 1a. Mỗi phần sau bổ sung cột cùng lúc với SRS của phần đó. Các bảng nền móng đã có trên nhánh của phần 0.
 
 ## Quy tắc cho mọi bảng
 
@@ -70,6 +70,7 @@ Báo cáo không có bảng riêng.
 | `id`, `at` | uuid, thời gian | |
 | `organization_id` | uuid, có thể trống | Trống với sự kiện của nền tảng |
 | `actor_account_id`, `actor_role`, `scope` | uuid, chữ, chữ | Vai trò đã dùng (BR-515) |
+| `permission` | chữ | Quyền được yêu cầu |
 | `event`, `object_type`, `object_id` | chữ, chữ, uuid | Danh sách sự kiện cố định (BR-615) |
 | `result`, `reason` | chữ | Được phép, bị từ chối hoặc thất bại |
 | `old_values`, `new_values` | jsonb | Chỉ giá trị đã che (BR-617) |
@@ -82,8 +83,8 @@ Tài khoản của ứng dụng chỉ thêm và đọc được, không sửa v�
 | Cột | Kiểu | Ghi chú |
 |---|---|---|
 | `scope_id`, `action_id` | uuid, uuid | Duy nhất theo cặp. Phạm vi là doanh nghiệp, hoặc tài khoản khi ở ngoài doanh nghiệp |
-| `content_hash` | bytes | Cùng mã nhưng khác nội dung thì từ chối |
-| `status`, `result` | smallint, jsonb | Câu trả lời đầu tiên |
+| `content_hash` | bytes | Gồm người dùng, thao tác và nội dung. Cùng mã mà khác một trong ba thì bị từ chối |
+| `status`, `record_id` | smallint, uuid | Kết quả đầu tiên. Lần gửi lại đọc bản ghi theo quyền hiện tại, nên ở đây không lưu giá trị cá nhân nào |
 | `created_at` | thời gian | Giữ 7 ngày |
 
 ## Phần 1a

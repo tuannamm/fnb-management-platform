@@ -2,7 +2,7 @@
 
 [Thiết kế kỹ thuật](technical-design.md) · [Thiết kế cơ sở dữ liệu](database-design.md) · [SRS](srs/00-common.md)
 
-**Trạng thái: chủ sản phẩm đã duyệt (T1-Q05).** Chưa tạo thư mục nào.
+**Trạng thái: chủ sản phẩm đã duyệt (T1-Q05).** Phần 0 đã theo cấu trúc này.
 
 ## Kho mã
 

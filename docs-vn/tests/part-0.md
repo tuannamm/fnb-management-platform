@@ -2,7 +2,7 @@
 
 [Cách kiểm thử](README.md) · [Bảng đối chiếu yêu cầu](../srs/traceability.md) · [Thiết kế kỹ thuật](../technical-design.md)
 
-**Trạng thái: bản nháp chờ chủ sản phẩm duyệt.** Chưa viết hoặc chạy kiểm thử nào.
+**Trạng thái: mọi test case đều có kiểm thử đạt trên nhánh của phần 0.** Chủ sản phẩm chưa nghiệm thu phần này.
 
 29 test case bao phủ đủ 19 quy tắc của phần này.
 

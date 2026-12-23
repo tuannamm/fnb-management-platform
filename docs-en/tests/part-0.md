@@ -2,7 +2,7 @@
 
 [Test method](README.md) · [Requirement map](../srs/traceability.md) · [Technical design](../technical-design.md)
 
-**Status: draft for review by the product owner.** No test has been written or run.
+**Status: every case has a passing test on the branch of part 0.** The product owner has not accepted the part yet.
 
 29 test cases cover all 19 rules of this part.
 

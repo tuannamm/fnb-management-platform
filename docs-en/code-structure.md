@@ -2,7 +2,7 @@
 
 [Technical design](technical-design.md) · [Database design](database-design.md) · [SRS](srs/00-common.md)
 
-**Status: approved by the product owner (T1-Q05).** No folder has been created yet.
+**Status: approved by the product owner (T1-Q05).** Part 0 follows this structure.
 
 ## Repository
 

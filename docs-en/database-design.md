@@ -2,7 +2,7 @@
 
 [Technical design](technical-design.md) · [Code structure](code-structure.md) · [SRS part 1a](srs/01a-accounts-and-sign-in.md)
 
-**Status: approved by the product owner (T1-Q06).** The map covers all of stage 1. Columns are listed for the foundation and part 1a. Each later part adds its columns together with its SRS. Nothing has been created yet.
+**Status: approved by the product owner (T1-Q06).** The map covers all of stage 1. Columns are listed for the foundation and part 1a. Each later part adds its columns together with its SRS. The foundation tables exist on the branch of part 0.
 
 ## Rules for every table
 
@@ -70,6 +70,7 @@ Reports have no tables of their own.
 | `id`, `at` | uuid, time | |
 | `organization_id` | uuid, may be empty | Empty for platform events |
 | `actor_account_id`, `actor_role`, `scope` | uuid, text, text | The role that was used (BR-515) |
+| `permission` | text | The permission that was asked for |
 | `event`, `object_type`, `object_id` | text, text, uuid | Fixed event list (BR-615) |
 | `result`, `reason` | text | Allowed, refused or failed |
 | `old_values`, `new_values` | jsonb | Masked values only (BR-617) |
@@ -82,8 +83,8 @@ The application account may add and read. It may neither change nor delete.
 | Column | Type | Note |
 |---|---|---|
 | `scope_id`, `action_id` | uuid, uuid | Unique together. The scope is the organization, or the account outside an organization |
-| `content_hash` | bytes | Different content with the same identifier is refused |
-| `status`, `result` | smallint, jsonb | The first answer |
+| `content_hash` | bytes | Covers the person, the operation and the content. A difference with the same identifier is refused |
+| `status`, `record_id` | smallint, uuid | The first result. A repeat reads the record again with the current rights, so no personal value is stored here |
 | `created_at` | time | Kept for 7 days |
 
 ## Part 1a
