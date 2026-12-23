@@ -21,7 +21,10 @@ function lost() {
 /** Asks the server until it answers. It never sends the user's data again (BR-462). */
 async function check() {
   clearTimeout(nextCheck);
-  const answered = await fetch("/api/v1/health").then((answer) => answer.ok, () => false);
+  const limit = new AbortController();
+  const timer = setTimeout(() => limit.abort(), checkEvery);
+  const answered = await fetch("/api/v1/health", { signal: limit.signal }).then((answer) => answer.ok, () => false);
+  clearTimeout(timer);
   if (answered) change({ online: true });
   else lost();
 }

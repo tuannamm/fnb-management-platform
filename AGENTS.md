@@ -27,6 +27,7 @@ Read [technical design](docs-en/technical-design.md), [code structure](docs-en/c
 - A test name starts with its test case and BR, such as `TestTC0_01_BR04_...`.
 - A module lives in `server/internal/modules/<name>` with `internal/http`, `internal/service` and `internal/store`. Other modules import only its public package. Follow the module levels in the code structure.
 - Every operation in `api/openapi.yaml` has `x-permission`. Run `make generate` after a change and never edit generated files.
+- Name the record in a path `{id}`, because the log of a refusal reads that name. Pass the gin context to the database and to `audit.Write`.
 - Reach business data only through `db.InOrganization`. Check a record with `Actor.Check` and filter lists with `Actor.Scopes`.
 - A new table with `organization_id` calls `core.isolate`, grants `fnb_app` only what it needs and links to other tables with `(organization_id, id)`. Never edit a migration that is on `main`.
 - Encrypt personal fields with `crypto`, write `audit` entries in the same transaction with masked values, and wrap actions that change data in `actionid.Run`.

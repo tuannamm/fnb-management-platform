@@ -65,7 +65,7 @@ func logRefusal(database *db.DB) func(context.Context, access.Refusal) {
 			})
 		})
 		if err != nil {
-			slog.ErrorContext(ctx, "refusal not logged", "request_id", refusal.RequestID, "error", err)
+			slog.ErrorContext(ctx, "refusal not logged", "request_id", refusal.RequestID, apierror.Cause(err))
 		}
 	}
 }
@@ -80,7 +80,11 @@ func requestID(c *gin.Context) {
 func recovery(c *gin.Context) {
 	defer func() {
 		if cause := recover(); cause != nil {
-			slog.ErrorContext(c.Request.Context(), "panic", "request_id", c.GetString(apierror.RequestIDKey), "cause", cause, "stack", string(debug.Stack()))
+			slog.ErrorContext(c.Request.Context(), "panic", "request_id", c.GetString(apierror.RequestIDKey), apierror.Cause(cause), "stack", string(debug.Stack()))
+			if c.Writer.Written() {
+				c.Abort()
+				return
+			}
 			apierror.Write(c, apierror.System)
 		}
 	}()

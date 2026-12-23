@@ -19,5 +19,9 @@ func Serve(ctx context.Context, server *http.Server) error {
 	}
 	wait, cancel := context.WithTimeout(context.WithoutCancel(ctx), stopLimit)
 	defer cancel()
-	return server.Shutdown(wait)
+	if err := server.Shutdown(wait); err != nil {
+		_ = server.Close() // cancels the requests that are still running
+		return err
+	}
+	return nil
 }

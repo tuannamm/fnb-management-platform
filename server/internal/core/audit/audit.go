@@ -47,7 +47,7 @@ type Entry struct {
 	RequestID      string
 }
 
-// Write adds the entry to tx. Inside a request it adds the request code itself.
+// Write adds the entry to tx. With the gin context as ctx it adds the request code itself.
 // The caller must return the error so that the change is undone as well.
 func Write(ctx context.Context, tx pgx.Tx, e Entry) error {
 	if !events[e.Event] {

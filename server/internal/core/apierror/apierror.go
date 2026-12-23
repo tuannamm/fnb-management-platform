@@ -38,16 +38,21 @@ const RequestIDKey = "request_id"
 // CodeKey is the gin context key of the error code that was answered.
 const CodeKey = "error_code"
 
+// Cause describes an unexpected error or panic for the server log. The text of a PostgreSQL error may repeat a sent
+// value, so only its code and place are named.
+func Cause(cause any) slog.Attr {
+	err, _ := cause.(error)
+	if pg := (*pgconn.PgError)(nil); errors.As(err, &pg) {
+		return slog.Group("postgres", "sqlstate", pg.Code, "table", pg.TableName, "constraint", pg.ConstraintName)
+	}
+	return slog.Any("cause", cause)
+}
+
 // Write answers with the error. An unknown error becomes system_error and its text goes only to the server log.
 func Write(c *gin.Context, err error) {
 	var known *Error
 	if !errors.As(err, &known) {
-		cause := slog.Any("error", err)
-		// The text of a PostgreSQL error may repeat a sent value, so only its code and place are logged.
-		if pg := (*pgconn.PgError)(nil); errors.As(err, &pg) {
-			cause = slog.Group("postgres", "sqlstate", pg.Code, "table", pg.TableName, "constraint", pg.ConstraintName)
-		}
-		slog.ErrorContext(c.Request.Context(), "request failed", "request_id", c.GetString(RequestIDKey), cause)
+		slog.ErrorContext(c.Request.Context(), "request failed", "request_id", c.GetString(RequestIDKey), Cause(err))
 		known = System
 	}
 	c.Set(CodeKey, known.Code)
