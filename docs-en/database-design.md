@@ -2,7 +2,7 @@
 
 [Technical design](technical-design.md) · [Code structure](code-structure.md) · [SRS part 1a](srs/01a-accounts-and-sign-in.md)
 
-**Status: approved by the product owner (T1-Q06).** The map covers all of stage 1. Columns are listed for the foundation and part 1a. Each later part adds its columns together with its SRS. The foundation tables exist on the branch of part 0.
+**Status: approved by the product owner (T1-Q06).** The map covers all of stage 1. Columns are listed for the foundation and part 1a. Each later part adds its columns together with its SRS. The foundation tables exist on `main`.
 
 ## Rules for every table
 

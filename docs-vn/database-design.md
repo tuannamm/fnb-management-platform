@@ -2,7 +2,7 @@
 
 [Thiết kế kỹ thuật](technical-design.md) · [Cấu trúc mã nguồn](code-structure.md) · [SRS phần 1a](srs/01a-accounts-and-sign-in.md)
 
-**Trạng thái: chủ sản phẩm đã duyệt (T1-Q06).** Bản đồ bao gồm toàn bộ đợt 1. Các cột được liệt kê cho phần nền móng và phần 1a. Mỗi phần sau bổ sung cột cùng lúc với SRS của phần đó. Các bảng nền móng đã có trên nhánh của phần 0.
+**Trạng thái: chủ sản phẩm đã duyệt (T1-Q06).** Bản đồ bao gồm toàn bộ đợt 1. Các cột được liệt kê cho phần nền móng và phần 1a. Mỗi phần sau bổ sung cột cùng lúc với SRS của phần đó. Các bảng nền móng đã có trên `main`.
 
 ## Quy tắc cho mọi bảng
 

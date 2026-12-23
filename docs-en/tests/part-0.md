@@ -2,7 +2,7 @@
 
 [Test method](README.md) · [Requirement map](../srs/traceability.md) · [Technical design](../technical-design.md)
 
-**Status: every case has a passing test on the branch of part 0.** The product owner has not accepted the part yet.
+**Status: every case has a passing test. The product owner has accepted part 0 and it is on `main`.**
 
 29 test cases cover all 19 rules of this part.
 
