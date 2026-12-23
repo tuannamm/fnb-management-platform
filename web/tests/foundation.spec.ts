@@ -101,6 +101,27 @@ test.describe("TC-0.27 BR-462 connection is cut", () => {
     expect(calls, "only the first attempt was sent").toEqual([`POST ${business}api/v1/sample`]);
   });
 
+  test("a check that never gets an answer does not block saving for good", async ({ page }) => {
+    let checks = 0;
+    await page.route("**/api/v1/**", (route) => {
+      if (route.request().method() === "POST") return route.abort();
+      // The first check hangs, as on weak Wi-Fi. The later ones are answered.
+      return ++checks === 1 ? undefined : route.fulfill({ json: { status: "ok" } });
+    });
+    await page.clock.install({ time: at("14:05") });
+    await page.goto(`${business}dev/sample`);
+    await save(page).press("Enter");
+    await expect(bar(page)).toBeVisible();
+
+    await page.clock.runFor(6_000);
+    await expect.poll(() => checks).toBe(1);
+    await expect(async () => {
+      await page.clock.runFor(6_000);
+      await expect(bar(page)).toHaveCount(0, { timeout: 200 });
+    }).toPass({ timeout: 3000 });
+    await expect(save(page)).toBeEnabled();
+  });
+
   test("the bar stays in view on a long page", async ({ page, context }) => {
     await page.route("**/api/v1/**", (route) => route.abort());
     await openAt(page, "14:05");

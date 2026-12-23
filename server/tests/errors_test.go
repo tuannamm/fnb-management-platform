@@ -19,6 +19,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
+	"github.com/jackc/pgx/v5/pgconn"
 
 	"fnb/server/internal/app"
 	"fnb/server/internal/core/access"
@@ -276,5 +277,32 @@ func TestTC0_23_SRS0_5_PanicIsLoggedOnceWithoutTheRequest(t *testing.T) {
 				t.Errorf("the log line with the request id holds no stack: %s", logged)
 			}
 		})
+	}
+}
+
+func TestTC0_23_SRS0_5_PanicWithADatabaseErrorHidesSentValues(t *testing.T) {
+	printed := captureOutput(t)
+	probe := newProbe(t, func(*gin.Context) {
+		panicsForTheTest(&pgconn.PgError{Code: "22P02", Message: `invalid input syntax for type uuid: "bi-mat-7731"`})
+	})
+	w := httptest.NewRecorder()
+	probe.ServeHTTP(w, httptest.NewRequestWithContext(t.Context(), http.MethodGet, "/api/v1/probe", nil))
+
+	wantError(t, w, apierror.System)
+	if text := printed(); strings.Contains(text, "bi-mat-7731") || !strings.Contains(text, "22P02") {
+		t.Errorf("server log = %q, want SQLSTATE 22P02 without the sent value", text)
+	}
+}
+
+func TestTC0_23_SRS0_5_PanicAfterTheAnswerStartedAddsNothing(t *testing.T) {
+	captureOutput(t)
+	probe := newProbe(t, func(c *gin.Context) {
+		c.String(http.StatusOK, "started")
+		panicsForTheTest("late")
+	})
+	w := httptest.NewRecorder()
+	probe.ServeHTTP(w, httptest.NewRequestWithContext(t.Context(), http.MethodGet, "/api/v1/probe", nil))
+	if w.Body.String() != "started" {
+		t.Errorf("answer = %q, want only the part that was already written", w.Body)
 	}
 }

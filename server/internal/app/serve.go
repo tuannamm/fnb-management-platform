@@ -6,7 +6,9 @@ import (
 	"time"
 )
 
-// Serve listens on server.Addr until ctx is cancelled. Then it waits at most 10 seconds for running requests.
+var stopLimit = 10 * time.Second
+
+// Serve listens on server.Addr until ctx is cancelled. Then it waits at most stopLimit for running requests.
 func Serve(ctx context.Context, server *http.Server) error {
 	failed := make(chan error, 1)
 	go func() { failed <- server.ListenAndServe() }()
@@ -15,7 +17,7 @@ func Serve(ctx context.Context, server *http.Server) error {
 		return err
 	case <-ctx.Done():
 	}
-	wait, cancel := context.WithTimeout(context.WithoutCancel(ctx), 10*time.Second)
+	wait, cancel := context.WithTimeout(context.WithoutCancel(ctx), stopLimit)
 	defer cancel()
 	return server.Shutdown(wait)
 }
