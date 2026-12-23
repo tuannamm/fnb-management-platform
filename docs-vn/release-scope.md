@@ -50,7 +50,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A2-Q05 · Đăng nhập | 14 | 19 | 6 | 10 |
 | A2-Q06 · Mật khẩu, PIN và MFA | 13 | 9 | 5 | 1 |
 | A2-Q07 · Phiên trực tuyến | 1 | 0 | 7 | 0 |
-| A2-R01 · Xác minh số điện thoại | 0 | 0 | 1 | 0 |
+| A2-R01 · Xác minh số điện thoại và email | 0 | 0 | 1 | 0 |
 | A3-Q01 · Mô hình vai trò và phân quyền | 5 | 0 | 4 | 0 |
 | A3-Q02 · Danh sách vai trò mặc định | 3 | 0 | 5 | 0 |
 | A3-Q03 · Cấu trúc quyền và phạm vi dữ liệu | 5 | 0 | 4 | 0 |

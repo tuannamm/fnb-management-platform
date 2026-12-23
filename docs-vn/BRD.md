@@ -1600,7 +1600,7 @@ Mỗi người sử dụng một tài khoản nghiệp vụ cá nhân xuyên su�
 
 > **V1**
 
-Nghiệm thu đề xuất — Tài khoản thứ hai dùng email đã xác minh của Hà bị từ chối và chuyển sang kiểm tra danh tính.
+Nghiệm thu đề xuất — Tài khoản thứ hai dùng email của Hà bị từ chối và chuyển sang kiểm tra danh tính.
 
 ### BR-246 · A2-Q01.3
 Có, quản lý hai đối tượng độc lập và cho phép liên kết.
@@ -1632,11 +1632,11 @@ Mã định danh duy nhất do hệ thống sinh ra, không thay đổi trong su
 Nghiệm thu đề xuất — Hà đổi số điện thoại, email và tên đăng nhập. Mã tài khoản giữ nguyên trong mọi bản ghi.
 
 ### BR-251 · A2-Q01.8
-Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài. BR-815 bỏ việc đăng nhập bằng số điện thoại trong V1.
+Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài. Trong V1, BR-815 chỉ cho đăng nhập bằng tên đăng nhập.
 
-> **V1** · Username và email đã xác minh (BR-815) · **Enhance** · điện thoại và nhà cung cấp ngoài
+> **V1** · Username (BR-815) · **Enhance** · điện thoại, email và nhà cung cấp ngoài
 
-Quy tắc V1 — Đăng nhập bằng tên đăng nhập và email đã xác minh (BR-815). Không có nhà cung cấp bên ngoài.
+Quy tắc V1 — Chỉ đăng nhập bằng tên đăng nhập (BR-815). Không có nhà cung cấp bên ngoài.
 
 Nghiệm thu đề xuất — Trang đăng nhập không có nút Google hay Facebook.
 
@@ -1653,11 +1653,11 @@ Mỗi tài khoản được có nhiều email và số điện thoại, phân bi
 > **Enhance**
 
 ### BR-254 · A2-Q01.11
-Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm. Trong V1, BR-815 chỉ áp dụng quy tắc này cho email.
+Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm. Trong V1, BR-815 áp dụng quy tắc này cho email chưa xác minh.
 
 > **V1**
 
-Nghiệm thu đề xuất — Email đã xác minh của Hà không thể dùng để đăng nhập tài khoản của Nam.
+Nghiệm thu đề xuất — Nam không lưu được email của tài khoản Hà làm email của mình.
 
 ### BR-255 · A2-Q01.12
 Username phải duy nhất trên toàn nền tảng. Mã nhân viên vẫn theo phạm vi doanh nghiệp tại BR-256.
@@ -1820,7 +1820,7 @@ Yêu cầu tên hiển thị, số điện thoại cá nhân bắt buộc theo B
 
 > **V1**
 
-Nghiệm thu đề xuất — Hồ sơ chỉ có tên hiển thị, số điện thoại và email đã xác minh vẫn kích hoạt được.
+Nghiệm thu đề xuất — Hồ sơ chỉ có tên hiển thị, số điện thoại và email vẫn kích hoạt được.
 
 ### BR-280 · A2-Q02.5
 Có, phân biệt mức độ hoàn thiện theo từng mục đích sử dụng và yêu cầu nghiệp vụ.
@@ -2109,7 +2109,7 @@ Không, mỗi lời mời cấp tài khoản phải gắn với một người n
 
 > **V1**
 
-Nghiệm thu đề xuất — Lời mời của Lan bị chuyển cho Nam. Nam không xác minh được email của Lan nên không có gì được kích hoạt.
+Nghiệm thu đề xuất — Liên kết của Lan đã bị người khác dùng. Lan mở thì bị từ chối, người mời thấy ai đã chấp nhận và thu hồi quyền.
 
 ### BR-327 · A2-Q03.18
 Người dùng tự thiết lập phương thức xác thực trong quá trình kích hoạt sau khi xác minh.
@@ -2123,14 +2123,14 @@ Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất k
 
 > **V1**
 
-Nghiệm thu đề xuất — Trong V1, người dùng nhập số điện thoại và xác minh email. Số điện thoại hiện là chưa xác minh (BR-815).
+Nghiệm thu đề xuất — Trong V1, người dùng nhập số điện thoại và kích hoạt mà không cần mã. Số điện thoại hiện là chưa xác minh (BR-815).
 
 ### BR-329 · A2-Q03.20
-Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh.
+Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh. BR-815 thay quy tắc này trong V1.
 
 > **V1**
 
-Nghiệm thu đề xuất — Email chưa xác minh không dùng được để đăng nhập hay lấy lại mật khẩu.
+Nghiệm thu đề xuất — Trong V1, email chưa được xác minh. Email nhận mã lấy lại mật khẩu nhưng không dùng để đăng nhập (BR-815).
 
 ### BR-330 · A2-Q03.21
 Thực hiện các bước phù hợp với loại tài khoản gồm kiểm tra lời mời, xem phạm vi, xác minh, xác nhận tham gia, hoàn thành hồ sơ tối thiểu, thiết lập xác thực, xác nhận điều khoản áp dụng, kích hoạt và kiểm tra quyền.
@@ -2458,7 +2458,7 @@ Dùng một ô chung cho username, email hoặc số điện thoại, xử lý �
 
 > **V1**
 
-Nghiệm thu đề xuất — "Ha@Example.com" và "ha@example.com" tìm ra cùng một tài khoản.
+Nghiệm thu đề xuất — "Ha.Nguyen" và "ha.nguyen" tìm ra cùng một tài khoản.
 
 ### BR-386 · A2-Q05.9
 Không cho phép username có định dạng dễ nhầm với email hoặc số điện thoại đăng nhập.
@@ -3386,7 +3386,7 @@ Dùng một chứng từ chung. Bên gửi là đơn vị quản lý, bên nhậ
 Nghiệm thu đề xuất — K01 ghi xuất 10 kg và CN01 ghi nhận 9 kg trên cùng chứng từ. CN01 không sửa được số 10 kg và không thấy tồn của K01.
 
 ### BR-526 · A4-Q01.6
-Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. BR-622 quy định bằng chứng và BR-624 quy định cách xử lý tranh chấp. Trong V1, liên hệ đã xác minh là email (BR-815).
+Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. BR-622 quy định bằng chứng và BR-624 quy định cách xử lý tranh chấp. Trong V1, nền tảng kiểm tra đầu mối bằng tay và dùng email (BR-815).
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
@@ -4145,7 +4145,7 @@ Chỉ Organization Admin được xuất nhật ký, theo khoảng thời gian �
 Nghiệm thu đề xuất — Branch Manager Lan lọc được các lần hoàn tiền tại CN01 trên màn hình nhưng không có thao tác xuất.
 
 ### BR-619 · A8-Q01.7
-Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này. Cảnh báo được gửi đến email đã xác minh (BR-815).
+Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này. Cảnh báo được gửi đến email đã khai báo (BR-815).
 
 | Cảnh báo | Ví dụ |
 |---|---|
@@ -5783,11 +5783,11 @@ Nghiệm thu đề xuất — Lan đăng nhập bằng MFA lúc 07:00 và duyệ
 Nghiệm thu đề xuất — Người dùng HR của CN01 mở khu vực quản lý và thấy hồ sơ nhân viên của CN01. Báo cáo bán hàng ngày không hiện, và liên kết trực tiếp đến báo cáo bị từ chối.
 
 ### BR-815 · A2-R01
-V1 không xác minh số điện thoại cá nhân. Số điện thoại vẫn bắt buộc (BR-252) để liên hệ, được ghi là "chưa xác minh" và không dùng để đăng nhập, nhận mã, khôi phục hay nhận thông báo bảo mật. Hai tài khoản được có cùng số điện thoại, và người tạo tài khoản thứ hai chỉ thấy cảnh báo trong phạm vi doanh nghiệp mình. Thay vào đó, mọi tài khoản cần có email, được xác minh bằng mã trước khi kích hoạt. Người dùng đăng nhập bằng tên đăng nhập hoặc email đã xác minh. Mã, việc khôi phục và thông báo bảo mật đi qua email đã xác minh. Liên hệ đã xác minh của đầu mối chủ sở hữu cũng là email. Dịch vụ gửi email phục vụ tin về tài khoản, bảo mật và dịch vụ (BR-789), không tính là kết nối nghiệp vụ theo BR-791. Quy tắc này thay BR-328 trong V1 và sửa BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 và BR-626. Phần này thuộc đợt 1.
+V1 chưa xác minh số điện thoại lẫn email cá nhân. Cả hai là trường bắt buộc (BR-252), chỉ được kiểm tra đúng dạng và được ghi là "chưa xác minh". Người dùng chỉ đăng nhập bằng tên đăng nhập, vì BR-384 chỉ cho dùng thông tin đã xác minh. Liên kết mời được gửi đến email, và người mời cũng sao chép được liên kết. Mã lấy lại mật khẩu và thông báo bảo mật được gửi đến email đã khai báo. Mỗi email chỉ thuộc một tài khoản nghiệp vụ tại một thời điểm, còn hai tài khoản được có cùng số điện thoại. Người kích hoạt bằng email đã có người dùng được yêu cầu đăng nhập bằng tài khoản có sẵn. Khi lời mời được chấp nhận, người mời thấy tên và thời điểm, và thu hồi quyền được ngay (BR-338). Dịch vụ gửi email phục vụ tin về tài khoản, bảo mật và dịch vụ (BR-789), không tính là kết nối nghiệp vụ theo BR-791. Quy tắc này thay BR-328 và BR-329 trong V1 và sửa BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 và BR-626. Phần này thuộc đợt 1.
 
-> **V1** · Email đã xác minh · **Enhance** · xác minh số điện thoại và đăng nhập bằng số điện thoại
+> **V1** · Bắt buộc có số điện thoại và email, chưa xác minh · **Enhance** · xác minh, và đăng nhập bằng số điện thoại hoặc email
 
-Nghiệm thu đề xuất — Lời mời của Lan bị người không đọc được email của Lan mở. Không tài khoản nào được kích hoạt.
+Nghiệm thu đề xuất — Lan nhập số điện thoại và email rồi kích hoạt tài khoản mà không cần mã nào. Cả hai hiện là chưa xác minh, và Lan đăng nhập bằng tên đăng nhập.
 
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).

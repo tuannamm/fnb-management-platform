@@ -74,7 +74,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 ### A8-Q01.7 — Which events send an alert?
 
-**B.** Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off. Alerts go to the verified email (BR-815).
+**B.** Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off. Alerts go to the email on file (BR-815).
 
 | Alert | Example |
 |---|---|

@@ -106,11 +106,11 @@ The application account may add and read. It may neither change nor delete.
 | Column | Type | Note |
 |---|---|---|
 | `account_id`, `kind` | uuid, text | `phone` or `email` |
-| `value_enc`, `value_fp` | bytes | |
-| `verified_at`, `use_for_sign_in`, `use_for_recovery` | time, boolean, boolean | Separate purposes (BR-287). In V1 the database refuses all three for a phone (BR-815) |
+| `value_enc`, `value_fp` | bytes | Fingerprint of an email unique for business accounts |
+| `verified_at`, `use_for_sign_in`, `use_for_recovery` | time, boolean, boolean | Separate purposes (BR-287). In V1 all three stay empty or false, except recovery for the email (BR-815) |
 | `ended_at` | time | Old values stay in the history |
 
-One verified email used for sign-in belongs to one business account at a time. The database keeps this unique (BR-254).
+One email belongs to one business account at a time, although it is not verified in V1 (BR-815). The database keeps this unique (BR-254).
 
 ### Sign-in methods
 

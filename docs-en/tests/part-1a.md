@@ -28,7 +28,7 @@
 | TC-1a.11 | BR-06 | API | Only the brand name is filled | It is submitted | Refused, and nothing is created |
 | TC-1a.12 | BR-02, BR-310, BR-465 | API | A new organization has one administrator | Platform Admin tries to create a cashier | Refused |
 | TC-1a.13 | BR-316, BR-815 | API | The administrator has a phone but no email | It is submitted | Refused at the email field |
-| TC-1a.14 | BR-526, BR-815 | API | An owner contact is entered | The organization is created | The contact has no access and shows as not yet verified |
+| TC-1a.14 | BR-526, BR-815 | API | An owner contact is entered | The organization is created | The contact has no access and shows as not yet checked |
 | TC-1a.15 | BR-254, BR-815 | API | The invited email belongs to an active account | The organization is created | The answer equals that for an unknown email |
 | TC-1a.16 | BR-318, BR-255 | API | "lan.mc" exists in another organization | It is assigned again | Refused with a message at the username field |
 | TC-1a.17 | BR-386 | Unit | The names "0912345678", "ha@moc", "1lan", "lan" and "Lan.mc" | Each is checked | All are refused, while "lan.mc" is accepted |
@@ -43,10 +43,10 @@
 | TC-1a.21 | BR-323 | API | An invitation is sent again | The first link is opened | Refused, while the second works |
 | TC-1a.22 | BR-323 | API | An invitation was sent again 5 times in 24 hours | It is sent a sixth time | Refused with the time of the next try |
 | TC-1a.23 | BR-324 | API | An invitation is revoked | Its link is opened a second later | Refused |
-| TC-1a.24 | BR-326, BR-815 | API | The link was forwarded | The receiver enters a wrong email code 5 times | The code ends and no account is activated |
+| TC-1a.24 | BR-326, BR-815 | API | Somebody has used Lan's link | Lan opens it | Refused with the advice to ask the inviter, who sees the name and time of the acceptance |
 | TC-1a.25 | BR-326 | API | Two people open the same link at once | Both finish | One account is activated and the other is refused |
 | TC-1a.26 | BR-252, BR-317 | API | The phone is empty | Activation is finished | Refused at the phone field |
-| TC-1a.27 | BR-328, BR-815 | API | A phone is entered and the email is verified | Activation is finished | The account is active and the phone shows as not verified |
+| TC-1a.27 | BR-328, BR-815 | API | A phone and an email are entered | Activation is finished | The account is active without any code, and both show as not verified |
 | TC-1a.28 | BR-279, BR-282, BR-281 | API | Only the required profile fields are filled | Activation is finished | "Nguyễn Thu Hà" and "Hà" are saved exactly |
 | TC-1a.29 | BR-327, BR-434 | API | Activation is finished | Answers, logs and messages are searched | The password appears nowhere |
 | TC-1a.30 | BR-330 | API | The person stops after the password step | Sign-in is tried | Refused, and the valid link continues later |
@@ -55,20 +55,20 @@
 | TC-1a.33 | BR-331 | API | Nam is signed in | Nam accepts an invitation sent to Hà | Refused, with "wrong recipient" offered |
 | TC-1a.34 | BR-336, BR-337 | API | An invitation expires | The administrator opens the list | The state is expired and the account elsewhere stays active |
 | TC-1a.35 | BR-336 | API | The email service refuses a message | The administrator opens the list | The invitation shows that delivery failed |
-| TC-1a.36 | BR-245 | API | Hà has an active account | A second account with the same email is activated | Refused and passed to identity review |
+| TC-1a.36 | BR-245, BR-254, BR-815 | API | Hà has an active account | A second account with the same email is activated | Refused, with the request to sign in with the existing account |
 
 ## Sign-in · SRS-1a.6
 
 | Test | Rules | Level | Given | When | Then |
 |---|---|---|---|---|---|
-| TC-1a.37 | BR-251, BR-385, BR-815 | API | The account "ha.nguyen" has the email ha@example.com | Sign-in uses "HA.nguyen", "Ha@Example.com" and the phone | The first two work and the phone gets the general message |
-| TC-1a.38 | BR-329, BR-384 | API | An email is entered but not verified | It is used to sign in | Refused with the general message |
-| TC-1a.39 | BR-287, BR-384 | API | A verified email is only for contact | It is used to sign in | Refused with the general message |
+| TC-1a.37 | BR-251, BR-385, BR-815 | API | The account "ha.nguyen" has an email and a phone | Sign-in uses "Ha.Nguyen", the email and the phone | The first works, and the others get the general message |
+| TC-1a.38 | BR-329, BR-815 | API | Hà's email was changed | Recovery is started with the username | The code goes only to the new email |
+| TC-1a.39 | BR-287, BR-384, BR-815 | Database | A phone and an email were saved | The contacts are read | Neither is marked as verified or allowed for sign-in |
 | TC-1a.40 | BR-421 | API | An unknown name and a wrong password | Both are tried 50 times | The message is equal and the average times differ by less than 50 ms |
 | TC-1a.41 | BR-422 | API | A password was wrong 5 times | The right password is sent at once | Refused with a wait of 1 minute, and it works after that |
 | TC-1a.42 | BR-422 | Unit | Failures continue | The wait is calculated | 1, 2, 4, 8, 15 and 15 minutes |
 | TC-1a.43 | BR-422 | API | The account must wait | Recovery by email is started | It works |
-| TC-1a.44 | BR-423 | API | Hà signs in on a new device | The sign-in succeeds | One notice goes to the verified email |
+| TC-1a.44 | BR-423 | API | Hà signs in on a new device | The sign-in succeeds | One notice goes to the email on file |
 | TC-1a.45 | BR-433 | Browser | A password was pasted and shown | The page is left and opened again | The field is empty and hidden |
 | TC-1a.46 | BR-378, BR-379, BR-383 | Browser | The business address is open | The page is inspected | There is one form without outside providers, email link or PIN |
 | TC-1a.47 | BR-398 | Browser | A link to a page was opened before sign-in | Sign-in succeeds | The page opens when the right exists, otherwise a notice appears |
@@ -149,7 +149,7 @@
 |---|---|---|---|---|---|
 | TC-1a.98 | BR-244, BR-250 | API | Hà changes the name and the email | The account is read | The identifier is unchanged |
 | TC-1a.99 | BR-276, BR-278 | API | HR changes the employee record | The personal profile is read | Unchanged, and it has no address or citizen ID field |
-| TC-1a.100 | BR-292, BR-306 | API | Hà enters a new email without confirming it | Sign-in uses the old and the new one | Only the old one works, and the history shows masked values |
+| TC-1a.100 | BR-292, BR-306 | API | Hà changes the email after verification | The change is saved | The old email receives a notice, and the history shows masked values |
 | TC-1a.101 | BR-263, BR-254 | API | The new email belongs to Nam | Hà enters it | Refused without naming the account |
 | TC-1a.102 | BR-286 | Browser | An account has no photo | The top bar is shown | It shows the first letter of the display name |
 | TC-1a.103 | BR-815 | API | Two people in Mây Coffee have the same phone | The second is created | It works with a warning, and no other organization is named |

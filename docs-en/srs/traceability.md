@@ -58,7 +58,7 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | BR-250 | A2-Q01.7 | What permanently identifies an account? | V1 | TC-1a.98 |
 | BR-251 | A2-Q01.8 | Which login identifiers are supported? | split | TC-1a.37 |
 | BR-252 | A2-Q01.9 | Is a personal phone mandatory? | V1 | TC-1a.26 |
-| BR-254 | A2-Q01.11 | Can a login email or phone identify several business accounts? | V1 | TC-1a.15, TC-1a.101 |
+| BR-254 | A2-Q01.11 | Can a login email or phone identify several business accounts? | V1 | TC-1a.15, TC-1a.36, TC-1a.101 |
 | BR-255 | A2-Q01.12 | Are usernames globally unique? | V1 | TC-1a.16 |
 | BR-263 | A2-Q01.20 | How are reassigned phone numbers handled? | V1 | TC-1a.101 |
 | BR-270 | A2-Q01.27 | Can staff and customer accounts be shared? | split | TC-1a.50 |
@@ -96,7 +96,7 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | BR-380 | A2-Q05.3 | When is the organization selected? | V1 | TC-1a.62 |
 | BR-382 | A2-Q05.5 | How do Platform Admins sign in? | V1 | TC-1a.01 |
 | BR-383 | A2-Q05.6 | Which methods are supported? | split | TC-1a.46 |
-| BR-384 | A2-Q05.7 | Which phones and emails can be used? | V1 | TC-1a.38, TC-1a.39 |
+| BR-384 | A2-Q05.7 | Which phones and emails can be used? | V1 | TC-1a.39 |
 | BR-385 | A2-Q05.8 | Can users enter several identifier types in one field? | V1 | TC-1a.37 |
 | BR-386 | A2-Q05.9 | Can usernames resemble email addresses or phone numbers? | V1 | TC-1a.17 |
 | BR-395 | A2-Q05.18 | What if only one organization is eligible? | V1 | TC-1a.61 |
@@ -151,7 +151,7 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | BR-621 | A8-Q02.2 | Who appoints platform staff? | split | TC-1a.04, TC-1a.05, TC-1a.06, TC-1a.07 |
 | BR-626 | A8-Q02.7 | What if a user loses both phone and recovery codes? | split | TC-1a.95, TC-1a.96, TC-1a.97 |
 | BR-634 | A8-R01 | How long is an invitation valid? | V1 | TC-1a.18, TC-1a.19, TC-1a.20 |
-| BR-815 | A2-R01 | Is the personal phone verified in V1? | split | TC-1a.13, TC-1a.14, TC-1a.15, TC-1a.24, TC-1a.27, TC-1a.37, TC-1a.103 |
+| BR-815 | A2-R01 | Is the personal phone verified in V1? | split | TC-1a.13, TC-1a.14, TC-1a.15, TC-1a.24, TC-1a.27, TC-1a.36, TC-1a.37, TC-1a.38, TC-1a.39, TC-1a.103 |
 
 ## Part 1b · Members, invitations and roles
 

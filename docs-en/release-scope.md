@@ -50,7 +50,7 @@ Stage 1 adds the brand name and available logo to receipts (BR-774). Stage 2 add
 | A2-Q05 · Login | 14 | 19 | 6 | 10 |
 | A2-Q06 · Passwords, PINs and MFA | 13 | 9 | 5 | 1 |
 | A2-Q07 · Online sessions | 1 | 0 | 7 | 0 |
-| A2-R01 · Phone verification | 0 | 0 | 1 | 0 |
+| A2-R01 · Phone and email verification | 0 | 0 | 1 | 0 |
 | A3-Q01 · Role and permission model | 5 | 0 | 4 | 0 |
 | A3-Q02 · Default role catalog | 3 | 0 | 5 | 0 |
 | A3-Q03 · Permissions and data scope | 5 | 0 | 4 | 0 |

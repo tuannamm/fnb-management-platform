@@ -58,7 +58,7 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | BR-250 | A2-Q01.7 | Hệ thống sử dụng thông tin nào làm định danh cố định của tài khoản? | V1 | TC-1a.98 |
 | BR-251 | A2-Q01.8 | Hỗ trợ những loại định danh đăng nhập nào? | hỗn hợp | TC-1a.37 |
 | BR-252 | A2-Q01.9 | Có bắt buộc người dùng phải có số điện thoại cá nhân không? | V1 | TC-1a.26 |
-| BR-254 | A2-Q01.11 | Một email hoặc số điện thoại có thể dùng để đăng nhập nhiều tài khoản nghiệp vụ không? | V1 | TC-1a.15, TC-1a.101 |
+| BR-254 | A2-Q01.11 | Một email hoặc số điện thoại có thể dùng để đăng nhập nhiều tài khoản nghiệp vụ không? | V1 | TC-1a.15, TC-1a.36, TC-1a.101 |
 | BR-255 | A2-Q01.12 | Username có cần duy nhất trên toàn nền tảng không? | V1 | TC-1a.16 |
 | BR-263 | A2-Q01.20 | Khi số điện thoại cũ đã được nhà mạng cấp cho người khác, hệ thống xử lý thế nào? | V1 | TC-1a.101 |
 | BR-270 | A2-Q01.27 | Có nên sử dụng chung tài khoản nghiệp vụ và tài khoản khách hàng không? | hỗn hợp | TC-1a.50 |
@@ -96,7 +96,7 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | BR-380 | A2-Q05.3 | Có bắt buộc chọn Organization trước khi đăng nhập không? | V1 | TC-1a.62 |
 | BR-382 | A2-Q05.5 | Tài khoản Platform Admin đăng nhập thế nào? | V1 | TC-1a.01 |
 | BR-383 | A2-Q05.6 | Hệ thống hỗ trợ các phương thức đăng nhập nào? | hỗn hợp | TC-1a.46 |
-| BR-384 | A2-Q05.7 | Người dùng có được đăng nhập bằng nhiều số điện thoại hoặc email đã liên kết không? | V1 | TC-1a.38, TC-1a.39 |
+| BR-384 | A2-Q05.7 | Người dùng có được đăng nhập bằng nhiều số điện thoại hoặc email đã liên kết không? | V1 | TC-1a.39 |
 | BR-385 | A2-Q05.8 | Có hỗ trợ một ô nhập duy nhất cho username, email và số điện thoại không? | V1 | TC-1a.37 |
 | BR-386 | A2-Q05.9 | Username có được phép trùng định dạng số điện thoại hoặc email không? | V1 | TC-1a.17 |
 | BR-395 | A2-Q05.18 | Khi người dùng chỉ có một Organization hợp lệ, hệ thống xử lý thế nào? | V1 | TC-1a.61 |
@@ -151,7 +151,7 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | BR-621 | A8-Q02.2 | Ai bổ nhiệm nhân sự nền tảng? | hỗn hợp | TC-1a.04, TC-1a.05, TC-1a.06, TC-1a.07 |
 | BR-626 | A8-Q02.7 | Người dùng mất cả điện thoại lẫn mã khôi phục thì sao? | hỗn hợp | TC-1a.95, TC-1a.96, TC-1a.97 |
 | BR-634 | A8-R01 | Lời mời có hiệu lực bao lâu? | V1 | TC-1a.18, TC-1a.19, TC-1a.20 |
-| BR-815 | A2-R01 | V1 có xác minh số điện thoại cá nhân không? | hỗn hợp | TC-1a.13, TC-1a.14, TC-1a.15, TC-1a.24, TC-1a.27, TC-1a.37, TC-1a.103 |
+| BR-815 | A2-R01 | V1 có xác minh số điện thoại cá nhân không? | hỗn hợp | TC-1a.13, TC-1a.14, TC-1a.15, TC-1a.24, TC-1a.27, TC-1a.36, TC-1a.37, TC-1a.38, TC-1a.39, TC-1a.103 |
 
 ## Phần 1b · Thành viên, lời mời và vai trò
 

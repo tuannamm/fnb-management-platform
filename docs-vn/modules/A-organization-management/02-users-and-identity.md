@@ -48,9 +48,9 @@
 
 ### A2-Q01.8 — Hỗ trợ những loại định danh đăng nhập nào?
 
-**C.** Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài. BR-815 bỏ việc đăng nhập bằng số điện thoại trong V1.
+**C.** Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài. Trong V1, BR-815 chỉ cho đăng nhập bằng tên đăng nhập.
 
-> **V1** · Username và email đã xác minh (BR-815) · **Enhance** · điện thoại và nhà cung cấp ngoài
+> **V1** · Username (BR-815) · **Enhance** · điện thoại, email và nhà cung cấp ngoài
 
 ### A2-Q01.9 — Có bắt buộc người dùng phải có số điện thoại cá nhân không?
 
@@ -66,7 +66,7 @@
 
 ### A2-Q01.11 — Một email hoặc số điện thoại có thể dùng để đăng nhập nhiều tài khoản nghiệp vụ không?
 
-**B.** Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm. Trong V1, BR-815 chỉ áp dụng quy tắc này cho email.
+**B.** Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm. Trong V1, BR-815 áp dụng quy tắc này cho email chưa xác minh.
 
 > **V1**
 
@@ -552,7 +552,7 @@ Hồ sơ khách hàng · Thu
 
 ### A2-Q03.20 — Có bắt buộc xác minh email không?
 
-**C.** Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh.
+**C.** Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh. BR-815 thay quy tắc này trong V1.
 
 > **V1**
 
@@ -1406,8 +1406,8 @@ Hà · Phiên laptop
 Hà · Phiên điện thoại · Độc lập đến khi bị đăng xuất hoặc thu hồi quyền liên quan
 ```
 
-### A2-R01 — V1 có xác minh số điện thoại cá nhân không?
+### A2-R01 — V1 có xác minh số điện thoại và email cá nhân không?
 
-**C.** V1 không xác minh số điện thoại cá nhân. Số điện thoại vẫn bắt buộc (BR-252) để liên hệ, được ghi là "chưa xác minh" và không dùng để đăng nhập, nhận mã, khôi phục hay nhận thông báo bảo mật. Hai tài khoản được có cùng số điện thoại, và người tạo tài khoản thứ hai chỉ thấy cảnh báo trong phạm vi doanh nghiệp mình. Thay vào đó, mọi tài khoản cần có email, được xác minh bằng mã trước khi kích hoạt. Người dùng đăng nhập bằng tên đăng nhập hoặc email đã xác minh. Mã, việc khôi phục và thông báo bảo mật đi qua email đã xác minh. Liên hệ đã xác minh của đầu mối chủ sở hữu cũng là email. Dịch vụ gửi email phục vụ tin về tài khoản, bảo mật và dịch vụ (BR-789), không tính là kết nối nghiệp vụ theo BR-791. Quy tắc này thay BR-328 trong V1 và sửa BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 và BR-626. Phần này thuộc đợt 1.
+**C.** V1 chưa xác minh số điện thoại lẫn email cá nhân. Cả hai là trường bắt buộc (BR-252), chỉ được kiểm tra đúng dạng và được ghi là "chưa xác minh". Người dùng chỉ đăng nhập bằng tên đăng nhập, vì BR-384 chỉ cho dùng thông tin đã xác minh. Liên kết mời được gửi đến email, và người mời cũng sao chép được liên kết. Mã lấy lại mật khẩu và thông báo bảo mật được gửi đến email đã khai báo. Mỗi email chỉ thuộc một tài khoản nghiệp vụ tại một thời điểm, còn hai tài khoản được có cùng số điện thoại. Người kích hoạt bằng email đã có người dùng được yêu cầu đăng nhập bằng tài khoản có sẵn. Khi lời mời được chấp nhận, người mời thấy tên và thời điểm, và thu hồi quyền được ngay (BR-338). Dịch vụ gửi email phục vụ tin về tài khoản, bảo mật và dịch vụ (BR-789), không tính là kết nối nghiệp vụ theo BR-791. Quy tắc này thay BR-328 và BR-329 trong V1 và sửa BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 và BR-626. Phần này thuộc đợt 1.
 
-> **V1** · Email đã xác minh · **Enhance** · xác minh số điện thoại và đăng nhập bằng số điện thoại
+> **V1** · Bắt buộc có số điện thoại và email, chưa xác minh · **Enhance** · xác minh, và đăng nhập bằng số điện thoại hoặc email

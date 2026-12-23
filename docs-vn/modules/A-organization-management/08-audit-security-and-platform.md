@@ -74,7 +74,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 ### A8-Q01.7 — Sự kiện nào gửi cảnh báo?
 
-**B.** Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này. Cảnh báo được gửi đến email đã xác minh (BR-815).
+**B.** Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này. Cảnh báo được gửi đến email đã khai báo (BR-815).
 
 | Cảnh báo | Ví dụ |
 |---|---|

@@ -53,7 +53,7 @@ Phiên        đang mở ──▶ đã kết thúc (đăng xuất, hết hạn 
 | Loại hình | Có | Cá nhân, hộ kinh doanh, công ty, khác |
 | Thương hiệu và chi nhánh đầu tiên | Không | Nhập cả hai tên hoặc bỏ trống cả hai |
 | Đầu mối chủ sở hữu: tên, số điện thoại, email | Có | Người được mô tả tại BR-526 |
-| Quản trị viên đầu tiên: họ tên, số điện thoại, email | Có | Cả hai đúng dạng. Chỉ email được xác minh (BR-815) |
+| Quản trị viên đầu tiên: họ tên, số điện thoại, email | Có | Cả hai đúng dạng, chưa xác minh (BR-815) |
 | Tên đăng nhập của quản trị viên | Có | SRS-1a.15 |
 
 - **Các bước:** nhập dữ liệu, xem lại phần tóm tắt, tạo. Hệ thống tạo doanh nghiệp, thương hiệu và chi nhánh đầu tiên ở dạng bản nháp nếu có nhập tên, và lời mời.
@@ -68,31 +68,32 @@ Phiên        đang mở ──▶ đã kết thúc (đăng xuất, hết hạn 
 - **Các bước:**
   1. Mở liên kết. Thấy doanh nghiệp, vai trò, người mời và tên đăng nhập.
   2. Chấp nhận, từ chối hoặc báo "Không phải tôi".
-  3. Xác nhận email bằng mã. Muốn đổi email thì phải qua quản trị viên (BR-325, BR-812). Kiểm tra số điện thoại và sửa nếu cần.
+  3. Kiểm tra số điện thoại và email, sửa nếu cần. Không gửi mã (BR-815).
   4. Nhập họ tên và tên hiển thị.
   5. Đặt mật khẩu.
   6. Thiết lập MFA khi vai trò yêu cầu (SRS-1a.7).
   7. Đồng ý điều khoản sử dụng và hoàn tất.
-- **Lỗi:** liên kết hết hạn, đã dùng hoặc bị thu hồi cho cùng một thông báo và khuyên xin người mời gửi lại. Nhập sai mã thì hiện số lần thử còn lại.
-- **Kết quả:** tài khoản, quan hệ thành viên và vai trò cùng có hiệu lực. Bỏ dở trước đó thì không có gì được kích hoạt.
-- **Kiểm thử:** liên kết bị chuyển cho người khác, người này không xác nhận được email. Không tài khoản nào được kích hoạt.
+- **Lỗi:** liên kết hết hạn, đã dùng hoặc bị thu hồi cho cùng một thông báo và khuyên xin người mời gửi lại. Khi email thuộc tài khoản khác, màn hình yêu cầu đăng nhập bằng tài khoản đó (SRS-1a.5).
+- **Kết quả:** tài khoản, quan hệ thành viên và vai trò cùng có hiệu lực. Bỏ dở trước đó thì không có gì được kích hoạt. Người mời thấy ai đã chấp nhận, lúc nào, và thu hồi quyền được ngay.
+- **Rủi ro chấp nhận trong V1:** ai giữ liên kết còn hạn đều kích hoạt được. Thời hạn ngắn, liên kết dùng một lần và thông tin cho người mời giúp giảm rủi ro này.
+- **Kiểm thử:** người khác đã dùng liên kết. Lan mở thì bị từ chối, và người mời thấy lời mời đã được chấp nhận.
 
 ## SRS-1a.5 — Chấp nhận bằng tài khoản có sẵn
 
 - **Quy tắc:** BR-245, BR-331, BR-335.
 - **Các bước:** mở liên kết, chọn "Tôi đã có tài khoản", đăng nhập, xem lời mời, chấp nhận hoặc từ chối.
-- **Lỗi:** tài khoản đang đăng nhập không có email được mời ở dạng đã xác minh. Hệ thống từ chối và cho báo sai người nhận.
+- **Lỗi:** tài khoản đang đăng nhập không mang email được mời. Hệ thống từ chối và cho báo sai người nhận.
 - **Kết quả:** thêm một quan hệ thành viên. Mật khẩu, MFA và các doanh nghiệp khác không đổi.
 - **Kiểm thử:** Hà đang làm ở Mây Coffee và chấp nhận Lá Tea. Một tài khoản có hai quan hệ thành viên.
 
 ## SRS-1a.6 — Đăng nhập ứng dụng doanh nghiệp
 
 - **Quy tắc:** BR-251, BR-254, BR-255, BR-378, BR-379, BR-383, BR-384, BR-385, BR-386, BR-398, BR-421, BR-422, BR-423, BR-426, BR-429, BR-433, BR-463, BR-815.
-- **Trường nhập:** một ô "Email hoặc tên đăng nhập", và ô mật khẩu có nút hiện và dán.
+- **Trường nhập:** tên đăng nhập, và ô mật khẩu có nút hiện và dán.
 - **Các bước:** nhập cả hai. Khi có MFA, nhập mã 6 số hoặc mã khôi phục. Tiếp tục ở SRS-1a.8.
-- **Lỗi:** tài khoản không tồn tại và mật khẩu sai cho cùng một thông báo, "Thông tin đăng nhập không đúng.", trong thời gian gần như nhau. Sai quá nhiều lần thì màn hình cho biết phải chờ bao lâu. Tài khoản bị khóa cũng nhận thông báo đó, còn chủ tài khoản được báo qua kênh đã xác minh.
+- **Lỗi:** tài khoản không tồn tại và mật khẩu sai cho cùng một thông báo, "Thông tin đăng nhập không đúng.", trong thời gian gần như nhau. Sai quá nhiều lần thì màn hình cho biết phải chờ bao lâu. Tài khoản bị khóa cũng nhận thông báo đó, còn chủ tài khoản được báo qua email.
 - **Kết quả:** một phiên mới. Đăng nhập từ thiết bị mới sẽ gửi thông báo. Liên kết hợp lệ đã mở trước khi đăng nhập được mở tiếp nếu có quyền.
-- **Kiểm thử:** email đã xác minh viết hoa hay viết thường và tên đăng nhập đều mở cùng một tài khoản. Số điện thoại nhận thông báo chung.
+- **Kiểm thử:** `Ha.Nguyen` và `ha.nguyen` mở cùng một tài khoản. Email và số điện thoại nhận thông báo chung.
 
 ## SRS-1a.7 — Thiết lập MFA và mã khôi phục
 
@@ -132,19 +133,19 @@ Phiên        đang mở ──▶ đã kết thúc (đăng xuất, hết hạn 
 
 - **Quy tắc:** BR-329, BR-421, BR-425, BR-428, BR-430, BR-431, BR-432, BR-434, BR-435, BR-451.
 - **Đổi mật khẩu:** xác minh theo SRS-1a.9, hoặc bằng mật khẩu hiện tại khi tài khoản chưa có MFA, nhập mật khẩu mới và chọn có kết thúc các phiên khác không.
-- **Quên mật khẩu:** nhập thông tin đăng nhập. Câu trả lời luôn là "Nếu tài khoản tồn tại, mã đã được gửi." Nhập mã gửi đến email đã xác minh, rồi mã MFA hoặc mã khôi phục nếu có MFA, rồi mật khẩu mới. Mọi phiên trước đó kết thúc.
+- **Quên mật khẩu:** nhập tên đăng nhập. Câu trả lời luôn là "Nếu tài khoản tồn tại, mã đã được gửi." Nhập mã gửi đến email đã khai báo, rồi mã MFA hoặc mã khôi phục nếu có MFA, rồi mật khẩu mới. Mọi phiên trước đó kết thúc.
 - **Do quản trị viên bắt đầu:** quản trị viên chỉ bấm gửi. Mã đến thẳng người dùng.
-- **Kết quả:** thông báo đến email đã xác minh.
+- **Kết quả:** thông báo đến email đã khai báo.
 - **Kiểm thử:** người đọc được email nhưng không có mã MFA thì không hoàn tất được.
 
 ## SRS-1a.12 — Hồ sơ cá nhân và thông tin đăng nhập
 
 - **Quy tắc:** BR-244, BR-250, BR-263, BR-270, BR-276, BR-278, BR-281, BR-282, BR-286, BR-287, BR-292, BR-306, BR-454, BR-815.
 - **Trường nhập:** họ tên, tên hiển thị và số điện thoại đổi được ngay. Email và mật khẩu phải xác minh. Tên đăng nhập chỉ để xem.
-- **Đổi email:** xác minh, nhập giá trị mới, xác nhận bằng mã. Giá trị cũ vẫn dùng được cho đến lúc đó và nhận thông báo.
+- **Đổi email:** xác minh riêng, nhập giá trị mới và lưu. Email cũ nhận thông báo.
 - **Lỗi:** khi giá trị mới thuộc tài khoản khác, màn hình báo không dùng được và đưa cách nhận hỗ trợ. Không nêu tài khoản nào.
 - **Kết quả:** lịch sử hiện giá trị đã che. Hồ sơ tại các doanh nghiệp giữ tên riêng của mình (BR-276).
-- **Kiểm thử:** đã nhập email mới nhưng chưa xác nhận. Đăng nhập bằng email cũ vẫn được.
+- **Kiểm thử:** đổi email. Địa chỉ cũ nhận thông báo, và mã kế tiếp được gửi đến địa chỉ mới.
 
 ## SRS-1a.13 — Khôi phục có hỗ trợ
 
@@ -166,13 +167,13 @@ Phiên        đang mở ──▶ đã kết thúc (đăng xuất, hết hạn 
 
 ## Quy tắc không có chức năng riêng
 
-BR-336 quy định các trạng thái ở trên. BR-328 không áp dụng trong V1 (BR-815).
+BR-336 quy định các trạng thái ở trên. BR-328 và BR-329 không áp dụng trong V1 (BR-815).
 
 ## SRS-1a.15 — Quyết định và giá trị đã chốt
 
 | Mã | Câu hỏi | Quyết định |
 |---|---|---|
-| SRS-1a.15.1 | Xác minh số điện thoại bằng gì? | Không xác minh trong V1. Thay vào đó, mọi tài khoản xác minh email (BR-815) |
+| SRS-1a.15.1 | Xác minh số điện thoại và email bằng gì? | Không xác minh trong V1. Cả hai là trường bắt buộc (BR-815) |
 | SRS-1a.15.2 | Nhân viên chưa có MFA đặt mật khẩu dài bao nhiêu? | 15 ký tự, kèm gợi ý ghép nhiều từ. Nhân viên bật MFA được dùng 8 ký tự (BR-430) |
 
 | Mã | Chủ đề | Giá trị |

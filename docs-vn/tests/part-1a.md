@@ -28,7 +28,7 @@
 | TC-1a.11 | BR-06 | API | Chỉ nhập tên thương hiệu | Gửi biểu mẫu | Bị từ chối và không tạo gì |
 | TC-1a.12 | BR-02, BR-310, BR-465 | API | Doanh nghiệp mới có một quản trị viên | Platform Admin tìm cách tạo thu ngân | Bị từ chối |
 | TC-1a.13 | BR-316, BR-815 | API | Quản trị viên có số điện thoại nhưng không có email | Gửi biểu mẫu | Bị từ chối tại ô email |
-| TC-1a.14 | BR-526, BR-815 | API | Đã nhập đầu mối chủ sở hữu | Tạo doanh nghiệp | Đầu mối không có quyền truy cập và hiện là chưa xác minh |
+| TC-1a.14 | BR-526, BR-815 | API | Đã nhập đầu mối chủ sở hữu | Tạo doanh nghiệp | Đầu mối không có quyền truy cập và hiện là chưa được kiểm tra |
 | TC-1a.15 | BR-254, BR-815 | API | Email được mời thuộc một tài khoản đang hoạt động | Tạo doanh nghiệp | Câu trả lời giống như với email chưa ai dùng |
 | TC-1a.16 | BR-318, BR-255 | API | "lan.mc" đã có ở doanh nghiệp khác | Cấp lại tên này | Bị từ chối, có thông báo tại ô tên đăng nhập |
 | TC-1a.17 | BR-386 | Đơn vị | Các tên "0912345678", "ha@moc", "1lan", "lan" và "Lan.mc" | Kiểm tra từng tên | Tất cả bị từ chối, còn "lan.mc" được chấp nhận |
@@ -43,10 +43,10 @@
 | TC-1a.21 | BR-323 | API | Lời mời được gửi lại | Mở liên kết đầu tiên | Bị từ chối, còn liên kết thứ hai dùng được |
 | TC-1a.22 | BR-323 | API | Lời mời đã được gửi lại 5 lần trong 24 giờ | Gửi lại lần thứ sáu | Bị từ chối kèm thời điểm được thử lại |
 | TC-1a.23 | BR-324 | API | Lời mời đã bị thu hồi | Mở liên kết sau đó một giây | Bị từ chối |
-| TC-1a.24 | BR-326, BR-815 | API | Liên kết bị chuyển cho người khác | Người đó nhập sai mã email 5 lần | Mã hết tác dụng và không tài khoản nào được kích hoạt |
+| TC-1a.24 | BR-326, BR-815 | API | Người khác đã dùng liên kết của Lan | Lan mở liên kết | Bị từ chối kèm lời khuyên hỏi người mời, và người mời thấy tên cùng thời điểm chấp nhận |
 | TC-1a.25 | BR-326 | API | Hai người cùng mở một liên kết | Cả hai cùng hoàn tất | Một tài khoản được kích hoạt, người kia bị từ chối |
 | TC-1a.26 | BR-252, BR-317 | API | Ô số điện thoại để trống | Hoàn tất kích hoạt | Bị từ chối tại ô số điện thoại |
-| TC-1a.27 | BR-328, BR-815 | API | Đã nhập số điện thoại và xác minh email | Hoàn tất kích hoạt | Tài khoản hoạt động và số điện thoại hiện là chưa xác minh |
+| TC-1a.27 | BR-328, BR-815 | API | Đã nhập số điện thoại và email | Hoàn tất kích hoạt | Tài khoản hoạt động mà không cần mã, và cả hai hiện là chưa xác minh |
 | TC-1a.28 | BR-279, BR-282, BR-281 | API | Chỉ nhập các ô bắt buộc của hồ sơ | Hoàn tất kích hoạt | "Nguyễn Thu Hà" và "Hà" được lưu đúng như đã nhập |
 | TC-1a.29 | BR-327, BR-434 | API | Đã hoàn tất kích hoạt | Tìm trong câu trả lời, nhật ký và tin gửi đi | Không nơi nào có mật khẩu |
 | TC-1a.30 | BR-330 | API | Người dùng dừng lại sau bước đặt mật khẩu | Thử đăng nhập | Bị từ chối, và liên kết còn hạn cho làm tiếp về sau |
@@ -55,20 +55,20 @@
 | TC-1a.33 | BR-331 | API | Nam đang đăng nhập | Nam chấp nhận lời mời gửi cho Hà | Bị từ chối, có lựa chọn báo sai người nhận |
 | TC-1a.34 | BR-336, BR-337 | API | Một lời mời hết hạn | Quản trị viên mở danh sách | Trạng thái là hết hạn và tài khoản ở nơi khác vẫn hoạt động |
 | TC-1a.35 | BR-336 | API | Dịch vụ email từ chối một thư | Quản trị viên mở danh sách | Lời mời cho biết gửi không thành công |
-| TC-1a.36 | BR-245 | API | Hà có một tài khoản đang hoạt động | Kích hoạt tài khoản thứ hai cùng email | Bị từ chối và chuyển sang kiểm tra danh tính |
+| TC-1a.36 | BR-245, BR-254, BR-815 | API | Hà có một tài khoản đang hoạt động | Kích hoạt tài khoản thứ hai cùng email | Bị từ chối kèm yêu cầu đăng nhập bằng tài khoản có sẵn |
 
 ## Đăng nhập · SRS-1a.6
 
 | Test | Quy tắc | Mức | Cho trước | Khi | Thì |
 |---|---|---|---|---|---|
-| TC-1a.37 | BR-251, BR-385, BR-815 | API | Tài khoản "ha.nguyen" có email ha@example.com | Đăng nhập bằng "HA.nguyen", "Ha@Example.com" và số điện thoại | Hai cách đầu được, số điện thoại nhận thông báo chung |
-| TC-1a.38 | BR-329, BR-384 | API | Email đã nhập nhưng chưa xác minh | Dùng email đó để đăng nhập | Bị từ chối với thông báo chung |
-| TC-1a.39 | BR-287, BR-384 | API | Email đã xác minh nhưng chỉ để liên hệ | Dùng email đó để đăng nhập | Bị từ chối với thông báo chung |
+| TC-1a.37 | BR-251, BR-385, BR-815 | API | Tài khoản "ha.nguyen" có email và số điện thoại | Đăng nhập bằng "Ha.Nguyen", email và số điện thoại | Cách đầu được, hai cách sau nhận thông báo chung |
+| TC-1a.38 | BR-329, BR-815 | API | Email của Hà đã được đổi | Bắt đầu khôi phục bằng tên đăng nhập | Mã chỉ được gửi đến email mới |
+| TC-1a.39 | BR-287, BR-384, BR-815 | Cơ sở dữ liệu | Đã lưu số điện thoại và email | Đọc các liên hệ | Không liên hệ nào được đánh dấu đã xác minh hay được dùng để đăng nhập |
 | TC-1a.40 | BR-421 | API | Một tên không tồn tại và một mật khẩu sai | Thử mỗi trường hợp 50 lần | Thông báo giống nhau và thời gian trung bình lệch dưới 50 ms |
 | TC-1a.41 | BR-422 | API | Mật khẩu đã sai 5 lần | Gửi ngay mật khẩu đúng | Bị từ chối và phải chờ 1 phút, sau đó đăng nhập được |
 | TC-1a.42 | BR-422 | Đơn vị | Tiếp tục nhập sai | Tính thời gian chờ | 1, 2, 4, 8, 15 và 15 phút |
 | TC-1a.43 | BR-422 | API | Tài khoản đang phải chờ | Bắt đầu khôi phục qua email | Khôi phục được |
-| TC-1a.44 | BR-423 | API | Hà đăng nhập trên thiết bị mới | Đăng nhập thành công | Một thông báo đến email đã xác minh |
+| TC-1a.44 | BR-423 | API | Hà đăng nhập trên thiết bị mới | Đăng nhập thành công | Một thông báo đến email đã khai báo |
 | TC-1a.45 | BR-433 | Trình duyệt | Mật khẩu đã được dán và cho hiện | Rời trang rồi mở lại | Ô mật khẩu trống và ở dạng ẩn |
 | TC-1a.46 | BR-378, BR-379, BR-383 | Trình duyệt | Đang mở địa chỉ của ứng dụng doanh nghiệp | Xem trang đăng nhập | Có một biểu mẫu, không có nhà cung cấp ngoài, liên kết email hay PIN |
 | TC-1a.47 | BR-398 | Trình duyệt | Đã mở liên kết đến một trang trước khi đăng nhập | Đăng nhập thành công | Trang đó mở ra nếu có quyền, nếu không thì hiện thông báo |
@@ -149,7 +149,7 @@
 |---|---|---|---|---|---|
 | TC-1a.98 | BR-244, BR-250 | API | Hà đổi tên và email | Đọc tài khoản | Mã tài khoản không đổi |
 | TC-1a.99 | BR-276, BR-278 | API | HR sửa hồ sơ nhân viên | Đọc hồ sơ cá nhân | Không đổi, và không có ô địa chỉ hay CCCD |
-| TC-1a.100 | BR-292, BR-306 | API | Hà nhập email mới nhưng chưa xác nhận | Đăng nhập bằng email cũ và email mới | Chỉ email cũ dùng được, và lịch sử hiện giá trị đã che |
+| TC-1a.100 | BR-292, BR-306 | API | Hà đổi email sau khi xác minh riêng | Thay đổi được lưu | Email cũ nhận thông báo, và lịch sử hiện giá trị đã che |
 | TC-1a.101 | BR-263, BR-254 | API | Email mới thuộc về Nam | Hà nhập email đó | Bị từ chối mà không nêu tài khoản nào |
 | TC-1a.102 | BR-286 | Trình duyệt | Tài khoản chưa có ảnh | Hiện thanh trên cùng | Có chữ cái đầu của tên hiển thị |
 | TC-1a.103 | BR-815 | API | Hai người ở Mây Coffee có cùng số điện thoại | Tạo người thứ hai | Tạo được kèm cảnh báo, và không nêu doanh nghiệp nào khác |

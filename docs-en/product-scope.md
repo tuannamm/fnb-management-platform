@@ -73,7 +73,7 @@ A café can combine counter service, table service, online orders and sales of f
 > **V1** · Individual invitations, central login, scoped access, required MFA and encryption · **Enhance** · bulk import, enterprise SSO and personal PINs
 
 - [A2-Q07](modules/A-organization-management/02-users-and-identity.md) (BR-456–BR-463) · **V1** · Online sessions, aligned tabs, expiry, sign-out, revocation, safe retry and audit. **Enhance** · Device controls, custom limits and live notifications.
-- [A2-R01](modules/A-organization-management/02-users-and-identity.md) (BR-815) · **V1** · Every account verifies an email, and the phone is contact data only. **Enhance** · Phone verification and sign-in by phone.
+- [A2-R01](modules/A-organization-management/02-users-and-identity.md) (BR-815) · **V1** · Phone and email are required but not verified, and people sign in with the username. **Enhance** · Verification, and sign-in by phone or email.
 
 - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Password policy, organization PINs, MFA, step-up, recovery and audit. (BR-428–BR-455) · **V1 + Enhance + Removed**
 

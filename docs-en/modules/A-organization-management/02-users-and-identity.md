@@ -48,9 +48,9 @@
 
 ### A2-Q01.8 — Which login identifiers are supported?
 
-**C.** Support phone, email, username and links to external identity providers. BR-815 leaves out sign-in by phone in V1.
+**C.** Support phone, email, username and links to external identity providers. BR-815 allows only the username in V1.
 
-> **V1** · Username and verified email (BR-815) · **Enhance** · phone and external providers
+> **V1** · Username (BR-815) · **Enhance** · phone, email and external providers
 
 ### A2-Q01.9 — Is a personal phone mandatory?
 
@@ -66,7 +66,7 @@
 
 ### A2-Q01.11 — Can a login email or phone identify several business accounts?
 
-**B.** Each verified login email or phone belongs to one business account at a time. BR-815 limits this to the email in V1.
+**B.** Each verified login email or phone belongs to one business account at a time. BR-815 applies this to the unverified email in V1.
 
 > **V1**
 
@@ -552,7 +552,7 @@ Changing the preferred name in U01 does not automatically rewrite employer recor
 
 ### A2-Q03.20 — When is email verification mandatory?
 
-**C.** Verify email for login, recovery and operations requiring verified email.
+**C.** Verify email for login, recovery and operations requiring verified email. BR-815 replaces this rule in V1.
 
 > **V1**
 
@@ -1406,8 +1406,8 @@ Hà · Laptop session
 Hà · Phone session · Independent until affected by sign-out or revocation
 ```
 
-### A2-R01 — Is the personal phone verified in V1?
+### A2-R01 — Are the personal phone and email verified in V1?
 
-**C.** V1 does not verify personal phone numbers. The phone stays required (BR-252) as contact data, is marked "not verified" and is used neither for sign-in nor for codes, recovery or security notices. Two accounts may carry the same phone, and the person who creates the second one sees a warning only within the own organization. Every account needs an email instead, which is verified with a code before activation. People sign in with the username or the verified email. Codes, recovery and security notices go to the verified email. The verified contact of an owner is the email as well. An email sending service belongs to account, security and service messages (BR-789) and is not a business integration under BR-791. This replaces BR-328 for V1 and amends BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 and BR-626. This work belongs to build stage 1.
+**C.** V1 verifies neither the personal phone nor the email. Both are required fields (BR-252), are checked only for their form and are marked "not verified". People sign in with the username only, because BR-384 allows only verified identifiers. The invitation link goes to the email, and the inviter may also copy it. Codes for a forgotten password and security notices go to the email on file. An email belongs to one business account at a time, while two accounts may carry the same phone. A person who activates with an email that is already in use is asked to sign in with the existing account. When an invitation is accepted, the inviter sees the name and time and can revoke access at once (BR-338). An email sending service belongs to account, security and service messages (BR-789) and is not a business integration under BR-791. This replaces BR-328 and BR-329 for V1 and amends BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 and BR-626. This work belongs to build stage 1.
 
-> **V1** · Verified email · **Enhance** · phone verification and sign-in by phone
+> **V1** · Phone and email required, not verified · **Enhance** · verification, and sign-in by phone or email

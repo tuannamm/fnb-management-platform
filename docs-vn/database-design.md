@@ -106,11 +106,11 @@ Tài khoản của ứng dụng chỉ thêm và đọc được, không sửa v�
 | Cột | Kiểu | Ghi chú |
 |---|---|---|
 | `account_id`, `kind` | uuid, chữ | `phone` hoặc `email` |
-| `value_enc`, `value_fp` | bytes | |
-| `verified_at`, `use_for_sign_in`, `use_for_recovery` | thời gian, đúng/sai, đúng/sai | Các mục đích tách riêng (BR-287). Trong V1, cơ sở dữ liệu từ chối cả ba với số điện thoại (BR-815) |
+| `value_enc`, `value_fp` | bytes | Dấu vân tay của email là duy nhất trong các tài khoản nghiệp vụ |
+| `verified_at`, `use_for_sign_in`, `use_for_recovery` | thời gian, đúng/sai, đúng/sai | Các mục đích tách riêng (BR-287). Trong V1, cả ba để trống hoặc sai, trừ việc khôi phục với email (BR-815) |
 | `ended_at` | thời gian | Giá trị cũ được giữ trong lịch sử |
 
-Mỗi email đã xác minh dùng để đăng nhập chỉ thuộc một tài khoản nghiệp vụ tại một thời điểm. Cơ sở dữ liệu bảo đảm tính duy nhất này (BR-254).
+Mỗi email chỉ thuộc một tài khoản nghiệp vụ tại một thời điểm, dù chưa được xác minh trong V1 (BR-815). Cơ sở dữ liệu bảo đảm tính duy nhất này (BR-254).
 
 ### Cách đăng nhập
 

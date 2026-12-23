@@ -1600,7 +1600,7 @@ Use one personal business account per person platform-wide and handle duplicates
 
 > **V1**
 
-Proposed acceptance scenario — A second account for Hà's verified email is refused, and the case goes to identity review.
+Proposed acceptance scenario — A second account with Hà's email is refused, and the case goes to identity review.
 
 ### BR-246 · A2-Q01.3
 Manage accounts and employee records independently and allow linking.
@@ -1632,11 +1632,11 @@ Generate a unique account ID that stays fixed throughout the account’s lifetim
 Proposed acceptance scenario — Hà changes phone, email and username. The account ID stays the same in every record.
 
 ### BR-251 · A2-Q01.8
-Support phone, email, username and links to external identity providers. BR-815 leaves out sign-in by phone in V1.
+Support phone, email, username and links to external identity providers. BR-815 allows only the username in V1.
 
-> **V1** · Username and verified email (BR-815) · **Enhance** · phone and external providers
+> **V1** · Username (BR-815) · **Enhance** · phone, email and external providers
 
-V1 rule — Sign-in identifiers are the username and the verified email (BR-815). No external provider is offered.
+V1 rule — The username is the only sign-in identifier (BR-815). No external provider is offered.
 
 Proposed acceptance scenario — The sign-in page shows no Google or Facebook button.
 
@@ -1653,11 +1653,11 @@ Allow multiple emails and phone numbers per account, with primary or secondary d
 > **Enhance**
 
 ### BR-254 · A2-Q01.11
-Each verified login email or phone belongs to one business account at a time. BR-815 limits this to the email in V1.
+Each verified login email or phone belongs to one business account at a time. BR-815 applies this to the unverified email in V1.
 
 > **V1**
 
-Proposed acceptance scenario — Hà's verified email cannot become the sign-in email of Nam's account.
+Proposed acceptance scenario — Nam cannot save the email of Hà's account as the own email.
 
 ### BR-255 · A2-Q01.12
 Usernames must be unique across the entire platform. Employee codes remain organization-scoped under BR-256.
@@ -1820,7 +1820,7 @@ Require a display name, the mandatory personal phone number under BR-252 and onl
 
 > **V1**
 
-Proposed acceptance scenario — A profile with only a display name, a phone and a verified email can be activated.
+Proposed acceptance scenario — A profile with only a display name, a phone and an email can be activated.
 
 ### BR-280 · A2-Q02.5
 Evaluate completeness separately for each purpose and business process.
@@ -2109,7 +2109,7 @@ Bind each invitation to a specific recipient or record.
 
 > **V1**
 
-Proposed acceptance scenario — Lan's invitation is forwarded to Nam. Nam cannot verify Lan's email, so nothing is activated.
+Proposed acceptance scenario — Lan's link was used by somebody else. Lan's own attempt is refused, the inviter sees who accepted and revokes the access.
 
 ### BR-327 · A2-Q03.18
 Users set their own authentication methods after verification during activation.
@@ -2123,14 +2123,14 @@ Verify the personal phone before completing activation. BR-815 replaces this rul
 
 > **V1**
 
-Proposed acceptance scenario — In V1, a person enters a phone and verifies the email. The phone shows as not verified (BR-815).
+Proposed acceptance scenario — In V1, a person enters a phone and activates without a code. The phone shows as not verified (BR-815).
 
 ### BR-329 · A2-Q03.20
-Verify email for login, recovery and operations requiring verified email.
+Verify email for login, recovery and operations requiring verified email. BR-815 replaces this rule in V1.
 
 > **V1**
 
-Proposed acceptance scenario — An unverified email is refused for sign-in and for a forgotten password.
+Proposed acceptance scenario — In V1, the email is not verified. It receives the code for a forgotten password but cannot be used to sign in (BR-815).
 
 ### BR-330 · A2-Q03.21
 Apply the steps appropriate to the account type, including invitation validation, scope review, verification, acceptance, minimum profile, authentication setup, applicable terms, activation and access checks.
@@ -2458,7 +2458,7 @@ Use one field for username, email or phone with deterministic format handling.
 
 > **V1**
 
-Proposed acceptance scenario — "Ha@Example.com" and "ha@example.com" find the same account.
+Proposed acceptance scenario — "Ha.Nguyen" and "ha.nguyen" find the same account.
 
 ### BR-386 · A2-Q05.9
 Disallow formats easily confused with login emails or phone numbers.
@@ -3386,7 +3386,7 @@ Use one shared document. The sending unit is its managing unit and the receiving
 Proposed acceptance scenario — K01 records 10 kg dispatched and CN01 records 9 kg received on the same document. CN01 cannot change the 10 kg or see K01's balance.
 
 ### BR-526 · A4-Q01.6
-Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. BR-622 defines the evidence and BR-624 covers disputes. In V1 the verified contact is the email (BR-815).
+Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. BR-622 defines the evidence and BR-624 covers disputes. In V1 the platform checks the contact by hand and uses the email (BR-815).
 
 > **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
 
@@ -4145,7 +4145,7 @@ Only Organization Admin exports the log, for a chosen period and with separate v
 Proposed acceptance scenario — Lan, a Branch Manager, filters CN01 refunds on screen but has no export action.
 
 ### BR-619 · A8-Q01.7
-Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off. Alerts go to the verified email (BR-815).
+Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off. Alerts go to the email on file (BR-815).
 
 | Alert | Example |
 |---|---|
@@ -5783,11 +5783,11 @@ Place staff records, accounts and roles, menu and prices, tables, branch setting
 Proposed acceptance scenario — An HR user for CN01 opens the management area and sees staff records of CN01. The daily sales report is not shown, and its direct link is refused.
 
 ### BR-815 · A2-R01
-V1 does not verify personal phone numbers. The phone stays required (BR-252) as contact data, is marked "not verified" and is used neither for sign-in nor for codes, recovery or security notices. Two accounts may carry the same phone, and the person who creates the second one sees a warning only within the own organization. Every account needs an email instead, which is verified with a code before activation. People sign in with the username or the verified email. Codes, recovery and security notices go to the verified email. The verified contact of an owner is the email as well. An email sending service belongs to account, security and service messages (BR-789) and is not a business integration under BR-791. This replaces BR-328 for V1 and amends BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 and BR-626. This work belongs to build stage 1.
+V1 verifies neither the personal phone nor the email. Both are required fields (BR-252), are checked only for their form and are marked "not verified". People sign in with the username only, because BR-384 allows only verified identifiers. The invitation link goes to the email, and the inviter may also copy it. Codes for a forgotten password and security notices go to the email on file. An email belongs to one business account at a time, while two accounts may carry the same phone. A person who activates with an email that is already in use is asked to sign in with the existing account. When an invitation is accepted, the inviter sees the name and time and can revoke access at once (BR-338). An email sending service belongs to account, security and service messages (BR-789) and is not a business integration under BR-791. This replaces BR-328 and BR-329 for V1 and amends BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 and BR-626. This work belongs to build stage 1.
 
-> **V1** · Verified email · **Enhance** · phone verification and sign-in by phone
+> **V1** · Phone and email required, not verified · **Enhance** · verification, and sign-in by phone or email
 
-Proposed acceptance scenario — An invitation for Lan is opened by somebody who cannot read Lan's email. No account is activated.
+Proposed acceptance scenario — Lan enters a phone and an email and activates the account without any code. Both show as not verified, and Lan signs in with the username.
 
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
