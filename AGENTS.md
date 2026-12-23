@@ -17,3 +17,19 @@
 - Use docs-en/release-scope.md to distinguish production V1 from optional Enhance work in every new topic. State the minimum usable workflow and identify what can wait. Split mixed decisions explicitly. Keep proposed priorities separate from confirmed business decisions.
 - POS and offline processing are removed across all releases unless the user explicitly reopens them. Keep their identifiers for history. Assess online orders, payments and shifts separately.
 - Mirror release notes in the BRD and module answers and update both release summaries after confirmation.
+
+# Code rules for all agents
+
+Read [technical design](docs-en/technical-design.md), [code structure](docs-en/code-structure.md), [test method](docs-en/tests/README.md) and the SRS of the part before coding. The BRD decides when documents disagree. Stop and ask when a rule is missing or contradicts another.
+
+- Build only the V1 clause of a BR and only the current part. Use invented data only.
+- TDD: write the test from its test case, see it fail for the expected reason, then write the least code. Tests and code are separate commits and separate agents. The code agent never changes or skips an existing test.
+- A test name starts with its test case and BR, such as `TestTC0_01_BR04_...`.
+- A module lives in `server/internal/modules/<name>` with `internal/http`, `internal/service` and `internal/store`. Other modules import only its public package. Follow the module levels in the code structure.
+- Every operation in `api/openapi.yaml` has `x-permission`. Run `make generate` after a change and never edit generated files.
+- Reach business data only through `db.InOrganization`. Check a record with `Actor.Check` and filter lists with `Actor.Scopes`.
+- A new table with `organization_id` calls `core.isolate`, grants `fnb_app` only what it needs and links to other tables with `(organization_id, id)`. Never edit a migration that is on `main`.
+- Encrypt personal fields with `crypto`, write `audit` entries in the same transaction with masked values, and wrap actions that change data in `actionid.Run`.
+- Money is whole dong in `bigint` or `int64`. Time is UTC.
+- Texts for users are Vietnamese and stand in the `text.ts` file of their area. Errors use the codes in `apierror`.
+- Finish with `make -j4 check`. Work on a branch and merge to `main` only after the product owner agrees.
