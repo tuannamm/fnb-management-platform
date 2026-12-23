@@ -115,4 +115,5 @@ Tài liệu dành cho người tra cứu. BRD ghi nhận các yêu cầu hiện 
 - [J3-R01–R04](J3-R01-R04.md) · Đã chốt
 - [PA-Q02](PA-Q02.md) · Đã chốt
 - [T1-Q01](T1-Q01.md) · Đã chốt
-- [T1-Q02](T1-Q02.md) · Đang thảo luận
+- [T1-Q02](T1-Q02.md) · Đã chốt
+- [T1-Q03](T1-Q03.md) · Đang thảo luận
