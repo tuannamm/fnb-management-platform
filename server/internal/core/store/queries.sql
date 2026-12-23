@@ -8,7 +8,7 @@ VALUES ($1, $2, $3)
 ON CONFLICT DO NOTHING;
 
 -- name: FinishAction :exec
-UPDATE core.action_results SET status = $3, result = $4 WHERE scope_id = $1 AND action_id = $2;
+UPDATE core.action_results SET status = $3, record_id = $4 WHERE scope_id = $1 AND action_id = $2;
 
 -- name: GetAction :one
-SELECT content_hash, status, result FROM core.action_results WHERE scope_id = $1 AND action_id = $2;
+SELECT content_hash, status, record_id FROM core.action_results WHERE scope_id = $1 AND action_id = $2;

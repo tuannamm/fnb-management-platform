@@ -14,7 +14,7 @@ type CoreActionResult struct {
 	ActionID    uuid.UUID
 	ContentHash []byte
 	Status      pgtype.Int2
-	Result      []byte
+	RecordID    uuid.NullUUID
 	CreatedAt   pgtype.Timestamptz
 }
 

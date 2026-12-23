@@ -108,3 +108,20 @@ func TestTC0_13_BR471_GrantsAreNeverCombined(t *testing.T) {
 		})
 	}
 }
+
+func TestTC0_08_BR522_UnitsOfDifferentKindsDoNotMatch(t *testing.T) {
+	id := uuid.New()
+	kinds := []Kind{Organization, Brand, Branch, Warehouse}
+	for _, held := range kinds {
+		for _, managing := range kinds {
+			actor := Actor{OrganizationID: uuid.New(), Grants: []Grant{{"a", []Permission{"notes.view", "notes.edit"}, Unit{held, id}}}}
+			var want error
+			if held != managing {
+				want = apierror.NotFound
+			}
+			if got := actor.Check("notes.edit", Unit{managing, id}); !errors.Is(got, want) {
+				t.Errorf("scope %s, record of %s with the same id: %v, want %v", held, managing, got, want)
+			}
+		}
+	}
+}

@@ -16,6 +16,7 @@ import (
 	"fnb/server/internal/core/access"
 	"fnb/server/internal/core/apierror"
 	"fnb/server/internal/core/crypto"
+	"fnb/server/internal/core/db"
 	"fnb/server/tests/sample"
 )
 
@@ -105,11 +106,16 @@ type client struct {
 
 func newClient(t *testing.T, people ...access.Actor) client {
 	t.Helper()
+	return newClientOn(t, server.App, people...)
+}
+
+func newClientOn(t *testing.T, database *db.DB, people ...access.Actor) client {
+	t.Helper()
 	actors := &sample.Actors{}
 	for _, p := range people {
 		actors.Set(p)
 	}
-	handler, err := sample.New(server.App, keyring(t), actors)
+	handler, err := sample.New(database, keyring(t), actors)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -121,15 +127,23 @@ func (c client) call(t *testing.T, who access.Actor, method, path, body string) 
 	return c.submit(t, who, method, path, body, uuid.New())
 }
 
+// submit sends the request with this action identifier, or without one when it is uuid.Nil.
 func (c client) submit(t *testing.T, who access.Actor, method, path, body string, action uuid.UUID) *httptest.ResponseRecorder {
+	t.Helper()
+	w := httptest.NewRecorder()
+	c.ServeHTTP(w, newRequest(t, who, method, path, body, action))
+	return w
+}
+
+func newRequest(t *testing.T, who access.Actor, method, path, body string, action uuid.UUID) *http.Request {
 	t.Helper()
 	r := httptest.NewRequestWithContext(t.Context(), method, "/api/v1"+path, strings.NewReader(body))
 	r.Header.Set("Content-Type", "application/json")
 	r.Header.Set("X-Account", who.AccountID.String())
-	r.Header.Set("X-Action-Id", action.String())
-	w := httptest.NewRecorder()
-	c.ServeHTTP(w, r)
-	return w
+	if action != uuid.Nil {
+		r.Header.Set("X-Action-Id", action.String())
+	}
+	return r
 }
 
 func noteBody(t *testing.T, title, phone string, unit access.Unit) string {
@@ -171,4 +185,32 @@ func decode[T any](t *testing.T, w *httptest.ResponseRecorder) (value T) {
 		t.Fatalf("answer %q: %v", w.Body, err)
 	}
 	return value
+}
+
+type logEntry struct {
+	ActorRole, Scope, Permission, Event, Result, Reason, RequestID string
+	ObjectID                                                       uuid.NullUUID
+}
+
+// logEntries returns the entries about one person, oldest first.
+func logEntries(t *testing.T, who access.Actor) []logEntry {
+	t.Helper()
+	rows, err := server.Owner.Query(t.Context(), "SELECT actor_role, scope, permission, event, result, reason, request_id, object_id FROM core.log_entries WHERE actor_account_id = $1 ORDER BY id", who.AccountID)
+	if err != nil {
+		t.Fatal(err)
+	}
+	entries, err := pgx.CollectRows(rows, pgx.RowToStructByName[logEntry])
+	if err != nil {
+		t.Fatal(err)
+	}
+	return entries
+}
+
+func wantScope(t *testing.T, e logEntry, units ...access.Unit) {
+	t.Helper()
+	for _, u := range units {
+		if !strings.Contains(e.Scope, string(u.Kind)) || !strings.Contains(e.Scope, u.ID.String()) {
+			t.Errorf("scope = %q, want %s %s in it", e.Scope, u.Kind, u.ID)
+		}
+	}
 }

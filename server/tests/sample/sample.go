@@ -137,6 +137,18 @@ func (m module) list(c *gin.Context) {
 	c.JSON(http.StatusOK, gin.H{"items": notes, "total": len(notes)})
 }
 
+func (m module) read(c *gin.Context, tx pgx.Tx, actor access.Actor, id uuid.UUID) (Note, error) {
+	n := Note{ID: id}
+	err := tx.QueryRow(c, "SELECT title, unit_kind, unit_id, phone_enc FROM sample.notes WHERE id = $1", id).Scan(&n.Title, &n.unit.Kind, &n.unit.ID, &n.phone)
+	if errors.Is(err, pgx.ErrNoRows) {
+		return n, apierror.NotFound
+	}
+	if err != nil {
+		return n, err
+	}
+	return n, m.show(actor, &n)
+}
+
 // with loads the note, checks the permission for it and runs change in the same transaction.
 func (m module) with(c *gin.Context, p access.Permission, change func(pgx.Tx, *Note) error) {
 	actor := access.ActorOf(c)
@@ -145,22 +157,15 @@ func (m module) with(c *gin.Context, p access.Permission, change func(pgx.Tx, *N
 		apierror.Write(c, apierror.NotFound)
 		return
 	}
-	n := Note{ID: id}
-	err = m.db.InOrganization(c, actor.OrganizationID, func(tx pgx.Tx) error {
-		err := tx.QueryRow(c, "SELECT title, unit_kind, unit_id, phone_enc FROM sample.notes WHERE id = $1", id).Scan(&n.Title, &n.unit.Kind, &n.unit.ID, &n.phone)
-		if errors.Is(err, pgx.ErrNoRows) {
-			return apierror.NotFound
-		}
-		if err != nil {
+	var n Note
+	err = m.db.InOrganization(c, actor.OrganizationID, func(tx pgx.Tx) (err error) {
+		if n, err = m.read(c, tx, actor, id); err != nil {
 			return err
 		}
 		if err := actor.Check(p, n.unit); err != nil {
 			return err
 		}
-		if err := change(tx, &n); err != nil {
-			return err
-		}
-		return m.show(actor, &n)
+		return change(tx, &n)
 	})
 	if err != nil {
 		apierror.Write(c, err)
@@ -193,12 +198,18 @@ func (m module) approve(c *gin.Context) {
 	})
 }
 
+// action describes the request for actionid.Run. ok is false when the identifier is missing.
+func (m module) action(c *gin.Context, actor access.Actor, body []byte) (a actionid.Action, ok bool) {
+	id, err := uuid.Parse(c.GetHeader("X-Action-Id"))
+	return actionid.Action{ID: id, OrganizationID: actor.OrganizationID, AccountID: actor.AccountID, Operation: c.Request.Method + " " + c.Request.URL.Path, Content: body}, err == nil
+}
+
 func (m module) add(c *gin.Context) {
 	actor := access.ActorOf(c)
 	body, _ := io.ReadAll(c.Request.Body)
 	var in input
-	action, idErr := uuid.Parse(c.GetHeader("X-Action-Id"))
-	if json.Unmarshal(body, &in) != nil || idErr != nil {
+	action, ok := m.action(c, actor, body)
+	if json.Unmarshal(body, &in) != nil || !ok {
 		apierror.Write(c, apierror.InvalidInput)
 		return
 	}
@@ -208,17 +219,22 @@ func (m module) add(c *gin.Context) {
 		return
 	}
 	var result actionid.Result
+	n := Note{}
 	err := m.db.InOrganization(c, actor.OrganizationID, func(tx pgx.Tx) (err error) {
-		result, err = actionid.Run(c, tx, actor.OrganizationID, action, body, func() (actionid.Result, error) {
+		result, err = actionid.Run(c, tx, action, func() (actionid.Result, error) {
 			return AddNote(c, tx, m.keys, actor, in.Title, in.Phone, unit, audit.RecordChanged)
 		})
+		if err != nil {
+			return err
+		}
+		n, err = m.read(c, tx, actor, result.RecordID)
 		return err
 	})
 	if err != nil {
 		apierror.Write(c, err)
 		return
 	}
-	c.Data(result.Status, "application/json", result.Body)
+	c.JSON(result.Status, n)
 }
 
 // AddNote saves a note and its log entry in tx. Tests pass an unknown event to make the log entry fail.
@@ -235,6 +251,5 @@ func AddNote(ctx context.Context, tx pgx.Tx, keys *crypto.Keyring, actor access.
 	if err := audit.Write(ctx, tx, audit.Entry{OrganizationID: actor.OrganizationID, ActorID: actor.AccountID, Event: event, ObjectType: "note", ObjectID: id, Result: audit.Allowed}); err != nil {
 		return actionid.Result{}, err
 	}
-	answer, err := json.Marshal(Note{ID: id, Title: title})
-	return actionid.Result{Status: http.StatusCreated, Body: answer}, err
+	return actionid.Result{Status: http.StatusCreated, RecordID: id}, nil
 }

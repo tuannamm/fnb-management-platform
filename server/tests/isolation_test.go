@@ -167,6 +167,38 @@ func TestTC0_06_BR04_ReusedConnectionKeepsNothing(t *testing.T) {
 	}
 }
 
+func TestTC0_06_BR04_SettingEndsWithTheTransaction(t *testing.T) {
+	t.Parallel()
+	single, err := db.Open(t.Context(), server.AppURL+"&pool_max_conns=1")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer single.Close()
+	may := newCafe()
+	addNote(t, may, may.cn01, "Mây")
+	const look = "SELECT COALESCE(current_setting('app.organization_id', true), ''), (SELECT count(*) FROM sample.notes)"
+	var stated string
+	var rows int
+
+	// The connection is kept to look at it after InOrganization gave it back. Nothing else uses this pool.
+	var conn *pgx.Conn
+	if err := single.InOrganization(t.Context(), may.id, func(tx pgx.Tx) error {
+		conn = tx.Conn()
+		return tx.QueryRow(t.Context(), look).Scan(&stated, &rows)
+	}); err != nil {
+		t.Fatal(err)
+	}
+	if stated != may.id.String() || rows != 1 {
+		t.Fatalf("inside the transaction: organization = %q, %d rows, want Mây Coffee and 1", stated, rows)
+	}
+	if err := conn.QueryRow(t.Context(), look).Scan(&stated, &rows); err != nil {
+		t.Fatal(err)
+	}
+	if stated != "" || rows != 0 {
+		t.Errorf("after the transaction: organization = %q, %d rows, want none", stated, rows)
+	}
+}
+
 func TestTC0_07_BR07_OwnerOfTwoOrganizationsWorksInOne(t *testing.T) {
 	t.Parallel()
 	may, bep := newCafe(), newCafe()

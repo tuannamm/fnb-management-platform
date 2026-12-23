@@ -75,14 +75,14 @@ func (q *Queries) ClaimAction(ctx context.Context, arg ClaimActionParams) (int64
 }
 
 const finishAction = `-- name: FinishAction :exec
-UPDATE core.action_results SET status = $3, result = $4 WHERE scope_id = $1 AND action_id = $2
+UPDATE core.action_results SET status = $3, record_id = $4 WHERE scope_id = $1 AND action_id = $2
 `
 
 type FinishActionParams struct {
 	ScopeID  uuid.UUID
 	ActionID uuid.UUID
 	Status   pgtype.Int2
-	Result   []byte
+	RecordID uuid.NullUUID
 }
 
 func (q *Queries) FinishAction(ctx context.Context, arg FinishActionParams) error {
@@ -90,13 +90,13 @@ func (q *Queries) FinishAction(ctx context.Context, arg FinishActionParams) erro
 		arg.ScopeID,
 		arg.ActionID,
 		arg.Status,
-		arg.Result,
+		arg.RecordID,
 	)
 	return err
 }
 
 const getAction = `-- name: GetAction :one
-SELECT content_hash, status, result FROM core.action_results WHERE scope_id = $1 AND action_id = $2
+SELECT content_hash, status, record_id FROM core.action_results WHERE scope_id = $1 AND action_id = $2
 `
 
 type GetActionParams struct {
@@ -107,12 +107,12 @@ type GetActionParams struct {
 type GetActionRow struct {
 	ContentHash []byte
 	Status      pgtype.Int2
-	Result      []byte
+	RecordID    uuid.NullUUID
 }
 
 func (q *Queries) GetAction(ctx context.Context, arg GetActionParams) (GetActionRow, error) {
 	row := q.db.QueryRow(ctx, getAction, arg.ScopeID, arg.ActionID)
 	var i GetActionRow
-	err := row.Scan(&i.ContentHash, &i.Status, &i.Result)
+	err := row.Scan(&i.ContentHash, &i.Status, &i.RecordID)
 	return i, err
 }

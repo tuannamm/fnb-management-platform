@@ -56,7 +56,7 @@ CREATE TABLE core.action_results (
     action_id    uuid NOT NULL,
     content_hash bytea NOT NULL,
     status       smallint,
-    result       jsonb,
+    record_id    uuid,
     created_at   timestamptz NOT NULL DEFAULT now(),
     PRIMARY KEY (scope_id, action_id)
 );

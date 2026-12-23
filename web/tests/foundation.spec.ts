@@ -10,10 +10,10 @@ test.describe("TC-0.27 BR-462 connection is cut", () => {
   const bar = (page: Page) => page.getByRole("status").or(page.getByRole("alert")).filter({ hasText: "Mất kết nối" });
   const save = (page: Page) => page.getByRole("button", { name: "Lưu món" });
 
-  /** Addresses of the API calls. Vite makes its own requests, which do not count. */
+  /** Addresses of the API calls. The requests of Vite and the check whether the server answers do not count. */
   function apiCalls(page: Page) {
     const calls: string[] = [];
-    page.on("request", (r) => new URL(r.url()).pathname.startsWith("/api/") && calls.push(`${r.method()} ${r.url()}`));
+    page.on("request", (r) => /^\/api\/(?!v1\/health$)/.test(new URL(r.url()).pathname) && calls.push(`${r.method()} ${r.url()}`));
     return calls;
   }
 
@@ -25,12 +25,16 @@ test.describe("TC-0.27 BR-462 connection is cut", () => {
 
   test("sending is blocked, the bar shows the last update and nothing is stored", async ({ page, context }) => {
     const calls = apiCalls(page);
+    // The answer of the server to the connection check, so that no real server is needed.
+    let connected = true;
+    await page.route("**/api/v1/health", (route) => (connected ? route.fulfill({ json: { status: "ok" } }) : route.abort()));
     await openAt(page, "14:05");
     await page.getByLabel("Tên món").fill("Cà phê sữa 4821");
     await expect(bar(page)).toHaveCount(0);
     await expect(save(page)).toBeEnabled();
 
     await page.clock.setFixedTime(at("14:20"));
+    connected = false;
     await context.setOffline(true);
 
     // Soft checks show every missing part in one run.
@@ -51,6 +55,7 @@ test.describe("TC-0.27 BR-462 connection is cut", () => {
     }));
     expect.soft(stored, "data stored on the device").toEqual({ local: [], session: [], databases: [], caches: [] });
 
+    connected = true;
     await context.setOffline(false);
     await expect(bar(page)).toHaveCount(0);
     await expect(save(page)).toBeEnabled();
@@ -58,16 +63,90 @@ test.describe("TC-0.27 BR-462 connection is cut", () => {
   });
 
   test("an answer of the API moves the time of the last update", async ({ page, context }) => {
-    await page.route("**/api/v1/**", (route) => route.fulfill({ json: {} }));
+    let connected = true;
+    await page.route("**/api/v1/**", (route) => (connected ? route.fulfill({ json: {} }) : route.abort()));
     await openAt(page, "14:05");
     await page.clock.setFixedTime(at("14:10"));
     await save(page).press("Enter");
     await expect(page.getByText("Đã lưu", { exact: true })).toBeVisible();
 
     await page.clock.setFixedTime(at("14:20"));
+    connected = false;
     await context.setOffline(true);
     await expect(bar(page)).toContainText("14:10");
   });
+
+  test("a server that does not answer blocks saving until it answers again", async ({ page }) => {
+    const calls = apiCalls(page);
+    const uncaught: string[] = [];
+    page.on("pageerror", (e) => uncaught.push(e.message));
+    let up = false;
+    await page.route("**/api/v1/**", (route) => (up ? route.fulfill({ json: { status: "ok" } }) : route.abort()));
+    await page.clock.install({ time: at("14:05") });
+    await page.goto(`${business}dev/sample`);
+    await save(page).press("Enter");
+
+    await expect.soft(page.getByText("Chưa lưu được", { exact: true }), "result of saving").toBeVisible({ timeout: 2000 });
+    await expect.soft(bar(page), "bar although the device is online").toBeVisible({ timeout: 2000 });
+    await expect.soft(save(page), "button that sends data").toBeDisabled({ timeout: 2000 });
+    expect.soft(uncaught, "uncaught errors").toEqual([]);
+
+    await page.clock.runFor(6_000);
+    await expect.soft(bar(page), "bar while the server is still away").toBeVisible({ timeout: 2000 });
+
+    up = true;
+    await page.clock.runFor(6_000);
+    await expect(bar(page)).toHaveCount(0);
+    await expect(save(page)).toBeEnabled();
+    expect(calls, "only the first attempt was sent").toEqual([`POST ${business}api/v1/sample`]);
+  });
+
+  test("the bar stays in view on a long page", async ({ page, context }) => {
+    await page.route("**/api/v1/**", (route) => route.abort());
+    await openAt(page, "14:05");
+    await page.getByRole("main").evaluate((main) => (main.style.minHeight = "4000px"));
+    await context.setOffline(true);
+    await expect(bar(page)).toBeInViewport({ ratio: 1 });
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(2000);
+    await expect(bar(page)).toBeInViewport({ ratio: 1, timeout: 2000 });
+  });
+
+  for (const [name, address] of Object.entries({ platform, business })) {
+    test(`a change started offline in the ${name} application is not kept and sent later`, async ({ page, context }) => {
+      const arrived: string[] = [];
+      await page.route("**/api/v1/**", (route) => {
+        if (route.request().method() === "POST") arrived.push(route.request().url());
+        return route.fulfill({ json: {} });
+      });
+      await page.goto(address);
+      await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+      await context.setOffline(true);
+
+      // The change goes through the client of the application itself, with nothing but its default settings.
+      const found = await page.evaluate(async (path) => {
+        const { queryClient } = await import(path).catch(() => ({ queryClient: undefined }));
+        if (!queryClient) return false;
+        const mutationFn = async () => {
+          if (!navigator.onLine) throw new Error("offline");
+          await fetch("/api/v1/sample", { method: "POST" });
+        };
+        const change = queryClient.getMutationCache().build(queryClient, { mutationFn });
+        change.execute(undefined).catch(() => {});
+        Object.assign(window, { change, queryClient });
+        return true;
+      }, "/src/query.ts");
+      expect(found, "the application exports queryClient from /src/query.ts").toBe(true);
+
+      type Shared = { change: { state: { status: string; isPaused: boolean } }; queryClient: { resumePausedMutations(): Promise<unknown> } };
+      const state = () => page.evaluate(() => { const { status, isPaused } = (window as unknown as Shared).change.state; return { status, isPaused }; });
+      await expect.poll(state, { message: "the change fails at once instead of waiting", timeout: 2000 }).toEqual({ status: "error", isPaused: false });
+
+      await context.setOffline(false);
+      await page.evaluate(() => (window as unknown as Shared).queryClient.resumePausedMutations());
+      expect(arrived, "changes sent after the connection is back").toEqual([]);
+    });
+  }
 });
 
 for (const [name, address] of Object.entries({ platform, business })) {
