@@ -8,7 +8,8 @@ This document records technical choices. It adds no business requirement, and th
 |---|---|---|
 | T1-Q01 | Which technology does build stage 1 use? | Confirmed |
 | T1-Q02 | How does the architecture protect data and permissions? | Confirmed |
-| T1-Q03 | How is the data for selling organized? | Open |
+| T1-Q03 | How is the data for selling organized? | Confirmed |
+| T1-Q04 | How is stage 1 built? | Open |
 
 ## Assumptions
 
@@ -89,19 +90,35 @@ The client creates one identifier for each action and keeps it when it sends the
 
 Copy database changes continuously and make a full copy each day. Encrypt the copies and keep them with another provider or at another location, with separate access. Delete them after 30 days. Every 90 days, restore one as a test, apply later deletions again and record the time taken and the data recovered. Raise an alert when the latest copied change is older than 5 minutes.
 
-## T1-Q03 — Data model for selling · Open
+## T1-Q03 — Data model for selling (confirmed)
 
-The options below are proposals and are not confirmed.
+### T1-Q03.1 — Order lines (BR-552, BR-650, BR-675)
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| T1-Q03.1 | What does an order line store? (BR-552, BR-650) | Only a link to the item | The name, size, options, price and discount share at the time of adding, plus a link to the item | A copy of the whole menu |
-| T1-Q03.2 | How are changes to an order kept? (BR-674, BR-691) | Overwrite the order | The current order with a version number, plus a history to which entries are only added | Only a list of events, from which the order is rebuilt |
-| T1-Q03.3 | How is money recorded? (BR-700, BR-704–BR-706) | A paid amount on the order | Each payment, refund and correction is its own row linked to the earlier one. Amounts are never edited or deleted | A full double-entry ledger |
-| T1-Q03.4 | How is the expected cash of a shift known? (BR-574, BR-586) | A running balance changed by every sale | Calculated from the entries of the shift. Closing stores the counted and expected amounts, and a late entry adds a new calculation | Entered by the cashier |
-| T1-Q03.5 | How are prices stored? (BR-545–BR-555) | One price on the item | Brand price and own branch price as separate rows with proposer, approver and start time. An old row is never changed | One complete price list for each branch |
-| T1-Q03.6 | How are records and orders numbered? (BR-672) | One increasing number for everything | An internal random identifier ordered by time, a permanent order code for people, and a daily number for each branch | The daily number only |
-| T1-Q03.7 | How is time stored? (BR-37, BR-556, BR-582) | Local time | The exact time in UTC, plus the business day calculated once and stored on each sale, payment and refund | The business day is calculated again for each report |
+A line stores the item name, size, chosen options, prices and its share of a discount at the time of adding, with links to the item, size and options for reports. A later change of name or price never changes the line. A line never stores a cost price.
+
+### T1-Q03.2 — Changes to an order (BR-671, BR-674, BR-691)
+
+The order table holds the current order with a version number that rises with every change. A separate history receives one entry for each change, with the person, time, reason and approver, and entries are never changed. A change or payment names the version that the person saw, and the server refuses it when a newer version exists.
+
+### T1-Q03.3 — Money (BR-700, BR-704–BR-706, BR-728)
+
+Each payment, payment part, refund and correction is its own row with a positive whole amount and a kind. A refund or correction links to the earlier row. Nothing is edited or deleted. The state of the order, such as partly refunded, is calculated from these rows. This is not an accounting ledger. Formal books stay in accounting software through the CSV files (BR-727).
+
+### T1-Q03.4 — Shift cash (BR-574, BR-577, BR-586)
+
+Calculate the expected cash from the opening cash, cash payments, cash refunds and cash movements of the shift. Closing stores the counted amount, the expected amount and the difference. A late entry or a corrected payment method adds a new calculation and keeps the earlier one, and the difference is reviewed again.
+
+### T1-Q03.5 — Prices (BR-545–BR-555, BR-647)
+
+Brand prices and own branch prices are separate rows for each size or option, with the proposer, approver, state and start time. An approved row is never changed. A new price ends the earlier row, and removing an own price returns the branch to the brand price. An approver sees when the current price has changed since the proposal (BR-554).
+
+### T1-Q03.6 — Identifiers (BR-639, BR-672)
+
+Every row has an internal random identifier that is ordered by time (UUID version 7). People see the permanent order code, which is unique in the organization, and the short daily number. The daily number is given out by one counter for each branch and business day, inside the transaction that creates the order, so two orders never share a number.
+
+### T1-Q03.7 — Time (BR-37, BR-556, BR-582)
+
+Store the exact time in UTC. Store the business day as a date on each order, payment, refund and shift, calculated once from the cutoff in force. A late entry stores both the actual time and the entry time. Reports read the stored business day and never calculate it again.
 
 ```text
 Item ── Size ── Price (brand or branch)
@@ -116,3 +133,28 @@ Table ── Order ── Order line ── Chosen options
            │                    Shift ── Cash movement, count
            └── E-invoice
 ```
+
+## T1-Q04 — Building stage 1 · Open
+
+The options below are proposals and are not confirmed.
+
+| Code | Question | A | B | C |
+|---|---|---|---|---|
+| T1-Q04.1 | In what order is stage 1 built? | All of the database, then the server, then the screens | Ten parts in the order below, each running from the screen to the database | All parts at the same time |
+| T1-Q04.2 | When is a part done? | It works when tried by hand | Every BR of the part has an automated test, the isolation and permission tests pass, the screens work at 390, 1024 and 1440 px, and the product owner has tried it and agrees | The agent reports that it is done |
+| T1-Q04.3 | How do the agents work? | One agent does everything | A coordinating agent splits a part into small tasks. Each task has its own branch, and another agent reviews it before it is merged. At most three tasks run at the same time | As many agents as possible |
+| T1-Q04.4 | Where do the screens come from? | Agents design while they write code | The product owner approves a mockup before each part with new screens. The existing Platform and sales mockups are the starting point | A finished design of every screen first |
+| T1-Q04.5 | When are e-invoices built? (BR-707–BR-712) | First | Last among the functions, behind a clear boundary, while questions to the tax adviser and provider start now | In stage 2 |
+
+| Part | Content | What can be tried afterwards |
+|---|---|---|
+| 0 | Repository, automated checks, database with isolation, permission check, logs, frame of both applications | An empty application runs and every check passes |
+| 1 | Organization, accounts, sign-in, MFA, invitations, roles | Platform Admin creates a café and its administrator invites staff |
+| 2 | Brand, branch, opening hours, tables, setup checklist | A branch goes from draft to active |
+| 3 | Items, sizes, options, prices with approval | A menu with approved prices |
+| 4 | Orders and preparation list | Staff order at a table and the kitchen marks items done |
+| 5 | Shifts, payments, QR code, receipts | A cashier opens a shift, collects money and closes |
+| 6 | Cancellations, discounts, refunds, shift differences, late entries, notifications | A manager approves from the notification list |
+| 7 | Daily, item and reason reports, daily summary | The owner sees the figures of the day |
+| 8 | Legal entity, tax settings, e-invoices | A paid order creates one invoice |
+| 9 | Backups, test restore, security review, load test, incident duties | The system is ready for a real café |

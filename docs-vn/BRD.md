@@ -5623,5 +5623,5 @@ Nghiệm thu đề xuất — Người dùng HR của CN01 mở khu vực quản
 - [Tổng kết nhóm A](A-summary.md) tập hợp điều kiện phát hành, việc cần rà soát pháp lý và câu hỏi chuyển sang nhóm khác.
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.
-- [Thiết kế kỹ thuật](technical-design.md) · T1-Q01–T1-Q02 đã chốt, còn T1-Q03 về mô hình dữ liệu cho bán hàng đang mở. Trước khi lưu dữ liệu khách hàng thật, tư vấn pháp lý phải xác nhận quy định về nơi lưu dữ liệu cá nhân, và ít nhất hai người phải truy cập được bản dự phòng của khóa mã hóa.
+- [Thiết kế kỹ thuật](technical-design.md) · T1-Q01–T1-Q03 đã chốt, còn T1-Q04 về cách xây dựng đợt 1 đang mở. Trước khi lưu dữ liệu khách hàng thật, tư vấn pháp lý phải xác nhận quy định về nơi lưu dữ liệu cá nhân, và ít nhất hai người phải truy cập được bản dự phòng của khóa mã hóa.
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

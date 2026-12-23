@@ -8,7 +8,8 @@ Tài liệu này ghi các lựa chọn kỹ thuật. Tài liệu không thêm y�
 |---|---|---|
 | T1-Q01 | Đợt 1 dùng công nghệ nào? | Đã chốt |
 | T1-Q02 | Kiến trúc bảo vệ dữ liệu và quyền thế nào? | Đã chốt |
-| T1-Q03 | Tổ chức dữ liệu cho bán hàng thế nào? | Đang thảo luận |
+| T1-Q03 | Tổ chức dữ liệu cho bán hàng thế nào? | Đã chốt |
+| T1-Q04 | Xây dựng đợt 1 thế nào? | Đang thảo luận |
 
 ## Giả định
 
@@ -89,19 +90,35 @@ Lưu dòng nhật ký trong cùng giao dịch với thay đổi, để không c�
 
 Sao chép liên tục các thay đổi của cơ sở dữ liệu và mỗi ngày tạo một bản đầy đủ. Mã hóa các bản sao và lưu ở nhà cung cấp khác hoặc địa điểm khác, với quyền truy cập riêng. Xóa sau 30 ngày. Mỗi 90 ngày khôi phục thử một bản, áp dụng lại các lần xóa sau đó, rồi ghi thời gian thực hiện và dữ liệu lấy lại được. Cảnh báo khi thay đổi được sao chép gần nhất đã cũ hơn 5 phút.
 
-## T1-Q03 — Mô hình dữ liệu cho bán hàng · Đang thảo luận
+## T1-Q03 — Mô hình dữ liệu cho bán hàng (đã chốt)
 
-Các phương án dưới đây là đề xuất và chưa được chốt.
+### T1-Q03.1 — Dòng món (BR-552, BR-650, BR-675)
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| T1-Q03.1 | Dòng món trong đơn lưu gì? (BR-552, BR-650) | Chỉ liên kết đến món | Tên, size, tùy chọn, giá và phần giảm giá tại lúc thêm món, kèm liên kết đến món | Sao chép toàn bộ menu |
-| T1-Q03.2 | Giữ các lần sửa đơn thế nào? (BR-674, BR-691) | Ghi đè lên đơn | Đơn hiện tại có số phiên bản, kèm lịch sử chỉ được thêm vào | Chỉ lưu danh sách sự kiện rồi dựng lại đơn |
-| T1-Q03.3 | Ghi tiền thế nào? (BR-700, BR-704–BR-706) | Một số tiền đã trả trên đơn | Mỗi khoản thanh toán, hoàn tiền và sửa sai là một dòng riêng, liên kết với dòng trước. Không sửa hay xóa số tiền | Sổ kế toán kép đầy đủ |
-| T1-Q03.4 | Tính số tiền phải có của ca thế nào? (BR-574, BR-586) | Một số dư thay đổi theo từng đơn | Tính từ các khoản của ca. Khi đóng ca, lưu số đếm và số phải có, còn đơn nhập bù tạo một lần tính mới | Thu ngân tự nhập |
-| T1-Q03.5 | Lưu giá thế nào? (BR-545–BR-555) | Một giá trên món | Giá thương hiệu và giá riêng của chi nhánh là các dòng riêng, có người đề xuất, người duyệt và thời điểm áp dụng. Không sửa dòng cũ | Mỗi chi nhánh một bảng giá đầy đủ |
-| T1-Q03.6 | Đánh số bản ghi và đơn thế nào? (BR-672) | Một số tăng dần cho tất cả | Mã nội bộ ngẫu nhiên sắp theo thời gian, mã đơn cố định cho người đọc và số trong ngày của từng chi nhánh | Chỉ dùng số trong ngày |
-| T1-Q03.7 | Lưu thời gian thế nào? (BR-37, BR-556, BR-582) | Giờ địa phương | Thời điểm chính xác theo UTC, kèm ngày kinh doanh được tính một lần và lưu trên mỗi đơn, khoản thanh toán và khoản hoàn | Tính lại ngày kinh doanh cho mỗi báo cáo |
+Dòng món lưu tên món, size, tùy chọn đã chọn, giá và phần giảm giá của dòng tại lúc thêm, kèm liên kết đến món, size và tùy chọn để làm báo cáo. Đổi tên hoặc giá về sau không làm đổi dòng món. Dòng món không lưu giá vốn.
+
+### T1-Q03.2 — Sửa đơn (BR-671, BR-674, BR-691)
+
+Bảng đơn giữ đơn hiện tại với số phiên bản tăng sau mỗi lần sửa. Một lịch sử riêng nhận một dòng cho mỗi lần sửa, gồm người, thời gian, lý do và người duyệt, và các dòng này không bị sửa. Lần sửa hoặc thanh toán nêu phiên bản mà người đó đã thấy, và máy chủ từ chối khi đã có phiên bản mới hơn.
+
+### T1-Q03.3 — Tiền (BR-700, BR-704–BR-706, BR-728)
+
+Mỗi khoản thanh toán, phần thanh toán, khoản hoàn và khoản sửa sai là một dòng riêng với số tiền nguyên dương và loại. Khoản hoàn hoặc sửa sai liên kết với dòng trước. Không sửa hay xóa dòng nào. Trạng thái của đơn, như đã hoàn một phần, được tính từ các dòng này. Đây không phải sổ kế toán. Sổ sách chính thức vẫn làm bằng phần mềm kế toán qua file CSV (BR-727).
+
+### T1-Q03.4 — Tiền trong ca (BR-574, BR-577, BR-586)
+
+Tính số tiền phải có từ tiền đầu ca, tiền mặt thu được, tiền mặt hoàn lại và tiền ra vào trong ca. Khi đóng ca, lưu số đếm, số phải có và chênh lệch. Đơn nhập bù hoặc việc sửa phương thức thanh toán thêm một lần tính mới và giữ lần trước, và chênh lệch được xem xét lại.
+
+### T1-Q03.5 — Giá (BR-545–BR-555, BR-647)
+
+Giá thương hiệu và giá riêng của chi nhánh là các dòng riêng cho từng size hoặc tùy chọn, kèm người đề xuất, người duyệt, trạng thái và thời điểm áp dụng. Dòng đã duyệt không bị sửa. Giá mới kết thúc dòng trước, và bỏ giá riêng thì chi nhánh quay về giá thương hiệu. Người duyệt thấy khi giá hiện tại đã đổi so với lúc đề xuất (BR-554).
+
+### T1-Q03.6 — Mã định danh (BR-639, BR-672)
+
+Mỗi dòng có mã nội bộ ngẫu nhiên sắp theo thời gian (UUID phiên bản 7). Người dùng thấy mã đơn cố định, duy nhất trong doanh nghiệp, và số ngắn trong ngày. Số trong ngày do một bộ đếm riêng của mỗi chi nhánh và ngày kinh doanh cấp, trong cùng giao dịch tạo đơn, nên hai đơn không bao giờ trùng số.
+
+### T1-Q03.7 — Thời gian (BR-37, BR-556, BR-582)
+
+Lưu thời điểm chính xác theo UTC. Lưu ngày kinh doanh dưới dạng ngày trên mỗi đơn, khoản thanh toán, khoản hoàn và ca, được tính một lần theo giờ chốt đang áp dụng. Đơn nhập bù lưu cả thời điểm thực tế và thời điểm nhập. Báo cáo đọc ngày kinh doanh đã lưu và không tính lại.
 
 ```text
 Món ── Size ── Giá (thương hiệu hoặc chi nhánh)
@@ -116,3 +133,28 @@ Bàn ── Đơn ── Dòng món ── Tùy chọn đã chọn
         │                     Ca ── Tiền ra vào, số đếm
         └── Hóa đơn điện tử
 ```
+
+## T1-Q04 — Xây dựng đợt 1 · Đang thảo luận
+
+Các phương án dưới đây là đề xuất và chưa được chốt.
+
+| Mã | Câu hỏi | A | B | C |
+|---|---|---|---|---|
+| T1-Q04.1 | Xây đợt 1 theo thứ tự nào? | Làm hết cơ sở dữ liệu, rồi máy chủ, rồi màn hình | Mười phần theo thứ tự bên dưới, mỗi phần chạy được từ màn hình đến cơ sở dữ liệu | Mọi phần cùng lúc |
+| T1-Q04.2 | Khi nào một phần được coi là xong? | Bấm thử thấy chạy | Mỗi BR của phần đó có kiểm thử tự động, kiểm thử cách ly và phân quyền đạt, màn hình dùng được ở 390, 1024 và 1440 px, và chủ sản phẩm đã bấm thử và đồng ý | Agent báo là xong |
+| T1-Q04.3 | Các agent làm việc thế nào? | Một agent làm tất cả | Một agent điều phối chia phần thành việc nhỏ. Mỗi việc có nhánh riêng, và một agent khác rà soát trước khi gộp. Tối đa ba việc chạy cùng lúc | Càng nhiều agent càng tốt |
+| T1-Q04.4 | Màn hình lấy từ đâu? | Agent vừa viết mã vừa thiết kế | Chủ sản phẩm duyệt mockup trước mỗi phần có màn hình mới. Bắt đầu từ mockup Platform và bán hàng đã có | Thiết kế xong mọi màn hình rồi mới làm |
+| T1-Q04.5 | Khi nào làm hóa đơn điện tử? (BR-707–BR-712) | Làm đầu tiên | Làm cuối trong các chức năng, có ranh giới rõ, còn việc hỏi tư vấn thuế và nhà cung cấp bắt đầu ngay | Chuyển sang đợt 2 |
+
+| Phần | Nội dung | Thử được gì sau đó |
+|---|---|---|
+| 0 | Kho mã, kiểm tra tự động, cơ sở dữ liệu có cách ly, kiểm tra quyền, nhật ký, khung của hai ứng dụng | Ứng dụng trống chạy được và mọi kiểm tra đạt |
+| 1 | Doanh nghiệp, tài khoản, đăng nhập, MFA, lời mời, vai trò | Platform Admin tạo quán và quản trị viên của quán mời nhân viên |
+| 2 | Thương hiệu, chi nhánh, giờ mở cửa, bàn, danh sách thiết lập | Chi nhánh đi từ bản nháp đến hoạt động |
+| 3 | Món, size, tùy chọn, giá có duyệt | Menu với giá đã duyệt |
+| 4 | Đơn hàng và danh sách pha chế | Nhân viên ghi món tại bàn và bếp đánh dấu xong |
+| 5 | Ca, thanh toán, mã QR, biên nhận | Thu ngân mở ca, thu tiền và đóng ca |
+| 6 | Hủy món, giảm giá, hoàn tiền, chênh lệch ca, đơn nhập bù, thông báo | Quản lý duyệt từ danh sách thông báo |
+| 7 | Báo cáo ngày, theo món và theo lý do, tổng kết ngày | Chủ quán xem số liệu trong ngày |
+| 8 | Chủ thể pháp lý, thiết lập thuế, hóa đơn điện tử | Đơn đã trả tạo một hóa đơn |
+| 9 | Sao lưu, khôi phục thử, rà soát bảo mật, thử tải, phân công sự cố | Hệ thống sẵn sàng cho quán thật |
