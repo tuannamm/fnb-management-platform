@@ -45,4 +45,4 @@ check-browser: web/node_modules
 check-generated:
 	@dir=$$(mktemp -d) && trap 'rm -rf "$$dir"' EXIT && mkdir -p "$$dir/web/packages/api/src" && cp -R api server Makefile "$$dir" && cp web/package.json "$$dir/web" && \
 	$(MAKE) --no-print-directory -C "$$dir" generate && \
-	diff -r server/internal "$$dir/server/internal" && diff web/packages/api/src/schema.gen.ts "$$dir/web/packages/api/src/schema.gen.ts" && echo "generated code is up to date"
+	diff -r server "$$dir/server" && diff web/packages/api/src/schema.gen.ts "$$dir/web/packages/api/src/schema.gen.ts" && echo "generated code is up to date"

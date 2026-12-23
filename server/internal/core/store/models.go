@@ -3,35 +3,3 @@
 //   sqlc v1.31.1
 
 package store
-
-import (
-	"github.com/google/uuid"
-	"github.com/jackc/pgx/v5/pgtype"
-)
-
-type CoreActionResult struct {
-	ScopeID     uuid.UUID
-	ActionID    uuid.UUID
-	ContentHash []byte
-	Status      pgtype.Int2
-	RecordID    uuid.NullUUID
-	CreatedAt   pgtype.Timestamptz
-}
-
-type CoreLogEntry struct {
-	ID             uuid.UUID
-	At             pgtype.Timestamptz
-	OrganizationID uuid.NullUUID
-	ActorAccountID uuid.NullUUID
-	ActorRole      string
-	Scope          string
-	Permission     string
-	Event          string
-	ObjectType     string
-	ObjectID       uuid.NullUUID
-	Result         string
-	Reason         string
-	OldValues      []byte
-	NewValues      []byte
-	RequestID      string
-}

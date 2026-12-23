@@ -1,13 +1,20 @@
 version: "2"
+# One entry for each store folder. A module copies the second entry and names its own folder.
 sql:
   - engine: postgresql
     schema: migrations
     queries: internal/core/store/queries.sql
     gen:
-      go:
+      go: &go
         package: store
         out: internal/core/store
         sql_package: pgx/v5
+        omit_unused_structs: true # each store holds only the tables it uses
         overrides:
           - { db_type: uuid, go_type: github.com/google/uuid.UUID }
           - { db_type: uuid, nullable: true, go_type: github.com/google/uuid.NullUUID }
+  - engine: postgresql
+    schema: [migrations, tests/testdb/sample.sql] # a real module needs only migrations
+    queries: tests/sample/internal/store/queries.sql
+    gen:
+      go: { <<: *go, out: tests/sample/internal/store }
