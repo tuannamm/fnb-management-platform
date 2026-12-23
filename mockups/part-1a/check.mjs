@@ -51,7 +51,7 @@ async function walk(width) {
   await press('Đổi email'); await fill('Mã trong ứng dụng xác thực', '123456'); await press('Xác minh'); await fill('Email mới', 'lan@example.com'); await press('Lưu email'); await see('Không dùng được email này'); await fill('Email mới', 'binh.moi@example.com'); await press('Lưu email'); await see('Đã lưu email mới')
   await page.getByRole('link', { name: 'Bảo mật' }).click(); await shot('lich-su'); await press('Đăng xuất')
   await signIn('binh.bep', 'mot hai ba bon'); await fill('Mã trong ứng dụng xác thực', spare); await press('Đăng nhập'); await see('Còn 9 mã'); await press('Đăng xuất')
-  await page.getByRole('link', { name: 'Quên mật khẩu' }).click(); await shot('quen-mat-khau'); await fill('Tên đăng nhập', 'binh.bep'); await press('Gửi mã'); await fill('Mã trong email', '000000'); await press('Tiếp tục'); await see('Còn 4 lần thử'); await fill('Mã trong email', await mailCode()); await press('Tiếp tục')
+  await page.getByRole('link', { name: 'Quên mật khẩu' }).click(); await page.getByRole('heading', { name: 'Quên mật khẩu' }).waitFor(); await shot('quen-mat-khau'); await fill('Tên đăng nhập', 'binh.bep'); await press('Gửi mã'); await fill('Mã trong email', '000000'); await press('Tiếp tục'); await see('Còn 4 lần thử'); await fill('Mã trong email', await mailCode()); await press('Tiếp tục')
   await fill('Mã trong ứng dụng xác thực', '123456'); await fill('Mật khẩu mới', 'nam sau bay tam'); await shot('dat-mat-khau-moi'); await press('Đổi mật khẩu'); await see('Đã đổi mật khẩu')
 
   // Nhiều doanh nghiệp, hết phiên
