@@ -320,3 +320,7 @@ Ví dụ, ABC quản lý thương hiệu Mây Coffee. Chi nhánh Quận 1 dùng 
 ## SRS — Tài liệu yêu cầu
 
 **BRD** chứa các quy tắc nghiệp vụ. **SRS** mô tả từng chức năng hoạt động thế nào với người dùng. **Bảng đối chiếu yêu cầu** gắn mỗi quy tắc V1 với phần xây và kiểm thử nó. Quy tắc **hỗn hợp** có cả phần V1 và phần Enhance.
+
+## TDD — Thuật ngữ kiểm thử
+
+**TDD** (phát triển dẫn dắt bằng kiểm thử) là viết kiểm thử thất bại trước, rồi viết ít mã nhất để đạt, sau đó làm gọn mã. **Test case** mô tả một tình huống và kết quả mong đợi. **Kiểm thử** là chương trình kiểm tra tình huống đó. **Tình huống nghiệm thu** trong BRD cho thấy ý định của quy tắc, và một hoặc nhiều test case làm rõ chính xác.

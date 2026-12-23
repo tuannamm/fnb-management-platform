@@ -74,7 +74,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 ### A8-Q01.7 — Sự kiện nào gửi cảnh báo?
 
-**B.** Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này.
+**B.** Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này. Cảnh báo được gửi đến email đã xác minh (BR-815).
 
 | Cảnh báo | Ví dụ |
 |---|---|
@@ -108,7 +108,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 ### A8-Q02.3 — Khôi phục doanh nghiệp mất quản trị viên duy nhất thế nào?
 
-**B.** Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624. BR-806 quy định trường hợp khóa vì tranh chấp trong lúc chờ.
+**B.** Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624. BR-806 quy định trường hợp khóa vì tranh chấp trong lúc chờ. Trong V1, BR-815 chỉ dùng email làm liên hệ.
 
 | Loại hình | Bằng chứng đối chiếu |
 |---|---|
@@ -145,7 +145,7 @@ A.8 tập hợp các câu hỏi mà những chủ đề khác để lại cho qu
 
 ### A8-Q02.7 — Người dùng mất cả điện thoại lẫn mã khôi phục thì sao?
 
-**B.** Organization Admin chỉ xác nhận người đó đang làm việc tại doanh nghiệp. Bộ phận hỗ trợ của nền tảng xác minh danh tính, một Người duyệt duyệt, hệ thống báo đến điện thoại và email cũ. Sau 24 giờ không có phản đối, đặt lại phương thức đăng nhập và kết thúc mọi phiên cũ. Organization Admin không bao giờ trực tiếp đặt lại tài khoản cá nhân (BR-453). Người không thuộc doanh nghiệp nào chỉ qua bước xác minh danh tính.
+**B.** Organization Admin chỉ xác nhận người đó đang làm việc tại doanh nghiệp. Bộ phận hỗ trợ của nền tảng xác minh danh tính, một Người duyệt duyệt, hệ thống báo đến điện thoại và email cũ. Sau 24 giờ không có phản đối, đặt lại phương thức đăng nhập và kết thúc mọi phiên cũ. Organization Admin không bao giờ trực tiếp đặt lại tài khoản cá nhân (BR-453). Người không thuộc doanh nghiệp nào chỉ qua bước xác minh danh tính. Trong V1, BR-815 chỉ gửi thông báo qua email.
 
 > **V1** · Khôi phục có hỗ trợ · **Enhance** · xác minh danh tính điện tử
 

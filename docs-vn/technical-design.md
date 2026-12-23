@@ -10,8 +10,9 @@ Tài liệu này ghi các lựa chọn kỹ thuật. Tài liệu không thêm y�
 | T1-Q02 | Kiến trúc bảo vệ dữ liệu và quyền thế nào? | Đã chốt |
 | T1-Q03 | Tổ chức dữ liệu cho bán hàng thế nào? | Đã chốt |
 | T1-Q04 | Xây dựng đợt 1 thế nào? | Đã chốt |
-| T1-Q05 | [Tổ chức mã nguồn thế nào?](code-structure.md) | Đang thảo luận |
-| T1-Q06 | [Tổ chức cơ sở dữ liệu thế nào?](database-design.md) | Đang thảo luận |
+| T1-Q05 | [Tổ chức mã nguồn thế nào?](code-structure.md) | Đã chốt |
+| T1-Q06 | [Tổ chức cơ sở dữ liệu thế nào?](database-design.md) | Đã chốt |
+| T1-Q07 | [Kiểm thử mã nguồn thế nào?](tests/README.md) | Đã chốt |
 
 ## Giả định
 
@@ -146,6 +147,7 @@ Bàn ── Đơn ── Dòng món ── Tùy chọn đã chọn
 | T1-Q04.4 | Màn hình | Chủ sản phẩm duyệt mockup trước mỗi phần có màn hình mới. Bắt đầu từ mockup Platform và bán hàng đã có. Phần 0 không cần mockup |
 | T1-Q04.5 | Hóa đơn điện tử (BR-707–BR-712) | Làm cuối trong các chức năng, có ranh giới rõ. Câu hỏi cho tư vấn thuế và nhà cung cấp được gửi trước khi làm đến phần 8, càng sớm càng tốt |
 | T1-Q04.6 | Yêu cầu chi tiết | SRS phần chung trước, sau đó mỗi phần xây dựng một SRS, được duyệt trước khi viết mã phần đó. Các BR của phần đó được dọn cùng lúc ([SRS](srs/00-common.md)) |
+| T1-Q04.7 | Kiểm thử trước | TDD cho mọi mã nguồn. Test case của một phần được viết cùng SRS, và kiểm thử phải có trước và thất bại trước khi viết mã (T1-Q07) |
 
 Một phần chỉ bắt đầu khi chủ sản phẩm đã nghiệm thu các phần mà nó cần. Việc xây dựng chỉ dùng dữ liệu giả. Dữ liệu khách hàng thật phải chờ phần 9 và các điều kiện phát hành trong [BRD](BRD.md).
 

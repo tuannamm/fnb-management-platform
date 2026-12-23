@@ -50,6 +50,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A2-Q05 · Đăng nhập | 14 | 19 | 6 | 10 |
 | A2-Q06 · Mật khẩu, PIN và MFA | 13 | 9 | 5 | 1 |
 | A2-Q07 · Phiên trực tuyến | 1 | 0 | 7 | 0 |
+| A2-R01 · Xác minh số điện thoại | 0 | 0 | 1 | 0 |
 | A3-Q01 · Mô hình vai trò và phân quyền | 5 | 0 | 4 | 0 |
 | A3-Q02 · Danh sách vai trò mặc định | 3 | 0 | 5 | 0 |
 | A3-Q03 · Cấu trúc quyền và phạm vi dữ liệu | 5 | 0 | 4 | 0 |
@@ -107,7 +108,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | J2-Q01 · Thông báo, tích hợp và thiết bị | 0 | 1 | 4 | 0 |
 | J3-Q01 · Gói dịch vụ và phí | 2 | 0 | 3 | 0 |
 | J3-R01–R04 · Quyết định từ rà soát nhóm G–J | 4 | 0 | 0 | 0 |
-| Tổng | 330 | 252 | 221 | 11 |
+| Tổng | 330 | 252 | 222 | 11 |
 
 ## Quyết định đã loại
 
@@ -141,6 +142,7 @@ BR-636 quy định thứ tự làm việc trong V1. Đợt sau vẫn thuộc V1,
 | A2-Q05 | BR-381, BR-387–BR-394, BR-402, BR-404–BR-405, BR-408–BR-414 | BR-378–BR-379, BR-383, BR-423–BR-425 |
 | A2-Q06 | BR-436–BR-442, BR-447–BR-448 | BR-428, BR-444–BR-445, BR-450–BR-451 |
 | A2-Q07 | — | BR-456–BR-461, BR-463 |
+| A2-R01 | — | BR-815 |
 | A3-Q01 | — | BR-466, BR-469–BR-471 |
 | A3-Q02 | — | BR-474–BR-478 |
 | A3-Q03 | — | BR-483–BR-484, BR-486–BR-487 |

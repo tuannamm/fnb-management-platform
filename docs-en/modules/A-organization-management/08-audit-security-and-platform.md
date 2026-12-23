@@ -74,7 +74,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 ### A8-Q01.7 — Which events send an alert?
 
-**B.** Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off.
+**B.** Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off. Alerts go to the verified email (BR-815).
 
 | Alert | Example |
 |---|---|
@@ -108,7 +108,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 ### A8-Q02.3 — How is an organization recovered when its only administrator is lost?
 
-**B.** The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624. BR-806 covers a dispute freeze during the wait.
+**B.** The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624. BR-806 covers a dispute freeze during the wait. BR-815 limits the contact to the email in V1.
 
 | Business type | Evidence to match |
 |---|---|
@@ -145,7 +145,7 @@ A.8 collects the questions other topics left to platform governance. It does not
 
 ### A8-Q02.7 — What if a user loses both phone and recovery codes?
 
-**B.** Organization Admin confirms only that the person works there. Platform support verifies the identity, a Reviewer approves, and the system notifies the old phone and email. After 24 hours without an objection, reset the sign-in methods and end all earlier sessions. Organization Admin never resets a personal account directly (BR-453). A person without any organization goes through identity verification alone.
+**B.** Organization Admin confirms only that the person works there. Platform support verifies the identity, a Reviewer approves, and the system notifies the old phone and email. After 24 hours without an objection, reset the sign-in methods and end all earlier sessions. Organization Admin never resets a personal account directly (BR-453). A person without any organization goes through identity verification alone. BR-815 limits the notice to the email in V1.
 
 > **V1** · Assisted recovery · **Enhance** · electronic identity verification
 

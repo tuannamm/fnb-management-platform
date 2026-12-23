@@ -51,7 +51,7 @@ A.4 xét dữ liệu bên trong một doanh nghiệp. Chia sẻ giữa các doan
 
 ### A4-Q01.6 — V1 có ghi nhận chủ sở hữu không?
 
-**B.** Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. BR-622 quy định bằng chứng và BR-624 quy định cách xử lý tranh chấp.
+**B.** Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. BR-622 quy định bằng chứng và BR-624 quy định cách xử lý tranh chấp. Trong V1, liên hệ đã xác minh là email (BR-815).
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
@@ -149,7 +149,7 @@ Các quyết định này khép những tình huống trong [rà soát A.4](../.
 
 ### A4-R01 — Đầu mối chủ sở hữu xác nhận thế nào khi không có tài khoản?
 
-**B.** Gửi xác nhận dùng một lần đến điện thoại hoặc email đã xác minh của đầu mối. Đầu mối được đồng ý hoặc từ chối và không thấy dữ liệu kinh doanh. Yêu cầu hết hạn sau 72 giờ. Trong 24 giờ chờ tại BR-538, mọi quản trị viên nhận được thông báo cũng dừng được bản xuất. Ghi lại mọi phản hồi.
+**B.** Gửi xác nhận dùng một lần đến điện thoại hoặc email đã xác minh của đầu mối. Đầu mối được đồng ý hoặc từ chối và không thấy dữ liệu kinh doanh. Yêu cầu hết hạn sau 72 giờ. Trong 24 giờ chờ tại BR-538, mọi quản trị viên nhận được thông báo cũng dừng được bản xuất. Ghi lại mọi phản hồi. Trong V1, BR-815 chỉ dùng email.
 
 > **V1**
 

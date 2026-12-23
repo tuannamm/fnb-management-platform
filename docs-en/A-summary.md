@@ -2,21 +2,21 @@
 
 [Reading map](README.md) · [BRD](BRD.md) · [Release scope](release-scope.md) · [Glossary](glossary.md)
 
-Group A is recorded in 8 parts and 648 decisions. Of these, 400 include V1 work. This summary adds no requirements. The BRD holds the exact rules. No software has been built or tested.
+Group A is recorded in 8 parts and 649 decisions. Of these, 401 include V1 work. This summary adds no requirements. The BRD holds the exact rules. No software has been built or tested.
 
 ## Decisions by part
 
 | Part | BRD | V1 only | Enhance only | Split | Removed | Total | Review |
 |---|---|---:|---:|---:|---:|---:|---|
 | A.1 · Business structure | BR-01–BR-243, BR-809–BR-811 | 39 | 177 | 30 | 0 | 246 | [A.1](A1-review.md) |
-| A.2 · Users and identity | BR-244–BR-463 | 106 | 60 | 43 | 11 | 220 | [A.2](A2-review.md) |
+| A.2 · Users and identity | BR-244–BR-463, BR-815 | 106 | 60 | 44 | 11 | 221 | [A.2](A2-review.md) |
 | A.3 · Roles and permissions | BR-464–BR-520, BR-812–BR-814 | 34 | 0 | 26 | 0 | 60 | [A.3](A3-review.md) |
 | A.4 · Data ownership and sharing | BR-521–BR-542 | 13 | 0 | 9 | 0 | 22 | [A.4](A4-review.md) |
 | A.5 · Configuration and inheritance | BR-543–BR-564 | 11 | 0 | 11 | 0 | 22 | [A.5](A5-review.md) |
 | A.6 · Branch operations | BR-565–BR-588 | 14 | 0 | 10 | 0 | 24 | [A.6](A6-review.md) |
 | A.7 · Lifecycle management | BR-589–BR-612 | 17 | 0 | 7 | 0 | 24 | [A.7](A7-review.md) |
 | A.8 · Audit, security and platform | BR-613–BR-636, BR-803–BR-808 | 20 | 0 | 10 | 0 | 30 | [A.8](A8-review.md) |
-| Total | BR-01–BR-636, BR-803–BR-814 | 254 | 237 | 146 | 11 | 648 | |
+| Total | BR-01–BR-636, BR-803–BR-815 | 254 | 237 | 147 | 11 | 649 | |
 
 ## What V1 can do
 

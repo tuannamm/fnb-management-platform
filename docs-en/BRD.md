@@ -1600,7 +1600,7 @@ Use one personal business account per person platform-wide and handle duplicates
 
 > **V1**
 
-Proposed acceptance scenario — A second account for Hà's verified phone is refused, and the case goes to identity review.
+Proposed acceptance scenario — A second account for Hà's verified email is refused, and the case goes to identity review.
 
 ### BR-246 · A2-Q01.3
 Manage accounts and employee records independently and allow linking.
@@ -1632,11 +1632,11 @@ Generate a unique account ID that stays fixed throughout the account’s lifetim
 Proposed acceptance scenario — Hà changes phone, email and username. The account ID stays the same in every record.
 
 ### BR-251 · A2-Q01.8
-Support phone, email, username and links to external identity providers.
+Support phone, email, username and links to external identity providers. BR-815 leaves out sign-in by phone in V1.
 
-> **V1** · Phone, username and verified email · **Enhance** · external providers
+> **V1** · Username and verified email (BR-815) · **Enhance** · phone and external providers
 
-V1 rule — Sign-in identifiers are phone, username and verified email. No external provider is offered.
+V1 rule — Sign-in identifiers are the username and the verified email (BR-815). No external provider is offered.
 
 Proposed acceptance scenario — The sign-in page shows no Google or Facebook button.
 
@@ -1653,11 +1653,11 @@ Allow multiple emails and phone numbers per account, with primary or secondary d
 > **Enhance**
 
 ### BR-254 · A2-Q01.11
-Each verified login email or phone belongs to one business account at a time.
+Each verified login email or phone belongs to one business account at a time. BR-815 limits this to the email in V1.
 
 > **V1**
 
-Proposed acceptance scenario — Hà's verified sign-in phone cannot become the sign-in phone of Nam's account.
+Proposed acceptance scenario — Hà's verified email cannot become the sign-in email of Nam's account.
 
 ### BR-255 · A2-Q01.12
 Usernames must be unique across the entire platform. Employee codes remain organization-scoped under BR-256.
@@ -1710,7 +1710,7 @@ Verify and release identifiers through a controlled process that protects the ol
 
 > **V1**
 
-Proposed acceptance scenario — Nam receives a phone number that once belonged to Hà. It is released only after Hà's account has been checked and notified, and Nam gains nothing from Hà's account.
+Proposed acceptance scenario — Nam receives a company email address that once belonged to Hà. It is released only after Hà's account has been checked and notified, and Nam gains nothing from Hà's account.
 
 ### BR-264 · A2-Q01.21
 Verify ownership, resolve conflicts and preserve history through a controlled merge.
@@ -1820,7 +1820,7 @@ Require a display name, the mandatory personal phone number under BR-252 and onl
 
 > **V1**
 
-Proposed acceptance scenario — A profile with only a display name and a verified phone can be activated.
+Proposed acceptance scenario — A profile with only a display name, a phone and a verified email can be activated.
 
 ### BR-280 · A2-Q02.5
 Evaluate completeness separately for each purpose and business process.
@@ -1903,7 +1903,7 @@ The account holder edits it. Special fields require verification or controlled s
 
 > **V1**
 
-Proposed acceptance scenario — Hà changes the display name at once. Changing the sign-in phone needs verification.
+Proposed acceptance scenario — Hà changes the display name at once. Changing the sign-in email needs verification.
 
 ### BR-293 · A2-Q02.18
 Limit administrators to local profiles and allow requests for updates.
@@ -2033,11 +2033,11 @@ Support manual and bulk creation, Excel/CSV import, existing employee records, H
 > **V1** · Manual setup and existing records · **Enhance** · bulk import, HR and API
 
 ### BR-316 · A2-Q03.7
-Collect the minimum for the purpose. Require a name, organization context, applicable relationship record and a phone or email for remote delivery.
+Collect the minimum for the purpose. Require a name, organization context, applicable relationship record and a phone or email for remote delivery. BR-815 requires an email in V1.
 
 > **V1**
 
-Proposed acceptance scenario — An invitation without a phone and an email is refused.
+Proposed acceptance scenario — An invitation without an email is refused (BR-815).
 
 ### BR-317 · A2-Q03.8
 Require it before completing business account activation.
@@ -2109,7 +2109,7 @@ Bind each invitation to a specific recipient or record.
 
 > **V1**
 
-Proposed acceptance scenario — Lan's invitation is forwarded to Nam. Nam cannot verify Lan's phone, so nothing is activated.
+Proposed acceptance scenario — Lan's invitation is forwarded to Nam. Nam cannot verify Lan's email, so nothing is activated.
 
 ### BR-327 · A2-Q03.18
 Users set their own authentication methods after verification during activation.
@@ -2119,11 +2119,11 @@ Users set their own authentication methods after verification during activation.
 Proposed acceptance scenario — Lan enters a password during activation. Neither Platform Admin nor another administrator sees it.
 
 ### BR-328 · A2-Q03.19
-Verify the personal phone before completing activation.
+Verify the personal phone before completing activation. BR-815 replaces this rule in V1.
 
 > **V1**
 
-Proposed acceptance scenario — Allow an email invitation before phone entry, but block activation until personal phone verification.
+Proposed acceptance scenario — In V1, a person enters a phone and verifies the email. The phone shows as not verified (BR-815).
 
 ### BR-329 · A2-Q03.20
 Verify email for login, recovery and operations requiring verified email.
@@ -2458,7 +2458,7 @@ Use one field for username, email or phone with deterministic format handling.
 
 > **V1**
 
-Proposed acceptance scenario — "0912 345 678" and "+84912345678" find the same account.
+Proposed acceptance scenario — "Ha@Example.com" and "ha@example.com" find the same account.
 
 ### BR-386 · A2-Q05.9
 Disallow formats easily confused with login emails or phone numbers.
@@ -2658,7 +2658,7 @@ Use generic responses before identity verification to avoid revealing whether an
 
 > **V1**
 
-Proposed acceptance scenario — A wrong phone and a wrong password give the same message in about the same time.
+Proposed acceptance scenario — An unknown username and a wrong password give the same message in about the same time.
 
 ### BR-422 · A2-Q05.45
 Use risk-based attempt limits, delays, additional verification or temporary suspension.
@@ -2683,7 +2683,7 @@ Configure additional verification by operation, transaction value, role and risk
 
 V1 rule — V1 uses the fixed list in BR-512 and BR-813.
 
-Proposed acceptance scenario — Changing the sign-in phone asks for verification, while changing the display name does not.
+Proposed acceptance scenario — Changing the sign-in email asks for verification, while changing the display name does not.
 
 ### BR-425 · A2-Q05.48
 Apply notification policies by account type and risk. Mandatory notifications cannot be disabled by users.
@@ -2885,7 +2885,7 @@ Require sufficiently strong reauthentication or completed recovery, send notific
 
 > **V1**
 
-Proposed acceptance scenario — Hà replaces the TOTP application after verification. Hà is notified by email and phone.
+Proposed acceptance scenario — Hà replaces the TOTP application after verification. Hà is notified by email.
 
 ### BR-455 · A2-Q06.28
 Record successes, failures, recovery, revocation and policy changes. Exclude passwords, PINs, OTPs, recovery codes and authentication secrets. Encrypt personal information under BR-427.
@@ -3386,7 +3386,7 @@ Use one shared document. The sending unit is its managing unit and the receiving
 Proposed acceptance scenario — K01 records 10 kg dispatched and CN01 records 9 kg received on the same document. CN01 cannot change the 10 kg or see K01's balance.
 
 ### BR-526 · A4-Q01.6
-Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. BR-622 defines the evidence and BR-624 covers disputes.
+Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. BR-622 defines the evidence and BR-624 covers disputes. In V1 the verified contact is the email (BR-815).
 
 > **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
 
@@ -3491,11 +3491,11 @@ Use organization data only to operate the service and to produce anonymous total
 Proposed acceptance scenario — A ward has one café on the platform. No average café revenue is shown for that ward.
 
 ### BR-541 · A4-R01
-Send a one-time confirmation to the contact's verified phone or email. The contact may confirm or refuse and sees no business data. The request expires after 72 hours. During the 24-hour wait in BR-538, any notified administrator can also stop the export. Record every answer.
+Send a one-time confirmation to the contact's verified phone or email. The contact may confirm or refuse and sees no business data. The request expires after 72 hours. During the 24-hour wait in BR-538, any notified administrator can also stop the export. Record every answer. BR-815 limits this to the email in V1.
 
 > **V1**
 
-Proposed acceptance scenario — Nam has no account and refuses the request by phone link. The export is cancelled and Lan is notified.
+Proposed acceptance scenario — Nam has no account and refuses the request through the link in the email. The export is cancelled and Lan is notified.
 
 ### BR-542 · A4-R02
 Each employee has exactly one primary unit. HR covering that unit edits the shared details. Other HR users edit only the assignment in their own unit. HR with organization scope may edit every record. The first assignment sets the primary unit. If the primary assignment ends while others remain, the oldest active assignment becomes primary until HR with organization scope changes it.
@@ -4145,7 +4145,7 @@ Only Organization Admin exports the log, for a chosen period and with separate v
 Proposed acceptance scenario — Lan, a Branch Manager, filters CN01 refunds on screen but has no export action.
 
 ### BR-619 · A8-Q01.7
-Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off.
+Send the fixed alerts below to every Organization Admin. When an organization has only one administrator, also send them to the owner contact, because that account may be the one taken over. An alert contains no business data. Nobody in the organization can turn these alerts off. Alerts go to the verified email (BR-815).
 
 | Alert | Example |
 |---|---|
@@ -4180,7 +4180,7 @@ A Platform Admin proposes a role change and a Reviewer who is another person app
 Proposed acceptance scenario — A Platform Admin proposes a Support role for a new colleague. Access starts only after another person approves.
 
 ### BR-622 · A8-Q02.3
-The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624. BR-806 covers a dispute freeze during the wait.
+The owner contact confirms through the verified phone or email. The platform matches the evidence below. A Platform Admin and a Reviewer who are two different people approve. Notify the former administrator and wait 24 hours, then grant the new administrator and revoke the former one. If the old account may be taken over, block it first under BR-598. If the owner contact cannot be reached or somebody objects, treat the case as a dispute under BR-624. BR-806 covers a dispute freeze during the wait. BR-815 limits the contact to the email in V1.
 
 | Business type | Evidence to match |
 |---|---|
@@ -4221,7 +4221,7 @@ Write the correction and its reason, have a Reviewer who is another person appro
 Proposed acceptance scenario — A fault doubled one stock receipt. The correction adds an adjusting entry, and K01 can see why its balance changed.
 
 ### BR-626 · A8-Q02.7
-Organization Admin confirms only that the person works there. Platform support verifies the identity, a Reviewer approves, and the system notifies the old phone and email. After 24 hours without an objection, reset the sign-in methods and end all earlier sessions. Organization Admin never resets a personal account directly (BR-453). A person without any organization goes through identity verification alone.
+Organization Admin confirms only that the person works there. Platform support verifies the identity, a Reviewer approves, and the system notifies the old phone and email. After 24 hours without an objection, reset the sign-in methods and end all earlier sessions. Organization Admin never resets a personal account directly (BR-453). A person without any organization goes through identity verification alone. BR-815 limits the notice to the email in V1.
 
 > **V1** · Assisted recovery · **Enhance** · electronic identity verification
 
@@ -5607,7 +5607,7 @@ Send the fixed notifications below only to people who can act on the event at th
 Proposed acceptance scenario — Lan and Hà may both approve refunds at CN01. Lan approves one, and it no longer waits in Hà's list. Nobody at CN02 is notified.
 
 ### BR-791 · J2-Q01.3
-Connect to the e-invoice provider only (BR-707). Payments, delivery platforms and accounting stay manual or use CSV files (BR-699, BR-770, BR-727).
+Connect to the e-invoice provider only (BR-707). Payments, delivery platforms and accounting stay manual or use CSV files (BR-699, BR-770, BR-727). BR-815 adds an email sending service for account, security and service messages.
 
 > **V1** · E-invoice provider · **Enhance** · payment, delivery and accounting connections
 
@@ -5766,7 +5766,7 @@ A person allowed to invite may correct the recipient of an invitation that nobod
 
 > **V1**
 
-Proposed acceptance scenario — HR changes the phone on Lan's Branch Manager invitation to another number. The new recipient activates an account but has no role until Organization Admin confirms.
+Proposed acceptance scenario — HR changes the email on Lan's Branch Manager invitation to another address. The new recipient activates an account but has no role until Organization Admin confirms.
 
 ### BR-813 · A3-R07
 A session signed in with MFA is enough to approve item cancellations, discounts, refunds, shift differences and stock discrepancies at a branch. A person whose only sensitive permissions are these options keeps the limits of 30 minutes idle and 12 hours in total. A person who also holds other sensitive permissions keeps the stricter limits in BR-458. Require separate verification for approving one's own request (BR-517), exports (BR-511), receiving accounts (BR-702) and granting roles or options (BR-512). The other cases in BR-512 stay the same. This settles BR-450 and amends BR-520, and belongs to build stage 1.
@@ -5781,6 +5781,13 @@ Place staff records, accounts and roles, menu and prices, tables, branch setting
 > **V1**
 
 Proposed acceptance scenario — An HR user for CN01 opens the management area and sees staff records of CN01. The daily sales report is not shown, and its direct link is refused.
+
+### BR-815 · A2-R01
+V1 does not verify personal phone numbers. The phone stays required (BR-252) as contact data, is marked "not verified" and is used neither for sign-in nor for codes, recovery or security notices. Two accounts may carry the same phone, and the person who creates the second one sees a warning only within the own organization. Every account needs an email instead, which is verified with a code before activation. People sign in with the username or the verified email. Codes, recovery and security notices go to the verified email. The verified contact of an owner is the email as well. An email sending service belongs to account, security and service messages (BR-789) and is not a business integration under BR-791. This replaces BR-328 for V1 and amends BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 and BR-626. This work belongs to build stage 1.
+
+> **V1** · Verified email · **Enhance** · phone verification and sign-in by phone
+
+Proposed acceptance scenario — An invitation for Lan is opened by somebody who cannot read Lan's email. No account is activated.
 
 ## 4. Open decisions and risks
 - [A.2 review](A2-review.md) · BR-622, BR-626 and BR-634 settle recovery and invitation lifetime. Each transaction module still defines how it handles repeated submissions (BR-462).
@@ -5808,5 +5815,5 @@ Proposed acceptance scenario — An HR user for CN01 opens the management area a
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.
 - [Technical design](technical-design.md) · T1-Q01–T1-Q04 are settled. Before real customer data is stored, counsel must confirm the rules on hosting personal data, and at least two people must be able to reach the separate copy of the encryption keys.
-- [SRS part 1a](srs/01a-accounts-and-sign-in.md) · Draft. SRS-1a.15.1 is open: BR-328 requires a verified phone, but BR-791 names no SMS service. [Code structure](code-structure.md) and [database design](database-design.md) are drafts too (T1-Q05–T1-Q06).
+- [SRS part 1a](srs/01a-accounts-and-sign-in.md) is approved. An email sending service must be chosen before part 1a is built (BR-815). T1-Q05–T1-Q06 are settled in [code structure](code-structure.md) and [database design](database-design.md).
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

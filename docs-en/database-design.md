@@ -2,7 +2,7 @@
 
 [Technical design](technical-design.md) · [Code structure](code-structure.md) · [SRS part 1a](srs/01a-accounts-and-sign-in.md)
 
-**Status: draft for review by the product owner (T1-Q06).** The map covers all of stage 1. Columns are listed for the foundation and part 1a. Each later part adds its columns together with its SRS. Nothing has been created yet.
+**Status: approved by the product owner (T1-Q06).** The map covers all of stage 1. Columns are listed for the foundation and part 1a. Each later part adds its columns together with its SRS. Nothing has been created yet.
 
 ## Rules for every table
 
@@ -107,10 +107,10 @@ The application account may add and read. It may neither change nor delete.
 |---|---|---|
 | `account_id`, `kind` | uuid, text | `phone` or `email` |
 | `value_enc`, `value_fp` | bytes | |
-| `verified_at`, `use_for_sign_in`, `use_for_recovery` | time, boolean, boolean | Separate purposes (BR-287) |
+| `verified_at`, `use_for_sign_in`, `use_for_recovery` | time, boolean, boolean | Separate purposes (BR-287). In V1 the database refuses all three for a phone (BR-815) |
 | `ended_at` | time | Old values stay in the history |
 
-One verified value used for sign-in belongs to one business account at a time. The database keeps this unique (BR-254).
+One verified email used for sign-in belongs to one business account at a time. The database keeps this unique (BR-254).
 
 ### Sign-in methods
 
@@ -154,15 +154,15 @@ The database refuses a request whose `requested_by` equals `decided_by` (BR-620)
 | `members.invitations` | `organization_id`, `membership_id`, `account_id`, `name_enc`, `phone_enc`, `phone_fp`, `email_enc`, `email_fp`, `token_hash`, `state`, `expires_at`, `sent_count`, `delivery_note`, `invited_by`, `replaces_id` |
 | `members.role_assignments` | `organization_id`, `membership_id`, `role`, `scope_kind`, `scope_id`, `state`, `starts_at`, `ends_at`, `granted_by`, `request_id` |
 
-`notify.messages` stores purpose, encrypted recipient, state, tries and time of each SMS or email. It never stores the code.
+`notify.messages` stores purpose, encrypted recipient, state, tries and time of each email. It never stores the code.
 
 ### Tables without an organization
 
 Accounts, contacts, sign-in methods and sessions belong to the platform. Their row-level security depends on the signed-in account. The sign-in itself uses a few fixed database functions that return only what the check needs.
 
-## To confirm
+## T1-Q06 — Confirmed as option B
 
-| Code | Question | A | B (proposed) | C |
+| Code | Question | A | B | C |
 |---|---|---|---|---|
 | T1-Q06.1 | How are tables grouped? | All in one schema | One schema for each server module | One database for each module |
 | T1-Q06.2 | How do links protect organizations? | A link by `id` only | A link by organization and `id` together | No links, only code |

@@ -1600,7 +1600,7 @@ Mỗi người sử dụng một tài khoản nghiệp vụ cá nhân xuyên su�
 
 > **V1**
 
-Nghiệm thu đề xuất — Tài khoản thứ hai dùng số điện thoại đã xác minh của Hà bị từ chối và chuyển sang kiểm tra danh tính.
+Nghiệm thu đề xuất — Tài khoản thứ hai dùng email đã xác minh của Hà bị từ chối và chuyển sang kiểm tra danh tính.
 
 ### BR-246 · A2-Q01.3
 Có, quản lý hai đối tượng độc lập và cho phép liên kết.
@@ -1632,11 +1632,11 @@ Mã định danh duy nhất do hệ thống sinh ra, không thay đổi trong su
 Nghiệm thu đề xuất — Hà đổi số điện thoại, email và tên đăng nhập. Mã tài khoản giữ nguyên trong mọi bản ghi.
 
 ### BR-251 · A2-Q01.8
-Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài.
+Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài. BR-815 bỏ việc đăng nhập bằng số điện thoại trong V1.
 
-> **V1** · Điện thoại, username và email xác minh · **Enhance** · nhà cung cấp ngoài
+> **V1** · Username và email đã xác minh (BR-815) · **Enhance** · điện thoại và nhà cung cấp ngoài
 
-Quy tắc V1 — Đăng nhập bằng số điện thoại, tên đăng nhập và email đã xác minh. Không có nhà cung cấp bên ngoài.
+Quy tắc V1 — Đăng nhập bằng tên đăng nhập và email đã xác minh (BR-815). Không có nhà cung cấp bên ngoài.
 
 Nghiệm thu đề xuất — Trang đăng nhập không có nút Google hay Facebook.
 
@@ -1653,11 +1653,11 @@ Mỗi tài khoản được có nhiều email và số điện thoại, phân bi
 > **Enhance**
 
 ### BR-254 · A2-Q01.11
-Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm.
+Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với một tài khoản nghiệp vụ tại một thời điểm. Trong V1, BR-815 chỉ áp dụng quy tắc này cho email.
 
 > **V1**
 
-Nghiệm thu đề xuất — Số điện thoại đăng nhập đã xác minh của Hà không thể dùng để đăng nhập tài khoản của Nam.
+Nghiệm thu đề xuất — Email đã xác minh của Hà không thể dùng để đăng nhập tài khoản của Nam.
 
 ### BR-255 · A2-Q01.12
 Username phải duy nhất trên toàn nền tảng. Mã nhân viên vẫn theo phạm vi doanh nghiệp tại BR-256.
@@ -1710,7 +1710,7 @@ Có quy trình xác minh và giải phóng định danh, bảo vệ tài khoản
 
 > **V1**
 
-Nghiệm thu đề xuất — Nam nhận số điện thoại từng thuộc về Hà. Số chỉ được giải phóng sau khi tài khoản của Hà được kiểm tra và báo trước, và Nam không nhận được gì từ tài khoản của Hà.
+Nghiệm thu đề xuất — Nam nhận địa chỉ email công ty từng thuộc về Hà. Địa chỉ chỉ được giải phóng sau khi tài khoản của Hà được kiểm tra và báo trước, và Nam không nhận được gì từ tài khoản của Hà.
 
 ### BR-264 · A2-Q01.21
 Có quy trình hợp nhất được kiểm soát, xác minh quyền sở hữu các tài khoản, xử lý xung đột và giữ lịch sử.
@@ -1820,7 +1820,7 @@ Yêu cầu tên hiển thị, số điện thoại cá nhân bắt buộc theo B
 
 > **V1**
 
-Nghiệm thu đề xuất — Hồ sơ chỉ có tên hiển thị và số điện thoại đã xác minh vẫn kích hoạt được.
+Nghiệm thu đề xuất — Hồ sơ chỉ có tên hiển thị, số điện thoại và email đã xác minh vẫn kích hoạt được.
 
 ### BR-280 · A2-Q02.5
 Có, phân biệt mức độ hoàn thiện theo từng mục đích sử dụng và yêu cầu nghiệp vụ.
@@ -1903,7 +1903,7 @@ Người dùng sở hữu tài khoản, các trường đặc biệt phải qua 
 
 > **V1**
 
-Nghiệm thu đề xuất — Hà đổi tên hiển thị ngay. Đổi số điện thoại đăng nhập phải xác minh.
+Nghiệm thu đề xuất — Hà đổi tên hiển thị ngay. Đổi email đăng nhập phải xác minh.
 
 ### BR-293 · A2-Q02.18
 Không, chỉ quản lý hồ sơ thuộc doanh nghiệp của mình và gửi yêu cầu cập nhật khi cần.
@@ -2033,11 +2033,11 @@ Hỗ trợ thủ công, hàng loạt, nhập Excel/CSV, cấp từ hồ sơ nhâ
 > **V1** · Tạo thủ công và dùng hồ sơ có sẵn · **Enhance** · nhập hàng loạt, HR và API
 
 ### BR-316 · A2-Q03.7
-Chỉ yêu cầu thông tin tối thiểu theo mục đích gồm tên, doanh nghiệp, hồ sơ quan hệ phù hợp và số điện thoại hoặc email khi gửi lời mời từ xa.
+Chỉ yêu cầu thông tin tối thiểu theo mục đích gồm tên, doanh nghiệp, hồ sơ quan hệ phù hợp và số điện thoại hoặc email khi gửi lời mời từ xa. BR-815 yêu cầu có email trong V1.
 
 > **V1**
 
-Nghiệm thu đề xuất — Lời mời không có số điện thoại lẫn email bị từ chối.
+Nghiệm thu đề xuất — Lời mời không có email bị từ chối (BR-815).
 
 ### BR-317 · A2-Q03.8
 Phải có số điện thoại cá nhân trước khi hoàn tất kích hoạt tài khoản nghiệp vụ.
@@ -2109,7 +2109,7 @@ Không, mỗi lời mời cấp tài khoản phải gắn với một người n
 
 > **V1**
 
-Nghiệm thu đề xuất — Lời mời của Lan bị chuyển cho Nam. Nam không xác minh được số điện thoại của Lan nên không có gì được kích hoạt.
+Nghiệm thu đề xuất — Lời mời của Lan bị chuyển cho Nam. Nam không xác minh được email của Lan nên không có gì được kích hoạt.
 
 ### BR-327 · A2-Q03.18
 Người dùng tự thiết lập phương thức xác thực trong quá trình kích hoạt sau khi xác minh.
@@ -2119,11 +2119,11 @@ Người dùng tự thiết lập phương thức xác thực trong quá trình 
 Nghiệm thu đề xuất — Lan nhập mật khẩu khi kích hoạt. Platform Admin và các quản trị viên khác đều không thấy.
 
 ### BR-328 · A2-Q03.19
-Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất kích hoạt.
+Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất kích hoạt. BR-815 thay quy tắc này trong V1.
 
 > **V1**
 
-Nghiệm thu đề xuất — Cho mời qua email trước khi nhập số, chặn hoàn tất kích hoạt đến khi xác minh số cá nhân.
+Nghiệm thu đề xuất — Trong V1, người dùng nhập số điện thoại và xác minh email. Số điện thoại hiện là chưa xác minh (BR-815).
 
 ### BR-329 · A2-Q03.20
 Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi phục hoặc nghiệp vụ yêu cầu email đã xác minh.
@@ -2458,7 +2458,7 @@ Dùng một ô chung cho username, email hoặc số điện thoại, xử lý �
 
 > **V1**
 
-Nghiệm thu đề xuất — "0912 345 678" và "+84912345678" tìm ra cùng một tài khoản.
+Nghiệm thu đề xuất — "Ha@Example.com" và "ha@example.com" tìm ra cùng một tài khoản.
 
 ### BR-386 · A2-Q05.9
 Không cho phép username có định dạng dễ nhầm với email hoặc số điện thoại đăng nhập.
@@ -2658,7 +2658,7 @@ Hiển thị thông báo chung phù hợp trước khi xác minh được danh t
 
 > **V1**
 
-Nghiệm thu đề xuất — Sai số điện thoại và sai mật khẩu cho cùng một thông báo trong thời gian gần như nhau.
+Nghiệm thu đề xuất — Tên đăng nhập không tồn tại và mật khẩu sai cho cùng một thông báo trong thời gian gần như nhau.
 
 ### BR-422 · A2-Q05.45
 Áp dụng giới hạn thử lại, thời gian chờ, xác minh bổ sung hoặc đình chỉ tạm thời theo mức độ rủi ro.
@@ -2683,7 +2683,7 @@ Cấu hình xác thực bổ sung theo nghiệp vụ, giá trị giao dịch, va
 
 Quy tắc V1 — V1 dùng danh sách cố định tại BR-512 và BR-813.
 
-Nghiệm thu đề xuất — Đổi số điện thoại đăng nhập phải xác minh, còn đổi tên hiển thị thì không.
+Nghiệm thu đề xuất — Đổi email đăng nhập phải xác minh, còn đổi tên hiển thị thì không.
 
 ### BR-425 · A2-Q05.48
 Hỗ trợ thông báo theo chính sách bảo mật, loại tài khoản và mức độ rủi ro. Các trường hợp bắt buộc không được tự ý tắt.
@@ -2885,7 +2885,7 @@ Xác thực lại bằng phương thức đủ mạnh hoặc hoàn thành quy tr
 
 > **V1**
 
-Nghiệm thu đề xuất — Hà thay ứng dụng TOTP sau khi xác minh. Hà nhận thông báo qua email và điện thoại.
+Nghiệm thu đề xuất — Hà thay ứng dụng TOTP sau khi xác minh. Hà nhận thông báo qua email.
 
 ### BR-455 · A2-Q06.28
 Ghi nhận thành công, thất bại, khôi phục, thu hồi và thay đổi chính sách. Loại bỏ mật khẩu, PIN, OTP, mã khôi phục và bí mật xác thực. Mã hóa thông tin cá nhân theo BR-427.
@@ -3386,7 +3386,7 @@ Dùng một chứng từ chung. Bên gửi là đơn vị quản lý, bên nhậ
 Nghiệm thu đề xuất — K01 ghi xuất 10 kg và CN01 ghi nhận 9 kg trên cùng chứng từ. CN01 không sửa được số 10 kg và không thấy tồn của K01.
 
 ### BR-526 · A4-Q01.6
-Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. BR-622 quy định bằng chứng và BR-624 quy định cách xử lý tranh chấp.
+Ghi một chủ sở hữu hoặc người đại diện đã được nền tảng xác minh. Chỉ dùng để liên hệ, khôi phục ngoại lệ theo BR-468, xác nhận bản xuất toàn bộ theo BR-538 và xác nhận đóng doanh nghiệp theo BR-599. Hồ sơ này không cấp quyền truy cập (BR-464). Thay đổi cần xác minh riêng, báo cho người cũ và nền tảng xác nhận trước khi có hiệu lực. BR-622 quy định bằng chứng và BR-624 quy định cách xử lý tranh chấp. Trong V1, liên hệ đã xác minh là email (BR-815).
 
 > **V1** · Một đầu mối đã xác minh · **Enhance** · nhiều chủ sở hữu và góp vốn (BR-144–BR-147)
 
@@ -3491,11 +3491,11 @@ Chỉ dùng dữ liệu doanh nghiệp để vận hành dịch vụ và lập s
 Nghiệm thu đề xuất — Một phường chỉ có một quán cà phê dùng nền tảng. Hệ thống không hiện doanh thu trung bình quán cà phê của phường đó.
 
 ### BR-541 · A4-R01
-Gửi xác nhận dùng một lần đến điện thoại hoặc email đã xác minh của đầu mối. Đầu mối được đồng ý hoặc từ chối và không thấy dữ liệu kinh doanh. Yêu cầu hết hạn sau 72 giờ. Trong 24 giờ chờ tại BR-538, mọi quản trị viên nhận được thông báo cũng dừng được bản xuất. Ghi lại mọi phản hồi.
+Gửi xác nhận dùng một lần đến điện thoại hoặc email đã xác minh của đầu mối. Đầu mối được đồng ý hoặc từ chối và không thấy dữ liệu kinh doanh. Yêu cầu hết hạn sau 72 giờ. Trong 24 giờ chờ tại BR-538, mọi quản trị viên nhận được thông báo cũng dừng được bản xuất. Ghi lại mọi phản hồi. Trong V1, BR-815 chỉ dùng email.
 
 > **V1**
 
-Nghiệm thu đề xuất — Nam không có tài khoản và từ chối qua liên kết gửi đến điện thoại. Bản xuất bị hủy và Lan được báo.
+Nghiệm thu đề xuất — Nam không có tài khoản và từ chối yêu cầu qua liên kết trong email. Việc xuất dữ liệu bị hủy và Lan được báo.
 
 ### BR-542 · A4-R02
 Mỗi nhân viên có đúng một đơn vị chính. HR phụ trách đơn vị đó sửa thông tin chung. HR khác chỉ sửa phân công tại đơn vị mình. HR có phạm vi toàn doanh nghiệp sửa được mọi hồ sơ. Phân công đầu tiên là đơn vị chính. Nếu phân công chính kết thúc mà vẫn còn phân công khác, phân công còn hiệu lực lâu nhất trở thành đơn vị chính cho đến khi HR phạm vi toàn doanh nghiệp thay đổi.
@@ -4145,7 +4145,7 @@ Chỉ Organization Admin được xuất nhật ký, theo khoảng thời gian �
 Nghiệm thu đề xuất — Branch Manager Lan lọc được các lần hoàn tiền tại CN01 trên màn hình nhưng không có thao tác xuất.
 
 ### BR-619 · A8-Q01.7
-Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này.
+Gửi các cảnh báo cố định dưới đây cho mọi Organization Admin. Khi doanh nghiệp chỉ có một quản trị viên, gửi thêm cho đầu mối chủ sở hữu, vì tài khoản đó có thể là tài khoản bị chiếm. Cảnh báo không chứa dữ liệu kinh doanh. Không ai trong doanh nghiệp tắt được các cảnh báo này. Cảnh báo được gửi đến email đã xác minh (BR-815).
 
 | Cảnh báo | Ví dụ |
 |---|---|
@@ -4180,7 +4180,7 @@ Platform Admin đề xuất thay đổi vai trò, một Người duyệt khác d
 Nghiệm thu đề xuất — Platform Admin đề xuất vai trò Hỗ trợ cho đồng nghiệp mới. Quyền chỉ có hiệu lực sau khi người khác duyệt.
 
 ### BR-622 · A8-Q02.3
-Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624. BR-806 quy định trường hợp khóa vì tranh chấp trong lúc chờ.
+Đầu mối chủ sở hữu xác nhận qua điện thoại hoặc email đã xác minh. Nền tảng đối chiếu bằng chứng dưới đây. Một Platform Admin và một Người duyệt là hai người khác nhau cùng duyệt. Báo cho quản trị viên cũ và chờ 24 giờ, sau đó cấp quyền cho quản trị viên mới và thu hồi quyền cũ. Nếu tài khoản cũ có thể đã bị chiếm, chặn trước theo BR-598. Nếu không liên hệ được đầu mối chủ sở hữu hoặc có người phản đối, xử lý như tranh chấp theo BR-624. BR-806 quy định trường hợp khóa vì tranh chấp trong lúc chờ. Trong V1, BR-815 chỉ dùng email làm liên hệ.
 
 | Loại hình | Bằng chứng đối chiếu |
 |---|---|
@@ -4221,7 +4221,7 @@ Viết phương án sửa và lý do, để một Người duyệt khác duyệt
 Nghiệm thu đề xuất — Lỗi phần mềm nhân đôi một phiếu nhập. Việc sửa tạo một bút toán điều chỉnh và K01 thấy lý do số dư thay đổi.
 
 ### BR-626 · A8-Q02.7
-Organization Admin chỉ xác nhận người đó đang làm việc tại doanh nghiệp. Bộ phận hỗ trợ của nền tảng xác minh danh tính, một Người duyệt duyệt, hệ thống báo đến điện thoại và email cũ. Sau 24 giờ không có phản đối, đặt lại phương thức đăng nhập và kết thúc mọi phiên cũ. Organization Admin không bao giờ trực tiếp đặt lại tài khoản cá nhân (BR-453). Người không thuộc doanh nghiệp nào chỉ qua bước xác minh danh tính.
+Organization Admin chỉ xác nhận người đó đang làm việc tại doanh nghiệp. Bộ phận hỗ trợ của nền tảng xác minh danh tính, một Người duyệt duyệt, hệ thống báo đến điện thoại và email cũ. Sau 24 giờ không có phản đối, đặt lại phương thức đăng nhập và kết thúc mọi phiên cũ. Organization Admin không bao giờ trực tiếp đặt lại tài khoản cá nhân (BR-453). Người không thuộc doanh nghiệp nào chỉ qua bước xác minh danh tính. Trong V1, BR-815 chỉ gửi thông báo qua email.
 
 > **V1** · Khôi phục có hỗ trợ · **Enhance** · xác minh danh tính điện tử
 
@@ -5607,7 +5607,7 @@ Chỉ gửi các thông báo cố định dưới đây cho người xử lý đ
 Nghiệm thu đề xuất — Lan và Hà đều duyệt được hoàn tiền tại CN01. Lan duyệt một yêu cầu và yêu cầu đó không còn chờ trong danh sách của Hà. Không ai ở CN02 nhận thông báo.
 
 ### BR-791 · J2-Q01.3
-Chỉ kết nối với nhà cung cấp hóa đơn điện tử (BR-707). Thanh toán, nền tảng giao hàng và kế toán vẫn làm tay hoặc dùng file CSV (BR-699, BR-770, BR-727).
+Chỉ kết nối với nhà cung cấp hóa đơn điện tử (BR-707). Thanh toán, nền tảng giao hàng và kế toán vẫn làm tay hoặc dùng file CSV (BR-699, BR-770, BR-727). BR-815 thêm dịch vụ gửi email cho tin về tài khoản, bảo mật và dịch vụ.
 
 > **V1** · Nhà cung cấp hóa đơn điện tử · **Enhance** · kết nối thanh toán, giao hàng và kế toán
 
@@ -5766,7 +5766,7 @@ Người có quyền mời được sửa người nhận của lời mời chư
 
 > **V1**
 
-Nghiệm thu đề xuất — HR đổi số điện thoại trên lời mời làm Branch Manager của Lan sang số khác. Người nhận mới kích hoạt được tài khoản nhưng chưa có vai trò cho đến khi Organization Admin xác nhận.
+Nghiệm thu đề xuất — HR đổi email trên lời mời làm Branch Manager của Lan sang địa chỉ khác. Người nhận mới kích hoạt được tài khoản nhưng chưa có vai trò cho đến khi Organization Admin xác nhận.
 
 ### BR-813 · A3-R07
 Phiên đăng nhập bằng MFA là đủ để duyệt hủy món, giảm giá, hoàn tiền, chênh lệch ca và chênh lệch kho tại chi nhánh. Người chỉ có các quyền duyệt này trong số quyền nhạy cảm giữ giới hạn 30 phút không thao tác và tổng cộng 12 giờ. Người có thêm quyền nhạy cảm khác giữ giới hạn chặt hơn tại BR-458. Yêu cầu xác minh riêng khi tự duyệt yêu cầu của mình (BR-517), xuất dữ liệu (BR-511), đổi tài khoản nhận tiền (BR-702) và cấp vai trò hoặc tùy chọn (BR-512). Các việc khác trong BR-512 giữ nguyên. Quy tắc này chốt BR-450, sửa BR-520 và thuộc đợt 1.
@@ -5781,6 +5781,13 @@ Nghiệm thu đề xuất — Lan đăng nhập bằng MFA lúc 07:00 và duyệ
 > **V1**
 
 Nghiệm thu đề xuất — Người dùng HR của CN01 mở khu vực quản lý và thấy hồ sơ nhân viên của CN01. Báo cáo bán hàng ngày không hiện, và liên kết trực tiếp đến báo cáo bị từ chối.
+
+### BR-815 · A2-R01
+V1 không xác minh số điện thoại cá nhân. Số điện thoại vẫn bắt buộc (BR-252) để liên hệ, được ghi là "chưa xác minh" và không dùng để đăng nhập, nhận mã, khôi phục hay nhận thông báo bảo mật. Hai tài khoản được có cùng số điện thoại, và người tạo tài khoản thứ hai chỉ thấy cảnh báo trong phạm vi doanh nghiệp mình. Thay vào đó, mọi tài khoản cần có email, được xác minh bằng mã trước khi kích hoạt. Người dùng đăng nhập bằng tên đăng nhập hoặc email đã xác minh. Mã, việc khôi phục và thông báo bảo mật đi qua email đã xác minh. Liên hệ đã xác minh của đầu mối chủ sở hữu cũng là email. Dịch vụ gửi email phục vụ tin về tài khoản, bảo mật và dịch vụ (BR-789), không tính là kết nối nghiệp vụ theo BR-791. Quy tắc này thay BR-328 trong V1 và sửa BR-251, BR-254, BR-316, BR-526, BR-541, BR-619, BR-622 và BR-626. Phần này thuộc đợt 1.
+
+> **V1** · Email đã xác minh · **Enhance** · xác minh số điện thoại và đăng nhập bằng số điện thoại
+
+Nghiệm thu đề xuất — Lời mời của Lan bị người không đọc được email của Lan mở. Không tài khoản nào được kích hoạt.
 
 ## 4. Vấn đề còn mở và rủi ro
 - [Rà soát A.2](A2-review.md) · BR-622, BR-626 và BR-634 đã chốt việc khôi phục và hạn lời mời. Từng module giao dịch còn phải quy định cách xử lý gửi trùng (BR-462).
@@ -5808,5 +5815,5 @@ Nghiệm thu đề xuất — Người dùng HR của CN01 mở khu vực quản
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.
 - [Thiết kế kỹ thuật](technical-design.md) · T1-Q01–T1-Q04 đã chốt. Trước khi lưu dữ liệu khách hàng thật, tư vấn pháp lý phải xác nhận quy định về nơi lưu dữ liệu cá nhân, và ít nhất hai người phải truy cập được bản dự phòng của khóa mã hóa.
-- [SRS phần 1a](srs/01a-accounts-and-sign-in.md) · Bản nháp. SRS-1a.15.1 đang mở: BR-328 bắt buộc xác minh số điện thoại, nhưng BR-791 chưa có dịch vụ SMS. [Cấu trúc mã nguồn](code-structure.md) và [thiết kế cơ sở dữ liệu](database-design.md) cũng là bản nháp (T1-Q05–T1-Q06).
+- [SRS phần 1a](srs/01a-accounts-and-sign-in.md) đã duyệt. Phải chọn dịch vụ gửi email trước khi xây phần 1a (BR-815). T1-Q05–T1-Q06 đã chốt tại [cấu trúc mã nguồn](code-structure.md) và [thiết kế cơ sở dữ liệu](database-design.md).
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

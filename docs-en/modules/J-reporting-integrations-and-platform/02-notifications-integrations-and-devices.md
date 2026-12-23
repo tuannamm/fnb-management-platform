@@ -32,7 +32,7 @@ J.2 does not reopen security alerts to administrators (BR-619), e-invoices throu
 
 ### J2-Q01.3 — Which outside services does V1 connect to?
 
-**B.** Connect to the e-invoice provider only (BR-707). Payments, delivery platforms and accounting stay manual or use CSV files (BR-699, BR-770, BR-727).
+**B.** Connect to the e-invoice provider only (BR-707). Payments, delivery platforms and accounting stay manual or use CSV files (BR-699, BR-770, BR-727). BR-815 adds an email sending service for account, security and service messages.
 
 > **V1** · E-invoice provider · **Enhance** · payment, delivery and accounting connections
 

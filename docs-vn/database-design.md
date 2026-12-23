@@ -2,7 +2,7 @@
 
 [Thiết kế kỹ thuật](technical-design.md) · [Cấu trúc mã nguồn](code-structure.md) · [SRS phần 1a](srs/01a-accounts-and-sign-in.md)
 
-**Trạng thái: bản nháp chờ chủ sản phẩm duyệt (T1-Q06).** Bản đồ bao gồm toàn bộ đợt 1. Các cột được liệt kê cho phần nền móng và phần 1a. Mỗi phần sau bổ sung cột cùng lúc với SRS của phần đó. Chưa tạo bảng nào.
+**Trạng thái: chủ sản phẩm đã duyệt (T1-Q06).** Bản đồ bao gồm toàn bộ đợt 1. Các cột được liệt kê cho phần nền móng và phần 1a. Mỗi phần sau bổ sung cột cùng lúc với SRS của phần đó. Chưa tạo bảng nào.
 
 ## Quy tắc cho mọi bảng
 
@@ -107,10 +107,10 @@ Tài khoản của ứng dụng chỉ thêm và đọc được, không sửa v�
 |---|---|---|
 | `account_id`, `kind` | uuid, chữ | `phone` hoặc `email` |
 | `value_enc`, `value_fp` | bytes | |
-| `verified_at`, `use_for_sign_in`, `use_for_recovery` | thời gian, đúng/sai, đúng/sai | Các mục đích tách riêng (BR-287) |
+| `verified_at`, `use_for_sign_in`, `use_for_recovery` | thời gian, đúng/sai, đúng/sai | Các mục đích tách riêng (BR-287). Trong V1, cơ sở dữ liệu từ chối cả ba với số điện thoại (BR-815) |
 | `ended_at` | thời gian | Giá trị cũ được giữ trong lịch sử |
 
-Mỗi giá trị đã xác minh dùng để đăng nhập chỉ thuộc một tài khoản nghiệp vụ tại một thời điểm. Cơ sở dữ liệu bảo đảm tính duy nhất này (BR-254).
+Mỗi email đã xác minh dùng để đăng nhập chỉ thuộc một tài khoản nghiệp vụ tại một thời điểm. Cơ sở dữ liệu bảo đảm tính duy nhất này (BR-254).
 
 ### Cách đăng nhập
 
@@ -154,15 +154,15 @@ Cơ sở dữ liệu từ chối yêu cầu có `requested_by` trùng với `dec
 | `members.invitations` | `organization_id`, `membership_id`, `account_id`, `name_enc`, `phone_enc`, `phone_fp`, `email_enc`, `email_fp`, `token_hash`, `state`, `expires_at`, `sent_count`, `delivery_note`, `invited_by`, `replaces_id` |
 | `members.role_assignments` | `organization_id`, `membership_id`, `role`, `scope_kind`, `scope_id`, `state`, `starts_at`, `ends_at`, `granted_by`, `request_id` |
 
-`notify.messages` lưu mục đích, người nhận đã mã hóa, trạng thái, số lần thử và thời điểm của từng SMS hoặc email. Bảng này không bao giờ lưu mã xác minh.
+`notify.messages` lưu mục đích, người nhận đã mã hóa, trạng thái, số lần thử và thời điểm của từng email. Bảng này không bao giờ lưu mã xác minh.
 
 ### Bảng không thuộc doanh nghiệp
 
 Tài khoản, liên hệ, cách đăng nhập và phiên thuộc nền tảng. Phân quyền theo dòng của các bảng này dựa trên tài khoản đang đăng nhập. Riêng việc đăng nhập dùng vài hàm cố định trong cơ sở dữ liệu, chỉ trả về phần cần để kiểm tra.
 
-## Cần chốt
+## T1-Q06 — Đã chốt phương án B
 
-| Mã | Câu hỏi | A | B (đề xuất) | C |
+| Mã | Câu hỏi | A | B | C |
 |---|---|---|---|---|
 | T1-Q06.1 | Nhóm các bảng thế nào? | Tất cả trong một schema | Mỗi module máy chủ một schema | Mỗi module một cơ sở dữ liệu |
 | T1-Q06.2 | Liên kết bảo vệ doanh nghiệp thế nào? | Liên kết chỉ bằng `id` | Liên kết bằng cả doanh nghiệp và `id` | Không có liên kết, chỉ dựa vào mã nguồn |

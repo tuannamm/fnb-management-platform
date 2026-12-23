@@ -10,8 +10,9 @@ This document records technical choices. It adds no business requirement, and th
 | T1-Q02 | How does the architecture protect data and permissions? | Confirmed |
 | T1-Q03 | How is the data for selling organized? | Confirmed |
 | T1-Q04 | How is stage 1 built? | Confirmed |
-| T1-Q05 | [How is the source code organized?](code-structure.md) | Open |
-| T1-Q06 | [How is the database organized?](database-design.md) | Open |
+| T1-Q05 | [How is the source code organized?](code-structure.md) | Confirmed |
+| T1-Q06 | [How is the database organized?](database-design.md) | Confirmed |
+| T1-Q07 | [How is the code tested?](tests/README.md) | Confirmed |
 
 ## Assumptions
 
@@ -146,6 +147,7 @@ Table ── Order ── Order line ── Chosen options
 | T1-Q04.4 | Screens | The product owner approves a mockup before each part with new screens. The existing Platform and sales mockups are the starting point. Part 0 needs no mockup |
 | T1-Q04.5 | E-invoices (BR-707–BR-712) | Built last among the functions, behind a clear boundary. Questions to the tax adviser and the provider are sent before coding reaches part 8, as early as possible |
 | T1-Q04.6 | Detailed requirements | A common SRS first, then one SRS for each build part, approved before coding that part. The BRs of a part are cleaned at the same time ([SRS](srs/00-common.md)) |
+| T1-Q04.7 | Tests first | TDD for all code. The test cases of a part are written with its SRS, and tests exist and fail before the code (T1-Q07) |
 
 A part starts only after the product owner has accepted the parts that it needs. Work on a part uses invented data only. Real customer data waits for part 9 and the launch conditions in the [BRD](BRD.md).
 

@@ -1,8 +1,8 @@
 # SRS · Part 1a · Accounts and sign-in
 
-[SRS common part](00-common.md) · [Requirement map](traceability.md) · [BRD](../BRD.md) · [Database design](../database-design.md)
+[SRS common part](00-common.md) · [Requirement map](traceability.md) · [BRD](../BRD.md) · [Database design](../database-design.md) · [Test cases](../tests/part-1a.md)
 
-**Status: draft for review by the product owner.** Nothing has been built or tested. Values and options in SRS-1a.15 are not confirmed. Members, staff invitations and roles follow in part 1b.
+**Status: approved by the product owner, including SRS-1a.15.** Nothing has been built or tested. The mockups of these screens still need approval before coding (T1-Q04.4). Members, staff invitations and roles follow in part 1b.
 
 ## Goal
 
@@ -43,7 +43,7 @@ Session      open ──▶ ended (sign-out, idle limit, total limit, revoked)
 
 ## SRS-1a.3 — Create an organization
 
-- **Rules:** BR-02, BR-05, BR-06, BR-310, BR-316, BR-465, BR-526, BR-534, BR-634.
+- **Rules:** BR-815, BR-02, BR-05, BR-06, BR-310, BR-316, BR-465, BR-526, BR-534, BR-634.
 - **Who:** Platform Admin.
 - **Fields:**
 
@@ -53,46 +53,46 @@ Session      open ──▶ ended (sign-out, idle limit, total limit, revoked)
 | Business type | Yes | Individual, household business, company, other |
 | First brand and branch | No | Both names or neither |
 | Owner contact: name, phone, email | Yes | The person BR-526 describes |
-| First administrator: full name, phone, email | Yes | Phone and email in a valid form |
+| First administrator: full name, phone, email | Yes | Both in a valid form. Only the email is verified (BR-815) |
 | Username of the administrator | Yes | SRS-1a.15 |
 
 - **Steps:** enter the data, check the summary, create. The system creates the organization, the first brand and branch as drafts when named, and the invitation.
-- **Errors:** a username in use is named as such. When the phone or email already belongs to an account, the screen says only that the invitation was created (BR-258), and the person accepts with the existing account.
+- **Errors:** a username in use is named as such. When the email already belongs to an account, the screen says only that the invitation was created (BR-258), and the person accepts with the existing account.
 - **After:** the organization has no active administrator until the invitation is accepted. The list shows this state. Platform Admin sees name, state, administrator contacts and technical counts, and no business data.
 - **Tests:** create with and without a first branch. The results are one brand with one draft branch, or none.
 
 ## SRS-1a.4 — Activate a new account
 
-- **Rules:** BR-252, BR-279, BR-317, BR-318, BR-320, BR-322, BR-324, BR-326, BR-327, BR-328, BR-330, BR-430, BR-431, BR-444, BR-634.
+- **Rules:** BR-252, BR-279, BR-317, BR-318, BR-320, BR-322, BR-324, BR-326, BR-327, BR-328, BR-330, BR-430, BR-431, BR-444, BR-634, BR-815.
 - **Before:** the link is valid, unused and not revoked.
 - **Steps:**
   1. Open the link. See the organization, the role, the inviter and the username.
   2. Accept, decline or report "This is not me".
-  3. Confirm the phone with a code. A changed phone needs the administrator (BR-325, BR-812).
+  3. Confirm the email with a code. A changed email needs the administrator (BR-325, BR-812). Check the phone and correct it when needed.
   4. Enter the full name and display name.
   5. Set a password.
   6. Set up MFA when the role needs it (SRS-1a.7).
   7. Agree to the terms of use and finish.
 - **Errors:** an expired, used or revoked link gives one message and advises asking the inviter for a new one. A wrong code shows the number of tries left.
 - **After:** the account, the membership and the role become active together. Leaving earlier activates nothing.
-- **Tests:** the link is forwarded to another person who cannot confirm the phone. No account is activated.
+- **Tests:** the link is forwarded to another person who cannot confirm the email. No account is activated.
 
 ## SRS-1a.5 — Accept with an existing account
 
 - **Rules:** BR-245, BR-331, BR-335.
 - **Steps:** open the link, choose "I already have an account", sign in, see the invitation, accept or decline.
-- **Errors:** the signed-in account has neither the invited phone nor email. The system refuses and offers to report a wrong recipient.
+- **Errors:** the signed-in account does not have the invited email as a verified email. The system refuses and offers to report a wrong recipient.
 - **After:** a new membership. Password, MFA and other organizations stay unchanged.
 - **Tests:** Hà works at Mây Coffee and accepts Lá Tea. One account has two memberships.
 
 ## SRS-1a.6 — Sign in to the business application
 
-- **Rules:** BR-251, BR-254, BR-255, BR-378, BR-379, BR-383, BR-384, BR-385, BR-386, BR-398, BR-421, BR-422, BR-423, BR-426, BR-429, BR-433, BR-463.
-- **Fields:** one field "Phone, email or username", and the password with buttons to show and paste.
+- **Rules:** BR-251, BR-254, BR-255, BR-378, BR-379, BR-383, BR-384, BR-385, BR-386, BR-398, BR-421, BR-422, BR-423, BR-426, BR-429, BR-433, BR-463, BR-815.
+- **Fields:** one field "Email or username", and the password with buttons to show and paste.
 - **Steps:** enter both. When MFA is active, enter the 6-digit code or a recovery code. Continue to SRS-1a.8.
 - **Errors:** an unknown identifier and a wrong password give the same message, "Thông tin đăng nhập không đúng.", in about the same time. After too many failures the screen shows how long to wait. A locked account gets the same message, and its owner is notified by the verified channel.
 - **After:** a new session. A sign-in from a new device sends a notice. A valid link opened before sign-in is opened afterwards when the rights allow it.
-- **Tests:** `0912 345 678`, `+84912345678`, the verified email and the username open the same account.
+- **Tests:** the verified email in capital or small letters and the username open the same account. The phone number gets the general message.
 
 ## SRS-1a.7 — Set up MFA and recovery codes
 
@@ -132,25 +132,25 @@ Session      open ──▶ ended (sign-out, idle limit, total limit, revoked)
 
 - **Rules:** BR-329, BR-421, BR-425, BR-428, BR-430, BR-431, BR-432, BR-434, BR-435, BR-451.
 - **Change:** verify under SRS-1a.9, or with the current password when the account has no MFA, enter the new password, and choose whether to end other sessions.
-- **Forgotten:** enter an identifier. The answer is always "Nếu tài khoản tồn tại, mã đã được gửi." Enter the code sent to the verified phone or email, then the MFA or a recovery code when MFA is active, then the new password. All earlier sessions end.
+- **Forgotten:** enter an identifier. The answer is always "Nếu tài khoản tồn tại, mã đã được gửi." Enter the code sent to the verified email, then the MFA or a recovery code when MFA is active, then the new password. All earlier sessions end.
 - **Started by an administrator:** the administrator only starts the sending. The code goes to the person.
-- **After:** a notice to every verified contact.
+- **After:** a notice to the verified email.
 - **Tests:** a person who reads the email but has no MFA code cannot finish.
 
 ## SRS-1a.12 — Own profile and identifiers
 
-- **Rules:** BR-244, BR-250, BR-263, BR-270, BR-276, BR-278, BR-281, BR-282, BR-286, BR-287, BR-292, BR-306, BR-454.
-- **Fields:** full name and display name can be changed at once. Phone, email and password need verification. The username is read only.
-- **Change the phone or email:** verify, enter the new value, confirm it with a code. The old value stays valid until then and receives a notice.
+- **Rules:** BR-244, BR-250, BR-263, BR-270, BR-276, BR-278, BR-281, BR-282, BR-286, BR-287, BR-292, BR-306, BR-454, BR-815.
+- **Fields:** full name, display name and phone can be changed at once. Email and password need verification. The username is read only.
+- **Change the email:** verify, enter the new value, confirm it with a code. The old value stays valid until then and receives a notice.
 - **Errors:** when the new value belongs to another account, the screen says that it cannot be used and offers help. It does not name the account.
 - **After:** the history shows masked values. Records of organizations keep their own names (BR-276).
-- **Tests:** a new phone is entered but not confirmed. Sign-in with the old one still works.
+- **Tests:** a new email is entered but not confirmed. Sign-in with the old one still works.
 
 ## SRS-1a.13 — Assisted recovery
 
 - **Rules:** BR-323, BR-337, BR-451, BR-453, BR-454, BR-620, BR-626.
 - **Before:** the person has neither the MFA application nor a recovery code.
-- **Steps:** Organization Admin confirms only that the person works there. Support checks the identity and records the kind of proof. A Reviewer approves. The system notifies the old phone and email and waits 24 hours. The person then sets new sign-in methods.
+- **Steps:** Organization Admin confirms only that the person works there. Support checks the identity and records the kind of proof. A Reviewer approves. The system notifies the old email and waits 24 hours. The person then sets new sign-in methods.
 - **Errors:** an objection during the wait stops the request and locks nothing else.
 - **After:** all earlier sessions end. Copies of documents are not stored in part 1a; staff record only the kind, checker, date and result.
 - **Tests:** the real Hà objects from the old email. The methods stay unchanged.
@@ -166,18 +166,18 @@ Session      open ──▶ ended (sign-out, idle limit, total limit, revoked)
 
 ## Rule references without their own function
 
-BR-336 sets the states above.
+BR-336 sets the states above. BR-328 does not apply in V1 (BR-815).
 
-## SRS-1a.15 — To confirm
+## SRS-1a.15 — Confirmed decisions and values
 
-| Code | Question | A | B (proposed) | C |
-|---|---|---|---|---|
-| SRS-1a.15.1 | How is the phone verified? BR-328 requires it, but BR-791 lists only the e-invoice provider as an outside service | Zalo message through a business account | An SMS service, used only for codes and security notices. An email service is needed as well. This extends BR-791 | Not verified in V1, which changes BR-328 |
-| SRS-1a.15.2 | Which password length do staff without MFA use? BR-430 sets 15 | 15 characters, with the advice to use several words | The same, and staff may choose MFA to use 8 characters | A short PIN, which changes BR-430 |
-
-| Code | Topic | Proposed value |
+| Code | Question | Decision |
 |---|---|---|
-| SRS-1a.15.3 | Codes by SMS or email | 6 digits, valid 5 minutes, 5 tries, new code after 60 seconds, at most 5 in an hour |
+| SRS-1a.15.1 | How is the phone verified? | Not in V1. Every account verifies an email instead (BR-815) |
+| SRS-1a.15.2 | Which password length do staff without MFA use? | 15 characters, with the advice to use several words. Staff who turn on MFA may use 8 (BR-430) |
+
+| Code | Topic | Value |
+|---|---|---|
+| SRS-1a.15.3 | Codes by email | 6 digits, valid 5 minutes, 5 tries, new code after 60 seconds, at most 5 in an hour |
 | SRS-1a.15.4 | Wrong passwords | After 5 failures wait 1 minute, doubling up to 15 minutes. Recovery stays possible |
 | SRS-1a.15.5 | Recovery codes | 10 codes in a set |
 | SRS-1a.15.6 | Username | 4 to 30 characters: lowercase letters without accents, digits and dots. Starts with a letter |

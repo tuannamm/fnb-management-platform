@@ -320,3 +320,7 @@ A **modular monolith** is one program divided into parts with clear boundaries. 
 ## SRS — Requirement documents
 
 The **BRD** holds the business rules. The **SRS** describes how each function behaves for a user. The **requirement map** links every V1 rule to the part that builds and tests it. A **split** rule contains both V1 and Enhance work.
+
+## TDD — Test terms
+
+**TDD** (test-driven development) writes a failing test first, then the least code that passes it, and then cleans the code. A **test case** describes one situation and its expected result. A **test** is the program that checks it. An **acceptance scenario** in the BRD shows the intent of a rule, and one or more test cases make it exact.

@@ -32,7 +32,7 @@ J.2 không mở lại cảnh báo bảo mật cho quản trị viên (BR-619), h
 
 ### J2-Q01.3 — V1 kết nối với dịch vụ bên ngoài nào?
 
-**B.** Chỉ kết nối với nhà cung cấp hóa đơn điện tử (BR-707). Thanh toán, nền tảng giao hàng và kế toán vẫn làm tay hoặc dùng file CSV (BR-699, BR-770, BR-727).
+**B.** Chỉ kết nối với nhà cung cấp hóa đơn điện tử (BR-707). Thanh toán, nền tảng giao hàng và kế toán vẫn làm tay hoặc dùng file CSV (BR-699, BR-770, BR-727). BR-815 thêm dịch vụ gửi email cho tin về tài khoản, bảo mật và dịch vụ.
 
 > **V1** · Nhà cung cấp hóa đơn điện tử · **Enhance** · kết nối thanh toán, giao hàng và kế toán
 

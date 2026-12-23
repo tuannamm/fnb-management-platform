@@ -51,7 +51,7 @@ A.4 covers data inside one organization. Sharing between organizations is settle
 
 ### A4-Q01.6 — Is the business owner recorded in V1?
 
-**B.** Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. BR-622 defines the evidence and BR-624 covers disputes.
+**B.** Record one owner or authorized representative verified by the platform. Use the record only for contact, exceptional recovery under BR-468, confirming a full export under BR-538 and confirming that the organization closes under BR-599. It grants no access (BR-464). A change requires separate verification, notice to the previous person and platform confirmation before it takes effect. BR-622 defines the evidence and BR-624 covers disputes. In V1 the verified contact is the email (BR-815).
 
 > **V1** · One verified contact · **Enhance** · multiple owners and contributions (BR-144–BR-147)
 
@@ -149,7 +149,7 @@ These decisions close the cases found in the [A.4 review](../../A4-review.md).
 
 ### A4-R01 — How does the owner contact confirm without an account?
 
-**B.** Send a one-time confirmation to the contact's verified phone or email. The contact may confirm or refuse and sees no business data. The request expires after 72 hours. During the 24-hour wait in BR-538, any notified administrator can also stop the export. Record every answer.
+**B.** Send a one-time confirmation to the contact's verified phone or email. The contact may confirm or refuse and sees no business data. The request expires after 72 hours. During the 24-hour wait in BR-538, any notified administrator can also stop the export. Record every answer. BR-815 limits this to the email in V1.
 
 > **V1**
 

@@ -2,7 +2,7 @@
 
 [Technical design](technical-design.md) · [Database design](database-design.md) · [SRS](srs/00-common.md)
 
-**Status: draft for review by the product owner (T1-Q05).** No folder has been created yet.
+**Status: approved by the product owner (T1-Q05).** No folder has been created yet.
 
 ## Repository
 
@@ -51,6 +51,7 @@ server/internal/modules/orders/
 - `http` calls `service`, and `service` calls `store`. No layer is skipped or called backwards.
 - Another module imports only `modules/orders`. Go refuses an import of `modules/orders/internal`.
 - Business tests stand next to the service and name their BR.
+- Tests come before the code ([test method](tests/README.md)). Browser tests stand in `web/tests/`.
 
 ### Shared technical parts in `core`
 
@@ -69,7 +70,7 @@ server/internal/modules/orders/
 | Level | Module | Work | Build part |
 |---:|---|---|---|
 | 1 | `identity` | Accounts, contacts, sign-in, MFA, sessions | 1a |
-| 1 | `notify` | SMS, email and the notification list | 1a, 6 |
+| 1 | `notify` | Email and the notification list | 1a, 6 |
 | 2 | `tenancy` | Organizations, owner contact, platform staff | 1a |
 | 2 | `members` | Memberships, employee records, invitations, roles, options | 1a, 1b |
 | 3 | `venues` | Brands, branches, hours, tables | 2 |
@@ -108,9 +109,9 @@ web/apps/business/src/
 | `make generate` | Creates code again from `openapi.yaml` and the SQL files |
 | `make migrate` | Brings the local database to the newest version |
 
-## To confirm
+## T1-Q05 — Confirmed as option B
 
-| Code | Question | A | B (proposed) | C |
+| Code | Question | A | B | C |
 |---|---|---|---|---|
 | T1-Q05.1 | How is server code divided? | By technical layer: all handlers, all services | By business module, with the layers inside and closed by Go | One folder for everything |
 | T1-Q05.2 | How are the web applications kept? | Two separate projects | One workspace with two applications and shared packages, using npm workspaces | One application with both parts |

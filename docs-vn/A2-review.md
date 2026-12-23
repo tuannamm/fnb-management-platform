@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](README.md) · [Quyết định](modules/A-organization-management/02-users-and-identity.md) · [BRD](BRD.md) · [Phạm vi phát hành](release-scope.md)
 
-Đã ghi nhận đủ bảy chủ đề. Có thể chuyển sang A.3. Trong 220 quyết định, 149 có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
+Đã ghi nhận đủ bảy chủ đề. Khi viết SRS phát hiện thêm một khoảng trống A2-R01, đã chốt theo phương án C tại BR-815. Trong 221 quyết định, 150 có phần cần thực hiện cho V1. Đây là rà soát đặc tả. Chưa kiểm thử trên phần mềm.
 
 | Chủ đề | BRD | Chỉ V1 | Chỉ Enhance | Hỗn hợp | Đã loại | Tổng |
 |---|---|---:|---:|---:|---:|---:|
@@ -13,13 +13,14 @@
 | A2-Q05 · Đăng nhập | BR-378–BR-426 | 14 | 19 | 6 | 10 | 49 |
 | A2-Q06 · Mật khẩu, PIN và MFA | BR-428–BR-455 | 13 | 9 | 5 | 1 | 28 |
 | A2-Q07 · Phiên trực tuyến | BR-456–BR-463 | 1 | 0 | 7 | 0 | 8 |
-| Tổng | BR-244–BR-463 | 106 | 60 | 43 | 11 | 220 |
+| A2-R01 · Xác minh số điện thoại | BR-815 | 0 | 0 | 1 | 0 | 1 |
+| Tổng | BR-244–BR-463, BR-815 | 106 | 60 | 44 | 11 | 221 |
 
 ## Luồng V1
 
 ```text
 Platform Admin → quản trị viên đầu tiên của doanh nghiệp → mời nhân viên
-    → xác minh điện thoại cá nhân và xác nhận liên kết tài khoản
+    → xác minh email và xác nhận liên kết tài khoản
     → kiểm tra tư cách thành viên, vai trò, phạm vi và MFA bắt buộc
     → phiên trực tuyến → kiểm tra quyền từng yêu cầu
     → đình chỉ hoặc thu hồi đúng phạm vi → giữ lịch sử truy vết
@@ -31,7 +32,7 @@ Platform Admin → quản trị viên đầu tiên của doanh nghiệp → mờ
 |---|---|
 | A2-Q01 · BR-245, BR-257–BR-263 | Người nhận lời mời đã làm tại doanh nghiệp khác. Xác nhận liên kết mà không tiết lộ doanh nghiệp đó. Nếu định danh xung đột thì dừng liên kết tự động. |
 | A2-Q02 · BR-269, BR-289, BR-427 | Sửa điện thoại nội bộ không đổi số đăng nhập. Có thể hoãn thu thập giấy tờ. Phải mã hóa toàn bộ thông tin người dùng đã lưu, kể cả liên hệ, lịch sử, bản sao và CCCD nếu có. |
-| A2-Q03 · BR-310–BR-311, BR-320, BR-328, BR-333 | Người được ủy quyền mời nhân viên đúng phạm vi. Nhận lời mời qua email vẫn phải xác minh điện thoại cá nhân trước khi kích hoạt. Tài khoản đã kích hoạt nhưng chưa có vai trò hiệu lực không vào được ứng dụng nghiệp vụ. |
+| A2-Q03 · BR-310–BR-311, BR-320, BR-328, BR-333 | Người được ủy quyền mời nhân viên đúng phạm vi. Email được mời phải được xác minh trước khi kích hoạt (BR-815). Tài khoản đã kích hoạt nhưng chưa có vai trò hiệu lực không vào được ứng dụng nghiệp vụ. |
 | A2-Q04 · BR-359–BR-360, BR-367, BR-371, BR-461 | Kết thúc một phân công thì gỡ quyền từ phân công đó trên mọi phiên, giữ các quyền độc lập hợp lệ. Chấm dứt tư cách thành viên ở A vẫn giữ quyền tại B. |
 | A2-Q05 · BR-378, BR-382, BR-398 | Liên kết trực tiếp không được vượt quyền ứng dụng hoặc mở cổng đặc quyền bằng phiên nghiệp vụ. Đăng nhập tập trung thuộc V1. SSO xuyên ứng dụng thuộc Enhance. |
 | A2-Q06 · BR-383, BR-435, BR-444–BR-446, BR-449, BR-460 | Chủ động đổi mật khẩu có thể thu hồi các phiên khác. Đăng xuất toàn bộ kết thúc cả phiên hiện tại. Vẫn phải xác thực mạnh khi dùng quyền đặc biệt dù hoãn phương thức đăng nhập bổ sung. |

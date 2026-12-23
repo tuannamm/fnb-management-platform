@@ -2,7 +2,7 @@
 
 [Thiết kế kỹ thuật](technical-design.md) · [Thiết kế cơ sở dữ liệu](database-design.md) · [SRS](srs/00-common.md)
 
-**Trạng thái: bản nháp chờ chủ sản phẩm duyệt (T1-Q05).** Chưa tạo thư mục nào.
+**Trạng thái: chủ sản phẩm đã duyệt (T1-Q05).** Chưa tạo thư mục nào.
 
 ## Kho mã
 
@@ -51,6 +51,7 @@ server/internal/modules/orders/
 - `http` gọi `service`, và `service` gọi `store`. Không bỏ qua lớp nào và không gọi ngược.
 - Module khác chỉ dùng `modules/orders`. Go từ chối việc dùng `modules/orders/internal`.
 - Kiểm thử nghiệp vụ đặt cạnh lớp service và ghi mã BR.
+- Kiểm thử có trước mã ([cách kiểm thử](tests/README.md)). Kiểm thử trên trình duyệt nằm trong `web/tests/`.
 
 ### Phần kỹ thuật dùng chung trong `core`
 
@@ -69,7 +70,7 @@ server/internal/modules/orders/
 | Bậc | Module | Công việc | Phần xây dựng |
 |---:|---|---|---|
 | 1 | `identity` | Tài khoản, liên hệ, đăng nhập, MFA, phiên | 1a |
-| 1 | `notify` | SMS, email và danh sách thông báo | 1a, 6 |
+| 1 | `notify` | Email và danh sách thông báo | 1a, 6 |
 | 2 | `tenancy` | Doanh nghiệp, đầu mối chủ sở hữu, nhân sự nền tảng | 1a |
 | 2 | `members` | Quan hệ thành viên, hồ sơ nhân viên, lời mời, vai trò, tùy chọn | 1a, 1b |
 | 3 | `venues` | Thương hiệu, chi nhánh, giờ mở cửa, bàn | 2 |
@@ -108,9 +109,9 @@ web/apps/business/src/
 | `make generate` | Sinh lại mã từ `openapi.yaml` và các file SQL |
 | `make migrate` | Đưa cơ sở dữ liệu trên máy lên phiên bản mới nhất |
 
-## Cần chốt
+## T1-Q05 — Đã chốt phương án B
 
-| Mã | Câu hỏi | A | B (đề xuất) | C |
+| Mã | Câu hỏi | A | B | C |
 |---|---|---|---|---|
 | T1-Q05.1 | Chia mã máy chủ thế nào? | Theo lớp kỹ thuật: mọi handler, mọi service | Theo module nghiệp vụ, các lớp nằm bên trong và được Go khóa lại | Một thư mục cho tất cả |
 | T1-Q05.2 | Giữ các ứng dụng web thế nào? | Hai dự án riêng | Một không gian chung có hai ứng dụng và các gói dùng chung, dùng npm workspaces | Một ứng dụng chứa cả hai phần |

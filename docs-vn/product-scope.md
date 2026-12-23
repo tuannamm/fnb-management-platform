@@ -73,6 +73,7 @@ Một quán cà phê có thể bán tại quầy, phục vụ tại bàn, nhận
 > **V1** · Mời từng người, đăng nhập tập trung, giới hạn quyền, MFA bắt buộc và mã hóa · **Enhance** · nhập hàng loạt, SSO doanh nghiệp và PIN cá nhân
 
 - [A2-Q07](modules/A-organization-management/02-users-and-identity.md) (BR-456–BR-463) · **V1** · Phiên trực tuyến, đồng bộ tab, hết hạn, đăng xuất, thu hồi, thử lại an toàn và truy vết. **Enhance** · Quản lý thiết bị, tùy chỉnh giới hạn và thông báo tức thời.
+- [A2-R01](modules/A-organization-management/02-users-and-identity.md) (BR-815) · **V1** · Mọi tài khoản xác minh email, còn số điện thoại chỉ để liên hệ. **Enhance** · Xác minh số điện thoại và đăng nhập bằng số điện thoại.
 
 - [A2-Q06](modules/A-organization-management/02-users-and-identity.md) Chính sách mật khẩu, PIN từng doanh nghiệp, MFA, xác thực tăng cường, khôi phục và truy vết. (BR-428–BR-455) · **V1 + Enhance + Đã loại**
 

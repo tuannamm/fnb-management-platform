@@ -134,6 +134,7 @@ Mỗi phần bổ sung thông báo riêng vào bảng này, ví dụ các món �
 - Mỗi chức năng được thử với đúng vai trò, sai vai trò, chi nhánh khác và doanh nghiệp khác.
 - Dữ liệu mẫu dùng quán "Mây Coffee" với chi nhánh CN01, CN02 và các nhân vật Lan, Nam, Hà. Không dùng người, số điện thoại hoặc tài khoản ngân hàng thật.
 - Một phần chỉ xong khi mọi BR của phần đó trong [bảng đối chiếu](traceability.md) có ít nhất một kiểm thử đạt, và các điều kiện khác tại T1-Q04.2 được đáp ứng.
+- Mã nguồn được viết theo TDD. [Cách kiểm thử](../tests/README.md) quy định vòng lặp, việc của từng agent và các danh sách test case.
 
 ## SRS-0.9 — Giá trị đã chốt
 
@@ -148,4 +149,4 @@ Chưa BR nào quy định các giá trị này. Chủ sản phẩm đã chốt.
 | SRS-0.9.5 | Cảnh báo trước khi hết phiên | 2 phút |
 | SRS-0.9.6 | Ảnh | JPG, PNG hoặc WebP tối đa 5 MB, máy chủ tự giảm kích thước |
 | SRS-0.9.7 | Khả năng tiếp cận | WCAG 2.2 mức AA |
-| SRS-0.9.8 | Độ lớn của phần 1 | Phần 1 chiếm 201 trong 397 quy tắc của đợt 1. Phần này được tách thành 1a, đăng nhập và tài khoản, và 1b, thành viên, lời mời và vai trò, mỗi phần có SRS và nghiệm thu riêng |
+| SRS-0.9.8 | Độ lớn của phần 1 | Phần 1 chiếm 202 trong 398 quy tắc của đợt 1. Phần này được tách thành 1a, đăng nhập và tài khoản, và 1b, thành viên, lời mời và vai trò, mỗi phần có SRS và nghiệm thu riêng |
