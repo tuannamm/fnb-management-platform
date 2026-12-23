@@ -1593,10 +1593,14 @@ Tài khoản được quản lý tập trung tại Platform và liên kết đ�
 
 > **V1**
 
+Nghiệm thu đề xuất — Tài khoản tạo cho Mây Coffee vẫn là tài khoản đó khi người này vào làm tại Lá Tea.
+
 ### BR-245 · A2-Q01.2
 Mỗi người sử dụng một tài khoản nghiệp vụ cá nhân xuyên suốt nền tảng, có cơ chế xử lý trường hợp phát sinh tài khoản trùng.
 
 > **V1**
+
+Nghiệm thu đề xuất — Tài khoản thứ hai dùng số điện thoại đã xác minh của Hà bị từ chối và chuyển sang kiểm tra danh tính.
 
 ### BR-246 · A2-Q01.3
 Có, quản lý hai đối tượng độc lập và cho phép liên kết.
@@ -1625,15 +1629,23 @@ Mã định danh duy nhất do hệ thống sinh ra, không thay đổi trong su
 
 > **V1**
 
+Nghiệm thu đề xuất — Hà đổi số điện thoại, email và tên đăng nhập. Mã tài khoản giữ nguyên trong mọi bản ghi.
+
 ### BR-251 · A2-Q01.8
 Số điện thoại, email, tên đăng nhập và khả năng liên kết nhà cung cấp định danh bên ngoài.
 
 > **V1** · Điện thoại, username và email xác minh · **Enhance** · nhà cung cấp ngoài
 
+Quy tắc V1 — Đăng nhập bằng số điện thoại, tên đăng nhập và email đã xác minh. Không có nhà cung cấp bên ngoài.
+
+Nghiệm thu đề xuất — Trang đăng nhập không có nút Google hay Facebook.
+
 ### BR-252 · A2-Q01.9
 Mọi người dùng nghiệp vụ phải có số điện thoại cá nhân.
 
 > **V1**
+
+Nghiệm thu đề xuất — Kích hoạt khi chưa có số điện thoại cá nhân bị từ chối.
 
 ### BR-253 · A2-Q01.10
 Mỗi tài khoản được có nhiều email và số điện thoại, phân biệt chính, phụ, trạng thái xác minh và mục đích sử dụng.
@@ -1645,10 +1657,14 @@ Mỗi định danh đăng nhập đã được xác minh chỉ liên kết với
 
 > **V1**
 
+Nghiệm thu đề xuất — Số điện thoại đăng nhập đã xác minh của Hà không thể dùng để đăng nhập tài khoản của Nam.
+
 ### BR-255 · A2-Q01.12
 Username phải duy nhất trên toàn nền tảng. Mã nhân viên vẫn theo phạm vi doanh nghiệp tại BR-256.
 
 > **V1**
+
+Nghiệm thu đề xuất — "ha.nguyen" đã có tại Lá Tea. Mây Coffee không cấp lại được tên này, nhưng cả hai nơi đều dùng được mã nhân viên NV01.
 
 ### BR-256 · A2-Q01.13
 Cho phép sử dụng trong phạm vi doanh nghiệp khi được cấu hình, kết hợp phương thức xác thực phù hợp.
@@ -1694,6 +1710,8 @@ Có quy trình xác minh và giải phóng định danh, bảo vệ tài khoản
 
 > **V1**
 
+Nghiệm thu đề xuất — Nam nhận số điện thoại từng thuộc về Hà. Số chỉ được giải phóng sau khi tài khoản của Hà được kiểm tra và báo trước, và Nam không nhận được gì từ tài khoản của Hà.
+
 ### BR-264 · A2-Q01.21
 Có quy trình hợp nhất được kiểm soát, xác minh quyền sở hữu các tài khoản, xử lý xung đột và giữ lịch sử.
 
@@ -1733,6 +1751,10 @@ Tách tài khoản nghiệp vụ và tài khoản khách hàng về mục đích
 
 > **V1** · Tách danh tính khách và nhân viên · **Enhance** · liên kết đã xác minh
 
+Quy tắc V1 — V1 chỉ có tài khoản nghiệp vụ và tài khoản nền tảng. Khách hàng không có tài khoản.
+
+Nghiệm thu đề xuất — Khách không tìm thấy cách nào để tạo tài khoản.
+
 ### BR-271 · A2-Q01.28
 Hỗ trợ danh tính đăng nhập dùng chung khi được phép, nhưng tách hồ sơ khách hàng, dữ liệu và quyền lợi theo phạm vi thương hiệu hoặc chương trình thành viên.
 
@@ -1745,15 +1767,25 @@ Tách tài khoản quản trị Platform đặc quyền khỏi tài khoản nghi
 
 > **V1**
 
+Nghiệm thu đề xuất — Tài khoản Platform Admin không mở được ứng dụng doanh nghiệp, và tài khoản nghiệp vụ không mở được Platform Admin.
+
 ### BR-273 · A2-Q01.30
 Không cho phép sử dụng chung tài khoản cá nhân. Hỗ trợ thiết bị dùng chung với định danh nhân viên riêng.
 
 > **V1** · Đăng nhập riêng · **Enhance** · bàn giao nhanh trên máy dùng chung
 
+Quy tắc V1 — Mỗi người đăng nhập bằng tài khoản của mình. Thiết bị dùng chung cần đăng xuất rồi đăng nhập lại.
+
+Nghiệm thu đề xuất — Hai người dùng chung một máy tính bảng. Mỗi thao tác ghi tên người đang đăng nhập.
+
 ### BR-274 · A2-Q01.31
 Thiết bị không có tài khoản đăng nhập riêng. Nhân viên xác thực để vận hành máy hoặc mở chế độ giới hạn. Màn hình có thể liên kết với phiên đã xác thực. Thiết bị ngoại vi không có giao diện đăng nhập nhận lệnh được phép. (A2-Q05.32–37)
 
 > **V1** · Không cấp tài khoản cho thiết bị · **Enhance** · màn hình giới hạn và ngoại vi
+
+Quy tắc V1 — Thiết bị không có tài khoản. Màn hình pha chế dùng phiên của một người đã đăng nhập.
+
+Nghiệm thu đề xuất — Máy tính bảng trong bếp không hiện danh sách cho đến khi có người đăng nhập.
 
 ### BR-275 · A2-Q01.32
 Có, hỗ trợ Service Account dành cho hệ thống, ứng dụng và đối tác tích hợp, quản lý quyền và vòng đời riêng.
@@ -1765,6 +1797,10 @@ Hồ sơ cá nhân toàn nền tảng kết hợp hồ sơ theo từng doanh ngh
 
 > **V1** · Hồ sơ cá nhân, thành viên và nhân viên · **Enhance** · hồ sơ khách hàng
 
+Quy tắc V1 — Giữ ba hồ sơ riêng: cá nhân, thành viên và nhân viên.
+
+Nghiệm thu đề xuất — HR của Mây Coffee sửa hồ sơ nhân viên. Hồ sơ cá nhân không đổi.
+
 ### BR-277 · A2-Q02.2
 Mỗi liên kết doanh nghiệp có một hồ sơ hiển thị riêng (Membership Profile), kể cả với người không phải nhân viên.
 
@@ -1775,10 +1811,16 @@ Hỗ trợ thông tin cơ bản, cá nhân, liên hệ, địa chỉ, bản đ�
 
 > **V1** · Định danh và liên hệ tối thiểu · **Enhance** · hồ sơ mở rộng
 
+Quy tắc V1 — Hồ sơ cá nhân gồm họ tên, tên hiển thị, số điện thoại, email và tên đăng nhập.
+
+Nghiệm thu đề xuất — Biểu mẫu hồ sơ không có ô địa chỉ hay CCCD.
+
 ### BR-279 · A2-Q02.4
 Yêu cầu tên hiển thị, số điện thoại cá nhân bắt buộc theo BR-252 và chỉ những thông tin khác cần thiết để đăng nhập, xác thực và khôi phục tài khoản.
 
 > **V1**
+
+Nghiệm thu đề xuất — Hồ sơ chỉ có tên hiển thị và số điện thoại đã xác minh vẫn kích hoạt được.
 
 ### BR-280 · A2-Q02.5
 Có, phân biệt mức độ hoàn thiện theo từng mục đích sử dụng và yêu cầu nghiệp vụ.
@@ -1790,10 +1832,18 @@ Phân biệt họ tên, tên thường dùng, tên nội bộ, tên trên hồ s
 
 > **V1** · Họ tên và tên hiển thị · **Enhance** · tên theo ngữ cảnh khác
 
+Quy tắc V1 — V1 có họ tên và tên hiển thị.
+
+Nghiệm thu đề xuất — Danh sách pha chế hiện "Hà", còn hồ sơ nhân viên hiện "Nguyễn Thu Hà".
+
 ### BR-282 · A2-Q02.7
 Hỗ trợ họ tên đầy đủ và các thành phần tên tùy chọn, cho phép hiển thị theo ngôn ngữ và nhu cầu sử dụng.
 
 > **V1** · Họ tên · **Enhance** · định dạng theo vùng
+
+Quy tắc V1 — Họ tên là một ô nhập.
+
+Nghiệm thu đề xuất — "Nguyễn Thu Hà" được lưu đúng như đã nhập.
 
 ### BR-283 · A2-Q02.8
 Cho phép trùng tên, cảnh báo khi cần và sử dụng thêm mã nhân viên hoặc thông tin phân biệt phù hợp.
@@ -1817,10 +1867,16 @@ Hỗ trợ ảnh mặc định, chữ viết tắt, biểu tượng vai trò ho�
 
 > **V1** · Chữ cái đầu · **Enhance** · biểu tượng thương hiệu
 
+Quy tắc V1 — Khi chưa có ảnh, hiện chữ cái đầu của tên hiển thị.
+
+Nghiệm thu đề xuất — Tài khoản chưa có ảnh hiện chữ "H".
+
 ### BR-287 · A2-Q02.12
 Quản lý độc lập theo mục đích, phạm vi, trạng thái xác minh và quyền sử dụng.
 
 > **V1**
+
+Nghiệm thu đề xuất — Email của Hà được xác minh để liên hệ nhưng không dùng để đăng nhập. Không thể đăng nhập bằng email đó.
 
 ### BR-288 · A2-Q02.13
 Hỗ trợ nhiều địa chỉ theo loại và mục đích sử dụng.
@@ -1846,6 +1902,8 @@ Quản lý liên hệ khẩn cấp trong hồ sơ nhân sự từng doanh nghi�
 Người dùng sở hữu tài khoản, các trường đặc biệt phải qua xác minh hoặc quy trình hỗ trợ được kiểm soát.
 
 > **V1**
+
+Nghiệm thu đề xuất — Hà đổi tên hiển thị ngay. Đổi số điện thoại đăng nhập phải xác minh.
 
 ### BR-293 · A2-Q02.18
 Không, chỉ quản lý hồ sơ thuộc doanh nghiệp của mình và gửi yêu cầu cập nhật khi cần.
@@ -1921,6 +1979,8 @@ Lưu lịch sử theo trường dữ liệu và mức độ nhạy cảm, gồm 
 
 > **V1**
 
+Nghiệm thu đề xuất — Lịch sử cho biết ai đổi số điện thoại, lúc nào và từ màn hình nào, với cả hai số đều được che.
+
 ### BR-307 · A2-Q02.32
 Bảo toàn thông tin tại thời điểm phát sinh đối với chứng từ và dữ liệu cần truy vết, cho phép hiển thị tên hiện tại trên các giao diện phù hợp.
 
@@ -1942,6 +2002,8 @@ Xác minh yêu cầu chỉnh sửa, tải xuống hoặc xóa, phân loại dữ
 Platform Admin cấp tài khoản Organization Admin đầu tiên. Doanh nghiệp tự quản lý việc bổ sung quản trị viên.
 
 > **V1**
+
+Nghiệm thu đề xuất — Platform Admin tạo Lan làm quản trị viên đầu tiên. Chỉ Lan mời được Nam làm người thứ hai.
 
 ### BR-311 · A2-Q03.2
 Organization Admin và người được ủy quyền cụ thể được tạo tài khoản nhân viên trong phạm vi được giao.
@@ -1975,15 +2037,23 @@ Chỉ yêu cầu thông tin tối thiểu theo mục đích gồm tên, doanh ng
 
 > **V1**
 
+Nghiệm thu đề xuất — Lời mời không có số điện thoại lẫn email bị từ chối.
+
 ### BR-317 · A2-Q03.8
 Phải có số điện thoại cá nhân trước khi hoàn tất kích hoạt tài khoản nghiệp vụ.
 
 > **V1**
 
+Nghiệm thu đề xuất — Lan đã mở lời mời nhưng chưa nhập số điện thoại. Chưa thể kích hoạt.
+
 ### BR-318 · A2-Q03.9
 Hỗ trợ hệ thống gợi ý, quản trị viên đặt hoặc người dùng lựa chọn trong quá trình kích hoạt. Username phải duy nhất toàn nền tảng.
 
 > **V1** · Cấp username duy nhất · **Enhance** · gợi ý và tự chọn
+
+Quy tắc V1 — Người tạo tài khoản cấp tên đăng nhập. Người dùng không tự chọn được trong V1.
+
+Nghiệm thu đề xuất — "lan.mc" đã có người dùng. Quản trị viên phải nhập tên khác trước khi gửi.
 
 ### BR-319 · A2-Q03.10
 Kiểm tra trước, hiển thị kết quả từng dòng, cho phép sửa lỗi và lựa chọn xử lý toàn bộ hoặc các dòng hợp lệ. Không tiết lộ doanh nghiệp khác.
@@ -1995,6 +2065,10 @@ Cấu hình SMS, email, Zalo khi có tích hợp, thông báo trong ứng dụng
 
 > **V1** · Liên kết mời riêng dùng một lần · **Enhance** · thêm kênh gửi
 
+Quy tắc V1 — Mỗi lời mời là một liên kết chỉ dùng một lần.
+
+Nghiệm thu đề xuất — Nam mở liên kết đã được dùng. Hệ thống từ chối.
+
 ### BR-321 · A2-Q03.12
 Có, hỗ trợ quy trình kích hoạt tại cửa hàng với xác minh người nhận.
 
@@ -2005,15 +2079,23 @@ Cấu hình theo loại lời mời, mức độ đặc quyền và chính sách
 
 > **V1** · Bắt buộc hạn lời mời · **Enhance** · tùy chỉnh thời hạn
 
+Quy tắc V1 — Dùng các thời hạn cố định tại BR-634.
+
+Nghiệm thu đề xuất — Lời mời làm quản trị viên được mở sau 25 giờ. Hệ thống từ chối.
+
 ### BR-323 · A2-Q03.14
 Có, áp dụng giới hạn gửi lại, vô hiệu hóa thông tin kích hoạt cũ và lưu lịch sử.
 
 > **V1**
 
+Nghiệm thu đề xuất — Gửi lại làm liên kết đầu mất hiệu lực, và lịch sử ghi cả hai lần.
+
 ### BR-324 · A2-Q03.15
 Có, người có thẩm quyền được phép thu hồi và lời mời mất hiệu lực ngay.
 
 > **V1**
+
+Nghiệm thu đề xuất — Lan rút lại lời mời. Một phút sau, liên kết bị từ chối.
 
 ### BR-325 · A2-Q03.16
 Vô hiệu hóa lời mời cũ, kiểm tra lại thông tin và phát hành lời mời mới. Nếu đã chấp nhận, xử lý theo quy trình liên kết sai người. BR-812 quy định lời mời có kèm vai trò.
@@ -2027,10 +2109,14 @@ Không, mỗi lời mời cấp tài khoản phải gắn với một người n
 
 > **V1**
 
+Nghiệm thu đề xuất — Lời mời của Lan bị chuyển cho Nam. Nam không xác minh được số điện thoại của Lan nên không có gì được kích hoạt.
+
 ### BR-327 · A2-Q03.18
 Người dùng tự thiết lập phương thức xác thực trong quá trình kích hoạt sau khi xác minh.
 
 > **V1**
+
+Nghiệm thu đề xuất — Lan nhập mật khẩu khi kích hoạt. Platform Admin và các quản trị viên khác đều không thấy.
 
 ### BR-328 · A2-Q03.19
 Bắt buộc xác minh số điện thoại cá nhân trước khi hoàn tất kích hoạt.
@@ -2044,15 +2130,21 @@ Bắt buộc xác minh khi email được sử dụng cho đăng nhập, khôi p
 
 > **V1**
 
+Nghiệm thu đề xuất — Email chưa xác minh không dùng được để đăng nhập hay lấy lại mật khẩu.
+
 ### BR-330 · A2-Q03.21
 Thực hiện các bước phù hợp với loại tài khoản gồm kiểm tra lời mời, xem phạm vi, xác minh, xác nhận tham gia, hoàn thành hồ sơ tối thiểu, thiết lập xác thực, xác nhận điều khoản áp dụng, kích hoạt và kiểm tra quyền.
 
 > **V1**
 
+Nghiệm thu đề xuất — Bỏ dở khi đang kích hoạt thì chưa có quyền gì. Mở lại liên kết còn hạn thì làm tiếp được.
+
 ### BR-331 · A2-Q03.22
 Không, đăng nhập tài khoản hiện hữu, xác nhận liên kết và hoàn thành các điều kiện bổ sung của doanh nghiệp nếu có.
 
 > **V1**
+
+Nghiệm thu đề xuất — Hà đã có tài khoản và được Lá Tea mời. Hà đăng nhập rồi chấp nhận mà không cần mật khẩu thứ hai.
 
 ### BR-332 · A2-Q03.23
 Có, lưu tiến độ các bước phù hợp và yêu cầu xác minh lại những bước đã hết hiệu lực.
@@ -2074,10 +2166,16 @@ Quản lý trạng thái lời mời độc lập với trạng thái tài kho�
 
 > **V1**
 
+Nghiệm thu đề xuất — Lời mời hết hạn trong khi tài khoản vẫn hoạt động tại doanh nghiệp khác.
+
 ### BR-336 · A2-Q03.27
 Hỗ trợ nháp, chờ duyệt, sẵn sàng gửi, đã gửi, chờ xác minh, đã chấp nhận, từ chối, hết hạn, thu hồi, gửi thất bại và cần xác minh bổ sung.
 
 > **V1** · Theo dõi gửi, chấp nhận, từ chối, hết hạn và thu hồi · **Enhance** · trạng thái quy trình nâng cao
+
+Quy tắc V1 — V1 có các trạng thái đã gửi, đã chấp nhận, đã từ chối, hết hạn và đã thu hồi, có ghi chú khi gửi không thành công.
+
+Nghiệm thu đề xuất — Lan thấy lời mời của Nam đã hết hạn và gửi lại được.
 
 ### BR-337 · A2-Q03.28
 Giữ hồ sơ nghiệp vụ và lịch sử cần thiết, vô hiệu hóa lời mời, cho phép phát hành lại và xử lý hồ sơ chưa kích hoạt theo chính sách lưu trữ.
@@ -2307,15 +2405,25 @@ Xác thực tập trung tại Platform, hỗ trợ Single Sign-On (SSO) giữa c
 
 > **V1** · Đăng nhập tập trung và kiểm tra quyền ứng dụng · **Enhance** · SSO xuyên ứng dụng
 
+Quy tắc V1 — Một trang đăng nhập dùng cho ứng dụng doanh nghiệp. Platform Admin đăng nhập riêng.
+
+Nghiệm thu đề xuất — Đăng nhập một lần mở được mọi khu vực làm việc mà người dùng có quyền.
+
 ### BR-379 · A2-Q05.2
 Hỗ trợ cổng đăng nhập chung, trang đăng nhập riêng từng App và trang đăng nhập White-label.
 
 > **V1** · Cổng chung · **Enhance** · trang đăng nhập riêng theo thương hiệu
 
+Quy tắc V1 — V1 có một trang đăng nhập chung mang tên sản phẩm.
+
+Nghiệm thu đề xuất — Nhân viên của hai doanh nghiệp dùng cùng một địa chỉ.
+
 ### BR-380 · A2-Q05.3
 Tùy điểm truy cập và phương thức đăng nhập. Có thể xác định Organization trước hoặc sau xác thực.
 
 > **V1**
+
+Nghiệm thu đề xuất — Hà đăng nhập trước, rồi chọn giữa Mây Coffee và Lá Tea.
 
 ### BR-381 · A2-Q05.4
 Sử dụng định danh nghiệp vụ tập trung, hỗ trợ SSO có kiểm soát và xác thực lại khi chính sách yêu cầu. Tách định danh khách hàng.
@@ -2334,6 +2442,10 @@ Hỗ trợ nhiều phương thức xác thực tùy loại tài khoản, ứng d
 
 > **V1** · Mật khẩu và MFA bắt buộc theo chính sách · **Enhance** · phương thức đăng nhập khác
 
+Quy tắc V1 — V1 đăng nhập bằng mật khẩu, thêm MFA khi quyền yêu cầu.
+
+Nghiệm thu đề xuất — Trang đăng nhập không có liên kết qua email và không có PIN.
+
 ### BR-384 · A2-Q05.7
 Chỉ những định danh đã xác minh và được bật mục đích Login mới được sử dụng.
 
@@ -2346,10 +2458,14 @@ Dùng một ô chung cho username, email hoặc số điện thoại, xử lý �
 
 > **V1**
 
+Nghiệm thu đề xuất — "0912 345 678" và "+84912345678" tìm ra cùng một tài khoản.
+
 ### BR-386 · A2-Q05.9
 Không cho phép username có định dạng dễ nhầm với email hoặc số điện thoại đăng nhập.
 
 > **V1**
+
+Nghiệm thu đề xuất — Tên đăng nhập "0912345678" bị từ chối, và "ha@moc" cũng vậy.
 
 ### BR-387 · A2-Q05.10
 Hỗ trợ OTP, Passkey, Magic Link hoặc phương thức không mật khẩu khác theo chính sách cho phép.
@@ -2398,15 +2514,21 @@ Tự động vào Organization đó nếu đủ điều kiện, kiểm tra quy�
 
 > **V1**
 
+Nghiệm thu đề xuất — Nam chỉ thuộc Mây Coffee nên không bao giờ thấy màn hình chọn doanh nghiệp.
+
 ### BR-396 · A2-Q05.19
 Hỗ trợ lựa chọn Organization, ghi nhớ lựa chọn gần nhất hoặc mặc định theo cấu hình và ngữ cảnh đăng nhập.
 
 > **V1**
 
+Nghiệm thu đề xuất — Lần trước Hà làm việc ở Lá Tea. Lần đăng nhập sau mở Lá Tea, và Hà có thể chuyển.
+
 ### BR-397 · A2-Q05.20
 Cho phép truy cập khu vực cá nhân giới hạn, quản lý hồ sơ, bảo mật và các yêu cầu tham gia được phép.
 
 > **V1**
+
+Nghiệm thu đề xuất — Quan hệ cuối cùng của Hà đã kết thúc. Hà vẫn đăng nhập, đổi mật khẩu được và không thấy dữ liệu kinh doanh nào.
 
 ### BR-398 · A2-Q05.21
 Ghi nhớ đích truy cập hợp lệ, xác thực người dùng và kiểm tra Organization, quyền, trạng thái tài nguyên trước khi mở.
@@ -2419,6 +2541,8 @@ Nghiệm thu đề xuất — Từ chối liên kết duyệt ca đã mất quy�
 Từ chối truy cập, thông báo phù hợp và cho phép chọn ứng dụng hoặc doanh nghiệp khác mà người dùng có quyền.
 
 > **V1**
+
+Nghiệm thu đề xuất — Hà mở liên kết đến khu vực tài chính khi không có quyền. Thông báo hiện ra kèm lối về khu vực bán hàng.
 
 ### BR-400 · A2-Q05.23
 Tùy ứng dụng, nhiệm vụ, thiết bị, phạm vi quyền và số lượng chi nhánh hợp lệ.
@@ -2534,25 +2658,41 @@ Hiển thị thông báo chung phù hợp trước khi xác minh được danh t
 
 > **V1**
 
+Nghiệm thu đề xuất — Sai số điện thoại và sai mật khẩu cho cùng một thông báo trong thời gian gần như nhau.
+
 ### BR-422 · A2-Q05.45
 Áp dụng giới hạn thử lại, thời gian chờ, xác minh bổ sung hoặc đình chỉ tạm thời theo mức độ rủi ro.
 
 > **V1**
+
+Nghiệm thu đề xuất — Nhập sai mật khẩu nhiều lần cho một tài khoản làm chậm các lần thử sau. Chủ tài khoản vẫn khôi phục được.
 
 ### BR-423 · A2-Q05.46
 Đánh giá tình huống và áp dụng biện pháp phù hợp như thông báo, xác thực bổ sung, hạn chế truy cập hoặc đình chỉ tạm thời.
 
 > **V1** · Cảnh báo và xác minh truy cập đáng ngờ · **Enhance** · đánh giá rủi ro thích ứng
 
+Quy tắc V1 — V1 báo cho người dùng khi có đăng nhập từ thiết bị mới. Nhập sai nhiều lần thì phải chờ.
+
+Nghiệm thu đề xuất — Hà đăng nhập trên điện thoại mới và nhận được thông báo.
+
 ### BR-424 · A2-Q05.47
 Cấu hình xác thực bổ sung theo nghiệp vụ, giá trị giao dịch, vai trò và mức độ rủi ro.
 
 > **V1** · Xác minh thao tác nhạy cảm · **Enhance** · tùy chỉnh ngưỡng
 
+Quy tắc V1 — V1 dùng danh sách cố định tại BR-512 và BR-813.
+
+Nghiệm thu đề xuất — Đổi số điện thoại đăng nhập phải xác minh, còn đổi tên hiển thị thì không.
+
 ### BR-425 · A2-Q05.48
 Hỗ trợ thông báo theo chính sách bảo mật, loại tài khoản và mức độ rủi ro. Các trường hợp bắt buộc không được tự ý tắt.
 
 > **V1** · Cảnh báo bảo mật bắt buộc · **Enhance** · tùy chỉnh thông báo
+
+Quy tắc V1 — V1 gửi các thông báo bảo mật cố định. Không ai tắt được.
+
+Nghiệm thu đề xuất — Phần thiết lập không có nút tắt thông báo đổi mật khẩu.
 
 ### BR-426 · A2-Q05.49
 Ghi kết quả xác thực để kiểm tra và xử lý sự cố. Loại mật khẩu, PIN, OTP và bí mật xác thực khỏi nhật ký.
@@ -2566,47 +2706,65 @@ Mã hóa toàn bộ thông tin người dùng khi lưu trong cơ sở dữ liệ
 
 > **V1**
 
-Tình huống nghiệm thu đề xuất — Kiểm tra bản xuất cơ sở dữ liệu và bản sao lưu không chứa giá trị hồ sơ thử nghiệm ở dạng rõ, kể cả điện thoại, email và CCCD. Tra cứu đúng quyền, đăng nhập và phát hiện trùng vẫn hoạt động. Người thiếu quyền không thể lấy giá trị gốc.
+Nghiệm thu đề xuất — Kiểm tra bản xuất cơ sở dữ liệu và bản sao lưu không chứa giá trị hồ sơ thử nghiệm ở dạng rõ, kể cả điện thoại, email và CCCD. Tra cứu đúng quyền, đăng nhập và phát hiện trùng vẫn hoạt động. Người thiếu quyền không thể lấy giá trị gốc.
 
 ### BR-428 · A2-Q06.1
 Platform quy định mức bảo mật tối thiểu, Organization được phép thiết lập điều kiện nghiêm ngặt hơn.
 
 > **V1** · Áp dụng chính sách Platform · **Enhance** · tùy chỉnh theo doanh nghiệp
 
+Quy tắc V1 — Quy định của nền tảng giống nhau cho mọi doanh nghiệp.
+
+Nghiệm thu đề xuất — Mây Coffee không có thiết lập nào làm lỏng hay chặt hơn quy định mật khẩu.
+
 ### BR-429 · A2-Q06.2
 Một mật khẩu chung cho tài khoản Platform nếu có sử dụng mật khẩu. Tài khoản đặc quyền Platform Admin vẫn độc lập.
 
 > **V1**
+
+Nghiệm thu đề xuất — Hà dùng một mật khẩu cho Mây Coffee và Lá Tea.
 
 ### BR-430 · A2-Q06.3
 15 ký tự khi mật khẩu là yếu tố xác thực duy nhất, cho phép tối thiểu 8 ký tự nếu luôn đi kèm MFA. Hỗ trợ độ dài ít nhất 64 ký tự, khoảng trắng và Unicode.
 
 > **V1**
 
+Nghiệm thu đề xuất — Khi không có MFA, mật khẩu 14 ký tự bị từ chối và "ba con meo uong tra" được chấp nhận.
+
 ### BR-431 · A2-Q06.4
 Không bắt buộc. Ưu tiên độ dài, kiểm tra mật khẩu yếu, phổ biến hoặc đã bị lộ.
 
 > **V1**
+
+Nghiệm thu đề xuất — "123456789012345" bị từ chối vì quá phổ biến. Không bắt buộc có ký hiệu hay chữ hoa.
 
 ### BR-432 · A2-Q06.5
 Khi có dấu hiệu lộ mật khẩu, sự cố bảo mật hoặc yêu cầu khắc phục hợp lệ. Không ép đổi định kỳ.
 
 > **V1**
 
+Nghiệm thu đề xuất — Mật khẩu đã dùng một năm vẫn hợp lệ. Khi nghi bị lộ, lần đăng nhập sau bắt buộc đổi.
+
 ### BR-433 · A2-Q06.6
 Cho phép, kết hợp chính sách bảo vệ thông tin trên thiết bị dùng chung.
 
 > **V1**
+
+Nghiệm thu đề xuất — Có thể dán và hiện mật khẩu. Rời trang thì mật khẩu được ẩn và xóa khỏi ô nhập.
 
 ### BR-434 · A2-Q06.7
 Chỉ được khởi tạo quy trình đặt lại mật khẩu trong phạm vi được phép. Người dùng tự thiết lập mật khẩu.
 
 > **V1**
 
+Nghiệm thu đề xuất — Lan bắt đầu việc đặt lại cho Hà. Hà nhận mã và tự đặt mật khẩu, còn Lan không thấy cả hai.
+
 ### BR-435 · A2-Q06.8
 Khi chủ động đổi mật khẩu, cho phép thu hồi phiên khác. Khi đặt lại do quên, thu hồi phiên cũ. Khi nghi bị chiếm tài khoản, thu hồi mọi phiên và yêu cầu xác thực lại.
 
 > **V1**
+
+Nghiệm thu đề xuất — Hà đặt lại mật khẩu đã quên trên điện thoại. Phiên trên laptop kết thúc.
 
 ### BR-436 · A2-Q06.9
 Hỗ trợ PIN cá nhân trên ứng dụng trực tuyến đủ điều kiện cho kiểm kho, bếp và phục vụ tại bàn.
@@ -2653,15 +2811,25 @@ Bắt buộc với Platform Admin, Organization Admin, người quản trị ph�
 
 > **V1** · Bắt buộc MFA cho quyền đặc biệt và nhạy cảm · **Enhance** · thêm cấu hình theo vai trò
 
+Quy tắc V1 — V1 bắt buộc MFA với Platform Admin, Organization Admin và mọi quyền nhạy cảm tại BR-508.
+
+Nghiệm thu đề xuất — Lan được cấp quyền duyệt hoàn tiền và phải thiết lập MFA trước khi dùng.
+
 ### BR-445 · A2-Q06.18
 Phân loại theo mức bảo mật và điều kiện dùng. Hỗ trợ TOTP, passkey có xác minh người dùng, khóa bảo mật, xác nhận giao dịch qua thông báo và SMS OTP giới hạn theo rủi ro. Chỉ công nhận MFA khi các yếu tố độc lập. Mã khôi phục dùng để lấy lại quyền truy cập.
 
 > **V1** · Passkey xác minh người dùng hoặc khóa bảo mật cho Platform Admin, TOTP kèm mật khẩu cho người đủ điều kiện · **Enhance** · thêm push và SMS
 
+Quy tắc V1 — Nhân sự nền tảng dùng passkey hoặc khóa bảo mật. Người dùng nghiệp vụ dùng mật khẩu và ứng dụng TOTP. V1 không dùng thông báo đẩy hay SMS làm yếu tố thứ hai.
+
+Nghiệm thu đề xuất — Người dùng nghiệp vụ không chọn được SMS làm yếu tố thứ hai.
+
 ### BR-446 · A2-Q06.19
 Bắt buộc phương thức chống lừa đảo đăng nhập, chẳng hạn passkey có xác minh người dùng hoặc khóa bảo mật phù hợp.
 
 > **V1**
+
+Nghiệm thu đề xuất — Platform Admin chỉ có mật khẩu và mã TOTP bị từ chối.
 
 ### BR-447 · A2-Q06.20
 Hỗ trợ nhiều phương thức, có phương thức chính, dự phòng và giới hạn theo chính sách.
@@ -2678,15 +2846,25 @@ Hỗ trợ nhiều phương thức, có phương thức chính, dự phòng và 
 
 > **V1**
 
+Nghiệm thu đề xuất — Phiên chưa có MFA mở phần quản lý vai trò. Người dùng phải xác minh trước khi trang mở ra.
+
 ### BR-450 · A2-Q06.23
 Cấu hình theo nghiệp vụ, quyền, giá trị giao dịch và rủi ro. Bao gồm đổi định danh đăng nhập, MFA, quyền quản trị, xem CCCD đầy đủ, xuất dữ liệu cá nhân, đổi tài khoản nhận tiền, hoàn tiền lớn, điều chỉnh doanh thu, tồn kho, công nợ, bảo mật hoặc quản trị có ảnh hưởng lớn. BR-813 liệt kê các việc duyệt không cần xác minh riêng.
 
 > **V1** · Xác thực tăng cường cho thao tác nhạy cảm · **Enhance** · tùy chỉnh ngưỡng
 
+Quy tắc V1 — V1 dùng danh sách cố định tại BR-512, BR-702 và BR-813.
+
+Nghiệm thu đề xuất — Không màn hình nào cho đặt ngưỡng xác minh.
+
 ### BR-451 · A2-Q06.24
 Sử dụng phương thức dự phòng, mã khôi phục hoặc quy trình xác minh danh tính có kiểm soát (BR-626).
 
 > **V1** · Mã khôi phục dùng một lần và khôi phục có kiểm soát · **Enhance** · thêm phương thức dự phòng
+
+Quy tắc V1 — V1 có mã khôi phục và khôi phục có hỗ trợ (BR-626).
+
+Nghiệm thu đề xuất — Hà mất điện thoại và đăng nhập bằng mã khôi phục.
 
 ### BR-452 · A2-Q06.25
 Nhiều mã dùng một lần, hiển thị khi cấp và vô hiệu hóa mã cũ khi tạo lại.
@@ -2700,15 +2878,21 @@ Chỉ được hỗ trợ quy trình khôi phục trong phạm vi thẩm quyền
 
 > **V1**
 
+Nghiệm thu đề xuất — Lan yêu cầu hỗ trợ được cho Hà nhưng không có nút nào để gỡ MFA của Hà.
+
 ### BR-454 · A2-Q06.27
 Xác thực lại bằng phương thức đủ mạnh hoặc hoàn thành quy trình khôi phục, gửi thông báo và ghi nhận lịch sử.
 
 > **V1**
 
+Nghiệm thu đề xuất — Hà thay ứng dụng TOTP sau khi xác minh. Hà nhận thông báo qua email và điện thoại.
+
 ### BR-455 · A2-Q06.28
 Ghi nhận thành công, thất bại, khôi phục, thu hồi và thay đổi chính sách. Loại bỏ mật khẩu, PIN, OTP, mã khôi phục và bí mật xác thực. Mã hóa thông tin cá nhân theo BR-427.
 
 > **V1**
+
+Nghiệm thu đề xuất — Nhật ký cho biết một mã khôi phục đã được dùng, nhưng không ghi mã.
 
 ### BR-456 · A2-Q07.1
 Cho phép nhiều phiên đồng thời, chưa cấu hình giới hạn số phiên theo doanh nghiệp.
@@ -5624,5 +5808,5 @@ Nghiệm thu đề xuất — Người dùng HR của CN01 mở khu vực quản
 - Điều kiện phát hành · BR-536, BR-620–BR-622 và BR-625 cần ít nhất hai người vận hành nền tảng.
 - M50. BR-794–BR-798 đã chốt cách tính và ghi phí dịch vụ. Mức phí là quyết định kinh doanh, vẫn cần có trước đợt 3.
 - [Thiết kế kỹ thuật](technical-design.md) · T1-Q01–T1-Q04 đã chốt. Trước khi lưu dữ liệu khách hàng thật, tư vấn pháp lý phải xác nhận quy định về nơi lưu dữ liệu cá nhân, và ít nhất hai người phải truy cập được bản dự phòng của khóa mã hóa.
-- [SRS](srs/00-common.md) · Phần chung là bản nháp. SRS-0.9 liệt kê các giá trị đề xuất mà chủ sản phẩm còn phải chốt.
+- [SRS phần 1a](srs/01a-accounts-and-sign-in.md) · Bản nháp. SRS-1a.15.1 đang mở: BR-328 bắt buộc xác minh số điện thoại, nhưng BR-791 chưa có dịch vụ SMS. [Cấu trúc mã nguồn](code-structure.md) và [thiết kế cơ sở dữ liệu](database-design.md) cũng là bản nháp (T1-Q05–T1-Q06).
 - [Rà soát A.1](A1-review.md) tách các tình huống còn mở khỏi 243 quyết định đã chốt.

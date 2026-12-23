@@ -7,7 +7,8 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | Phần | Nội dung | Chỉ V1 | Hỗn hợp | Tổng |
 |---|---|---:|---:|---:|
 | 0 | Nền móng | 13 | 6 | 19 |
-| 1 | Doanh nghiệp, tài khoản và vai trò | 137 | 64 | 201 |
+| 1a | Tài khoản và đăng nhập | 63 | 39 | 102 |
+| 1b | Thành viên, lời mời và vai trò | 74 | 25 | 99 |
 | 2 | Thương hiệu, chi nhánh và bàn | 22 | 24 | 46 |
 | 3 | Menu và giá | 16 | 13 | 29 |
 | 4 | Đơn hàng và pha chế | 13 | 11 | 24 |
@@ -44,63 +45,36 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | BR-636 | A8-R03 | Xây dựng V1 theo thứ tự nào? | V1 |
 | BR-793 | J2-Q01.5 | Có phải đăng ký thiết bị không? | hỗn hợp |
 
-## Phần 1 · Doanh nghiệp, tài khoản và vai trò
+## Phần 1a · Tài khoản và đăng nhập
 
 | BR | Quyết định | Câu hỏi | Loại |
 |---|---|---|---|
 | BR-01 | A1-Q01.1 | Một tài khoản có thể sở hữu và tham gia nhiều doanh nghiệp độc lập không? | V1 |
 | BR-02 | A1-Q01.2 | Ai tạo tài khoản trong doanh nghiệp? | V1 |
-| BR-03 | A1-Q01.3 | Một người có thể đồng thời là chủ doanh nghiệp này và nhân viên doanh nghiệp khác không? | V1 |
 | BR-05 | A1-Q02.2 | Có bắt buộc phải là công ty có tư cách pháp nhân để tạo Organization không? | V1 |
 | BR-06 | A1-Q02.3 | Khi khởi tạo có bắt buộc tạo thương hiệu và chi nhánh đầu tiên không? | V1 |
 | BR-244 | A2-Q01.1 | Tài khoản người dùng nghiệp vụ được quản lý ở cấp nào? | V1 |
 | BR-245 | A2-Q01.2 | Một người có thể sở hữu bao nhiêu tài khoản nghiệp vụ cá nhân? | V1 |
-| BR-246 | A2-Q01.3 | Có cần tách User Account và Employee không? | V1 |
-| BR-247 | A2-Q01.4 | Có cần tách Organization Membership thành một khái niệm nghiệp vụ riêng không? | V1 |
-| BR-248 | A2-Q01.5 | Một tài khoản có thể có nhiều Membership trong cùng một Organization không? | V1 |
-| BR-249 | A2-Q01.6 | Một Membership có bắt buộc phải liên kết với Employee không? | V1 |
 | BR-250 | A2-Q01.7 | Hệ thống sử dụng thông tin nào làm định danh cố định của tài khoản? | V1 |
 | BR-251 | A2-Q01.8 | Hỗ trợ những loại định danh đăng nhập nào? | hỗn hợp |
 | BR-252 | A2-Q01.9 | Có bắt buộc người dùng phải có số điện thoại cá nhân không? | V1 |
 | BR-254 | A2-Q01.11 | Một email hoặc số điện thoại có thể dùng để đăng nhập nhiều tài khoản nghiệp vụ không? | V1 |
 | BR-255 | A2-Q01.12 | Username có cần duy nhất trên toàn nền tảng không? | V1 |
-| BR-257 | A2-Q01.14 | Khi Organization Admin tạo nhân viên có thông tin trùng với tài khoản hiện hữu, hệ thống xử lý thế nào? | V1 |
-| BR-258 | A2-Q01.15 | Organization Admin có được biết người này đã có tài khoản trên nền tảng không? | V1 |
-| BR-259 | A2-Q01.16 | Người nhận có được xem thông tin trước khi đồng ý liên kết không? | V1 |
-| BR-260 | A2-Q01.17 | Khi nhận lời mời liên kết, người dùng có những lựa chọn nào? | V1 |
-| BR-261 | A2-Q01.18 | Nếu người nhận từ chối liên kết, hồ sơ nhân viên được xử lý thế nào? | V1 |
-| BR-262 | A2-Q01.19 | Nếu email và số điện thoại thuộc hai tài khoản hiện hữu khác nhau thì sao? | V1 |
 | BR-263 | A2-Q01.20 | Khi số điện thoại cũ đã được nhà mạng cấp cho người khác, hệ thống xử lý thế nào? | V1 |
-| BR-265 | A2-Q01.22 | Một nhân viên có thể tồn tại trong hệ thống mà chưa có tài khoản không? | V1 |
-| BR-266 | A2-Q01.23 | Một nhân viên làm việc tại nhiều chi nhánh cùng doanh nghiệp có cần tạo nhiều hồ sơ Employee không? | hỗn hợp |
-| BR-267 | A2-Q01.24 | Khi nhân viên nghỉ việc tại một doanh nghiệp, tài khoản được xử lý thế nào? | V1 |
-| BR-268 | A2-Q01.25 | Khi nhân viên nghỉ việc rồi quay lại, hệ thống xử lý thế nào? | V1 |
-| BR-269 | A2-Q01.26 | Khi thông tin cá nhân tại doanh nghiệp thay đổi, có đồng bộ sang tài khoản toàn cục không? | hỗn hợp |
 | BR-270 | A2-Q01.27 | Có nên sử dụng chung tài khoản nghiệp vụ và tài khoản khách hàng không? | hỗn hợp |
 | BR-272 | A2-Q01.29 | Tài khoản Platform Admin có nên sử dụng chung với tài khoản nghiệp vụ thông thường không? | V1 |
 | BR-273 | A2-Q01.30 | Có cho phép nhiều nhân viên sử dụng chung một tài khoản không? | hỗn hợp |
 | BR-274 | A2-Q01.31 | Có cấp tài khoản đăng nhập riêng cho thiết bị không? | hỗn hợp |
 | BR-276 | A2-Q02.1 | Hệ thống quản lý hồ sơ người dùng theo mô hình nào? | hỗn hợp |
-| BR-277 | A2-Q02.2 | Có cần tạo Membership Profile cho từng Membership không? | V1 |
 | BR-278 | A2-Q02.3 | Personal Profile bao gồm những nhóm thông tin nào? | hỗn hợp |
 | BR-279 | A2-Q02.4 | Những thông tin nào bắt buộc khi kích hoạt tài khoản nghiệp vụ? | V1 |
 | BR-281 | A2-Q02.6 | Có cần phân biệt các loại tên của người dùng không? | hỗn hợp |
 | BR-282 | A2-Q02.7 | Họ tên người dùng được lưu theo cấu trúc nào? | hỗn hợp |
-| BR-283 | A2-Q02.8 | Tên hiển thị trong doanh nghiệp có bắt buộc duy nhất không? | V1 |
-| BR-285 | A2-Q02.10 | Doanh nghiệp có quyền kiểm soát tên và ảnh đại diện trong phạm vi doanh nghiệp không? | hỗn hợp |
 | BR-286 | A2-Q02.11 | Khi không có ảnh đại diện thì hiển thị thế nào? | hỗn hợp |
 | BR-287 | A2-Q02.12 | Có phân biệt số điện thoại và email theo mục đích sử dụng không? | V1 |
 | BR-292 | A2-Q02.17 | Ai được phép chỉnh sửa Personal Profile? | V1 |
-| BR-293 | A2-Q02.18 | Organization Admin có được chỉnh sửa hồ sơ cá nhân toàn nền tảng của nhân viên không? | V1 |
-| BR-297 | A2-Q02.22 | Khi có nhiều yêu cầu chỉnh sửa cùng một trường thì xử lý thế nào? | V1 |
-| BR-299 | A2-Q02.24 | Phạm vi hiển thị thông tin người dùng được quản lý thế nào? | hỗn hợp |
 | BR-306 | A2-Q02.31 | Có lưu lịch sử thay đổi thông tin hồ sơ không? | V1 |
-| BR-307 | A2-Q02.32 | Khi người dùng thay đổi tên, dữ liệu giao dịch cũ được hiển thị thế nào? | V1 |
 | BR-310 | A2-Q03.1 | Platform Admin có thể tạo bao nhiêu tài khoản Organization Admin khi khởi tạo doanh nghiệp? | V1 |
-| BR-311 | A2-Q03.2 | Ai có quyền tạo tài khoản nhân viên trong doanh nghiệp? | V1 |
-| BR-312 | A2-Q03.3 | Có cho phép người được ủy quyền tạo tài khoản có quyền cao hơn chính họ không? | V1 |
-| BR-313 | A2-Q03.4 | Có bắt buộc tạo Employee Profile trước khi cấp tài khoản không? | hỗn hợp |
-| BR-315 | A2-Q03.6 | Hệ thống hỗ trợ những phương thức khởi tạo tài khoản nào? | hỗn hợp |
 | BR-316 | A2-Q03.7 | Khi tạo tài khoản nhân viên, quản trị viên cần nhập những thông tin gì? | V1 |
 | BR-317 | A2-Q03.8 | Số điện thoại cá nhân bắt buộc tại thời điểm nào? | V1 |
 | BR-318 | A2-Q03.9 | Username được tạo như thế nào? | hỗn hợp |
@@ -108,51 +82,15 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | BR-322 | A2-Q03.13 | Lời mời kích hoạt có thời hạn bao lâu? | hỗn hợp |
 | BR-323 | A2-Q03.14 | Có cho phép gửi lại lời mời không? | V1 |
 | BR-324 | A2-Q03.15 | Có cho phép hủy hoặc thu hồi lời mời chưa được sử dụng không? | V1 |
-| BR-325 | A2-Q03.16 | Khi quản trị viên sửa số điện thoại hoặc email nhận lời mời thì sao? | V1 |
 | BR-326 | A2-Q03.17 | Có cho phép sử dụng một lời mời chung cho nhiều nhân viên không? | V1 |
 | BR-327 | A2-Q03.18 | Ai là người thiết lập mật khẩu ban đầu? | V1 |
 | BR-328 | A2-Q03.19 | Có bắt buộc xác minh số điện thoại trước khi kích hoạt không? | V1 |
 | BR-329 | A2-Q03.20 | Có bắt buộc xác minh email không? | V1 |
 | BR-330 | A2-Q03.21 | Quy trình kích hoạt tài khoản mới bao gồm những bước nào? | V1 |
 | BR-331 | A2-Q03.22 | Người đã có tài khoản khi nhận lời mời mới có phải kích hoạt lại tài khoản không? | V1 |
-| BR-333 | A2-Q03.24 | Sau khi kích hoạt tài khoản thành công, người dùng có được truy cập ngay tất cả ứng dụng không? | V1 |
-| BR-334 | A2-Q03.25 | Có cần phê duyệt trước khi cấp tài khoản nhân viên không? | hỗn hợp |
 | BR-335 | A2-Q03.26 | Có cần quản lý trạng thái lời mời độc lập với trạng thái tài khoản không? | V1 |
 | BR-336 | A2-Q03.27 | Lời mời có những trạng thái nào? | hỗn hợp |
 | BR-337 | A2-Q03.28 | Khi lời mời hết hạn, tài khoản chưa kích hoạt được xử lý thế nào? | V1 |
-| BR-338 | A2-Q03.29 | Khi phát hiện lời mời đã được liên kết sai người, hệ thống xử lý thế nào? | V1 |
-| BR-339 | A2-Q03.30 | Khi nhân viên được tạo tài khoản nhưng không đến nhận việc thì sao? | V1 |
-| BR-340 | A2-Q03.31 | Khi người tạo lời mời nghỉ việc trước khi người nhận kích hoạt thì sao? | V1 |
-| BR-341 | A2-Q03.32 | Có quản lý lịch sử toàn bộ quá trình cấp và kích hoạt tài khoản không? | V1 |
-| BR-342 | A2-Q04.1 | Một Membership có thể chứa nhiều loại quan hệ với doanh nghiệp không? | V1 |
-| BR-343 | A2-Q04.2 | Hệ thống hỗ trợ những loại quan hệ thành viên nào? | hỗn hợp |
-| BR-344 | A2-Q04.3 | Membership có mã định danh riêng không? | V1 |
-| BR-345 | A2-Q04.4 | Hệ thống có hỗ trợ Membership không có quyền truy cập nghiệp vụ không? | V1 |
-| BR-346 | A2-Q04.5 | Có giới hạn số lượng doanh nghiệp mà một tài khoản được tham gia không? | V1 |
-| BR-347 | A2-Q04.6 | Membership được tạo tại thời điểm nào? | V1 |
-| BR-348 | A2-Q04.7 | Khi người dùng đã có Membership tại doanh nghiệp và nhận lời mời mới thì sao? | V1 |
-| BR-349 | A2-Q04.8 | Khi hai người quản lý cùng gửi lời mời trùng nhau thì xử lý thế nào? | V1 |
-| BR-351 | A2-Q04.10 | Có hỗ trợ liên kết tài khoản với hồ sơ nhân viên đã tồn tại từ trước không? | V1 |
-| BR-352 | A2-Q04.11 | Khi phát hiện một người có nhiều hồ sơ Employee trong cùng doanh nghiệp, hệ thống xử lý thế nào? | hỗn hợp |
-| BR-353 | A2-Q04.12 | Một Membership có thể được phân công tại nhiều đơn vị vận hành không? | V1 |
-| BR-355 | A2-Q04.14 | Có hỗ trợ thời gian hiệu lực riêng cho từng phân công không? | hỗn hợp |
-| BR-357 | A2-Q04.16 | Khi nhân viên chuyển hẳn sang chi nhánh khác thì sao? | V1 |
-| BR-358 | A2-Q04.17 | Có cho phép một người giữ nhiều chức vụ đồng thời không? | V1 |
-| BR-359 | A2-Q04.18 | Quyền của một Membership được hình thành từ đâu? | V1 |
-| BR-360 | A2-Q04.19 | Khi một quan hệ tham gia kết thúc, quyền được xử lý thế nào? | V1 |
-| BR-361 | A2-Q04.20 | Quyền sở hữu hoặc góp vốn có tự động tạo Membership được phép đăng nhập doanh nghiệp không? | V1 |
-| BR-363 | A2-Q04.22 | Membership có những trạng thái nào? | hỗn hợp |
-| BR-364 | A2-Q04.23 | Có hỗ trợ Membership có thời hạn không? | V1 |
-| BR-365 | A2-Q04.24 | Khi Membership hết hạn nhưng còn quan hệ tham gia độc lập có hiệu lực thì sao? | V1 |
-| BR-366 | A2-Q04.25 | Có hỗ trợ tạm đình chỉ một phần quyền của Membership không? | V1 |
-| BR-367 | A2-Q04.26 | Khi Membership bị đình chỉ toàn bộ, người dùng có truy cập được doanh nghiệp khác không? | V1 |
-| BR-368 | A2-Q04.27 | Có hỗ trợ tự động kích hoạt lại Membership sau khi hết thời gian đình chỉ không? | hỗn hợp |
-| BR-370 | A2-Q04.29 | Khi người dùng rời doanh nghiệp, có cần kiểm tra các nghiệp vụ đang phụ trách không? | V1 |
-| BR-371 | A2-Q04.30 | Khi kết thúc Membership, điều gì xảy ra với phiên đăng nhập? | V1 |
-| BR-372 | A2-Q04.31 | Có được phép xóa Membership không? | V1 |
-| BR-373 | A2-Q04.32 | Khi người dùng quay lại doanh nghiệp sau khi Membership đã kết thúc, xử lý thế nào? | V1 |
-| BR-375 | A2-Q04.34 | Ai được xem danh sách doanh nghiệp mà người dùng đang tham gia? | V1 |
-| BR-377 | A2-Q04.36 | Có lưu lịch sử toàn bộ vòng đời Membership không? | V1 |
 | BR-378 | A2-Q05.1 | Hệ thống sử dụng mô hình đăng nhập nào? | hỗn hợp |
 | BR-379 | A2-Q05.2 | Người dùng đăng nhập tại đâu? | hỗn hợp |
 | BR-380 | A2-Q05.3 | Có bắt buộc chọn Organization trước khi đăng nhập không? | V1 |
@@ -197,8 +135,91 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | BR-460 | A2-Q07.5 | Người dùng có thể đăng xuất ở phạm vi nào? | hỗn hợp |
 | BR-461 | A2-Q07.6 | Thay đổi quyền có hiệu lực khi nào? | hỗn hợp |
 | BR-463 | A2-Q07.8 | Cần lưu sự kiện phiên nào? | hỗn hợp |
-| BR-464 | A3-Q01.1 | Owner có mặc nhiên là Organization Admin không? | V1 |
 | BR-465 | A3-Q01.2 | Doanh nghiệp có bao nhiêu quản trị viên? | V1 |
+| BR-511 | A3-Q06.4 | Xác thực thế nào khi xuất file đối soát L3? | V1 |
+| BR-512 | A3-Q06.5 | Có dùng lại xác minh khi đổi quyền quản trị hoặc MFA không? | hỗn hợp |
+| BR-513 | A3-Q06.6 | Chuyển sang quyền có hạn phiên ngắn hơn thì sao? | V1 |
+| BR-514 | A3-Q06.7 | Quyền bị thu hồi trong lúc đang xác minh thì sao? | V1 |
+| BR-520 | A3-R05 | Một nhãn nhạy cảm có dùng chung cho mọi kiểm soát không? | V1 |
+| BR-526 | A4-Q01.6 | V1 có ghi nhận chủ sở hữu không? | hỗn hợp |
+| BR-534 | A4-Q03.1 | Platform Admin mặc định thấy gì? | V1 |
+| BR-613 | A8-Q01.1 | Ai đọc nhật ký của doanh nghiệp? | hỗn hợp |
+| BR-617 | A8-Q01.5 | Nhật ký hiện gì về một thay đổi? | V1 |
+| BR-618 | A8-Q01.6 | Có xuất được nhật ký không? | hỗn hợp |
+| BR-619 | A8-Q01.7 | Sự kiện nào gửi cảnh báo? | hỗn hợp |
+| BR-620 | A8-Q02.1 | V1 cần những vai trò nền tảng nào? | hỗn hợp |
+| BR-621 | A8-Q02.2 | Ai bổ nhiệm nhân sự nền tảng? | hỗn hợp |
+| BR-626 | A8-Q02.7 | Người dùng mất cả điện thoại lẫn mã khôi phục thì sao? | hỗn hợp |
+| BR-634 | A8-R01 | Lời mời có hiệu lực bao lâu? | V1 |
+
+## Phần 1b · Thành viên, lời mời và vai trò
+
+| BR | Quyết định | Câu hỏi | Loại |
+|---|---|---|---|
+| BR-03 | A1-Q01.3 | Một người có thể đồng thời là chủ doanh nghiệp này và nhân viên doanh nghiệp khác không? | V1 |
+| BR-246 | A2-Q01.3 | Có cần tách User Account và Employee không? | V1 |
+| BR-247 | A2-Q01.4 | Có cần tách Organization Membership thành một khái niệm nghiệp vụ riêng không? | V1 |
+| BR-248 | A2-Q01.5 | Một tài khoản có thể có nhiều Membership trong cùng một Organization không? | V1 |
+| BR-249 | A2-Q01.6 | Một Membership có bắt buộc phải liên kết với Employee không? | V1 |
+| BR-257 | A2-Q01.14 | Khi Organization Admin tạo nhân viên có thông tin trùng với tài khoản hiện hữu, hệ thống xử lý thế nào? | V1 |
+| BR-258 | A2-Q01.15 | Organization Admin có được biết người này đã có tài khoản trên nền tảng không? | V1 |
+| BR-259 | A2-Q01.16 | Người nhận có được xem thông tin trước khi đồng ý liên kết không? | V1 |
+| BR-260 | A2-Q01.17 | Khi nhận lời mời liên kết, người dùng có những lựa chọn nào? | V1 |
+| BR-261 | A2-Q01.18 | Nếu người nhận từ chối liên kết, hồ sơ nhân viên được xử lý thế nào? | V1 |
+| BR-262 | A2-Q01.19 | Nếu email và số điện thoại thuộc hai tài khoản hiện hữu khác nhau thì sao? | V1 |
+| BR-265 | A2-Q01.22 | Một nhân viên có thể tồn tại trong hệ thống mà chưa có tài khoản không? | V1 |
+| BR-266 | A2-Q01.23 | Một nhân viên làm việc tại nhiều chi nhánh cùng doanh nghiệp có cần tạo nhiều hồ sơ Employee không? | hỗn hợp |
+| BR-267 | A2-Q01.24 | Khi nhân viên nghỉ việc tại một doanh nghiệp, tài khoản được xử lý thế nào? | V1 |
+| BR-268 | A2-Q01.25 | Khi nhân viên nghỉ việc rồi quay lại, hệ thống xử lý thế nào? | V1 |
+| BR-269 | A2-Q01.26 | Khi thông tin cá nhân tại doanh nghiệp thay đổi, có đồng bộ sang tài khoản toàn cục không? | hỗn hợp |
+| BR-277 | A2-Q02.2 | Có cần tạo Membership Profile cho từng Membership không? | V1 |
+| BR-283 | A2-Q02.8 | Tên hiển thị trong doanh nghiệp có bắt buộc duy nhất không? | V1 |
+| BR-285 | A2-Q02.10 | Doanh nghiệp có quyền kiểm soát tên và ảnh đại diện trong phạm vi doanh nghiệp không? | hỗn hợp |
+| BR-293 | A2-Q02.18 | Organization Admin có được chỉnh sửa hồ sơ cá nhân toàn nền tảng của nhân viên không? | V1 |
+| BR-297 | A2-Q02.22 | Khi có nhiều yêu cầu chỉnh sửa cùng một trường thì xử lý thế nào? | V1 |
+| BR-299 | A2-Q02.24 | Phạm vi hiển thị thông tin người dùng được quản lý thế nào? | hỗn hợp |
+| BR-307 | A2-Q02.32 | Khi người dùng thay đổi tên, dữ liệu giao dịch cũ được hiển thị thế nào? | V1 |
+| BR-311 | A2-Q03.2 | Ai có quyền tạo tài khoản nhân viên trong doanh nghiệp? | V1 |
+| BR-312 | A2-Q03.3 | Có cho phép người được ủy quyền tạo tài khoản có quyền cao hơn chính họ không? | V1 |
+| BR-313 | A2-Q03.4 | Có bắt buộc tạo Employee Profile trước khi cấp tài khoản không? | hỗn hợp |
+| BR-315 | A2-Q03.6 | Hệ thống hỗ trợ những phương thức khởi tạo tài khoản nào? | hỗn hợp |
+| BR-325 | A2-Q03.16 | Khi quản trị viên sửa số điện thoại hoặc email nhận lời mời thì sao? | V1 |
+| BR-333 | A2-Q03.24 | Sau khi kích hoạt tài khoản thành công, người dùng có được truy cập ngay tất cả ứng dụng không? | V1 |
+| BR-334 | A2-Q03.25 | Có cần phê duyệt trước khi cấp tài khoản nhân viên không? | hỗn hợp |
+| BR-338 | A2-Q03.29 | Khi phát hiện lời mời đã được liên kết sai người, hệ thống xử lý thế nào? | V1 |
+| BR-339 | A2-Q03.30 | Khi nhân viên được tạo tài khoản nhưng không đến nhận việc thì sao? | V1 |
+| BR-340 | A2-Q03.31 | Khi người tạo lời mời nghỉ việc trước khi người nhận kích hoạt thì sao? | V1 |
+| BR-341 | A2-Q03.32 | Có quản lý lịch sử toàn bộ quá trình cấp và kích hoạt tài khoản không? | V1 |
+| BR-342 | A2-Q04.1 | Một Membership có thể chứa nhiều loại quan hệ với doanh nghiệp không? | V1 |
+| BR-343 | A2-Q04.2 | Hệ thống hỗ trợ những loại quan hệ thành viên nào? | hỗn hợp |
+| BR-344 | A2-Q04.3 | Membership có mã định danh riêng không? | V1 |
+| BR-345 | A2-Q04.4 | Hệ thống có hỗ trợ Membership không có quyền truy cập nghiệp vụ không? | V1 |
+| BR-346 | A2-Q04.5 | Có giới hạn số lượng doanh nghiệp mà một tài khoản được tham gia không? | V1 |
+| BR-347 | A2-Q04.6 | Membership được tạo tại thời điểm nào? | V1 |
+| BR-348 | A2-Q04.7 | Khi người dùng đã có Membership tại doanh nghiệp và nhận lời mời mới thì sao? | V1 |
+| BR-349 | A2-Q04.8 | Khi hai người quản lý cùng gửi lời mời trùng nhau thì xử lý thế nào? | V1 |
+| BR-351 | A2-Q04.10 | Có hỗ trợ liên kết tài khoản với hồ sơ nhân viên đã tồn tại từ trước không? | V1 |
+| BR-352 | A2-Q04.11 | Khi phát hiện một người có nhiều hồ sơ Employee trong cùng doanh nghiệp, hệ thống xử lý thế nào? | hỗn hợp |
+| BR-353 | A2-Q04.12 | Một Membership có thể được phân công tại nhiều đơn vị vận hành không? | V1 |
+| BR-355 | A2-Q04.14 | Có hỗ trợ thời gian hiệu lực riêng cho từng phân công không? | hỗn hợp |
+| BR-357 | A2-Q04.16 | Khi nhân viên chuyển hẳn sang chi nhánh khác thì sao? | V1 |
+| BR-358 | A2-Q04.17 | Có cho phép một người giữ nhiều chức vụ đồng thời không? | V1 |
+| BR-359 | A2-Q04.18 | Quyền của một Membership được hình thành từ đâu? | V1 |
+| BR-360 | A2-Q04.19 | Khi một quan hệ tham gia kết thúc, quyền được xử lý thế nào? | V1 |
+| BR-361 | A2-Q04.20 | Quyền sở hữu hoặc góp vốn có tự động tạo Membership được phép đăng nhập doanh nghiệp không? | V1 |
+| BR-363 | A2-Q04.22 | Membership có những trạng thái nào? | hỗn hợp |
+| BR-364 | A2-Q04.23 | Có hỗ trợ Membership có thời hạn không? | V1 |
+| BR-365 | A2-Q04.24 | Khi Membership hết hạn nhưng còn quan hệ tham gia độc lập có hiệu lực thì sao? | V1 |
+| BR-366 | A2-Q04.25 | Có hỗ trợ tạm đình chỉ một phần quyền của Membership không? | V1 |
+| BR-367 | A2-Q04.26 | Khi Membership bị đình chỉ toàn bộ, người dùng có truy cập được doanh nghiệp khác không? | V1 |
+| BR-368 | A2-Q04.27 | Có hỗ trợ tự động kích hoạt lại Membership sau khi hết thời gian đình chỉ không? | hỗn hợp |
+| BR-370 | A2-Q04.29 | Khi người dùng rời doanh nghiệp, có cần kiểm tra các nghiệp vụ đang phụ trách không? | V1 |
+| BR-371 | A2-Q04.30 | Khi kết thúc Membership, điều gì xảy ra với phiên đăng nhập? | V1 |
+| BR-372 | A2-Q04.31 | Có được phép xóa Membership không? | V1 |
+| BR-373 | A2-Q04.32 | Khi người dùng quay lại doanh nghiệp sau khi Membership đã kết thúc, xử lý thế nào? | V1 |
+| BR-375 | A2-Q04.34 | Ai được xem danh sách doanh nghiệp mà người dùng đang tham gia? | V1 |
+| BR-377 | A2-Q04.36 | Có lưu lịch sử toàn bộ vòng đời Membership không? | V1 |
+| BR-464 | A3-Q01.1 | Owner có mặc nhiên là Organization Admin không? | V1 |
 | BR-466 | A3-Q01.3 | Ai được bổ nhiệm thêm quản trị viên? | hỗn hợp |
 | BR-467 | A3-Q01.4 | Khi nào quản trị viên cuối cùng được chủ động rời quyền? | V1 |
 | BR-468 | A3-Q01.5 | Nếu quản trị viên duy nhất bị chiếm tài khoản hoặc mất truy cập thì sao? | V1 |
@@ -224,28 +245,13 @@ Mỗi BR có phần việc V1 xuất hiện ở đây đúng một lần, trong 
 | BR-501 | A3-Q05.4 | HR được xem liên hệ nào? | hỗn hợp |
 | BR-508 | A3-Q06.1 | Vai trò nào được xem là nhạy cảm khi tự gán? | hỗn hợp |
 | BR-509 | A3-Q06.2 | HR liên hệ thế nào khi chỉ có thông tin cá nhân đã che? | hỗn hợp |
-| BR-511 | A3-Q06.4 | Xác thực thế nào khi xuất file đối soát L3? | V1 |
-| BR-512 | A3-Q06.5 | Có dùng lại xác minh khi đổi quyền quản trị hoặc MFA không? | hỗn hợp |
-| BR-513 | A3-Q06.6 | Chuyển sang quyền có hạn phiên ngắn hơn thì sao? | V1 |
-| BR-514 | A3-Q06.7 | Quyền bị thu hồi trong lúc đang xác minh thì sao? | V1 |
 | BR-516 | A3-R01 | Ai giữ quyền duyệt trong V1? | V1 |
 | BR-517 | A3-R02 | Doanh nghiệp một người hoàn tất nghiệp vụ cần duyệt độc lập thế nào? | V1 |
 | BR-518 | A3-R03 | Vai trò xử lý ra sao khi HR điều chuyển nhân viên? | V1 |
 | BR-519 | A3-R04 | Giữ tính độc lập của quản trị viên thứ hai thế nào? | V1 |
-| BR-520 | A3-R05 | Một nhãn nhạy cảm có dùng chung cho mọi kiểm soát không? | V1 |
-| BR-526 | A4-Q01.6 | V1 có ghi nhận chủ sở hữu không? | hỗn hợp |
 | BR-531 | A4-Q02.5 | Một đơn vị thấy gì về nhân viên cũng làm ở nơi khác? | V1 |
-| BR-534 | A4-Q03.1 | Platform Admin mặc định thấy gì? | V1 |
 | BR-542 | A4-R02 | Ai sửa hồ sơ của nhân viên làm ở nhiều đơn vị? | V1 |
 | BR-588 | A6-R03 | Chi nhánh mới có người duyệt bằng cách nào? | V1 |
-| BR-613 | A8-Q01.1 | Ai đọc nhật ký của doanh nghiệp? | hỗn hợp |
-| BR-617 | A8-Q01.5 | Nhật ký hiện gì về một thay đổi? | V1 |
-| BR-618 | A8-Q01.6 | Có xuất được nhật ký không? | hỗn hợp |
-| BR-619 | A8-Q01.7 | Sự kiện nào gửi cảnh báo? | hỗn hợp |
-| BR-620 | A8-Q02.1 | V1 cần những vai trò nền tảng nào? | hỗn hợp |
-| BR-621 | A8-Q02.2 | Ai bổ nhiệm nhân sự nền tảng? | hỗn hợp |
-| BR-626 | A8-Q02.7 | Người dùng mất cả điện thoại lẫn mã khôi phục thì sao? | hỗn hợp |
-| BR-634 | A8-R01 | Lời mời có hiệu lực bao lâu? | V1 |
 | BR-729 | E4-R02 | Cấp nhiều tùy chọn duyệt mà không nhầm lẫn thế nào? | V1 |
 | BR-812 | A3-R06 | Ai được đổi người nhận của lời mời đã gắn vai trò? | V1 |
 | BR-814 | A3-R08 | Hồ sơ nhân viên, menu, tài khoản và thiết lập nằm ở đâu? | V1 |

@@ -7,7 +7,8 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | Part | Content | V1 only | Split | Total |
 |---|---|---:|---:|---:|
 | 0 | Foundation | 13 | 6 | 19 |
-| 1 | Organizations, accounts and roles | 137 | 64 | 201 |
+| 1a | Accounts and sign-in | 63 | 39 | 102 |
+| 1b | Members, invitations and roles | 74 | 25 | 99 |
 | 2 | Brand, branch and tables | 22 | 24 | 46 |
 | 3 | Menu and prices | 16 | 13 | 29 |
 | 4 | Orders and preparation | 13 | 11 | 24 |
@@ -44,63 +45,36 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | BR-636 | A8-R03 | In what order is V1 built? | V1 |
 | BR-793 | J2-Q01.5 | Must devices be registered? | split |
 
-## Part 1 · Organizations, accounts and roles
+## Part 1a · Accounts and sign-in
 
 | BR | Decision | Question | Kind |
 |---|---|---|---|
 | BR-01 | A1-Q01.1 | Can one account own and join multiple independent organizations? | V1 |
 | BR-02 | A1-Q01.2 | Who creates business accounts? | V1 |
-| BR-03 | A1-Q01.3 | Can an owner of one organization work as an employee of another? | V1 |
 | BR-05 | A1-Q02.2 | Does an organization have to be an incorporated company? | V1 |
 | BR-06 | A1-Q02.3 | Must the first brand and branch be created during setup? | V1 |
 | BR-244 | A2-Q01.1 | Where are business accounts managed? | V1 |
 | BR-245 | A2-Q01.2 | How many personal business accounts may one person have? | V1 |
-| BR-246 | A2-Q01.3 | Are accounts and employee records distinct? | V1 |
-| BR-247 | A2-Q01.4 | Is organization membership a separate concept? | V1 |
-| BR-248 | A2-Q01.5 | How many current memberships can a person have in one organization? | V1 |
-| BR-249 | A2-Q01.6 | Does membership require employment? | V1 |
 | BR-250 | A2-Q01.7 | What permanently identifies an account? | V1 |
 | BR-251 | A2-Q01.8 | Which login identifiers are supported? | split |
 | BR-252 | A2-Q01.9 | Is a personal phone mandatory? | V1 |
 | BR-254 | A2-Q01.11 | Can a login email or phone identify several business accounts? | V1 |
 | BR-255 | A2-Q01.12 | Are usernames globally unique? | V1 |
-| BR-257 | A2-Q01.14 | What if an employee matches an existing account? | V1 |
-| BR-258 | A2-Q01.15 | Can administrators see if an account already exists? | V1 |
-| BR-259 | A2-Q01.16 | What can recipients review before linking? | V1 |
-| BR-260 | A2-Q01.17 | How can recipients respond? | V1 |
-| BR-261 | A2-Q01.18 | What happens after refusal? | V1 |
-| BR-262 | A2-Q01.19 | What if email and phone match different accounts? | V1 |
 | BR-263 | A2-Q01.20 | How are reassigned phone numbers handled? | V1 |
-| BR-265 | A2-Q01.22 | Can an employee exist without a login? | V1 |
-| BR-266 | A2-Q01.23 | How are employees working across branches recorded? | split |
-| BR-267 | A2-Q01.24 | What happens when employment ends? | V1 |
-| BR-268 | A2-Q01.25 | How is a returning employee handled? | V1 |
-| BR-269 | A2-Q01.26 | Do local edits update global account information? | split |
 | BR-270 | A2-Q01.27 | Can staff and customer accounts be shared? | split |
 | BR-272 | A2-Q01.29 | Can platform administrators use their personal business account for privileged work? | V1 |
 | BR-273 | A2-Q01.30 | Can staff share a login? | split |
 | BR-274 | A2-Q01.31 | Are devices given their own login accounts? | split |
 | BR-276 | A2-Q02.1 | How are profiles organized? | split |
-| BR-277 | A2-Q02.2 | Does each organization membership have a display profile? | V1 |
 | BR-278 | A2-Q02.3 | Which personal information groups are supported? | split |
 | BR-279 | A2-Q02.4 | What is required to activate a business account? | V1 |
 | BR-281 | A2-Q02.6 | How are names distinguished? | split |
 | BR-282 | A2-Q02.7 | How are personal names stored? | split |
-| BR-283 | A2-Q02.8 | Must display names be unique? | V1 |
-| BR-285 | A2-Q02.10 | Who controls local names and photos? | split |
 | BR-286 | A2-Q02.11 | How are missing avatars handled? | split |
 | BR-287 | A2-Q02.12 | How are phone and email uses distinguished? | V1 |
 | BR-292 | A2-Q02.17 | Who edits the personal profile? | V1 |
-| BR-293 | A2-Q02.18 | May an Organization Admin edit the global profile? | V1 |
-| BR-297 | A2-Q02.22 | What if concurrent edits conflict? | V1 |
-| BR-299 | A2-Q02.24 | How is visibility controlled? | split |
 | BR-306 | A2-Q02.31 | What change history is retained? | V1 |
-| BR-307 | A2-Q02.32 | How do renamed users appear in history? | V1 |
 | BR-310 | A2-Q03.1 | How many administrators does Platform Admin provision at setup? | V1 |
-| BR-311 | A2-Q03.2 | Who can create staff accounts? | V1 |
-| BR-312 | A2-Q03.3 | May delegates request privileges beyond their own? | V1 |
-| BR-313 | A2-Q03.4 | Is an employee record required first? | split |
-| BR-315 | A2-Q03.6 | Which provisioning methods are supported? | split |
 | BR-316 | A2-Q03.7 | Which details are required at creation? | V1 |
 | BR-317 | A2-Q03.8 | When is a personal phone number required? | V1 |
 | BR-318 | A2-Q03.9 | Who chooses the username? | split |
@@ -108,51 +82,15 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | BR-322 | A2-Q03.13 | How long is an invitation valid? | split |
 | BR-323 | A2-Q03.14 | Can invitations be resent? | V1 |
 | BR-324 | A2-Q03.15 | Can an unused invitation be revoked? | V1 |
-| BR-325 | A2-Q03.16 | What if the delivery address or number changes? | V1 |
 | BR-326 | A2-Q03.17 | Can several employees share one invitation? | V1 |
 | BR-327 | A2-Q03.18 | Who sets initial authentication methods? | V1 |
 | BR-328 | A2-Q03.19 | Must the phone be verified? | V1 |
 | BR-329 | A2-Q03.20 | When is email verification mandatory? | V1 |
 | BR-330 | A2-Q03.21 | How is a new account activated? | V1 |
 | BR-331 | A2-Q03.22 | Must existing users reactivate? | V1 |
-| BR-333 | A2-Q03.24 | Does activation immediately grant application access? | V1 |
-| BR-334 | A2-Q03.25 | When is provisioning approval needed? | split |
 | BR-335 | A2-Q03.26 | Are invitation and account states independent? | V1 |
 | BR-336 | A2-Q03.27 | Which invitation states are supported? | split |
 | BR-337 | A2-Q03.28 | What happens on expiry? | V1 |
-| BR-338 | A2-Q03.29 | How is an incorrect link resolved? | V1 |
-| BR-339 | A2-Q03.30 | What if a new hire never starts? | V1 |
-| BR-340 | A2-Q03.31 | What if the inviter leaves before activation? | V1 |
-| BR-341 | A2-Q03.32 | Which provisioning events are audited? | V1 |
-| BR-342 | A2-Q04.1 | Can one membership represent multiple relationships? | V1 |
-| BR-343 | A2-Q04.2 | Which relationships are supported? | split |
-| BR-344 | A2-Q04.3 | Does membership have an identifier? | V1 |
-| BR-345 | A2-Q04.4 | Can membership exist without a business role? | V1 |
-| BR-346 | A2-Q04.5 | How many organizations may one account join? | V1 |
-| BR-347 | A2-Q04.6 | When is membership established? | V1 |
-| BR-348 | A2-Q04.7 | How are further invitations handled? | V1 |
-| BR-349 | A2-Q04.8 | How are duplicate invitations handled? | V1 |
-| BR-351 | A2-Q04.10 | Can an existing employee record be linked? | V1 |
-| BR-352 | A2-Q04.11 | How are duplicate employee records handled? | split |
-| BR-353 | A2-Q04.12 | Can one membership cover several units? | V1 |
-| BR-355 | A2-Q04.14 | Can assignment schedules differ? | split |
-| BR-357 | A2-Q04.16 | How are permanent branch moves handled? | V1 |
-| BR-358 | A2-Q04.17 | Can a person hold several positions? | V1 |
-| BR-359 | A2-Q04.18 | Where do membership rights originate? | V1 |
-| BR-360 | A2-Q04.19 | What happens when a relationship ends? | V1 |
-| BR-361 | A2-Q04.20 | Does ownership or investment grant automatic access? | V1 |
-| BR-363 | A2-Q04.22 | Which states apply? | split |
-| BR-364 | A2-Q04.23 | Can membership have a limited term? | V1 |
-| BR-365 | A2-Q04.24 | What if membership expires before an independent relationship? | V1 |
-| BR-366 | A2-Q04.25 | Can access be suspended partially? | V1 |
-| BR-367 | A2-Q04.26 | Does a full membership suspension affect other organizations? | V1 |
-| BR-368 | A2-Q04.27 | Can suspended membership resume automatically? | split |
-| BR-370 | A2-Q04.29 | What must be reviewed on exit? | V1 |
-| BR-371 | A2-Q04.30 | What happens to sessions on exit? | V1 |
-| BR-372 | A2-Q04.31 | Can membership be deleted? | V1 |
-| BR-373 | A2-Q04.32 | What happens when a former member returns? | V1 |
-| BR-375 | A2-Q04.34 | Who sees the list of organizations? | V1 |
-| BR-377 | A2-Q04.36 | What history is retained? | V1 |
 | BR-378 | A2-Q05.1 | How do business users sign in across apps? | split |
 | BR-379 | A2-Q05.2 | Where can users sign in? | split |
 | BR-380 | A2-Q05.3 | When is the organization selected? | V1 |
@@ -197,8 +135,91 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | BR-460 | A2-Q07.5 | Which sign-out choices are available? | split |
 | BR-461 | A2-Q07.6 | When do access changes take effect? | split |
 | BR-463 | A2-Q07.8 | Which session events must be recorded? | split |
-| BR-464 | A3-Q01.1 | Does ownership imply administration? | V1 |
 | BR-465 | A3-Q01.2 | How many administrators can an organization have? | V1 |
+| BR-511 | A3-Q06.4 | How is an L3 reconciliation export verified? | V1 |
+| BR-512 | A3-Q06.5 | Can verification be reused for administrative rights or MFA changes? | split |
+| BR-513 | A3-Q06.6 | What happens when switching to a privilege with a shorter session limit? | V1 |
+| BR-514 | A3-Q06.7 | What if a right is revoked during verification? | V1 |
+| BR-520 | A3-R05 | Does one sensitive label drive every control? | V1 |
+| BR-526 | A4-Q01.6 | Is the business owner recorded in V1? | split |
+| BR-534 | A4-Q03.1 | What does Platform Admin see by default? | V1 |
+| BR-613 | A8-Q01.1 | Who reads an organization's log? | split |
+| BR-617 | A8-Q01.5 | What does an entry show about a change? | V1 |
+| BR-618 | A8-Q01.6 | Can a log be exported? | split |
+| BR-619 | A8-Q01.7 | Which events send an alert? | split |
+| BR-620 | A8-Q02.1 | Which platform roles does V1 need? | split |
+| BR-621 | A8-Q02.2 | Who appoints platform staff? | split |
+| BR-626 | A8-Q02.7 | What if a user loses both phone and recovery codes? | split |
+| BR-634 | A8-R01 | How long is an invitation valid? | V1 |
+
+## Part 1b · Members, invitations and roles
+
+| BR | Decision | Question | Kind |
+|---|---|---|---|
+| BR-03 | A1-Q01.3 | Can an owner of one organization work as an employee of another? | V1 |
+| BR-246 | A2-Q01.3 | Are accounts and employee records distinct? | V1 |
+| BR-247 | A2-Q01.4 | Is organization membership a separate concept? | V1 |
+| BR-248 | A2-Q01.5 | How many current memberships can a person have in one organization? | V1 |
+| BR-249 | A2-Q01.6 | Does membership require employment? | V1 |
+| BR-257 | A2-Q01.14 | What if an employee matches an existing account? | V1 |
+| BR-258 | A2-Q01.15 | Can administrators see if an account already exists? | V1 |
+| BR-259 | A2-Q01.16 | What can recipients review before linking? | V1 |
+| BR-260 | A2-Q01.17 | How can recipients respond? | V1 |
+| BR-261 | A2-Q01.18 | What happens after refusal? | V1 |
+| BR-262 | A2-Q01.19 | What if email and phone match different accounts? | V1 |
+| BR-265 | A2-Q01.22 | Can an employee exist without a login? | V1 |
+| BR-266 | A2-Q01.23 | How are employees working across branches recorded? | split |
+| BR-267 | A2-Q01.24 | What happens when employment ends? | V1 |
+| BR-268 | A2-Q01.25 | How is a returning employee handled? | V1 |
+| BR-269 | A2-Q01.26 | Do local edits update global account information? | split |
+| BR-277 | A2-Q02.2 | Does each organization membership have a display profile? | V1 |
+| BR-283 | A2-Q02.8 | Must display names be unique? | V1 |
+| BR-285 | A2-Q02.10 | Who controls local names and photos? | split |
+| BR-293 | A2-Q02.18 | May an Organization Admin edit the global profile? | V1 |
+| BR-297 | A2-Q02.22 | What if concurrent edits conflict? | V1 |
+| BR-299 | A2-Q02.24 | How is visibility controlled? | split |
+| BR-307 | A2-Q02.32 | How do renamed users appear in history? | V1 |
+| BR-311 | A2-Q03.2 | Who can create staff accounts? | V1 |
+| BR-312 | A2-Q03.3 | May delegates request privileges beyond their own? | V1 |
+| BR-313 | A2-Q03.4 | Is an employee record required first? | split |
+| BR-315 | A2-Q03.6 | Which provisioning methods are supported? | split |
+| BR-325 | A2-Q03.16 | What if the delivery address or number changes? | V1 |
+| BR-333 | A2-Q03.24 | Does activation immediately grant application access? | V1 |
+| BR-334 | A2-Q03.25 | When is provisioning approval needed? | split |
+| BR-338 | A2-Q03.29 | How is an incorrect link resolved? | V1 |
+| BR-339 | A2-Q03.30 | What if a new hire never starts? | V1 |
+| BR-340 | A2-Q03.31 | What if the inviter leaves before activation? | V1 |
+| BR-341 | A2-Q03.32 | Which provisioning events are audited? | V1 |
+| BR-342 | A2-Q04.1 | Can one membership represent multiple relationships? | V1 |
+| BR-343 | A2-Q04.2 | Which relationships are supported? | split |
+| BR-344 | A2-Q04.3 | Does membership have an identifier? | V1 |
+| BR-345 | A2-Q04.4 | Can membership exist without a business role? | V1 |
+| BR-346 | A2-Q04.5 | How many organizations may one account join? | V1 |
+| BR-347 | A2-Q04.6 | When is membership established? | V1 |
+| BR-348 | A2-Q04.7 | How are further invitations handled? | V1 |
+| BR-349 | A2-Q04.8 | How are duplicate invitations handled? | V1 |
+| BR-351 | A2-Q04.10 | Can an existing employee record be linked? | V1 |
+| BR-352 | A2-Q04.11 | How are duplicate employee records handled? | split |
+| BR-353 | A2-Q04.12 | Can one membership cover several units? | V1 |
+| BR-355 | A2-Q04.14 | Can assignment schedules differ? | split |
+| BR-357 | A2-Q04.16 | How are permanent branch moves handled? | V1 |
+| BR-358 | A2-Q04.17 | Can a person hold several positions? | V1 |
+| BR-359 | A2-Q04.18 | Where do membership rights originate? | V1 |
+| BR-360 | A2-Q04.19 | What happens when a relationship ends? | V1 |
+| BR-361 | A2-Q04.20 | Does ownership or investment grant automatic access? | V1 |
+| BR-363 | A2-Q04.22 | Which states apply? | split |
+| BR-364 | A2-Q04.23 | Can membership have a limited term? | V1 |
+| BR-365 | A2-Q04.24 | What if membership expires before an independent relationship? | V1 |
+| BR-366 | A2-Q04.25 | Can access be suspended partially? | V1 |
+| BR-367 | A2-Q04.26 | Does a full membership suspension affect other organizations? | V1 |
+| BR-368 | A2-Q04.27 | Can suspended membership resume automatically? | split |
+| BR-370 | A2-Q04.29 | What must be reviewed on exit? | V1 |
+| BR-371 | A2-Q04.30 | What happens to sessions on exit? | V1 |
+| BR-372 | A2-Q04.31 | Can membership be deleted? | V1 |
+| BR-373 | A2-Q04.32 | What happens when a former member returns? | V1 |
+| BR-375 | A2-Q04.34 | Who sees the list of organizations? | V1 |
+| BR-377 | A2-Q04.36 | What history is retained? | V1 |
+| BR-464 | A3-Q01.1 | Does ownership imply administration? | V1 |
 | BR-466 | A3-Q01.3 | Who may appoint another administrator? | split |
 | BR-467 | A3-Q01.4 | When may the last administrator voluntarily step down? | V1 |
 | BR-468 | A3-Q01.5 | What if the only administrator is compromised or locked out? | V1 |
@@ -224,28 +245,13 @@ Every BR with V1 work appears here exactly once, under the part where it is buil
 | BR-501 | A3-Q05.4 | Which contacts may HR see? | split |
 | BR-508 | A3-Q06.1 | Which roles are sensitive when self-assigned? | split |
 | BR-509 | A3-Q06.2 | How does HR reach an employee whose only contacts are masked? | split |
-| BR-511 | A3-Q06.4 | How is an L3 reconciliation export verified? | V1 |
-| BR-512 | A3-Q06.5 | Can verification be reused for administrative rights or MFA changes? | split |
-| BR-513 | A3-Q06.6 | What happens when switching to a privilege with a shorter session limit? | V1 |
-| BR-514 | A3-Q06.7 | What if a right is revoked during verification? | V1 |
 | BR-516 | A3-R01 | Who holds approval rights in V1? | V1 |
 | BR-517 | A3-R02 | How does a one-person organization complete independently reviewed work? | V1 |
 | BR-518 | A3-R03 | What happens to roles when HR transfers an employee? | V1 |
 | BR-519 | A3-R04 | How is the second administrator kept independent? | V1 |
-| BR-520 | A3-R05 | Does one sensitive label drive every control? | V1 |
-| BR-526 | A4-Q01.6 | Is the business owner recorded in V1? | split |
 | BR-531 | A4-Q02.5 | What does one unit see about an employee who also works elsewhere? | V1 |
-| BR-534 | A4-Q03.1 | What does Platform Admin see by default? | V1 |
 | BR-542 | A4-R02 | Who edits the record of an employee working in several units? | V1 |
 | BR-588 | A6-R03 | How does a new branch get its approvers? | V1 |
-| BR-613 | A8-Q01.1 | Who reads an organization's log? | split |
-| BR-617 | A8-Q01.5 | What does an entry show about a change? | V1 |
-| BR-618 | A8-Q01.6 | Can a log be exported? | split |
-| BR-619 | A8-Q01.7 | Which events send an alert? | split |
-| BR-620 | A8-Q02.1 | Which platform roles does V1 need? | split |
-| BR-621 | A8-Q02.2 | Who appoints platform staff? | split |
-| BR-626 | A8-Q02.7 | What if a user loses both phone and recovery codes? | split |
-| BR-634 | A8-R01 | How long is an invitation valid? | V1 |
 | BR-729 | E4-R02 | How are many approval options granted without mistakes? | V1 |
 | BR-812 | A3-R06 | Who may change the recipient of an invitation with a role? | V1 |
 | BR-814 | A3-R08 | Where are staff records, menu, accounts and settings? | V1 |

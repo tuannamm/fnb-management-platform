@@ -1593,10 +1593,14 @@ Manage accounts centrally on the platform and link them to organizations.
 
 > **V1**
 
+Proposed acceptance scenario — An account created for Mây Coffee is the same account when the person later joins Lá Tea.
+
 ### BR-245 · A2-Q01.2
 Use one personal business account per person platform-wide and handle duplicates through a controlled process.
 
 > **V1**
+
+Proposed acceptance scenario — A second account for Hà's verified phone is refused, and the case goes to identity review.
 
 ### BR-246 · A2-Q01.3
 Manage accounts and employee records independently and allow linking.
@@ -1625,15 +1629,23 @@ Generate a unique account ID that stays fixed throughout the account’s lifetim
 
 > **V1**
 
+Proposed acceptance scenario — Hà changes phone, email and username. The account ID stays the same in every record.
+
 ### BR-251 · A2-Q01.8
 Support phone, email, username and links to external identity providers.
 
 > **V1** · Phone, username and verified email · **Enhance** · external providers
 
+V1 rule — Sign-in identifiers are phone, username and verified email. No external provider is offered.
+
+Proposed acceptance scenario — The sign-in page shows no Google or Facebook button.
+
 ### BR-252 · A2-Q01.9
 Every business user must have a personal phone number.
 
 > **V1**
+
+Proposed acceptance scenario — Activation without a personal phone is refused.
 
 ### BR-253 · A2-Q01.10
 Allow multiple emails and phone numbers per account, with primary or secondary designation, verification status and purpose.
@@ -1645,10 +1657,14 @@ Each verified login email or phone belongs to one business account at a time.
 
 > **V1**
 
+Proposed acceptance scenario — Hà's verified sign-in phone cannot become the sign-in phone of Nam's account.
+
 ### BR-255 · A2-Q01.12
 Usernames must be unique across the entire platform. Employee codes remain organization-scoped under BR-256.
 
 > **V1**
+
+Proposed acceptance scenario — "ha.nguyen" exists at Lá Tea. Mây Coffee cannot assign it again, but both may use employee code NV01.
 
 ### BR-256 · A2-Q01.13
 Allow configured organization-scoped codes with appropriate authentication.
@@ -1694,6 +1710,8 @@ Verify and release identifiers through a controlled process that protects the ol
 
 > **V1**
 
+Proposed acceptance scenario — Nam receives a phone number that once belonged to Hà. It is released only after Hà's account has been checked and notified, and Nam gains nothing from Hà's account.
+
 ### BR-264 · A2-Q01.21
 Verify ownership, resolve conflicts and preserve history through a controlled merge.
 
@@ -1733,6 +1751,10 @@ Separate business and customer accounts by purpose, permissions and data. Permit
 
 > **V1** · Separate customer and business identities · **Enhance** · verified links
 
+V1 rule — V1 has business and platform accounts only. Customers have no account.
+
+Proposed acceptance scenario — A guest finds no way to create an account.
+
 ### BR-271 · A2-Q01.28
 Allow shared sign-in identity where permitted. Separate profiles, data and benefits by brand or loyalty program.
 
@@ -1745,15 +1767,25 @@ Separate privileged platform administration accounts from personal business acco
 
 > **V1**
 
+Proposed acceptance scenario — A Platform Admin account cannot open the business application, and a business account cannot open Platform Admin.
+
 ### BR-273 · A2-Q01.30
 Prohibit shared personal accounts. Support shared devices with individual staff identification.
 
 > **V1** · Individual logins · **Enhance** · fast handover on shared devices
 
+V1 rule — Each person signs in with their own account. A shared device needs signing out and in again.
+
+Proposed acceptance scenario — Two people use one tablet. Each action names the person who was signed in.
+
 ### BR-274 · A2-Q01.31
 Devices have no separate login accounts. Staff authenticate to operate terminals or open restricted modes. Displays may link to an authenticated session. Screenless peripherals receive authorized commands. (A2-Q05.32–37)
 
 > **V1** · No device accounts · **Enhance** · restricted displays and peripherals
+
+V1 rule — No device has an account. The preparation screen uses the session of a signed-in person.
+
+Proposed acceptance scenario — A kitchen tablet shows no list until somebody signs in.
 
 ### BR-275 · A2-Q01.32
 Support service accounts for systems, applications and integration partners with independent permissions and lifecycles.
@@ -1765,6 +1797,10 @@ Maintain a platform personal profile and independent membership, employee and cu
 
 > **V1** · Personal, membership and employee records · **Enhance** · customer profiles
 
+V1 rule — Keep three separate records: personal, membership and employee.
+
+Proposed acceptance scenario — HR at Mây Coffee edits the employee record. The personal profile does not change.
+
 ### BR-277 · A2-Q02.2
 Provide one Membership Profile per membership, including for non-employees.
 
@@ -1775,10 +1811,16 @@ Support basic and personal details, contacts, addresses, localization, preferenc
 
 > **V1** · Minimum identity and contact fields · **Enhance** · extended profiles
 
+V1 rule — The personal profile holds full name, display name, phone, email and username.
+
+Proposed acceptance scenario — The profile form has no field for address or citizen ID.
+
 ### BR-279 · A2-Q02.4
 Require a display name, the mandatory personal phone number under BR-252 and only other information needed for login, authentication and recovery.
 
 > **V1**
+
+Proposed acceptance scenario — A profile with only a display name and a verified phone can be activated.
 
 ### BR-280 · A2-Q02.5
 Evaluate completeness separately for each purpose and business process.
@@ -1790,10 +1832,18 @@ Support full, preferred, internal, employment, customer-facing and customer prof
 
 > **V1** · Full and display names · **Enhance** · other naming contexts
 
+V1 rule — V1 has a full name and a display name.
+
+Proposed acceptance scenario — The preparation list shows "Hà", while the employee record shows "Nguyễn Thu Hà".
+
 ### BR-282 · A2-Q02.7
 Support a full name and optional components with locale- and purpose-specific display.
 
 > **V1** · Full name · **Enhance** · locale formatting
+
+V1 rule — The full name is one field.
+
+Proposed acceptance scenario — "Nguyễn Thu Hà" is saved exactly as entered.
 
 ### BR-283 · A2-Q02.8
 Allow duplicates, warn when needed and disambiguate using employee codes or suitable details.
@@ -1817,10 +1867,16 @@ Use defaults, initials, role icons or organization branding without borrowing un
 
 > **V1** · Default initials · **Enhance** · branded icons
 
+V1 rule — Without a photo, show the initials of the display name.
+
+Proposed acceptance scenario — An account without a photo shows "H".
+
 ### BR-287 · A2-Q02.12
 Track purpose, scope, verification status and permissions independently per contact.
 
 > **V1**
+
+Proposed acceptance scenario — Hà's email is verified for contact but not for sign-in. It cannot be used to sign in.
 
 ### BR-288 · A2-Q02.13
 Support multiple addresses by type and purpose.
@@ -1846,6 +1902,8 @@ Manage emergency contacts within each organization’s employee record.
 The account holder edits it. Special fields require verification or controlled support.
 
 > **V1**
+
+Proposed acceptance scenario — Hà changes the display name at once. Changing the sign-in phone needs verification.
 
 ### BR-293 · A2-Q02.18
 Limit administrators to local profiles and allow requests for updates.
@@ -1921,6 +1979,8 @@ Track actor, time, source, approval and appropriate before and after values per 
 
 > **V1**
 
+Proposed acceptance scenario — The history shows who changed the phone, when and from which screen, with both numbers masked.
+
 ### BR-307 · A2-Q02.32
 Preserve original details on documents and traceable transactions. Show current names on appropriate interfaces.
 
@@ -1942,6 +2002,8 @@ Verify requests, classify data, process within responsibility and retention rule
 Platform Admin provisions the first Organization Admin. The organization manages additional administrators.
 
 > **V1**
+
+Proposed acceptance scenario — Platform Admin creates Lan as the first administrator. Only Lan can invite Nam as the second.
 
 ### BR-311 · A2-Q03.2
 Organization Admins and people they explicitly authorize may create staff accounts within the delegated scope.
@@ -1975,15 +2037,23 @@ Collect the minimum for the purpose. Require a name, organization context, appli
 
 > **V1**
 
+Proposed acceptance scenario — An invitation without a phone and an email is refused.
+
 ### BR-317 · A2-Q03.8
 Require it before completing business account activation.
 
 > **V1**
 
+Proposed acceptance scenario — Lan opens the invitation but has not entered a phone. Activation stays blocked.
+
 ### BR-318 · A2-Q03.9
 Allow system suggestions, administrator assignment or user choice at activation. Enforce platform-wide uniqueness.
 
 > **V1** · Assign a unique username · **Enhance** · suggestions and self-selection
+
+V1 rule — The person who creates the account assigns the username. The user cannot choose it in V1.
+
+Proposed acceptance scenario — "lan.mc" is taken. The administrator must enter another one before sending.
 
 ### BR-319 · A2-Q03.10
 Preview row-level validation, allow correction and let the operator process the complete valid batch or just valid rows without revealing other organizations.
@@ -1995,6 +2065,10 @@ Support configurable SMS, email, Zalo where integrated, in-app invitations for e
 
 > **V1** · Individual single-use invitation link · **Enhance** · additional delivery channels
 
+V1 rule — Each invitation is one link that works once.
+
+Proposed acceptance scenario — Nam opens a link that has already been used. It is refused.
+
 ### BR-321 · A2-Q03.12
 Allow in-store activation with recipient verification.
 
@@ -2005,15 +2079,23 @@ Configure validity by invitation type, privilege level and platform policy. BR-6
 
 > **V1** · Enforce invitation expiry · **Enhance** · custom validity rules
 
+V1 rule — Use the fixed periods in BR-634.
+
+Proposed acceptance scenario — An administrator invitation is opened after 25 hours. It is refused.
+
 ### BR-323 · A2-Q03.14
 Limit resends, invalidate previous activation credentials and retain history.
 
 > **V1**
 
+Proposed acceptance scenario — A resend makes the first link useless, and the history shows both.
+
 ### BR-324 · A2-Q03.15
 Authorized revocation takes immediate effect.
 
 > **V1**
+
+Proposed acceptance scenario — Lan withdraws an invitation. A minute later its link is refused.
 
 ### BR-325 · A2-Q03.16
 Invalidate the old invitation, recheck details and reissue. If accepted, follow the incorrect-link procedure. BR-812 covers an invitation that carries a role.
@@ -2027,10 +2109,14 @@ Bind each invitation to a specific recipient or record.
 
 > **V1**
 
+Proposed acceptance scenario — Lan's invitation is forwarded to Nam. Nam cannot verify Lan's phone, so nothing is activated.
+
 ### BR-327 · A2-Q03.18
 Users set their own authentication methods after verification during activation.
 
 > **V1**
+
+Proposed acceptance scenario — Lan enters a password during activation. Neither Platform Admin nor another administrator sees it.
 
 ### BR-328 · A2-Q03.19
 Verify the personal phone before completing activation.
@@ -2044,15 +2130,21 @@ Verify email for login, recovery and operations requiring verified email.
 
 > **V1**
 
+Proposed acceptance scenario — An unverified email is refused for sign-in and for a forgotten password.
+
 ### BR-330 · A2-Q03.21
 Apply the steps appropriate to the account type, including invitation validation, scope review, verification, acceptance, minimum profile, authentication setup, applicable terms, activation and access checks.
 
 > **V1**
 
+Proposed acceptance scenario — Leaving halfway through activation gives no access. Opening the valid link again continues the process.
+
 ### BR-331 · A2-Q03.22
 No. Sign in, confirm the link and meet any additional organization requirements.
 
 > **V1**
+
+Proposed acceptance scenario — Hà already has an account and is invited by Lá Tea. Hà signs in and accepts without a second password.
 
 ### BR-332 · A2-Q03.23
 Save eligible progress and repeat expired verification steps.
@@ -2074,10 +2166,16 @@ Track invitation status separately from account status.
 
 > **V1**
 
+Proposed acceptance scenario — An invitation expires while the account stays active for another organization.
+
 ### BR-336 · A2-Q03.27
 Support Draft, Pending Approval, Ready, Sent, Pending Verification, Accepted, Declined, Expired, Revoked, Delivery Failed and Verification Required for additional checks.
 
 > **V1** · Track delivery, acceptance, rejection, expiry and revocation · **Enhance** · advanced workflow states
+
+V1 rule — V1 has the states sent, accepted, declined, expired and revoked, and notes a failed delivery.
+
+Proposed acceptance scenario — Lan sees that Nam's invitation has expired and can send it again.
 
 ### BR-337 · A2-Q03.28
 Invalidate the invitation, retain necessary records and history, allow reissue and apply retention policy to unactivated records.
@@ -2307,15 +2405,25 @@ Centralize authentication on the platform and support single sign-on (SSO) acros
 
 > **V1** · Central login and app access checks · **Enhance** · cross-app SSO
 
+V1 rule — One sign-in page serves the business application. Platform Admin signs in separately.
+
+Proposed acceptance scenario — One sign-in opens every work area the user has rights to.
+
 ### BR-379 · A2-Q05.2
 Support a shared portal, application-specific entry points and white-label sign-in pages.
 
 > **V1** · Shared portal · **Enhance** · separate branded entry points
 
+V1 rule — V1 has one shared sign-in page with the product name.
+
+Proposed acceptance scenario — Staff of two organizations use the same address.
+
 ### BR-380 · A2-Q05.3
 Resolve the organization before or after authentication according to entry point and method.
 
 > **V1**
+
+Proposed acceptance scenario — Hà signs in first and then chooses between Mây Coffee and Lá Tea.
 
 ### BR-381 · A2-Q05.4
 Use centralized business identity with controlled SSO and policy-based reauthentication. Keep customer identity separate.
@@ -2334,6 +2442,10 @@ Allow methods by account type, app and policy, including password login, OTP, em
 
 > **V1** · Password and required MFA · **Enhance** · additional sign-in methods
 
+V1 rule — V1 has password sign-in, with MFA when rights require it.
+
+Proposed acceptance scenario — The sign-in page offers no email link and no PIN.
+
 ### BR-384 · A2-Q05.7
 Only verified identifiers enabled for login qualify.
 
@@ -2346,10 +2458,14 @@ Use one field for username, email or phone with deterministic format handling.
 
 > **V1**
 
+Proposed acceptance scenario — "0912 345 678" and "+84912345678" find the same account.
+
 ### BR-386 · A2-Q05.9
 Disallow formats easily confused with login emails or phone numbers.
 
 > **V1**
+
+Proposed acceptance scenario — The username "0912345678" is refused, and so is "ha@moc".
 
 ### BR-387 · A2-Q05.10
 Allow OTP, passkeys, magic links and other permitted passwordless methods according to policy.
@@ -2398,15 +2514,21 @@ Enter it automatically if eligible and check access before opening an app.
 
 > **V1**
 
+Proposed acceptance scenario — Nam belongs only to Mây Coffee and never sees the choice of organizations.
+
 ### BR-396 · A2-Q05.19
 Support selection, last-used organization or a configured default according to context and policy.
 
 > **V1**
 
+Proposed acceptance scenario — Hà last worked in Lá Tea. The next sign-in opens Lá Tea, and Hà can switch.
+
 ### BR-397 · A2-Q05.20
 Allow limited personal profile, security and eligible join-request functions.
 
 > **V1**
+
+Proposed acceptance scenario — Hà's last membership has ended. Hà can still sign in, change the password and see no business data.
 
 ### BR-398 · A2-Q05.21
 Retain the valid destination and check authentication, organization, permissions and resource state before opening it.
@@ -2419,6 +2541,8 @@ Proposed acceptance scenario — Deny a stale shift approval link without redire
 Deny entry with an appropriate notice and offer other authorized apps or organizations.
 
 > **V1**
+
+Proposed acceptance scenario — Hà opens a link to the finance area without rights. A notice appears with a way back to the sales area.
 
 ### BR-400 · A2-Q05.23
 Determine selection by app, task, device, permissions and eligible branch count.
@@ -2534,25 +2658,41 @@ Use generic responses before identity verification to avoid revealing whether an
 
 > **V1**
 
+Proposed acceptance scenario — A wrong phone and a wrong password give the same message in about the same time.
+
 ### BR-422 · A2-Q05.45
 Use risk-based attempt limits, delays, additional verification or temporary suspension.
 
 > **V1**
+
+Proposed acceptance scenario — Many wrong passwords for one account slow down further attempts. The real owner can still recover it.
 
 ### BR-423 · A2-Q05.46
 Evaluate risk and notify, request additional verification, restrict access or temporarily suspend as appropriate.
 
 > **V1** · Notify and require verification on suspicious access · **Enhance** · adaptive risk assessment
 
+V1 rule — V1 notifies the person about a sign-in from a new device. Repeated failures require a wait.
+
+Proposed acceptance scenario — Hà signs in on a new phone and receives a notice.
+
 ### BR-424 · A2-Q05.47
 Configure additional verification by operation, transaction value, role and risk.
 
 > **V1** · Verify sensitive actions · **Enhance** · configurable thresholds
 
+V1 rule — V1 uses the fixed list in BR-512 and BR-813.
+
+Proposed acceptance scenario — Changing the sign-in phone asks for verification, while changing the display name does not.
+
 ### BR-425 · A2-Q05.48
 Apply notification policies by account type and risk. Mandatory notifications cannot be disabled by users.
 
 > **V1** · Mandatory security alerts · **Enhance** · custom notifications
+
+V1 rule — V1 sends the fixed security notices. Nobody can turn them off.
+
+Proposed acceptance scenario — The settings have no switch for the notice about a changed password.
 
 ### BR-426 · A2-Q05.49
 Record authentication outcomes for review and incident handling. Exclude passwords, PINs, OTPs and authentication secrets from logs.
@@ -2573,40 +2713,58 @@ The platform sets minimum requirements. Organizations may impose stricter condit
 
 > **V1** · Enforce platform policy · **Enhance** · organization customization
 
+V1 rule — The rules of the platform are the same for every organization.
+
+Proposed acceptance scenario — Mây Coffee has no setting that weakens or tightens the password rule.
+
 ### BR-429 · A2-Q06.2
 One shared platform account password when password authentication is used. The privileged Platform Admin account remains separate.
 
 > **V1**
+
+Proposed acceptance scenario — Hà uses one password for Mây Coffee and Lá Tea.
 
 ### BR-430 · A2-Q06.3
 Require 15 characters for single-factor passwords. Allow a minimum of 8 only when MFA always applies. Support lengths of at least 64 characters, spaces and Unicode.
 
 > **V1**
 
+Proposed acceptance scenario — Without MFA, a password of 14 characters is refused and "ba con meo uong tra" is accepted.
+
 ### BR-431 · A2-Q06.4
 No. Prioritize length and check for weak, common or compromised passwords.
 
 > **V1**
+
+Proposed acceptance scenario — "123456789012345" is refused as too common. No symbol or capital letter is demanded.
 
 ### BR-432 · A2-Q06.5
 Require changes on suspected exposure, security incidents or valid remediation requests. Do not enforce periodic rotation.
 
 > **V1**
 
+Proposed acceptance scenario — A password is one year old and still works. After a suspected leak, the next sign-in demands a new one.
+
 ### BR-433 · A2-Q06.6
 Allow both with safeguards for shared devices.
 
 > **V1**
+
+Proposed acceptance scenario — A password can be pasted and shown. Leaving the page hides and clears it.
 
 ### BR-434 · A2-Q06.7
 Admins may only initiate authorized resets. Users set their own passwords.
 
 > **V1**
 
+Proposed acceptance scenario — Lan starts a reset for Hà. Hà receives the code and sets the password, and Lan never sees either.
+
 ### BR-435 · A2-Q06.8
 Offer revocation of other sessions on voluntary change. Revoke old sessions after a forgotten password reset. Revoke all sessions and require reauthentication on suspected takeover.
 
 > **V1**
+
+Proposed acceptance scenario — Hà resets a forgotten password on the phone. The laptop session ends.
 
 ### BR-436 · A2-Q06.9
 Support personal PINs on eligible online inventory, kitchen and tableside apps.
@@ -2653,15 +2811,25 @@ Require MFA for Platform Admins, Organization Admins, permission administrators 
 
 > **V1** · Enforce MFA for privileged and sensitive access · **Enhance** · extra role-specific settings
 
+V1 rule — V1 requires MFA for Platform Admin, Organization Admin and every sensitive permission in BR-508.
+
+Proposed acceptance scenario — Lan receives a refund approval option and must set up MFA before using it.
+
 ### BR-445 · A2-Q06.18
 Classify by strength and eligibility. Support TOTP, user-verified passkeys, security keys, transaction-confirming push and risk-limited SMS OTP. Count only independent factors as MFA. Recovery codes restore access.
 
 > **V1** · Verified passkey or security key for platform admins, TOTP with password for eligible users · **Enhance** · push and SMS options
 
+V1 rule — Platform staff use a passkey or security key. Business users use a password with a TOTP application. V1 has no push or SMS as a second factor.
+
+Proposed acceptance scenario — A business user cannot choose SMS as the second factor.
+
 ### BR-446 · A2-Q06.19
 Require phishing-resistant authentication such as a user-verified passkey or suitable security key.
 
 > **V1**
+
+Proposed acceptance scenario — A Platform Admin with only a password and a TOTP code is refused.
 
 ### BR-447 · A2-Q06.20
 Support primary and backup methods with policy limits.
@@ -2678,15 +2846,25 @@ Evaluate current assurance and step up if the destination policy is unmet.
 
 > **V1**
 
+Proposed acceptance scenario — A session without MFA opens the management of roles. The user must verify before the page opens.
+
 ### BR-450 · A2-Q06.23
 Configure by operation, permission, transaction value and risk. Cover login identifier, MFA and admin access changes, full CCCD display, personal data exports, payout account changes, large refunds, revenue, stock and debt adjustments, security settings and high-impact administration. BR-813 lists the approvals that need no separate verification.
 
 > **V1** · Require step-up for sensitive actions · **Enhance** · custom thresholds
 
+V1 rule — V1 uses the fixed list in BR-512, BR-702 and BR-813.
+
+Proposed acceptance scenario — No screen offers a threshold for verification.
+
 ### BR-451 · A2-Q06.24
 Use a backup method, recovery code or controlled identity verification (BR-626).
 
 > **V1** · One-time recovery codes and controlled recovery · **Enhance** · extra backup methods
+
+V1 rule — V1 offers recovery codes and assisted recovery (BR-626).
+
+Proposed acceptance scenario — Hà loses the phone and signs in with a recovery code.
 
 ### BR-452 · A2-Q06.25
 Issue multiple single-use codes, display them at issuance and invalidate previous codes on regeneration.
@@ -2700,15 +2878,21 @@ Allow only authorized recovery assistance. Admins cannot directly disable platfo
 
 > **V1**
 
+Proposed acceptance scenario — Lan can ask for help for Hà but finds no button to remove Hà's MFA.
+
 ### BR-454 · A2-Q06.27
 Require sufficiently strong reauthentication or completed recovery, send notifications and record history.
 
 > **V1**
 
+Proposed acceptance scenario — Hà replaces the TOTP application after verification. Hà is notified by email and phone.
+
 ### BR-455 · A2-Q06.28
 Record successes, failures, recovery, revocation and policy changes. Exclude passwords, PINs, OTPs, recovery codes and authentication secrets. Encrypt personal information under BR-427.
 
 > **V1**
+
+Proposed acceptance scenario — The log shows that a recovery code was used, but not the code.
 
 ### BR-456 · A2-Q07.1
 Allow multiple concurrent sessions without an organization-configured cap.
@@ -5624,5 +5808,5 @@ Proposed acceptance scenario — An HR user for CN01 opens the management area a
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.
 - [Technical design](technical-design.md) · T1-Q01–T1-Q04 are settled. Before real customer data is stored, counsel must confirm the rules on hosting personal data, and at least two people must be able to reach the separate copy of the encryption keys.
-- [SRS](srs/00-common.md) · The common part is a draft. SRS-0.9 lists the proposed values that the product owner still has to confirm.
+- [SRS part 1a](srs/01a-accounts-and-sign-in.md) · Draft. SRS-1a.15.1 is open: BR-328 requires a verified phone, but BR-791 names no SMS service. [Code structure](code-structure.md) and [database design](database-design.md) are drafts too (T1-Q05–T1-Q06).
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

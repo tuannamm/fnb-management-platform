@@ -10,6 +10,8 @@ Tài liệu này ghi các lựa chọn kỹ thuật. Tài liệu không thêm y�
 | T1-Q02 | Kiến trúc bảo vệ dữ liệu và quyền thế nào? | Đã chốt |
 | T1-Q03 | Tổ chức dữ liệu cho bán hàng thế nào? | Đã chốt |
 | T1-Q04 | Xây dựng đợt 1 thế nào? | Đã chốt |
+| T1-Q05 | [Tổ chức mã nguồn thế nào?](code-structure.md) | Đang thảo luận |
+| T1-Q06 | [Tổ chức cơ sở dữ liệu thế nào?](database-design.md) | Đang thảo luận |
 
 ## Giả định
 
@@ -150,7 +152,8 @@ Một phần chỉ bắt đầu khi chủ sản phẩm đã nghiệm thu các ph
 | Phần | Nội dung | Thử được gì sau đó |
 |---|---|---|
 | 0 | Kho mã, kiểm tra tự động, cơ sở dữ liệu có cách ly, kiểm tra quyền, nhật ký, khung của hai ứng dụng | Ứng dụng trống chạy được và mọi kiểm tra đạt |
-| 1 | Doanh nghiệp, tài khoản, đăng nhập, MFA, lời mời, vai trò | Platform Admin tạo quán và quản trị viên của quán mời nhân viên |
+| 1a | Nhân sự nền tảng, doanh nghiệp, quản trị viên đầu tiên, đăng nhập, MFA, khôi phục | Platform Admin tạo quán và quản trị viên của quán đăng nhập được |
+| 1b | Thành viên, hồ sơ nhân viên, lời mời nhân viên, vai trò, tùy chọn | Quản trị viên mời nhân viên kèm vai trò |
 | 2 | Thương hiệu, chi nhánh, giờ mở cửa, bàn, danh sách thiết lập | Chi nhánh đi từ bản nháp đến hoạt động |
 | 3 | Món, size, tùy chọn, giá có duyệt | Menu với giá đã duyệt |
 | 4 | Đơn hàng và danh sách pha chế | Nhân viên ghi món tại bàn và bếp đánh dấu xong |

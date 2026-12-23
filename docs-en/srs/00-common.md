@@ -2,7 +2,7 @@
 
 [Reading map](../README.md) · [Requirement map](traceability.md) · [BRD](../BRD.md) · [Technical design](../technical-design.md) · [Applications](../product-architecture.md)
 
-**Status: draft for review by the product owner.** For internal use. Nothing has been built or tested. Values marked **proposed** in SRS-0.9 are not confirmed.
+**Status: approved by the product owner, including the values in SRS-0.9.** For internal use. Nothing has been built or tested.
 
 ## SRS-0.1 — How this set works
 
@@ -135,11 +135,11 @@ Each part adds its own messages to this table, for example the changed items whe
 - Sample data uses the café "Mây Coffee" with branches CN01 and CN02 and the people Lan, Nam and Hà. No real person, phone number or bank account is used.
 - A part is finished only when every BR of that part in the [requirement map](traceability.md) names at least one passing test, and the other conditions in T1-Q04.2 are met.
 
-## SRS-0.9 — Proposed values to confirm
+## SRS-0.9 — Confirmed values
 
-No BR sets these values. They apply after the product owner agrees.
+No BR sets these values. The product owner confirmed them.
 
-| Code | Topic | Proposed value |
+| Code | Topic | Value |
 |---|---|---|
 | SRS-0.9.1 | Language of V1 | Vietnamese only, with all text kept in one place so that other languages can follow |
 | SRS-0.9.2 | Browsers | The two latest major versions of Chrome, Edge and Safari on computer, Android and iPhone |
@@ -148,4 +148,4 @@ No BR sets these values. They apply after the product owner agrees.
 | SRS-0.9.5 | Warning before a session ends | 2 minutes |
 | SRS-0.9.6 | Photos | JPG, PNG or WebP up to 5 MB, reduced by the server |
 | SRS-0.9.7 | Accessibility | WCAG 2.2 level AA |
-| SRS-0.9.8 | Size of part 1 | Part 1 holds 201 of the 397 rules of stage 1. Split it into 1a, sign-in and accounts, and 1b, members, invitations and roles, each with its own SRS and acceptance |
+| SRS-0.9.8 | Size of part 1 | Part 1 holds 201 of the 397 rules of stage 1. It is split into 1a, sign-in and accounts, and 1b, members, invitations and roles, each with its own SRS and acceptance |

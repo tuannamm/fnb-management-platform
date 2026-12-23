@@ -2,7 +2,7 @@
 
 [Thứ tự đọc](../README.md) · [Bảng đối chiếu yêu cầu](traceability.md) · [BRD](../BRD.md) · [Thiết kế kỹ thuật](../technical-design.md) · [Ứng dụng](../product-architecture.md)
 
-**Trạng thái: bản nháp chờ chủ sản phẩm duyệt.** Dùng nội bộ. Chưa có phần nào được xây dựng hoặc kiểm thử. Các giá trị ghi **đề xuất** tại SRS-0.9 chưa được chốt.
+**Trạng thái: chủ sản phẩm đã duyệt, gồm cả các giá trị tại SRS-0.9.** Dùng nội bộ. Chưa có phần nào được xây dựng hoặc kiểm thử.
 
 ## SRS-0.1 — Cách dùng bộ tài liệu
 
@@ -135,11 +135,11 @@ Mỗi phần bổ sung thông báo riêng vào bảng này, ví dụ các món �
 - Dữ liệu mẫu dùng quán "Mây Coffee" với chi nhánh CN01, CN02 và các nhân vật Lan, Nam, Hà. Không dùng người, số điện thoại hoặc tài khoản ngân hàng thật.
 - Một phần chỉ xong khi mọi BR của phần đó trong [bảng đối chiếu](traceability.md) có ít nhất một kiểm thử đạt, và các điều kiện khác tại T1-Q04.2 được đáp ứng.
 
-## SRS-0.9 — Giá trị đề xuất cần chốt
+## SRS-0.9 — Giá trị đã chốt
 
-Chưa BR nào quy định các giá trị này. Chúng có hiệu lực sau khi chủ sản phẩm đồng ý.
+Chưa BR nào quy định các giá trị này. Chủ sản phẩm đã chốt.
 
-| Mã | Chủ đề | Giá trị đề xuất |
+| Mã | Chủ đề | Giá trị |
 |---|---|---|
 | SRS-0.9.1 | Ngôn ngữ của V1 | Chỉ tiếng Việt, mọi câu chữ đặt ở một nơi để thêm ngôn ngữ khác về sau |
 | SRS-0.9.2 | Trình duyệt | Hai phiên bản lớn mới nhất của Chrome, Edge và Safari trên máy tính, Android và iPhone |
@@ -148,4 +148,4 @@ Chưa BR nào quy định các giá trị này. Chúng có hiệu lực sau khi 
 | SRS-0.9.5 | Cảnh báo trước khi hết phiên | 2 phút |
 | SRS-0.9.6 | Ảnh | JPG, PNG hoặc WebP tối đa 5 MB, máy chủ tự giảm kích thước |
 | SRS-0.9.7 | Khả năng tiếp cận | WCAG 2.2 mức AA |
-| SRS-0.9.8 | Độ lớn của phần 1 | Phần 1 chiếm 201 trong 397 quy tắc của đợt 1. Tách thành 1a, đăng nhập và tài khoản, và 1b, thành viên, lời mời và vai trò, mỗi phần có SRS và nghiệm thu riêng |
+| SRS-0.9.8 | Độ lớn của phần 1 | Phần 1 chiếm 201 trong 397 quy tắc của đợt 1. Phần này được tách thành 1a, đăng nhập và tài khoản, và 1b, thành viên, lời mời và vai trò, mỗi phần có SRS và nghiệm thu riêng |

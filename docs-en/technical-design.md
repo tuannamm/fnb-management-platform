@@ -10,6 +10,8 @@ This document records technical choices. It adds no business requirement, and th
 | T1-Q02 | How does the architecture protect data and permissions? | Confirmed |
 | T1-Q03 | How is the data for selling organized? | Confirmed |
 | T1-Q04 | How is stage 1 built? | Confirmed |
+| T1-Q05 | [How is the source code organized?](code-structure.md) | Open |
+| T1-Q06 | [How is the database organized?](database-design.md) | Open |
 
 ## Assumptions
 
@@ -150,7 +152,8 @@ A part starts only after the product owner has accepted the parts that it needs.
 | Part | Content | What can be tried afterwards |
 |---|---|---|
 | 0 | Repository, automated checks, database with isolation, permission check, logs, frame of both applications | An empty application runs and every check passes |
-| 1 | Organization, accounts, sign-in, MFA, invitations, roles | Platform Admin creates a café and its administrator invites staff |
+| 1a | Platform staff, organization, first administrator, sign-in, MFA, recovery | Platform Admin creates a café and its administrator signs in |
+| 1b | Members, employee records, staff invitations, roles, options | The administrator invites staff with roles |
 | 2 | Brand, branch, opening hours, tables, setup checklist | A branch goes from draft to active |
 | 3 | Items, sizes, options, prices with approval | A menu with approved prices |
 | 4 | Orders and preparation list | Staff order at a table and the kitchen marks items done |
