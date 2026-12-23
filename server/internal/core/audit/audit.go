@@ -9,6 +9,7 @@ import (
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
 
+	"fnb/server/internal/core/apierror"
 	"fnb/server/internal/core/store"
 )
 
@@ -46,10 +47,14 @@ type Entry struct {
 	RequestID      string
 }
 
-// Write adds the entry to tx. The caller must return the error so that the change is undone as well.
+// Write adds the entry to tx. Inside a request it adds the request code itself.
+// The caller must return the error so that the change is undone as well.
 func Write(ctx context.Context, tx pgx.Tx, e Entry) error {
 	if !events[e.Event] {
 		return fmt.Errorf("audit: event %q is not in the list", e.Event)
+	}
+	if e.RequestID == "" {
+		e.RequestID, _ = ctx.Value(apierror.RequestIDKey).(string)
 	}
 	before, err := values(e.Old)
 	if err != nil {

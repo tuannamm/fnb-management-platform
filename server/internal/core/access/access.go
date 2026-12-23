@@ -36,6 +36,8 @@ type Unit struct {
 	ID   uuid.UUID
 }
 
+func (u Unit) String() string { return string(u.Kind) + ":" + u.ID.String() }
+
 // Grant is one active role assignment. Grants are never merged with each other (BR-471).
 type Grant struct {
 	Role        string
@@ -59,6 +61,7 @@ type ActorReader interface {
 type Refusal struct {
 	Actor      Actor
 	Permission Permission
+	ObjectID   uuid.UUID // the record in the path, when there is one
 	Reason     string
 	RequestID  string
 }
@@ -110,10 +113,10 @@ func Guard(table Table, actors ActorReader, onRefusal func(context.Context, Refu
 			apierror.Write(c, err)
 		}
 		c.Next()
-		// The handler may also refuse, for example a record that the actor may only see. A hidden record looks like a
-		// missing one here, so only refusals of the route itself and not_allowed are logged.
-		if code := c.GetString(apierror.CodeKey); actor.may(permission) != nil || code == apierror.NotAllowed.Code {
-			onRefusal(c.Request.Context(), Refusal{Actor: actor, Permission: permission, Reason: code, RequestID: c.GetString(apierror.RequestIDKey)})
+		// The handler may refuse as well. A hidden record and a missing one get the same answer and the same entry.
+		if code := c.GetString(apierror.CodeKey); code == apierror.NotAllowed.Code || code == apierror.NotFound.Code {
+			object, _ := uuid.Parse(c.Param("id"))
+			onRefusal(c.Request.Context(), Refusal{Actor: actor, Permission: permission, ObjectID: object, Reason: code, RequestID: c.GetString(apierror.RequestIDKey)})
 		}
 	}
 }
@@ -155,19 +158,23 @@ func (p Permission) view() Permission {
 	return Permission(resource + ".view")
 }
 
-func (a Actor) covers(p Permission, managing Unit) bool {
-	return slices.ContainsFunc(a.Scopes(p), func(scope Unit) bool {
+// Using returns the grant that allows the permission for this record. The log names it (BR-515).
+func (a Actor) Using(p Permission, managing Unit) (Grant, bool) {
+	for _, g := range a.Grants {
 		// shortcut: a brand scope does not yet cover its branches, add this with brands in part 2
-		return scope == managing || scope == Unit{Organization, a.OrganizationID}
-	})
+		if slices.Contains(g.Permissions, p) && (g.Scope == managing || g.Scope == Unit{Organization, a.OrganizationID}) {
+			return g, true
+		}
+	}
+	return Grant{}, false
 }
 
 // Check decides about one record: nil when allowed, not_allowed when the actor may only see it, not_found otherwise.
 func (a Actor) Check(p Permission, managing Unit) error {
-	switch {
-	case a.covers(p, managing):
+	if _, ok := a.Using(p, managing); ok {
 		return nil
-	case a.covers(p.view(), managing):
+	}
+	if _, ok := a.Using(p.view(), managing); ok {
 		return apierror.NotAllowed
 	}
 	return apierror.NotFound

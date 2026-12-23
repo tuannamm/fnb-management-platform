@@ -3,7 +3,6 @@ package main
 
 import (
 	"context"
-	"errors"
 	"log/slog"
 	"net/http"
 	"os"
@@ -35,15 +34,6 @@ func run() error {
 		return err
 	}
 	server := &http.Server{Addr: os.Getenv("LISTEN_ADDRESS"), Handler: handler, ReadHeaderTimeout: 10 * time.Second}
-	go func() {
-		<-ctx.Done()
-		wait, cancel := context.WithTimeout(context.Background(), 10*time.Second)
-		defer cancel()
-		_ = server.Shutdown(wait)
-	}()
-	slog.Info("server ready", "address", server.Addr)
-	if err := server.ListenAndServe(); !errors.Is(err, http.ErrServerClosed) {
-		return err
-	}
-	return nil
+	slog.Info("server starts", "address", server.Addr)
+	return app.Serve(ctx, server)
 }

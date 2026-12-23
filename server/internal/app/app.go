@@ -5,6 +5,7 @@ import (
 	"context"
 	"log/slog"
 	"net/http"
+	"runtime/debug"
 	"strings"
 	"time"
 
@@ -41,11 +42,8 @@ func NewEngine(spec *openapi3.T, database *db.DB, actors access.ActorReader, reg
 	}
 	gin.SetMode(gin.ReleaseMode)
 	r := gin.New()
-	r.Use(requestID, gin.CustomRecovery(func(c *gin.Context, cause any) {
-		slog.ErrorContext(c.Request.Context(), "panic", "request_id", c.GetString(apierror.RequestIDKey), "cause", cause)
-		apierror.Write(c, apierror.System)
-	}))
-	r.Use(access.Guard(table, actors, logRefusal(database)))
+	r.ContextWithFallback = true // a gin context ends when its request ends
+	r.Use(requestID, recovery, access.Guard(table, actors, logRefusal(database)))
 	r.NoRoute(func(c *gin.Context) { apierror.Write(c, apierror.NotFound) })
 	register(r)
 	return r, access.CheckRoutes(r.Routes(), table)
@@ -53,15 +51,17 @@ func NewEngine(spec *openapi3.T, database *db.DB, actors access.ActorReader, reg
 
 func logRefusal(database *db.DB) func(context.Context, access.Refusal) {
 	return func(ctx context.Context, refusal access.Refusal) {
-		roles := make([]string, len(refusal.Actor.Grants))
-		for i, g := range refusal.Actor.Grants {
-			roles[i] = g.Role
+		var roles, scopes []string
+		for _, g := range refusal.Actor.Grants {
+			roles, scopes = append(roles, g.Role), append(scopes, g.Scope.String())
 		}
-		ctx = context.WithoutCancel(ctx) // the entry is written even when the client has gone
+		// The entry is written even when the client has gone, but a busy database must not hold the answer for long.
+		ctx, cancel := context.WithTimeout(context.WithoutCancel(ctx), 5*time.Second)
+		defer cancel()
 		err := database.InOrganization(ctx, refusal.Actor.OrganizationID, func(tx pgx.Tx) error {
 			return audit.Write(ctx, tx, audit.Entry{
-				OrganizationID: refusal.Actor.OrganizationID, ActorID: refusal.Actor.AccountID, ActorRole: strings.Join(roles, ","),
-				Permission: string(refusal.Permission), Event: audit.RequestRefused, Result: audit.Refused, Reason: refusal.Reason, RequestID: refusal.RequestID,
+				OrganizationID: refusal.Actor.OrganizationID, ActorID: refusal.Actor.AccountID, ActorRole: strings.Join(roles, ","), Scope: strings.Join(scopes, ","),
+				ObjectID: refusal.ObjectID, Permission: string(refusal.Permission), Event: audit.RequestRefused, Result: audit.Refused, Reason: refusal.Reason, RequestID: refusal.RequestID,
 			})
 		})
 		if err != nil {
@@ -74,6 +74,17 @@ func requestID(c *gin.Context) {
 	id := uuid.Must(uuid.NewV7()).String()
 	c.Set(apierror.RequestIDKey, id)
 	c.Header("X-Request-Id", id)
+}
+
+// recovery answers system_error after a panic. gin's own version prints request headers.
+func recovery(c *gin.Context) {
+	defer func() {
+		if cause := recover(); cause != nil {
+			slog.ErrorContext(c.Request.Context(), "panic", "request_id", c.GetString(apierror.RequestIDKey), "cause", cause, "stack", string(debug.Stack()))
+			apierror.Write(c, apierror.System)
+		}
+	}()
+	c.Next()
 }
 
 // NobodySignedIn refuses every route that is not public. Part 1a replaces it with sessions.

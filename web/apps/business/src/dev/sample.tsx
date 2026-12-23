@@ -7,8 +7,8 @@ export function Component() {
   const [name, setName] = useState("");
   const [state, setState] = useState("Chưa lưu");
   async function save() {
-    const answer = await send("/api/v1/sample", { method: "POST", body: JSON.stringify({ name }) });
-    setState(answer.ok ? "Đã lưu" : "Chưa lưu được");
+    const saved = await send("/api/v1/sample", { method: "POST", body: JSON.stringify({ name }) }).then((answer) => answer.ok, () => false);
+    setState(saved ? "Đã lưu" : "Chưa lưu được");
   }
   return (
     <Frame product="F&B PRO" context="Trang thử">

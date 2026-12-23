@@ -5,6 +5,7 @@ import (
 	"bytes"
 	"context"
 	"crypto/sha256"
+	"slices"
 
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5"
@@ -34,7 +35,10 @@ type Result struct {
 // The same identifier from another person, for another operation or with other content gives apierror.RepeatedID.
 // When fn fails, nothing is stored. The caller checks the permission before Run, also for a repeat.
 func Run(ctx context.Context, tx pgx.Tx, a Action, fn func() (Result, error)) (Result, error) {
-	q, hash := store.New(tx), sha256.Sum256(a.Content) // stub: person and operation are not compared yet
+	// shortcut: a plain hash lets somebody with a copy of the database guess short contents such as a phone number,
+	// use a keyed hash before part 1a sends personal values
+	hash := sha256.Sum256(slices.Concat(a.AccountID[:], []byte(a.Operation+"\x00"), a.Content))
+	q := store.New(tx)
 	// A second transaction with the same identifier waits here until the first one ends.
 	claimed, err := q.ClaimAction(ctx, store.ClaimActionParams{ScopeID: a.OrganizationID, ActionID: a.ID, ContentHash: hash[:]})
 	if err != nil {

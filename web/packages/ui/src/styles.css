@@ -13,7 +13,7 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
 main:focus { outline: none; }
 h1 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 8px; }
 p { margin: 0 0 16px; }
-.connection { padding: 10px 16px; background: var(--warn-ground); color: var(--warn-ink); border-bottom: 1px solid currentColor; }
+.connection { position: sticky; top: 0; z-index: 1; padding: 10px 16px; background: var(--warn-ground); color: var(--warn-ink); border-bottom: 1px solid currentColor; }
 .button { min-height: 48px; padding: 0 20px; border: 0; border-radius: 6px; background: var(--accent); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 .button:disabled { background: #6b736e; cursor: not-allowed; }
 .field { display: grid; gap: 4px; margin-bottom: 16px; max-width: 420px; }

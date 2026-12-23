@@ -7,6 +7,7 @@ import (
 	"net/http"
 
 	"github.com/gin-gonic/gin"
+	"github.com/jackc/pgx/v5/pgconn"
 )
 
 type Error struct {
@@ -41,7 +42,12 @@ const CodeKey = "error_code"
 func Write(c *gin.Context, err error) {
 	var known *Error
 	if !errors.As(err, &known) {
-		slog.ErrorContext(c.Request.Context(), "request failed", "request_id", c.GetString(RequestIDKey), "error", err)
+		cause := slog.Any("error", err)
+		// The text of a PostgreSQL error may repeat a sent value, so only its code and place are logged.
+		if pg := (*pgconn.PgError)(nil); errors.As(err, &pg) {
+			cause = slog.Group("postgres", "sqlstate", pg.Code, "table", pg.TableName, "constraint", pg.ConstraintName)
+		}
+		slog.ErrorContext(c.Request.Context(), "request failed", "request_id", c.GetString(RequestIDKey), cause)
 		known = System
 	}
 	c.Set(CodeKey, known.Code)

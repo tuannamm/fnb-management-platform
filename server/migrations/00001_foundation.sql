@@ -49,7 +49,9 @@ CREATE TABLE core.log_entries (
 CREATE INDEX log_entries_by_time ON core.log_entries (organization_id, at);
 SELECT core.isolate('core.log_entries');
 -- Nobody changes a log entry (BR-614), so the application may only add and read.
-GRANT SELECT, INSERT ON core.log_entries TO fnb_app;
+-- The time comes from the database.
+GRANT SELECT, INSERT (id, organization_id, actor_account_id, actor_role, scope, permission, event, object_type, object_id, result, reason, old_values, new_values, request_id)
+    ON core.log_entries TO fnb_app;
 
 CREATE TABLE core.action_results (
     scope_id     uuid NOT NULL,
@@ -61,7 +63,7 @@ CREATE TABLE core.action_results (
     PRIMARY KEY (scope_id, action_id)
 );
 SELECT core.isolate('core.action_results', 'scope_id');
-GRANT SELECT, INSERT, UPDATE ON core.action_results TO fnb_app;
+GRANT SELECT, INSERT (scope_id, action_id, content_hash), UPDATE (status, record_id) ON core.action_results TO fnb_app;
 
 -- +goose Down
 DROP SCHEMA core CASCADE;
