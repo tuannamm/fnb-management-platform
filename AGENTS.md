@@ -26,6 +26,7 @@ Read [technical design](docs-en/technical-design.md), [code structure](docs-en/c
 - TDD: write the test from its test case, see it fail for the expected reason, then write the least code. Tests and code are separate commits and separate agents. The code agent never changes or skips an existing test.
 - A test name starts with its test case and BR, such as `TestTC0_01_BR04_...`.
 - A module lives in `server/internal/modules/<name>` with `internal/http`, `internal/service` and `internal/store`. Other modules import only its public package. Follow the module levels in the code structure.
+- Copy the layout of `server/tests/sample`, the pattern for every module. Name files after the action, with the same name in `http` and `service`, such as `sign_in.go`. Split a file written by hand before it passes about 200 lines. Generated files, SQL and tests are exempt.
 - Every operation in `api/openapi.yaml` has `x-permission`. Run `make generate` after a change and never edit generated files.
 - Name the record in a path `{id}`, because the log of a refusal reads that name. Pass the gin context to the database and to `audit.Write`.
 - Reach business data only through `db.InOrganization`. Check a record with `Actor.Check` and filter lists with `Actor.Scopes`.

@@ -50,6 +50,8 @@ server/internal/modules/orders/
 
 - `http` calls `service`, and `service` calls `store`. No layer is skipped or called backwards.
 - Another module imports only `modules/orders`. Go refuses an import of `modules/orders/internal`.
+- Files are named after the action, with the same name in `http` and `service`, such as `sign_in.go`. A file written by hand is split before it passes about 200 lines. Generated files, SQL and tests are exempt.
+- `server/tests/sample` is the pattern for every module. `server/README.md` shows the folder map and the path of one request.
 - Business tests stand next to the service and name their BR.
 - Tests come before the code ([test method](tests/README.md)). Browser tests stand in `web/tests/`.
 

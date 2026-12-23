@@ -50,6 +50,8 @@ server/internal/modules/orders/
 
 - `http` gọi `service`, và `service` gọi `store`. Không bỏ qua lớp nào và không gọi ngược.
 - Module khác chỉ dùng `modules/orders`. Go từ chối việc dùng `modules/orders/internal`.
+- File đặt tên theo việc và cùng tên ở `http` và `service`, ví dụ `sign_in.go`. File viết tay được tách trước khi vượt khoảng 200 dòng. Mã sinh tự động, SQL và kiểm thử không áp dụng giới hạn này.
+- `server/tests/sample` là khuôn cho mọi module. `server/README.md` có bản đồ thư mục và đường đi của một yêu cầu.
 - Kiểm thử nghiệp vụ đặt cạnh lớp service và ghi mã BR.
 - Kiểm thử có trước mã ([cách kiểm thử](tests/README.md)). Kiểm thử trên trình duyệt nằm trong `web/tests/`.
 
