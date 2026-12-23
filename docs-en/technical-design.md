@@ -9,7 +9,7 @@ This document records technical choices. It adds no business requirement, and th
 | T1-Q01 | Which technology does build stage 1 use? | Confirmed |
 | T1-Q02 | How does the architecture protect data and permissions? | Confirmed |
 | T1-Q03 | How is the data for selling organized? | Confirmed |
-| T1-Q04 | How is stage 1 built? | Open |
+| T1-Q04 | How is stage 1 built? | Confirmed |
 
 ## Assumptions
 
@@ -134,17 +134,17 @@ Table ── Order ── Order line ── Chosen options
            └── E-invoice
 ```
 
-## T1-Q04 — Building stage 1 · Open
+## T1-Q04 — Building stage 1 (confirmed)
 
-The options below are proposals and are not confirmed.
+| Code | Topic | Decision |
+|---|---|---|
+| T1-Q04.1 | Order of work | Ten parts in the order below. Each part runs from the screen to the database |
+| T1-Q04.2 | Done | Every BR of the part has an automated test, the isolation and permission tests pass, the screens work at 390, 1024 and 1440 px, and the product owner has tried the part and agrees |
+| T1-Q04.3 | Agents | A coordinating agent splits a part into small tasks. Each task has its own branch, and another agent reviews it before it is merged. At most three tasks run at the same time |
+| T1-Q04.4 | Screens | The product owner approves a mockup before each part with new screens. The existing Platform and sales mockups are the starting point. Part 0 needs no mockup |
+| T1-Q04.5 | E-invoices (BR-707–BR-712) | Built last among the functions, behind a clear boundary. Questions to the tax adviser and the provider are sent before coding reaches part 8, as early as possible |
 
-| Code | Question | A | B | C |
-|---|---|---|---|---|
-| T1-Q04.1 | In what order is stage 1 built? | All of the database, then the server, then the screens | Ten parts in the order below, each running from the screen to the database | All parts at the same time |
-| T1-Q04.2 | When is a part done? | It works when tried by hand | Every BR of the part has an automated test, the isolation and permission tests pass, the screens work at 390, 1024 and 1440 px, and the product owner has tried it and agrees | The agent reports that it is done |
-| T1-Q04.3 | How do the agents work? | One agent does everything | A coordinating agent splits a part into small tasks. Each task has its own branch, and another agent reviews it before it is merged. At most three tasks run at the same time | As many agents as possible |
-| T1-Q04.4 | Where do the screens come from? | Agents design while they write code | The product owner approves a mockup before each part with new screens. The existing Platform and sales mockups are the starting point | A finished design of every screen first |
-| T1-Q04.5 | When are e-invoices built? (BR-707–BR-712) | First | Last among the functions, behind a clear boundary, while questions to the tax adviser and provider start now | In stage 2 |
+A part starts only after the product owner has accepted the parts that it needs. Work on a part uses invented data only. Real customer data waits for part 9 and the launch conditions in the [BRD](BRD.md).
 
 | Part | Content | What can be tried afterwards |
 |---|---|---|

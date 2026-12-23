@@ -5623,5 +5623,5 @@ Proposed acceptance scenario — An HR user for CN01 opens the management area a
 - [Group A summary](A-summary.md) collects launch conditions, legal checks and questions passed to other groups.
 - Launch condition · BR-536, BR-620–BR-622 and BR-625 need at least two platform staff.
 - M50. BR-794–BR-798 settle how the service fee is counted and recorded. The amount of the fee is a commercial decision that is still needed before stage 3.
-- [Technical design](technical-design.md) · T1-Q01–T1-Q03 are settled and T1-Q04, building stage 1, is open. Before real customer data is stored, counsel must confirm the rules on hosting personal data, and at least two people must be able to reach the separate copy of the encryption keys.
+- [Technical design](technical-design.md) · T1-Q01–T1-Q04 are settled. Before real customer data is stored, counsel must confirm the rules on hosting personal data, and at least two people must be able to reach the separate copy of the encryption keys.
 - [A.1 review](A1-review.md) records unresolved cases separately from the 243 decisions.

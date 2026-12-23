@@ -9,7 +9,7 @@ Tài liệu này ghi các lựa chọn kỹ thuật. Tài liệu không thêm y�
 | T1-Q01 | Đợt 1 dùng công nghệ nào? | Đã chốt |
 | T1-Q02 | Kiến trúc bảo vệ dữ liệu và quyền thế nào? | Đã chốt |
 | T1-Q03 | Tổ chức dữ liệu cho bán hàng thế nào? | Đã chốt |
-| T1-Q04 | Xây dựng đợt 1 thế nào? | Đang thảo luận |
+| T1-Q04 | Xây dựng đợt 1 thế nào? | Đã chốt |
 
 ## Giả định
 
@@ -134,17 +134,17 @@ Bàn ── Đơn ── Dòng món ── Tùy chọn đã chọn
         └── Hóa đơn điện tử
 ```
 
-## T1-Q04 — Xây dựng đợt 1 · Đang thảo luận
+## T1-Q04 — Xây dựng đợt 1 (đã chốt)
 
-Các phương án dưới đây là đề xuất và chưa được chốt.
+| Mã | Chủ đề | Quyết định |
+|---|---|---|
+| T1-Q04.1 | Thứ tự làm | Mười phần theo thứ tự bên dưới. Mỗi phần chạy được từ màn hình đến cơ sở dữ liệu |
+| T1-Q04.2 | Khi nào xong | Mỗi BR của phần đó có kiểm thử tự động, kiểm thử cách ly và phân quyền đạt, màn hình dùng được ở 390, 1024 và 1440 px, và chủ sản phẩm đã bấm thử và đồng ý |
+| T1-Q04.3 | Các agent | Một agent điều phối chia phần thành việc nhỏ. Mỗi việc có nhánh riêng, và một agent khác rà soát trước khi gộp. Tối đa ba việc chạy cùng lúc |
+| T1-Q04.4 | Màn hình | Chủ sản phẩm duyệt mockup trước mỗi phần có màn hình mới. Bắt đầu từ mockup Platform và bán hàng đã có. Phần 0 không cần mockup |
+| T1-Q04.5 | Hóa đơn điện tử (BR-707–BR-712) | Làm cuối trong các chức năng, có ranh giới rõ. Câu hỏi cho tư vấn thuế và nhà cung cấp được gửi trước khi làm đến phần 8, càng sớm càng tốt |
 
-| Mã | Câu hỏi | A | B | C |
-|---|---|---|---|---|
-| T1-Q04.1 | Xây đợt 1 theo thứ tự nào? | Làm hết cơ sở dữ liệu, rồi máy chủ, rồi màn hình | Mười phần theo thứ tự bên dưới, mỗi phần chạy được từ màn hình đến cơ sở dữ liệu | Mọi phần cùng lúc |
-| T1-Q04.2 | Khi nào một phần được coi là xong? | Bấm thử thấy chạy | Mỗi BR của phần đó có kiểm thử tự động, kiểm thử cách ly và phân quyền đạt, màn hình dùng được ở 390, 1024 và 1440 px, và chủ sản phẩm đã bấm thử và đồng ý | Agent báo là xong |
-| T1-Q04.3 | Các agent làm việc thế nào? | Một agent làm tất cả | Một agent điều phối chia phần thành việc nhỏ. Mỗi việc có nhánh riêng, và một agent khác rà soát trước khi gộp. Tối đa ba việc chạy cùng lúc | Càng nhiều agent càng tốt |
-| T1-Q04.4 | Màn hình lấy từ đâu? | Agent vừa viết mã vừa thiết kế | Chủ sản phẩm duyệt mockup trước mỗi phần có màn hình mới. Bắt đầu từ mockup Platform và bán hàng đã có | Thiết kế xong mọi màn hình rồi mới làm |
-| T1-Q04.5 | Khi nào làm hóa đơn điện tử? (BR-707–BR-712) | Làm đầu tiên | Làm cuối trong các chức năng, có ranh giới rõ, còn việc hỏi tư vấn thuế và nhà cung cấp bắt đầu ngay | Chuyển sang đợt 2 |
+Một phần chỉ bắt đầu khi chủ sản phẩm đã nghiệm thu các phần mà nó cần. Việc xây dựng chỉ dùng dữ liệu giả. Dữ liệu khách hàng thật phải chờ phần 9 và các điều kiện phát hành trong [BRD](BRD.md).
 
 | Phần | Nội dung | Thử được gì sau đó |
 |---|---|---|
